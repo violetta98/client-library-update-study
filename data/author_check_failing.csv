@@ -10,3 +10,4 @@ fluxcd/go-git-providers,code.gitea.io/sdk/gitea,interface,interface,interface
 kopia/kopia,github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,interface,interface,interface
 theopenlane/core,github.com/cloudflare/cloudflare-go,interface,interface,interface
 kluctl/kluctl,github.com/google/go-containerregistry,interface,interface,interface
+google/adk-js,@google/genai,communication,communication,communication

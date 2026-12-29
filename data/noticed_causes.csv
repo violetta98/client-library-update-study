@@ -1,6 +1,7 @@
 project,library,old,new,cause,what the tests report
 elastic/elasticsearch-js-mock,@elastic/elasticsearch,7.13.0,7.14.0,communication,The mocked service receives an extra request (the new product check) and answers 404
 apache/flink-connector-aws,software.amazon.awssdk:dynamodb,2.57.13,2.58.0,communication,Two tests expect the old default retry strategy of the AWS SDK by its class name
+google/adk-js,@google/genai,2.28.0,2.29.0,communication,"The tests check each request at a local server. The library now asks for the rest of a paused answer itself, so the second request has other content and one call sends three requests instead of two. This is not the change that we measured in this release (silence)"
 Prism-Shadow/agenthub,@google/genai,2.28.0,2.29.0,side effect,"The new code that removes the time limit does not run inside the test environment, so every call fails"
 polakowo/vectorbt,python-telegram-bot,13.15,20.0,interface,The package cannot be imported
 safe-global/safe-eth-py,web3,6.20.2,7.0.0,interface,The package cannot be imported
