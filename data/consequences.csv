@@ -1,0 +1,9 @@
+change,python,node,java,go,all,possible consequence
+"another address, method, or number of requests",16,10,9,8,43,A server that lacks the new address or operation refuses the call
+other fields in the body or the query,41,36,25,19,121,A strict or older server may reject or ignore a field
+headers only,34,37,25,19,115,"Often harmless; login, checksum, and content type matter"
+more attempts,48,34,27,23,132,"Calls survive short faults; load grows, errors come later"
+a write is repeated,11,11,8,5,35,Data may be written twice
+fewer attempts,19,11,29,10,69,Less load; short faults now reach the caller
+waits longer or without a limit,14,15,8,1,38,A silent service blocks the caller for longer
+waits less or gets a limit,16,20,4,3,43,Protects the caller; slow answers can be cut off

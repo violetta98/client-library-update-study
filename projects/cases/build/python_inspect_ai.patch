@@ -1,0 +1,13 @@
+diff --git a/src/inspect_ai/model/_providers/groq.py b/src/inspect_ai/model/_providers/groq.py
+index c6bb13b0e..f39cb5c82 100644
+--- a/src/inspect_ai/model/_providers/groq.py
++++ b/src/inspect_ai/model/_providers/groq.py
+@@ -82,6 +82,8 @@ class GroqAPI(ModelAPI):
+         if not self.api_key:
+             raise environment_prerequisite_error("Groq", GROQ_API_KEY)
+ 
++        model_args.setdefault("timeout", 5)
++        model_args.setdefault("max_retries", 0)
+         self.client = AsyncGroq(
+             api_key=self.api_key,
+             base_url=model_base_url(base_url, "GROQ_BASE_URL"),

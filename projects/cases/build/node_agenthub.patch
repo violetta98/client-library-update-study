@@ -1,0 +1,13 @@
+diff --git a/src_ts/src/google_official/client.ts b/src_ts/src/google_official/client.ts
+index a5b5258..4e2fa6b 100644
+--- a/src_ts/src/google_official/client.ts
++++ b/src_ts/src/google_official/client.ts
+@@ -832,7 +832,7 @@ export class GoogleOfficialClient extends LLMClient {
+ 
+     const stream = await this._client.interactions.create(
+       { ...geminiConfig, input, stream: true },
+-      { signal: options.signal },
++      { signal: options.signal, timeout: 5_000, maxRetries: 0 },
+     );
+ 
+     for await (const event of stream) {

@@ -1,0 +1,37 @@
+{
+ "body": [
+  [
+   "conversations.list",
+   {
+    "ok": true,
+    "channels": [
+     {
+      "id": "C1",
+      "name": "a"
+     }
+    ],
+    "response_metadata": {
+     "next_cursor": ""
+    }
+   }
+  ],
+  [
+   "conversations.join",
+   {
+    "ok": true,
+    "channel": {
+     "id": "C1",
+     "name": "a"
+    }
+   }
+  ],
+  [
+   "",
+   {
+    "ok": true,
+    "channel": "C1",
+    "ts": "1.1"
+   }
+  ]
+ ]
+}

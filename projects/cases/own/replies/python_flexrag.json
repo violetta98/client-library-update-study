@@ -1,0 +1,1 @@
+{"body": [["", {"object": "list", "data": [{"index": 0, "relevance_score": 0.9}, {"index": 1, "relevance_score": 0.1}], "model": "rerank-2", "usage": {"total_tokens": 1}}]]}

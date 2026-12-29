@@ -1,0 +1,2001 @@
+package,popularity,versions,latest,summary
+boto3,1,2185,2026-12-28,The AWS SDK for Python (Boto3)
+packaging,2,55,2026-11-23,Core utilities for Python packages
+typing-extensions,3,52,2026-07-02,Backported and Experimental Type Hints for Python 3.9+
+certifi,4,80,2026-11-20,Python package for providing Mozilla's CA Bundle.
+idna,5,45,2026-12-10,Internationalized Domain Names in Applications (IDNA)
+urllib3,6,110,2026-12-15,"HTTP library with thread-safe connection pooling, file post, and more."
+charset-normalizer,7,67,2026-11-23,"The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet."
+requests,8,163,2026-05-14,Python HTTP for Humans.
+cryptography,9,163,2026-12-04,cryptography is a package which provides cryptographic recipes and primitives to Python developers.
+pyyaml,10,42,2026-12-15,YAML parser and emitter for Python
+pluggy,11,25,2026-10-15,plugin and hook calling mechanisms for python
+cffi,12,80,2026-08-03,Foreign Function Interface for Python calling C code.
+python-dateutil,13,36,2026-11-01,Extensions to the standard Python datetime module
+pycparser,14,27,2026-10-22,C parser in Python
+pygments,15,70,2026-12-22,Pygments is a syntax highlighting package written in Python.
+pydantic,16,212,2026-11-19,Data validation using Python type hints
+pydantic_core,17,165,2026-11-19,Core functionality for Pydantic validation and serialization
+numpy,18,188,2026-12-28,Fundamental package for array computing in Python
+click,19,66,2026-11-06,Composable command line interface toolkit
+setuptools,20,628,2026-10-20,Most extensible Python build backend with support for C/C++ extension modules
+anyio,21,73,2026-11-01,High-level concurrency and networking framework on top of asyncio or Trio
+typing-inspection,22,11,2026-11-04,Runtime typing introspection tools
+annotated-types,23,10,2026-12-28,Reusable constraint types to use with typing.Annotated
+pytest,24,193,2026-10-27,pytest: simple powerful testing with Python
+h11,25,14,2025-04-24,"A pure-Python, bring-your-own-I/O implementation of HTTP/1.1"
+iniconfig,26,12,2026-10-06,brain-dead simple config-ini parsing
+botocore,27,2583,2026-12-28,"Low-level, data-driven core of boto 3."
+six,28,29,2024-12-04,Python 2 and 3 compatibility utilities
+attrs,29,36,2026-03-19,Classes Without Boilerplate
+markupsafe,30,37,2026-10-02,Safely add untrusted strings to HTML/XML markup.
+httpx,31,79,2026-11-26,The next generation HTTP client.
+httpcore,32,64,2025-04-24,A minimal low-level HTTP client.
+protobuf,33,227,2026-12-18,
+python-dotenv,34,53,2026-12-26,Read key-value pairs from a .env file and set them as environment variables
+pyjwt,35,58,2026-09-28,JSON Web Token implementation in Python
+s3transfer,36,66,2026-12-21,An Amazon S3 Transfer Manager
+opentelemetry-api,37,91,2026-12-17,OpenTelemetry Python API
+tzdata,38,39,2026-10-28,Provider of IANA time zone data
+starlette,39,209,2026-12-19,The little ASGI library that shines.
+pandas,40,128,2026-11-30,"Powerful data structures for data analysis, time series, and statistics"
+pillow,41,109,2026-10-16,Python Imaging Library (fork)
+jinja2,42,52,2025-03-05,A very fast and expressive template engine.
+uvicorn,43,208,2026-12-16,The lightning-fast ASGI server.
+rpds-py,44,73,2026-12-24,Python bindings to Rust's persistent data structures (rpds)
+jsonschema,45,109,2026-01-07,An implementation of JSON Schema validation for Python
+platformdirs,46,106,2026-12-18,"A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
+referencing,47,108,2025-10-13,JSON Referencing + Python
+jsonschema-specifications,48,25,2025-09-08,"The JSON Schema meta-schemas and vocabularies, exposed as a Registry"
+pathspec,49,39,2026-04-27,Utility library for gitignore style pattern matching of file paths.
+filelock,50,161,2026-12-18,A platform independent file lock.
+jmespath,51,27,2026-01-22,JSON Matching Expressions
+markdown-it-py,52,47,2026-12-16,"Python port of markdown-it. Markdown parsing, done right!"
+pip,53,162,2026-12-10,The PyPA recommended tool for installing Python packages.
+tomlkit,54,58,2026-11-24,Style preserving TOML library
+rich,55,207,2026-04-12,"Render rich text, tables, progress bars, syntax highlighting, markdown and more to the terminal"
+fsspec,56,102,2026-09-18,File-system specification
+mdurl,57,4,2022-08-14,Markdown URL utilities
+annotated-doc,58,7,2026-11-18,"Document parameters, class attributes, return types, and variables inline, with Annotated."
+multidict,59,158,2026-12-15,multidict implementation
+aiobotocore,60,140,2026-12-27,Async client for aws services using botocore and aiohttp
+yarl,61,139,2026-09-15,Yet another URL library
+aiohttp,62,314,2026-10-11,Async http client/server framework (asyncio)
+fastapi,63,386,2026-12-29,"FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+websockets,64,56,2026-10-30,An implementation of the WebSocket Protocol (RFC 6455 & 7692)
+propcache,65,13,2026-09-16,Accelerated property cache
+python-multipart,66,37,2026-12-18,A streaming multipart parser for Python
+frozenlist,67,18,2025-10-06,A list-like structure which implements collections.abc.MutableSequence
+sniffio,68,6,2024-02-25,Sniff out which async library your code is running under
+pydantic-settings,69,50,2026-12-03,Settings management using Pydantic
+aiosignal,70,10,2025-07-03,aiosignal: a list of registered asynchronous callbacks
+aiohappyeyeballs,71,46,2026-07-01,Happy Eyeballs for asyncio
+googleapis-common-protos,72,87,2026-10-22,Common protobufs used in Google APIs
+tqdm,73,152,2026-12-15,"Fast, Extensible Progress Meter"
+pyasn1,74,45,2026-10-27,Pure-Python implementation of ASN.1 types and DER/BER/CER codecs (X.208)
+pytz,75,126,2026-10-29,"World timezone definitions, modern and historical"
+httpx2,76,32,2026-12-28,The next generation HTTP client.
+truststore,77,17,2026-10-12,Verify certificates using native system trust stores
+httpcore2,78,32,2026-12-28,A minimal low-level HTTP client.
+wrapt,79,124,2026-10-29,"Module for decorators, wrappers and monkey patching."
+ruff,80,435,2026-12-17,"An extremely fast Python linter and code formatter, written in Rust."
+google-auth,81,217,2026-12-15,Google Authentication Library
+lxml,82,184,2026-11-29,Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.
+trove-classifiers,83,128,2026-09-21,Canonical source for classifiers on PyPI (pypi.org).
+jiter,84,26,2026-12-17,Fast iterable JSON parser.
+sqlalchemy,85,346,2026-12-04,Database Abstraction Library
+scipy,86,125,2026-08-21,Fundamental algorithms for scientific computing in Python
+tenacity,87,62,2026-10-07,Retry code until it succeeds
+hatchling,88,93,2026-10-28,"Modern, extensible Python build backend"
+pyarrow,89,68,2026-12-21,Python library for Apache Arrow
+greenlet,90,69,2026-09-14,Lightweight in-process concurrent programming
+regex,91,390,2026-12-28,"Alternative regular expression module, to replace re."
+pyparsing,92,91,2026-12-16,pyparsing - Classes and methods to define and execute parsing grammars
+psutil,93,104,2026-01-28,Cross-platform lib for process and system monitoring.
+pyasn1-modules,94,28,2025-03-28,A collection of ASN.1-based protocols modules
+zipp,95,66,2026-10-21,Backport of pathlib-compatible object wrapper for zip files
+openai,96,501,2026-12-23,The official Python library for the openai API
+watchfiles,97,30,2026-09-21,"Simple, modern and high performance file watching and code reload in python."
+grpcio-status,98,223,2026-12-14,Status proto mapping for gRPC
+importlib-metadata,99,134,2026-11-09,Read metadata from Python packages
+grpcio,100,310,2026-12-14,HTTP/2-based RPC framework
+openpyxl,101,96,2024-06-28,A Python library to read/write Excel 2010 xlsx/xlsm files
+et-xmlfile,102,4,2024-10-25,An implementation of lxml.xmlfile for the standard library
+wheel,103,84,2026-08-11,Command line tool for manipulating wheel files
+soupsieve,104,70,2026-12-19,A modern CSS selector implementation for Beautiful Soup.
+sse-starlette,105,94,2026-12-27,SSE plugin for Starlette
+opentelemetry-semantic-conventions,106,68,2026-12-17,OpenTelemetry Semantic Conventions
+coverage,107,205,2026-12-27,Code coverage measurement for Python
+opentelemetry-sdk,108,90,2026-12-17,OpenTelemetry Python SDK
+google-api-core,109,180,2026-12-15,Google API client core library
+mcp,110,80,2026-12-23,Model Context Protocol SDK
+distro,111,16,2023-12-24,Distro - an OS platform information API
+beautifulsoup4,112,54,2026-06-07,Screen-scraping library
+shellingham,113,23,2023-10-24,Tool to Detect Surrounding Shell
+mypy-extensions,114,11,2026-11-03,Type system extensions for programs checked with the mypy type checker.
+typer,115,102,2026-12-28,"Typer, build great CLIs. Easy to code. Based on Python type hints."
+docstring-parser,116,27,2026-04-14,"Parse Python docstrings in reST, Google and Numpydoc format"
+dnspython,117,53,2026-11-03,DNS toolkit
+huggingface-hub,118,348,2026-12-17,"Client library to download and publish models, datasets and other repos on the huggingface.co hub"
+wcwidth,119,51,2026-12-03,Measures the displayed width of unicode strings in a terminal
+defusedxml,120,13,2021-03-08,XML bomb protection for Python stdlib modules
+editables,121,6,2026-04-14,Editable installations
+networkx,122,98,2026-09-21,Python package for creating and manipulating graphs and networks
+colorama,123,46,2022-10-25,Cross-platform colored terminal text.
+uvloop,124,85,2026-12-08,Fast implementation of asyncio event loop on top of libuv
+cachetools,125,102,2026-12-01,Extensible memoizing collections and decorators
+opentelemetry-proto,126,80,2026-12-17,OpenTelemetry Python Proto
+pytest-asyncio,127,80,2026-11-12,Pytest support for asyncio
+proto-plus,128,86,2026-09-29,"Beautiful, Pythonic protocol buffers"
+httptools,129,28,2026-10-09,A collection of framework independent HTTP protocol utils.
+fonttools,130,242,2026-11-25,Tools to manipulate font files
+requests-oauthlib,131,23,2024-03-22,OAuthlib authentication support for Requests.
+oauthlib,132,54,2026-10-31,"A generic, spec-compliant, thorough implementation of the OAuth request-signing logic"
+opentelemetry-exporter-otlp-proto-common,133,43,2026-12-17,OpenTelemetry Protobuf encoding
+more-itertools,134,57,2026-10-14,"More routines for operating on iterables, beyond itertools"
+pytest-cov,135,54,2026-03-21,Pytest plugin for measuring coverage.
+tomli,136,32,2026-10-07,A lil' TOML parser
+werkzeug,137,107,2026-09-27,The comprehensive WSGI web application library.
+redis,138,175,2026-12-14,Python client for Redis database and key-value store
+hf-xet,139,99,2026-12-08,Fast transfer of large files with the Hugging Face Hub.
+virtualenv,140,334,2026-12-18,Virtual Python Environment builder
+sortedcontainers,141,40,2021-05-16,"Sorted Containers -- Sorted List, Sorted Dict, Sorted Set"
+s3fs,142,92,2026-09-18,Convenient Filesystem interface over S3
+exceptiongroup,143,25,2026-11-19,Backport of PEP 654 (exception groups)
+mako,144,83,2026-09-22,A super-fast templating language that borrows the best ideas from the existing templating languages.
+alembic,145,149,2026-10-22,A database migration tool for SQLAlchemy.
+msgpack,146,36,2026-10-26,MessagePack serializer
+opentelemetry-exporter-otlp-proto-http,147,63,2026-12-17,OpenTelemetry Collector Protobuf over HTTP Exporter
+psycopg2-binary,148,27,2026-09-09,psycopg2 - Python-PostgreSQL Database Adapter
+cloudpickle,149,43,2026-11-18,Pickler class to extend the standard pickle.Pickler functionality
+distlib,150,37,2026-12-10,Distribution utilities
+psycopg,151,68,2026-12-23,PostgreSQL database adapter for Python
+tiktoken,152,21,2026-08-17,tiktoken is a fast BPE tokeniser for use with OpenAI's models
+threadpoolctl,153,14,2026-11-05,threadpoolctl
+tabulate,154,28,2026-03-04,Pretty-print tabular data
+orjson,155,151,2026-10-07,"Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy"
+tokenizers,156,133,2026-12-24,Fast State-of-the-Art Tokenizers optimized for Research and Production
+psycopg-binary,157,66,2026-12-23,PostgreSQL database adapter for Python -- C optimisation distribution
+scikit-learn,158,94,2026-12-09,A set of python modules for machine learning and data mining
+execnet,159,34,2025-11-12,execnet: rapid multi-Python deployment
+pytest-xdist,160,72,2026-12-11,"pytest xdist plugin for distributed testing, most importantly across multiple CPUs"
+prompt_toolkit,161,137,2026-07-26,Library for building powerful interactive command lines in Python
+pypdf,162,137,2026-12-19,"A pure-python PDF library capable of splitting, merging, cropping, and transforming PDF files"
+itsdangerous,163,27,2024-04-16,Safely pass data to untrusted environments and back.
+email-validator,164,33,2026-11-14,A robust email address syntax and deliverability validation library.
+requests-toolbelt,165,21,2023-05-01,A utility belt for advanced users of python-requests
+anthropic,166,256,2026-12-22,The official Python library for the anthropic API
+joblib,167,109,2026-08-31,Lightweight pipelining with Python functions
+httpx-sse,168,8,2025-10-10,Consume Server-Sent Event (SSE) messages with HTTPX.
+uv,169,352,2026-12-17,"An extremely fast Python package and project manager, written in Rust."
+matplotlib,170,143,2026-09-11,Python plotting package
+mypy,171,144,2026-12-16,Optional static typing for Python
+hpack,172,13,2026-06-23,Pure-Python HPACK header encoding
+h2,173,48,2026-08-03,Pure-Python HTTP/2 protocol implementation
+isodate,174,18,2024-10-08,An ISO 8601 date/time/duration parser and formatter
+hyperframe,175,23,2026-12-21,Pure-Python HTTP/2 framing
+python-discovery,176,46,2026-12-23,Python interpreter discovery
+zstandard,177,43,2026-12-04,Zstandard bindings for Python
+kiwisolver,178,24,2026-08-28,A fast implementation of the Cassowary constraint solver
+nodeenv,179,78,2026-10-31,Node.js virtual environment builder
+tzlocal,180,54,2026-10-22,tzinfo object for the local timezone
+pymupdf,181,148,2026-12-18,"A high performance Python library for data extraction, analysis, conversion & manipulation of PDF (and other) documents."
+xlsxwriter,182,183,2026-12-19,A Python module for creating Excel XLSX files.
+rsa,183,37,2025-04-16,Pure-Python RSA implementation
+contourpy,184,24,2026-09-11,Python library for calculating contours of 2D quadrilateral grids
+azure-core,185,81,2026-05-07,Microsoft Azure Core Library for Python
+flask,186,64,2026-02-19,A simple framework for building complex web applications.
+opentelemetry-instrumentation,187,80,2026-12-17,Instrumentation Tools & Auto Instrumentation for OpenTelemetry Python
+google-cloud-core,188,63,2026-12-15,Google Cloud API client core library
+cycler,189,6,2023-10-07,Composable style cycles
+ruamel.yaml,190,274,2026-01-02,"ruamel.yaml is a YAML parser/emitter that supports roundtrip preservation of comments, seq/map flow style, and map key order"
+pyopenssl,191,48,2026-12-02,Python wrapper module around the OpenSSL library
+blinker,192,17,2024-11-08,"Fast, simple object-to-object and broadcast signaling"
+sympy,193,70,2025-04-27,Computer algebra system (CAS) in Python
+websocket-client,194,90,2026-08-31,WebSocket client for Python with low level API options
+msal,195,76,2026-12-09,The Microsoft Authentication Library (MSAL) for Python library enables your app to access the Microsoft Cloud by supporting authentication of users with Microsoft Azure Active Directory accounts (AAD)
+mpmath,196,41,2026-03-15,Python library for arbitrary-precision floating-point arithmetic
+prometheus-client,197,61,2026-12-15,Python client for the Prometheus monitoring system.
+librt,198,34,2026-11-19,Mypyc runtime library
+bcrypt,199,29,2026-12-01,Modern password hashing for your software and your servers
+google-crc32c,200,31,2026-12-04,A python wrapper of the C library 'Google CRC32C'
+pynacl,201,19,2026-01-01,Python binding to the Networking and Cryptography (NaCl) library
+jsonpointer,202,43,2026-12-23,Identify specific nodes in a JSON document (RFC 6901)
+google-genai,203,149,2026-12-18,GenAI Python SDK
+google-cloud-storage,204,135,2026-12-17,Google Cloud Storage API client library
+narwhals,205,249,2026-12-08,Extremely lightweight compatibility layer between dataframe libraries
+chardet,206,33,2026-12-24,Universal character encoding detector
+google-cloud-bigquery,207,201,2026-12-10,Google BigQuery API client library
+jaraco.functools,208,52,2026-07-14,Functools like those found in stdlib
+google-resumable-media,209,57,2026-12-15,Utilities for Google Media Downloads and Resumable Uploads
+keyring,210,203,2025-11-16,Store and access your passwords safely.
+onnxruntime,211,67,2026-11-13,ONNX Runtime is a runtime accelerator for Machine Learning models
+xxhash,212,56,2026-11-09,Python binding for xxHash
+flatbuffers,213,27,2026-12-12,The FlatBuffers serialization format for Python
+langchain-core,214,337,2026-12-29,Building applications with LLMs through composability
+jaraco.classes,215,20,2024-03-31,Utility functions for Python class constructs
+langchain,216,536,2026-12-21,Building applications with LLMs through composability
+docker,217,66,2026-07-09,A Python library for the Docker Engine API.
+authlib,218,82,2026-12-21,The ultimate Python library in building OAuth and OpenID Connect servers and clients.
+jeepney,219,14,2025-02-27,"Low-level, pure Python DBus protocol wrapper."
+asgiref,220,74,2026-12-15,"ASGI specs, helper code, and adapters"
+dill,221,30,2026-01-19,serialize all of Python
+identify,222,186,2026-09-26,File identification library for Python
+decorator,223,40,2026-11-21,Decorators for Humans
+secretstorage,224,24,2025-11-23,Python bindings to FreeDesktop.org Secret Service API
+jaraco.context,225,31,2026-03-20,Useful decorators and context managers
+pre-commit,226,205,2026-10-12,A framework for managing and maintaining multi-language pre-commit hooks.
+sentry-sdk,227,373,2026-12-10,Python client for Sentry (https://sentry.io)
+asyncpg,228,44,2026-10-06,An asyncio PostgreSQL driver
+grpcio-tools,229,285,2026-12-14,Protobuf code generator for gRPC
+cfgv,230,20,2025-11-19,Validate configuration and produce human readable error messages.
+mcp-types,231,14,2026-12-23,Model Context Protocol wire types
+webencodings,232,8,2026-08-15,Character encoding aliases for legacy web content
+deprecated,233,29,2026-10-30,"Python @deprecated decorator to deprecate old python classes, functions or methods."
+joserfc,234,50,2026-11-03,"The ultimate Python library for JOSE RFCs, including JWS, JWE, JWK, JWA, JWT"
+python-docx,235,38,2025-06-16,"Create, read, and update Microsoft Word .docx files."
+traitlets,236,57,2026-08-03,Traitlets Python configuration system
+toml,237,16,2020-11-01,"Python Library for Tom's Obvious, Minimal Language"
+backoff,238,37,2022-10-05,Function decoration for backoff and retry
+opentelemetry-util-http,239,70,2026-12-17,Web util for OpenTelemetry
+gitpython,240,117,2026-10-14,GitPython is a Python library used to interact with Git repositories
+azure-identity,241,86,2026-12-01,Microsoft Azure Identity Library for Python
+rapidfuzz,242,178,2026-12-18,rapid fuzzy string matching
+ptyprocess,243,10,2020-12-28,Run a subprocess in a pseudo terminal
+playwright,244,95,2026-12-18,A high-level API to automate web browsers
+docutils,245,57,2026-12-17,Docutils -- Python Documentation Utilities
+uritemplate,246,13,2025-06-02,Implementation of RFC 6570 URI Templates
+asn1crypto,247,33,2022-03-15,"Fast ASN.1 parser and serializer with definitions for private keys, public keys, certificates, CRL, OCSP, CMS, PKCS#3, PKCS#7, PKCS#8, PKCS#12, PKCS#5, X.509 and TSP"
+jsonpatch,248,58,2026-12-14,Apply JSON-Patches (RFC 6902)
+smmap,249,18,2026-03-09,A pure Python implementation of a sliding window memory map manager
+msal-extensions,250,15,2025-03-14,"Microsoft Authentication Library extensions (MSAL EX) provides a persistence API that can save your data on disk, encrypted on Windows, macOS and Linux. Concurrent data access will be coordinated by a"
+aiofiles,251,16,2025-10-09,File support for asyncio.
+gitdb,252,22,2025-01-02,Git Object Database
+pexpect,253,20,2023-11-25,Pexpect allows easy control of interactive console applications.
+pypdfium2,254,140,2026-12-26,Python bindings to PDFium
+pytest-timeout,255,24,2025-05-05,pytest plugin to abort hanging tests
+opentelemetry-exporter-otlp-common,256,8,2026-12-17,OpenTelemetry OTLP HTTP export utilities
+python-pptx,257,51,2024-08-07,"Create, read, and update PowerPoint 2007+ (.pptx) files."
+google-api-python-client,258,293,2026-12-10,Google API Client Library for Python
+structlog,259,43,2026-06-06,Structured Logging for Python
+executing,260,37,2026-10-10,"Get the currently executing AST node of a frame, and other information"
+sqlparse,261,40,2026-11-01,A non-validating SQL parser.
+httplib2,262,46,2026-10-28,A comprehensive HTTP client library.
+fastjsonschema,263,49,2026-11-01,Fastest Python implementation of JSON schema
+gunicorn,264,102,2026-11-12,WSGI HTTP Server for UNIX
+google-auth-httplib2,265,15,2026-10-01,Google Authentication Library: httplib2 transport
+babel,266,47,2026-11-24,Internationalization utilities
+tornado,267,92,2026-12-02,"Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed."
+markdown,268,67,2026-12-25,Python implementation of John Gruber's Markdown.
+griffelib,269,11,2026-12-21,"Signatures for entire Python programs. Extract the structure, the frame, the skeleton of your project, to generate API documentation or find breaking changes in your API."
+opentelemetry-exporter-otlp-proto-grpc,270,70,2026-12-17,OpenTelemetry Collector Protobuf over gRPC Exporter
+brotli,271,11,2026-10-22,Python bindings for the Brotli compression library
+pytest-json-ctrf,272,24,2026-11-10,Pytest plugin to generate json report in CTRF (Common Test Report Format)
+tinycss2,273,18,2025-11-23,A tiny CSS parser
+pyzmq,274,108,2026-11-04,Python bindings for 0MQ
+grpc-google-iam-v1,275,25,2026-10-22,IAM API client library
+transformers,276,260,2026-12-11,"Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training."
+google-auth-oauthlib,277,33,2026-12-15,Google Authentication Library
+ipython,278,228,2026-11-23,IPython: Productive Interactive Computing
+jedi,279,38,2026-12-08,An autocompletion tool for Python that can be used for text editors.
+parso,280,31,2026-12-08,A Python Parser
+opentelemetry-exporter-http-transport,281,9,2026-12-17,OpenTelemetry Exporters HTTP transport
+xmltodict,282,42,2026-12-08,Makes working with XML feel like you are working with JSON
+asttokens,283,36,2026-07-12,Annotate AST trees with source code positions
+async-timeout,284,20,2024-11-06,Timeout context manager for asyncio programs
+ast-serialize,285,23,2026-10-17,Python bindings for mypy AST serialization
+matplotlib-inline,286,10,2026-05-08,Inline Matplotlib backend for Jupyter
+paramiko,287,153,2026-10-18,SSH2 protocol library
+black,288,76,2026-12-06,The uncompromising code formatter.
+watchdog,289,57,2026-11-21,Filesystem events monitoring
+azure-storage-blob,290,96,2026-10-29,Microsoft Azure Blob Storage Client Library for Python
+pure-eval,291,10,2026-09-10,Safely evaluate AST nodes without side effects
+reportlab,292,106,2026-12-22,The Reportlab Toolkit
+snowflake-connector-python,293,202,2026-12-11,Snowflake DB driver for Python
+litellm,294,1645,2026-12-25,Library to easily interface with LLM API providers
+cachecontrol,295,53,2026-11-16,httplib2 caching for requests
+stack-data,296,21,2023-09-30,Extract data from python stack frames and tracebacks for informative displays
+beartype,297,69,2026-10-11,Unbearably fast near-real-time pure-Python runtime-static type-checker.
+aioitertools,298,20,2025-11-06,itertools and builtins for AsyncIO and mixed iterables
+pyee,299,62,2026-12-23,A rough port of Node.js's EventEmitter to Python with a few tricks of its own
+python-json-logger,300,44,2026-08-15,JSON Log Formatter for the Python Logging Package
+pyproject-hooks,301,6,2026-09-16,Wrappers to call pyproject.toml-based build backend hooks.
+cyclopts,302,191,2026-12-24,"Intuitive, easy CLIs based on type hints."
+build,303,38,2026-09-10,"A simple, correct Python build frontend"
+jupyter-core,304,64,2025-10-16,Jupyter core package. A base package on which Jupyter projects rely.
+pathable,305,20,2026-05-19,Object-oriented paths
+jsonschema-path,306,22,2026-05-19,JSONSchema Spec with object-oriented paths
+nbformat,307,43,2026-08-17,The Jupyter Notebook format
+debugpy,308,60,2026-12-18,An implementation of the Debug Adapter Protocol for Python
+cython,309,172,2026-11-25,The Cython compiler for writing C extensions in the Python language.
+sqlglot,310,804,2026-12-17,An easily customizable SQL parser and transpiler
+jsonref,311,10,2023-01-16,jsonref is a library for automatic dereferencing of JSON Reference objects for Python.
+croniter,312,110,2026-12-20,croniter provides iteration for datetime object with cron like format
+types-pyyaml,313,80,2026-12-29,Typing stubs for PyYAML
+lark,314,20,2025-10-27,a modern parsing library
+langsmith,315,571,2026-12-23,Client library to connect to the LangSmith Observability and Evaluation Platform.
+pyperclip,316,47,2025-09-26,A cross-platform clipboard module for Python. (Only handles plain text for now.)
+duckdb,317,1389,2026-11-20,DuckDB in-process database
+safetensors,318,52,2026-06-09,
+isort,319,163,2026-09-28,A Python utility / library to sort Python imports.
+rich-rst,320,35,2026-09-27,A beautiful reStructuredText renderer for rich
+fastuuid,321,18,2025-10-19,Python bindings to Rust's UUID library.
+slack-sdk,322,143,2026-12-18,The Slack API Platform SDK for Python
+jupyter-client,323,100,2026-08-28,Jupyter protocol implementation and client libraries
+uuid-utils,324,38,2026-11-27,"Fast, drop-in replacement for Python's uuid module, powered by Rust."
+loguru,325,22,2026-11-11,Python logging made (stupidly) simple
+marshmallow,326,202,2026-11-04,A lightweight library for converting complex datatypes to and from native Python datatypes.
+py-key-value-aio,327,16,2026-11-17,Async Key-Value Store - A pluggable interface for KV Stores
+pytest-mock,328,69,2026-10-17,Thin-wrapper around the mock package for easier use with pytest
+opentelemetry-instrumentation-asgi,329,77,2026-12-17,ASGI instrumentation for OpenTelemetry
+databricks-sdk,330,205,2026-12-22,Databricks SDK for Python (Beta)
+xlrd,331,25,2025-06-14,Library for developers to extract data from Microsoft Excel (tm) .xls spreadsheet files
+nest-asyncio,332,36,2024-01-21,Patch asyncio to allow nested event loops
+uncalled-for,333,18,2026-12-28,Async dependency injection for Python functions
+google-cloud-aiplatform,334,233,2026-12-15,Vertex AI API client library
+pycryptodome,335,71,2026-12-26,"Self-contained cryptographic library for Python, classical and post-quantum"
+argon2-cffi-bindings,336,5,2026-11-13,Low-level CFFI bindings for Argon2
+awscli,337,2499,2026-11-05,Universal Command Line Environment for AWS.
+opentelemetry-instrumentation-fastapi,338,78,2026-12-17,OpenTelemetry FastAPI Instrumentation
+fastmcp,339,170,2026-12-28,"The fast, Pythonic way to build MCP servers and clients."
+lz4,340,86,2025-11-03,LZ4 Bindings for Python
+awswrangler,341,169,2026-12-17,Pandas on AWS.
+tomli-w,342,9,2025-01-15,A lil' TOML writer
+pdfminer.six,343,37,2026-01-07,PDF parser and analyzer
+multiprocess,344,24,2026-01-19,better multiprocessing and multithreading in Python
+pymysql,345,50,2026-11-09,Pure Python MySQL Driver
+argon2-cffi,346,18,2025-06-03,Argon2 for Python
+setuptools-scm,347,114,2026-09-23,the blessed package to manage your versions by scm tags
+caio,348,62,2026-12-26,Asynchronous file IO for Linux MacOS or Windows.
+poetry-core,349,66,2026-09-19,Poetry PEP 517 Build Backend
+rfc3339-validator,350,5,2021-05-12,A pure python RFC3339 validator
+fastmcp-slim,351,74,2026-12-28,The dependency-slim FastMCP package.
+kubernetes,352,124,2026-11-18,Kubernetes python client
+text-unidecode,353,5,2019-08-30,The most basic Text::Unidecode port
+openapi-pydantic,354,13,2026-10-02,"Modern, type-safe OpenAPI schemas in Python using Pydantic 1.8+ and 2.x"
+graphql-core,355,115,2026-11-06,"GraphQL-core is a Python port of GraphQL.js, the JavaScript reference implementation for GraphQL."
+python-slugify,356,56,2026-12-26,A Python slugify application that also handles Unicode
+aiofile,357,55,2026-12-14,Asynchronous file operations.
+pytokens,358,16,2026-01-30,"A Fast, spec compliant Python 3.14+ tokenizer that runs on older Pythons."
+types-requests,359,144,2026-10-30,Typing stubs for requests
+typedload,360,63,2026-05-23,Load and dump data from json-like format into typed data structures
+aiosqlite,361,28,2025-12-23,asyncio bridge to the standard sqlite3 module
+semver,362,54,2026-12-16,Python helper for Semantic Versioning (https://semver.org)
+pymupdf4llm,363,51,2026-12-18,
+deprecation,364,13,2020-04-20,A library to handle automated deprecations
+ipython-pygments-lexers,365,4,2026-12-03,Defines a variety of Pygments lexers for highlighting IPython code.
+shapely,366,133,2026-10-07,Manipulation and analysis of geometric objects
+termcolor,367,21,2026-12-06,ANSI color formatting for output in terminal
+opentelemetry-instrumentation-requests,368,77,2026-12-17,OpenTelemetry requests instrumentation
+cbor2,369,55,2026-11-13,CBOR (de)serializer with extensive tag support
+vcs-versioning,370,21,2026-10-06,the blessed package to manage your versions by vcs metadata
+faker,371,550,2026-12-17,Faker is a Python package that generates fake data for you.
+hypothesis,372,1643,2026-12-25,The property-based testing library for Python
+pymupdf-layout,373,11,2026-12-18,
+mdit-py-plugins,374,24,2026-12-16,Collection of plugins for markdown-it-py
+pymongo,375,179,2026-12-10,PyMongo - the Official MongoDB Python driver
+pdfplumber,376,77,2026-11-21,"Plumb a PDF for detailed information about each char, rectangle, and line."
+bleach,377,61,2026-06-05,An easy safelist-based HTML-sanitizing tool.
+invoke,378,70,2026-04-07,Pythonic task execution
+typing-inspect,379,12,2023-05-24,Runtime inspection utilities for typing module.
+numba,380,140,2026-10-27,compiling Python code using LLVM
+llvmlite,381,85,2026-09-29,lightweight wrapper around basic LLVM functionality
+mistune,382,57,2026-10-19,A sane and fast Markdown parser with useful plugins and renderers
+polars,383,452,2026-11-24,Blazingly fast DataFrame library
+opencv-python-headless,384,63,2026-11-17,Wrapper package for OpenCV python bindings.
+wsproto,385,14,2025-11-20,Pure-Python WebSocket protocol implementation
+types-protobuf,386,133,2026-12-27,Typing stubs for protobuf
+requests-file,387,16,2025-10-20,File transport adapter for Requests
+responses,388,65,2026-08-26,A utility library for mocking out the `requests` Python library.
+comm,389,10,2025-07-25,"Jupyter Python Comm implementation, for usage in ipykernel, xeus-python etc."
+arrow,390,65,2025-10-18,Better dates & times for Python
+mccabe,391,13,2022-01-24,"McCabe checker, plugin for flake8"
+langchain-protocol,392,15,2026-11-19,Python bindings for the LangChain agent streaming protocol
+opentelemetry-instrumentation-httpx,393,64,2026-12-17,OpenTelemetry HTTPX Instrumentation
+antlr4-python3-runtime,394,22,2024-08-03,ANTLR 4.13.2 runtime for Python 3
+ruamel.yaml.clib,395,16,2025-11-16,"C version of reader, parser and emitter for ruamel.yaml derived from libyaml"
+toolz,396,32,2026-10-07,List processing tools and functional utilities
+mmh3,397,20,2026-12-03,"Python extension for MurmurHash (MurmurHash3), a set of fast and robust hash functions."
+ipykernel,398,147,2026-09-29,IPython Kernel for Jupyter
+typeguard,399,79,2026-12-06,Run-time type checker for Python
+linkify-it-py,400,15,2026-12-19,Links recognition library with FULL unicode support.
+polars-runtime-32,401,39,2026-11-24,Blazingly fast DataFrame library
+psycopg-pool,402,29,2026-12-08,Connection Pool for Psycopg
+durationpy,403,12,2026-11-24,Module for converting between datetime.timedelta and Go's Duration strings.
+scramp,404,28,2026-10-25,An implementation of the SCRAM protocol.
+argcomplete,405,143,2026-12-19,Bash tab completion for argparse
+importlib-resources,406,83,2026-04-12,Read resources from Python packages
+opentelemetry-exporter-otlp,407,78,2026-12-17,OpenTelemetry Collector Exporters
+datasets,408,121,2026-11-09,HuggingFace community-driven open-source library of datasets
+markdownify,409,45,2026-11-18,Convert HTML to markdown.
+botocore-stubs,410,1023,2026-11-06,Type annotations and code completion for botocore
+py4j,411,34,2025-01-15,Enables Python programs to dynamically access arbitrary Java objects
+nbclient,412,46,2026-06-05,A client library for executing notebooks. Formerly nbconvert's ExecutePreprocessor.
+bracex,413,31,2026-12-19,Bash style brace expander.
+cssselect2,414,15,2026-08-31,CSS selectors for Python ElementTree
+pydantic-extra-types,415,24,2026-03-16,Extra Pydantic types.
+plotly,416,324,2026-12-23,An open-source interactive data visualization library for Python
+nbconvert,417,106,2026-12-10,Convert Jupyter Notebooks (.ipynb files) to other formats.
+psycopg2,418,66,2026-09-09,psycopg2 - Python-PostgreSQL Database Adapter
+langgraph,419,297,2026-12-22,"Building stateful, multi-actor applications with LLMs"
+deepdiff,420,94,2026-12-11,Deep Difference and Search of any Python object/data. Recreate objects by adding deltas to each other.
+smart-open,421,97,2026-12-26,"Utils for streaming large files (S3, HDFS, GCS, SFTP, Azure Blob Storage, gzip, bz2, zst...)"
+wcmatch,422,62,2026-12-19,Wildcard/glob file name matcher.
+jsonpath-ng,423,23,2026-12-14,"A final implementation of JSONPath for Python that aims to be standard compliant, including arithmetic and binary comparison operators and providing clear AST for metaprogramming."
+types-s3transfer,424,33,2026-10-20,Type annotations and code completion for s3transfer
+pandocfilters,425,16,2024-01-18,Utilities for writing pandoc filters in python
+pycodestyle,426,24,2026-09-22,Python style guide checker
+jupyterlab-pygments,427,7,2023-11-23,Pygments theme using JupyterLab CSS variables
+google-cloud-secret-manager,428,68,2026-12-07,Google Cloud Secret Manager API client library
+ormsgpack,429,39,2026-11-08,"Fast, correct Python msgpack library supporting dataclasses, datetimes, and numpy"
+langgraph-sdk,430,115,2026-12-12,SDK for interacting with LangGraph API
+pyright,431,209,2026-09-10,Command line wrapper for pyright
+torch,432,56,2026-12-17,Tensors and Dynamic neural networks in Python with strong GPU acceleration
+pendulum,433,58,2026-10-12,Python datetimes made easy
+backports.zstd,434,16,2026-12-13,Backport of compression.zstd
+textual,435,254,2026-06-30,Modern Text User Interface framework
+langgraph-checkpoint,436,66,2026-12-22,Library with base interfaces for LangGraph checkpoint savers.
+av,437,63,2026-12-12,Pythonic bindings for FFmpeg's libraries.
+click-plugins,438,9,2025-06-25,An extension module for click to enable registering CLI commands via setuptools entry-points.
+redshift-connector,439,64,2026-12-16,Redshift interface library
+langgraph-prebuilt,440,48,2026-12-18,Library with high-level APIs for creating and executing LangGraph agents and tools.
+aiohttp-retry,441,36,2024-11-06,Simple retry client for aiohttp
+kombu,442,210,2026-11-03,Messaging library for Python.
+installer,443,16,2026-10-12,A library for installing Python wheels.
+pg8000,444,104,2026-12-03,PostgreSQL interface library
+pycryptodomex,445,54,2026-11-05,Cryptographic library for Python
+amqp,446,78,2026-11-02,Low-level AMQP client for Python (fork of amqplib).
+billiard,447,90,2026-11-02,Python multiprocessing fork with improvements and bugfixes
+datadog,448,70,2026-11-04,The Datadog Python library
+requests-aws4auth,449,19,2026-10-09,AWS4 authentication for Requests
+msrest,450,70,2022-06-13,AutoRest swagger generator Python client runtime.
+boolean.py,451,23,2025-04-03,"Define boolean algebras, create and parse boolean expressions and create custom boolean DSL."
+dulwich,452,185,2026-11-25,Python Git Library
+license-expression,453,44,2025-07-22,"license-expression is a comprehensive utility library to parse, compare, simplify and normalize license expressions (such as SPDX license expressions) using boolean logic."
+celery,454,230,2026-11-05,Distributed Task Queue.
+click-repl,455,9,2023-06-15,REPL plugin for Click
+moto,456,3477,2026-12-07,A library that allows you to easily mock out tests based on AWS infrastructure
+ty,457,162,2026-12-17,"An extremely fast Python type checker, written in Rust."
+vine,458,16,2023-11-05,Python promises.
+click-didyoumean,459,7,2024-03-24,Enables git-like *did-you-mean* feature in click
+flask-cors,460,59,2026-12-29,A Flask extension simplifying CORS support
+semantic-version,461,26,2022-05-26,A library implementing the 'SemVer' scheme.
+django,462,451,2026-12-02,"A high-level Python web framework that encourages rapid development and clean, pragmatic design."
+humanize,463,59,2026-11-12,Python humanize utilities
+absl-py,464,51,2026-10-09,"Abseil Python Common Libraries, see https://github.com/abseil/abseil-py."
+stripe,465,602,2026-12-17,Python bindings for the Stripe API
+zope.interface,466,91,2026-10-15,Interfaces for Python
+pyflakes,467,47,2026-10-28,passive checker of Python programs
+types-toml,468,27,2026-12-26,Typing stubs for toml
+simplejson,469,115,2026-11-10,"Simple, fast, extensible JSON encoder/decoder for Python"
+phonenumbers,470,310,2026-12-21,"Python version of Google's common library for parsing, formatting, storing and validating international phone numbers."
+py-serializable,471,62,2026-11-06,Library for serializing and deserializing Python Objects to and from JSON and XML.
+dataclasses-json,472,77,2024-06-09,Easily serialize dataclasses to and from JSON.
+packageurl-python,473,57,2025-11-24,A purl aka. Package URL parser and builder
+cyclonedx-python-lib,474,163,2026-11-30,Python library for CycloneDX
+prettytable,475,44,2026-11-17,A simple Python library for easily displaying tabular data in a visually appealing ASCII table format
+pkginfo,476,59,2026-10-28,Query metadata from sdists / bdists / installed packages
+imageio,477,104,2026-12-21,Read and write images and video across all major formats. Supports scientific and volumetric data.
+webcolors,478,25,2026-12-28,A library for working with the color formats defined by HTML and CSS.
+grpclib,479,57,2025-12-14,Pure-Python gRPC implementation for asyncio
+humanfriendly,480,119,2026-12-05,Human friendly output for text interfaces using Python
+boto3-stubs,481,1803,2026-12-23,Type annotations for boto3 1.45.8 generated with mypy-boto3-builder 8.12.0
+posthog,482,458,2026-12-29,Integrate PostHog into any python application.
+json-repair,483,196,2026-12-26,A package to repair broken json strings
+ijson,484,45,2026-10-12,Iterative JSON parser with standard Python iterator interfaces
+json5,485,62,2026-12-28,A Python implementation of the JSON5 data format.
+tree-sitter,486,39,2026-11-23,Python bindings to the Tree-sitter parsing library
+nltk,487,71,2026-10-21,Natural Language Toolkit
+pyspark,488,79,2026-10-30,Apache Spark Python API
+future,489,52,2024-02-21,Clean single-source support for Python 3 and 2
+filetype,490,22,2022-11-02,Infer file type and MIME type of any file/buffer. No external dependencies.
+colorlog,491,72,2026-07-23,Add colours to the output of Python's logging module.
+google-cloud-resource-manager,492,70,2026-10-01,Google Cloud Resource Manager API client library
+types-certifi,493,10,2022-06-09,Typing stubs for certifi
+pytest-rerunfailures,494,44,2026-09-17,pytest plugin to re-run tests to eliminate flaky failures
+modal,495,2786,2026-12-16,Python client library for Modal
+olefile,496,10,2023-12-01,"Python package to parse, read and write Microsoft OLE2 files (Structured Storage or Compound Document, Microsoft Office)"
+portalocker,497,57,2026-12-16,"Cross-platform file locking, with Redis, PID-file and bounded-semaphore locks"
+langchain-openai,498,165,2026-12-17,An integration package connecting OpenAI and LangChain
+orderly-set,499,10,2025-07-10,Orderly set
+fastapi-cli,500,35,2026-12-21,Run and manage FastAPI apps from the command line with FastAPI CLI. 🚀
+ddtrace,501,878,2026-12-18,Datadog APM client library
+py,502,65,2021-11-04,"library with cross-python path, ini-parsing, io, code, log facilities"
+temporalio,503,60,2026-12-09,Temporal.io Python SDK
+synchronicity,504,99,2026-06-18,Export blocking and async library versions from a single async implementation
+confluent-kafka,505,77,2026-11-18,Confluent's Python client for Apache Kafka
+opentelemetry-instrumentation-threading,506,36,2026-12-17,Thread context propagation support for OpenTelemetry
+isoduration,507,1,2020-11-01,Operations with ISO 8601 durations
+triton,508,172,2026-10-27,A language and compiler for custom Deep Learning operations
+rich-toolkit,509,58,2026-06-05,Rich toolkit for building command-line applications
+fqdn,510,12,2026-09-28,"Validates fully-qualified domain names against RFC 1123, so that they are acceptable to modern browsers"
+fakeredis,511,152,2026-12-28,"Python implementation of redis API, can be used for testing purposes."
+pyphen,512,24,2026-11-30,Pure Python module to hyphenate text
+pip-requirements-parser,513,6,2022-12-21,pip requirements parser - a mostly correct pip requirements parsing library because it uses pip's own code.
+uri-template,514,5,2023-06-21,RFC 6570 URI Template Processor
+nh3,515,35,2026-11-17,Python binding to Ammonia HTML sanitizer Rust crate
+thrift,516,19,2026-09-30,Python bindings for the Apache Thrift RPC system
+pysocks,517,19,2019-09-20,A Python SOCKS client module. See https://github.com/Anorov/PySocks for more information.
+nexus-rpc,518,10,2026-11-23,Nexus Python SDK
+dateparser,519,39,2026-11-17,Date parsing library designed to parse dates from HTML pages
+zopfli,520,28,2026-06-10,Zopfli module for python
+weasyprint,521,120,2026-09-08,The Awesome Document Factory
+pyotp,522,33,2026-12-10,Python One Time Password Library
+bytecode,523,29,2026-12-15,Python module to generate and modify bytecode
+azure-keyvault-secrets,524,29,2026-10-28,Microsoft Corporation Key Vault Secrets Client Library for Python
+pygithub,525,111,2026-12-04,Use the full Github API v3
+google-cloud-pubsub,526,162,2026-12-10,Google Cloud Pub/Sub API client library
+poetry,527,194,2026-12-28,Python dependency management and packaging made easy.
+statsmodels,528,42,2026-08-27,Statistical computations and models for Python
+pgvector,529,27,2026-10-09,pgvector support for Python
+crashtest,530,4,2022-11-02,Manage Python errors with ease
+pydyf,531,19,2026-10-14,A low-level PDF generator.
+apscheduler,532,60,2026-12-21,In-process task scheduler with Cron-like capabilities
+limits,533,98,2026-02-05,Rate limiting utilities
+nvidia-nccl-cu13,534,15,2026-12-01,NVIDIA Collective Communication Library (NCCL) Runtime
+qrcode,535,45,2026-12-16,QR Code image generator
+grimp,536,56,2026-12-11,Builds a queryable graph of the imports within one or more Python packages.
+cleo,537,36,2023-10-30,Cleo allows you to create beautiful and testable command-line interfaces.
+lazy-loader,538,12,2026-09-21,Makes it easy to load subpackages and functions on demand.
+async-lru,539,22,2026-12-10,Simple LRU cache for asyncio
+omegaconf,540,162,2026-10-09,A flexible configuration library
+nest-asyncio2,541,8,2026-10-07,Patch asyncio to allow nested event loops
+pip-api,542,31,2026-09-08,"An unofficial, importable pip API"
+pip-audit,543,63,2026-06-10,A tool for scanning Python environments for known vulnerabilities
+inflection,544,11,2026-12-05,A port of Ruby on Rails inflector to Python
+rfc3986-validator,545,2,2019-10-28,Pure python rfc3986 validator
+testcontainers,546,73,2026-12-23,Python library for throwaway instances of anything that can run in a Docker container
+altair,547,69,2026-12-07,Vega-Altair: A declarative statistical visualization library for Python.
+ecdsa,548,23,2026-03-26,ECDSA cryptographic signature library (pure python)
+envier,549,10,2024-10-22,Python application configuration via the environment
+langchain-text-splitters,550,29,2026-11-23,LangChain text splitting utilities
+tldextract,551,67,2026-10-03,"Accurately separates a URL's subdomain, domain, and public suffix, using the Public Suffix List (PSL). By default, this includes the public ICANN TLDs and their exceptions. You can optionally support "
+flake8,552,97,2026-10-28,the modular source code checker: pep8 pyflakes and co
+msgspec,553,42,2026-11-28,"A fast serialization and validation library, with builtin support for JSON, MessagePack, YAML, and TOML."
+types-python-dateutil,554,76,2026-12-23,Typing stubs for python-dateutil
+patsy,555,17,2026-08-29,A Python package for describing statistical models and for building design matrices.
+peewee,556,225,2026-12-27,a little orm
+claude-agent-sdk,557,207,2026-12-24,Python SDK for Claude Code
+astroid,558,197,2026-12-19,An abstract syntax tree for Python with inference support.
+freezegun,559,68,2025-08-09,Let your Python tests travel through time
+coloredlogs,560,64,2026-12-29,Colored terminal output for Python's logging module
+import-linter,561,54,2026-12-17,Lint your Python architecture
+opentelemetry-instrumentation-logging,562,68,2026-12-17,OpenTelemetry Logging instrumentation
+tinyhtml5,563,3,2026-03-05,HTML parser based on the WHATWG HTML specification
+trio,564,45,2026-10-31,A friendly Python library for async concurrency and I/O
+pytest-split,565,25,2026-02-03,Pytest plugin which splits the test suite to equally sized sub suites based on test execution time.
+opentelemetry-instrumentation-sqlalchemy,566,77,2026-12-17,OpenTelemetry SQLAlchemy instrumentation
+pylint,567,225,2026-12-20,python code static checker
+graphviz,568,59,2025-06-15,Simple Python interface for Graphviz
+mypy-boto3-s3,569,687,2026-12-14,Type annotations for boto3 S3 1.45.0 service generated with mypy-boto3-builder 8.12.0
+hiredis,570,38,2026-10-15,Python wrapper for hiredis
+strands-agents,571,96,2026-12-23,A model-driven approach to building AI agents in just a few lines of code
+stevedore,572,96,2026-11-12,Manage dynamic plugins for Python applications
+genai-prices,573,84,2026-12-28,Calculate prices for calling LLM inference APIs.
+pymssql,574,55,2026-12-29,DB-API interface to Microsoft SQL Server for Python. (new Cython-based version)
+logfire-api,575,163,2026-12-19,Shim for the Logfire SDK which does nothing unless Logfire is installed
+ml-dtypes,576,20,2026-11-16,ml_dtypes is a stand-alone implementation of several NumPy dtype extensions used in machine learning.
+pycountry,577,64,2026-02-17,"ISO country, subdivision, language, currency and script definitions and their translations"
+widgetsnbextension,578,140,2026-08-18,Jupyter interactive widgets for Jupyter Notebook
+databricks-sql-connector,579,109,2026-12-09,Databricks SQL Connector for Python
+pydantic-ai-slim,580,373,2026-12-28,"AI Agent Framework, the Pydantic way, slim package"
+entrypoints,581,9,2026-10-15,Discover and load entry points from installed packages.
+lazy-object-proxy,582,28,2026-12-08,A fast and thorough lazy object proxy.
+fastapi-cloud-cli,583,49,2026-12-17,Deploy and manage FastAPI Cloud apps from the command line 🚀
+opentelemetry-instrumentation-dbapi,584,79,2026-12-17,OpenTelemetry Database API instrumentation
+pydantic-graph,585,357,2026-12-28,Graph and state machine library
+setproctitle,586,30,2026-10-01,A Python module to customize the process title
+jupyterlab-widgets,587,74,2026-08-18,Jupyter interactive widgets for JupyterLab
+azure-common,588,33,2022-02-03,Microsoft Azure Client Library for Python (Common)
+send2trash,589,22,2026-11-12,"Send file to trash natively under Mac OS X, Windows and Linux"
+ipywidgets,590,166,2026-08-18,Jupyter interactive widgets
+cattrs,591,44,2026-09-26,Composable complex class support for attrs and dataclasses.
+rignore,592,20,2026-08-04,Python Bindings for the ignore crate
+jupyter-server,593,164,2026-12-18,"The backend—i.e. core services, APIs, and REST endpoints—to Jupyter web applications."
+google-cloud-firestore,594,91,2026-12-10,Google Cloud Firestore API client library
+pytest-runner,595,47,2023-12-04,Invoke py.test as distutils command with dependency resolution
+h5py,596,46,2026-03-06,Read and write HDF5 files from Python
+elasticsearch,597,177,2026-12-16,Python client for Elasticsearch
+libcst,598,67,2026-12-18,A concrete syntax tree with AST-like properties for Python 3.0 through 3.15 programs.
+amazon-ion,599,25,2026-12-06,Amazon Ion
+opensearch-py,600,21,2026-04-27,Python client for OpenSearch
+pbs-installer,601,98,2026-12-15,Installer for Python Build Standalone
+cuda-bindings,602,32,2026-12-08,Python bindings for CUDA
+soundfile,603,13,2026-06-06,"An audio library based on libsndfile, CFFI and NumPy"
+rfc3987-syntax,604,2,2025-07-18,Helper functions to syntactically validate strings according to RFC 3987.
+postgrest,605,82,2026-12-17,PostgREST client for Python. This library provides an ORM interface to PostgREST.
+realtime,606,72,2026-12-17,
+storage3,607,80,2026-12-17,Supabase Storage client for Python.
+google-cloud-appengine-logging,608,34,2026-10-01,Google Cloud Appengine Logging API client library
+supabase,609,121,2026-12-17,Supabase client for Python.
+findpython,610,31,2026-10-23,A utility to find python versions on your system
+pillow-heif,611,61,2026-11-24,Python interface for libheif library
+fastar,612,13,2026-08-20,High-level bindings for the Rust tar crate
+backports.tarfile,613,4,2024-05-28,Backport of CPython tarfile module
+curl-cffi,614,112,2026-12-29,"libcurl ffi bindings for Python, with impersonation support."
+types-awscrt,615,98,2026-10-13,Type annotations and code completion for awscrt
+scikit-image,616,72,2025-12-20,Image processing in Python
+dask,617,240,2026-11-23,Parallel PyData with Task Scheduling
+snowballstemmer,618,16,2026-12-02,This package provides 38 stemmers for 36 languages generated from Snowball algorithms.
+cuda-pathfinder,619,40,2026-12-22,Pathfinder for CUDA components
+agent-client-protocol,620,27,2026-12-27,A Python implementation of the Agent Client Protocol (ACP)
+opencv-python,621,79,2026-11-17,Wrapper package for OpenCV python bindings.
+terminado,622,37,2026-12-09,Tornado websocket backend for the Xterm.js Javascript terminal emulator library.
+passlib,623,19,2026-12-03,Comprehensive password hashing framework supporting over 30 schemes
+tifffile,624,181,2026-12-13,Read and write TIFF files
+graphene,625,102,2024-11-09,GraphQL Framework for Python
+graphql-relay,626,26,2022-04-16,Relay library for graphql-core
+google-cloud-audit-log,627,19,2026-10-22,Google Cloud Audit Protos
+langchain-google-vertexai,628,70,2026-11-13,An integration package connecting Google VertexAI and LangChain
+google-cloud-logging,629,80,2026-12-10,Google Cloud Logging API client library
+click-option-group,630,19,2026-11-16,Option groups missing in Click
+clickhouse-connect,631,180,2026-12-01,"ClickHouse Database Core Driver for Python, Pandas, and Superset"
+py-partiql-parser,632,27,2025-10-18,Pure Python PartiQL Parser
+respx,633,48,2026-04-08,A utility for mocking out the Python HTTPX and HTTP Core libraries.
+fpdf2,634,55,2026-10-29,Simple & fast PDF generation for Python
+cedarpy,635,20,2026-12-21,
+jupyter-events,636,17,2026-04-20,Jupyter Event System library
+opentelemetry-instrumentation-wsgi,637,77,2026-12-17,WSGI Middleware for OpenTelemetry
+jupyterlab,638,619,2026-12-14,JupyterLab computational environment
+jupyter-server-terminals,639,16,2026-01-14,A Jupyter Server Extension Providing Terminals.
+outcome,640,8,2023-10-26,Capture the outcome of Python function calls.
+aioboto3,641,81,2025-10-30,Async boto3 wrapper
+gspread,642,83,2025-05-14,Google Spreadsheets Python API
+zeep,643,71,2026-12-28,A Python SOAP client
+supabase_auth,644,70,2026-12-17,Python Client Library for Supabase Auth
+partd,645,22,2024-05-06,Appendable key-value storage
+fastavro,646,217,2026-12-29,Fast read/write of AVRO files
+locket,647,5,2022-04-20,File-based locks for Python on Linux and Windows
+supabase_functions,648,65,2026-12-17,Library for Supabase Functions
+xgboost,649,99,2026-12-21,XGBoost Python Package
+nodejs-wheel-binaries,650,52,2026-05-30,unoffical Node.js package
+holidays,651,538,2026-12-15,Open World Holidays Framework
+pyroaring,652,49,2026-10-02,Library for handling efficiently sorted integer sets.
+langfuse,653,564,2026-12-29,"Langfuse Python SDK - LLM observability/tracing, datasets, experiments, LLM-as-a-judge evaluation, and prompt management"
+seaborn,654,36,2024-01-25,Statistical data visualization
+inflect,655,56,2026-10-21,"Correctly generate plurals, singular nouns, ordinals, indefinite articles"
+jupyterlab-server,656,118,2026-12-08,A set of server components for JupyterLab and JupyterLab like applications.
+strenum,657,17,2026-10-31,An Enum that inherits from str.
+bandit,658,50,2026-02-25,Security oriented static analyser for python code.
+questionary,659,24,2025-08-28,Python library to build pretty command line user prompts ⭐️
+pyodbc,660,67,2026-11-08,DB API module for ODBC
+lupa,661,49,2026-12-17,Python wrapper around Lua and LuaJIT
+notebook-shim,662,10,2024-02-14,A shim layer for notebook traits and config
+python-jose,663,39,2025-05-28,JOSE implementation in Python
+nvidia-cudnn-cu13,664,50,2026-12-02,NVIDIA cuDNN runtime libraries
+notebook,665,228,2026-12-14,Jupyter Notebook - A web-based notebook environment for interactive computing
+unidiff,666,15,2026-09-15,Unified diff parsing/metadata extraction library.
+imageio-ffmpeg,667,20,2026-11-27,FFMPEG wrapper for Python
+opentelemetry-instrumentation-urllib3,668,67,2026-12-17,OpenTelemetry urllib3 instrumentation
+nvidia-cublas,669,30,2026-12-07,CUBLAS native runtime libraries
+sentencepiece,670,35,2026-11-05,Unsupervised text tokenizer and detokenizer.
+overrides,671,43,2024-01-27,A decorator to automatically detect mismatch when overriding a method.
+strictyaml,672,83,2023-03-10,"Strict, typed YAML parser"
+bidict,673,44,2026-08-25,The bidirectional mapping library for Python.
+pytesseract,674,28,2024-08-16,Python-tesseract is a python wrapper for Google's Tesseract-OCR
+cramjam,675,55,2026-12-21,
+mlflow-skinny,676,161,2026-12-21,MLflow is an open source platform for the complete machine learning lifecycle
+boltons,677,59,2026-09-07,"When they're not builtins, they're boltons."
+djangorestframework,678,146,2026-10-06,"Web APIs for Django, made easy."
+pybreaker,679,27,2025-09-21,Python implementation of the Circuit Breaker pattern
+jupyter-lsp,680,33,2026-04-02,Multi-Language Server WebSocket proxy for Jupyter Notebook/Lab server
+gcsfs,681,93,2026-12-10,Convenient Filesystem interface over GCS
+lazy-importer,682,1,2026-10-20,"A context manager for portable, opt-in lazy imports"
+langchain-community,683,99,2026-05-22,Community contributed LangChain integrations.
+mashumaro,684,95,2026-09-30,Fast and well tested serialization library
+opentelemetry-instrumentation-django,685,77,2026-12-17,OpenTelemetry Instrumentation for Django
+html5lib,686,27,2020-06-22,HTML parser based on the WHATWG HTML specification
+ujson,687,44,2026-11-03,Ultra fast JSON encoder and decoder for Python
+awscrt,688,209,2026-12-07,A common runtime for AWS Python projects
+ply,689,15,2018-02-15,Python Lex & Yacc
+sqlmodel,690,59,2026-12-29,"SQLModel, SQL databases in Python, designed for simplicity, compatibility, and robustness."
+simple-websocket,691,22,2026-12-25,Simple WebSocket server and client for Python
+nvidia-cufft,692,16,2026-12-07,CUFFT native runtime libraries
+unidecode,693,32,2025-04-24,ASCII transliterations of Unicode text
+nvidia-cusolver,694,18,2026-12-07,CUDA solver native runtime libraries
+ninja,695,25,2026-08-30,Ninja is a small build system with a focus on speed
+dacite,696,41,2026-11-24,Simple creation of data classes from dictionaries.
+nvidia-nvjitlink,697,14,2026-12-07,Nvidia JIT LTO Library
+opentelemetry-instrumentation-psycopg2,698,78,2026-12-17,OpenTelemetry psycopg2 instrumentation
+nvidia-cusparse,699,17,2026-12-07,CUSPARSE native runtime libraries
+nvidia-cuda-nvrtc,700,16,2026-12-07,CUDA NVRTC
+selenium,701,240,2026-12-10,Official Python bindings for Selenium WebDriver
+nvidia-nvshmem-cu13,702,12,2026-12-08,NVIDIA NVSHMEM library
+python-socketio,703,117,2026-12-14,Socket.IO server and client for Python
+python-engineio,704,154,2026-12-26,Engine.IO server and client for Python
+diff_cover,705,167,2026-12-29,Run coverage and linting reports on diffs
+glom,706,26,2025-12-29,"A declarative object transformer and formatter, for conglomerating nested data."
+cloudpathlib,707,40,2026-10-02,pathlib-style classes for cloud storage services.
+retry,708,15,2016-05-11,Easy to use retry decorator.
+face,709,13,2026-06-17,"A command-line application framework (and CLI parser). Friendly for users, full-featured for developers."
+db-dtypes,710,32,2026-10-23,"Pandas Data Types for SQL systems (BigQuery, Spanner)"
+diskcache,711,85,2026-12-15,Disk Cache -- Disk and file backed persistent cache.
+gevent,712,99,2026-09-16,Coroutine-based network library
+ctranslate2,713,128,2026-12-24,Fast inference engine for Transformer models
+pytest-django,714,70,2026-08-10,A Django plugin for pytest.
+yamllint,715,75,2026-01-13,A linter for YAML files.
+einops,716,18,2026-01-26,A new flavour of deep learning operations
+oauth2client,717,44,2018-09-07,OAuth 2.0 client library
+nvidia-cuda-runtime,718,16,2026-12-07,CUDA Runtime native Libraries
+openapi-schema-validator,719,36,2026-04-27,OpenAPI schema validation for Python
+opentelemetry-instrumentation-redis,720,77,2026-12-17,OpenTelemetry Redis instrumentation
+cuda-toolkit,721,44,2026-12-07,CUDA Toolkit meta-package
+appdirs,722,8,2020-05-11,"A small Python module for determining appropriate platform-specific dirs, e.g. a ""user data dir""."
+nvidia-cuda-cupti,723,17,2026-12-07,NVIDIA profiling tools runtime library
+aenum,724,54,2026-12-10,"Advanced Enumerations (compatible with Python's stdlib Enum), NamedTuples, and NamedConstants"
+pytimeparse,725,12,2026-10-17,Time expression parser
+catalogue,726,25,2023-09-25,Super lightweight function registries for your library
+ddtrace-internal,727,10,2026-12-21,Shared runtime and utilities for Datadog Python packages.
+openapi-spec-validator,728,48,2026-05-20,OpenAPI 2.0 (aka Swagger) and OpenAPI 3 spec validator
+shortuuid,729,25,2024-03-11,"A generator library for concise, unambiguous and URL-safe UUIDs."
+opentelemetry-instrumentation-aiohttp-client,730,77,2026-12-17,OpenTelemetry aiohttp client instrumentation
+uc-micro-py,731,6,2026-03-01,Micro subset of unicode data files for linkify-it-py projects.
+tblib,732,21,2025-11-12,Traceback serialization library.
+zope.event,733,25,2026-04-28,Very basic event publishing system
+socksio,734,4,2020-04-17,"Sans-I/O implementation of SOCKS4, SOCKS4A, and SOCKS5."
+dbt-adapters,735,87,2026-12-03,The set of adapter protocols and base functionality that supports integration with dbt-core
+events,736,7,2023-07-31,Bringing the elegance of C# EventHandler to Python
+google-re2,737,27,2026-12-08,RE2 Python bindings
+langchain-anthropic,738,115,2026-12-22,Integration package connecting Claude (Anthropic) APIs and LangChain
+opentelemetry-instrumentation-flask,739,78,2026-12-17,Flask instrumentation for OpenTelemetry
+pyproj,740,70,2026-09-05,Python interface to PROJ (cartographic projections and coordinate transformations library)
+requirements-parser,741,21,2026-06-18,This is a small Python module for parsing Pip requirement files.
+opentelemetry-instrumentation-urllib,742,71,2026-12-17,OpenTelemetry urllib instrumentation
+griffe,743,160,2026-12-21,"Signatures for entire Python programs. Extract the structure, the frame, the skeleton of your project, to generate API documentation or find breaking changes in your API."
+dbt-common,744,63,2026-08-11,The shared common utilities that dbt-core and adapter implementations use
+pymdown-extensions,745,133,2026-12-28,Extension pack for Python Markdown.
+nvidia-cusparselt-cu13,746,5,2026-04-29,NVIDIA cuSPARSELt
+types-pytz,747,60,2026-12-23,Typing stubs for pytz
+ordered-set,748,18,2022-01-26,"An OrderedSet is a custom MutableSet that remembers its order, so that every"
+mergedeep,749,13,2021-02-05,A deep merge function for 🐍.
+trio-websocket,750,22,2025-02-25,WebSocket library for Trio
+jsonconversion,751,23,2026-11-25,This python module helps converting arbitrary Python objects into JSON strings and back.
+retrying,752,18,2025-08-03,Retrying
+accelerate,753,84,2026-11-16,Accelerate
+validators,754,61,2026-10-11,Python Data Validation for Humans™
+nvidia-cufile,755,14,2026-12-07,cuFile GPUDirect libraries
+spacy,756,231,2026-12-09,Industrial-strength Natural Language Processing (NLP) in Python
+python-magic,757,28,2022-06-07,File type identification using libmagic
+parsedatetime,758,20,2026-12-26,Parse human-readable date/time text.
+srsly,759,48,2026-11-03,Modern high-performance serialization utilities for Python
+nvidia-nccl-cu12,760,35,2026-12-01,NVIDIA Collective Communication Library (NCCL) Runtime
+mysql-connector-python,761,55,2026-10-22,"A self-contained Python driver for communicating with MySQL servers, using an API that is compliant with the Python Database API Specification v2.0 (PEP 249)."
+slowapi,762,11,2026-06-13,A rate limiting extension for Starlette and Fastapi
+murmurhash,763,39,2026-10-24,Cython bindings for MurmurHash
+nvidia-nvtx,764,16,2026-12-07,NVIDIA Tools Extension
+azure-mgmt-core,765,15,2025-07-03,Microsoft Azure Management Core Library for Python
+thinc,766,252,2026-10-27,"A refreshing functional take on deep learning, compatible with your favorite libraries"
+docopt,767,11,2014-06-16,"Pythonic argument parser, that will make you smile"
+blis,768,60,2026-10-25,"The Blis BLAS-like linear algebra library, as a self-contained C-extension."
+magika,769,18,2026-05-04,A tool to determine the content type of a file with deep learning
+factory-boy,770,46,2025-02-03,A versatile test fixtures replacement based on thoughtbot's factory_bot for Ruby.
+twilio,771,376,2026-12-15,Twilio API client and TwiML generator
+cymem,772,26,2026-10-24,Manage calls to calloc/free through Cython
+preshed,773,52,2026-12-05,Cython hash table that trusts the keys are pre-hashed
+delta-spark,774,37,2026-12-12,Python APIs for using Delta Lake with Apache Spark
+dbt-core,775,380,2026-12-02,"With dbt, data analysts and engineers can build analytics the way engineers build applications."
+azure-monitor-opentelemetry-exporter,776,59,2026-12-10,Microsoft Azure Monitor Opentelemetry Exporter Client Library for Python
+lightgbm,777,38,2026-07-18,LightGBM Python-package
+pyiceberg,778,64,2026-09-01,Apache Iceberg is an open table format for huge analytic datasets
+wasabi,779,42,2024-05-31,A lightweight console printing and formatting toolkit
+mlflow,780,201,2026-12-21,MLflow is an open source platform for the complete machine learning lifecycle
+semgrep,781,373,2026-12-17,Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.
+sendgrid,782,160,2025-09-19,Twilio SendGrid library for Python
+papermill,783,76,2026-02-27,Parameterize and run Jupyter and nteract Notebooks
+pytest-metadata,784,21,2024-02-12,pytest plugin for test session metadata
+confection,785,23,2026-10-26,The sweetest config system for Python
+python-http-client,786,32,2022-03-09,"HTTP REST client, simplified for Python"
+agate,787,41,2026-02-27,A data analysis library that is optimized for humans instead of machines.
+weasel,788,18,2026-12-09,Weasel: A small and easy workflow system
+datadog-api-client,789,91,2026-12-17,Collection of all Datadog Public endpoints
+spacy-legacy,790,16,2023-01-23,Legacy registered functions for spaCy backwards compatibility
+spacy-loggers,791,6,2023-09-11,Logging utilities for SpaCy
+cssselect,792,23,2026-10-09,cssselect parses CSS3 Selectors and translates them to XPath 1.0
+grpcio-health-checking,793,293,2026-12-14,Standard Health Checking Service for gRPC
+markitdown,794,28,2026-12-03,Utility tool for converting various files to Markdown
+yt-dlp,795,678,2026-12-13,A feature-rich command-line audio/video downloader
+leather,796,9,2025-12-15,Python charting for 80% of humans.
+snowflake-sqlalchemy,797,66,2026-10-26,Snowflake SQLAlchemy Dialect
+swifter,798,86,2023-07-31,A package which efficiently applies any function to a pandas dataframe or series in the fastest available manner
+django-cors-headers,799,61,2025-09-18,django-cors-headers is a Django application for handling the server headers required for Cross-Origin Resource Sharing (CORS).
+lxml-html-clean,800,17,2026-12-23,HTML cleaner from lxml project
+dbt-extractor,801,8,2025-04-07,A tool to analyze and extract information from Jinja used in dbt projects.
+elastic-transport,802,45,2026-12-16,Transport classes and utilities shared among Python Elastic client libraries
+hvac,803,73,2025-10-30,HashiCorp Vault API client
+faster-whisper,804,21,2025-10-31,Faster Whisper transcription with CTranslate2
+types-setuptools,805,178,2026-12-29,Typing stubs for setuptools
+dask-expr,806,73,2025-01-21,High Level Expressions for Dask
+adal,807,27,2021-04-05,"Note: This library is already replaced by MSAL Python, available here: https://pypi.org/project/msal/ .ADAL Python remains available here as a legacy. The ADAL for Python library makes it easy for pyt"
+streamlit,808,279,2026-12-21,The agent-native framework for data apps and dashboards
+pandas-stubs,809,144,2026-12-02,Type annotations for pandas
+sentence-transformers,810,86,2026-11-11,"Embeddings, Retrieval, and Reranking"
+gql,811,57,2026-09-27,GraphQL client for Python
+pytest-env,812,44,2026-12-17,Set environment variables for pytest sessions.
+ansicolors,813,7,2017-06-02,ANSI colors for Python
+cached-property,814,19,2024-10-25,A decorator for caching properties in classes.
+fire,815,13,2025-08-16,A library for automatically generating command line interfaces.
+maxminddb,816,47,2026-11-17,Reader for the MaxMind DB format
+schema,817,28,2025-10-11,Simple data validation library
+google-cloud-monitoring,818,85,2026-10-01,Google Cloud Monitoring API client library
+time-machine,819,45,2026-10-25,Travel through time in your tests.
+ua-parser,820,30,2026-04-05,Python port of Browserscope's user agent parser
+jupyter-builder,821,27,2026-12-12,JupyterLab build tools
+configargparse,822,39,2026-11-19,A drop-in replacement for argparse that allows options to also be set via config files and/or environment variables.
+rfc3986,823,18,2022-01-10,Validating URI References per RFC 3986
+emoji,824,55,2026-09-16,Emoji for Python
+google-cloud-bigquery-storage,825,77,2026-12-04,Google Cloud Bigquery Storage API client library
+universal-pathlib,826,45,2026-11-24,pathlib api extended to use fsspec backends
+pybase64,827,33,2026-12-29,Fast Base64 encoding/decoding
+py-spy,828,43,2026-11-19,Sampling profiler for Python programs
+cchardet,829,25,2026-12-15,cChardet is high speed universal character encoding detector.
+azure-storage-queue,830,60,2026-12-03,Microsoft Corporation Azure Storage Queue Client Library for Python
+eval-type-backport,831,11,2026-06-02,"Like `typing._eval_type`, but lets older Python versions use newer typing features."
+types-jsonschema,832,74,2026-12-24,Typing stubs for jsonschema
+maturin,833,288,2026-12-29,"Build and publish crates with pyo3, cffi and uniffi bindings as well as rust binaries as python packages"
+basedpyright,834,121,2026-12-23,static type checking for Python (but based)
+imagesize,835,14,2026-12-26,Get image size from headers (BMP/PNG/JPEG/JPEG2000/GIF/TIFF/SVG/Netpbm/WebP/AVIF/HEIC/HEIF)
+levenshtein,836,38,2026-12-17,Python extension for computing string edit distances and similarities.
+blake3,837,30,2026-12-06,Python bindings for the Rust blake3 crate
+daff,838,60,2025-05-04,Diff and patch tables
+pydeck,839,42,2026-12-11,Widget for deck.gl maps
+dbt-protos,840,41,2026-12-22,Public proto bindings for dbt
+pdf2image,841,47,2026-11-26,A wrapper around the pdftoppm and pdftocairo command line tools to convert PDF to a PIL Image list.
+oracledb,842,42,2026-11-24,Python interface to Oracle Database
+oss2,843,43,2024-10-25,Aliyun OSS (Object Storage Service) SDK
+pyrsistent,844,75,2023-10-25,Persistent/Functional/Immutable data structures
+azure-keyvault-keys,845,45,2026-11-12,Microsoft Corporation Azure Key Vault Keys Client Library for Python
+mock,846,40,2025-03-03,Rolling backport of unittest.mock for all Pythons
+pyarrow-hotfix,847,5,2025-04-25,
+fastcore,848,433,2026-12-29,Python supercharged for fastai development
+snowplow-tracker,849,34,2026-12-17,"Snowplow event tracker for Python. Add analytics to your Python and Django apps, webapps and games"
+simple-salesforce,850,52,2026-11-16,A basic Salesforce.com REST API client.
+sphinx,851,243,2026-10-21,Python documentation generator
+uv-build,852,184,2026-12-17,The uv build backend
+msoffcrypto-tool,853,38,2026-12-13,Python tool and library for decrypting and encrypting MS Office files using a password or other keys
+pooch,854,35,2026-01-30,A friend to fetch your data files
+resolvelib,855,23,2025-10-11,Resolve abstract dependencies into concrete ones
+openai-agents,856,132,2026-12-24,OpenAI Agents SDK
+langchain-google-genai,857,89,2026-12-21,An integration package connecting Google's genai package and LangChain
+pywin32,858,22,2026-06-04,Python for Windows Extensions
+opentelemetry-exporter-prometheus,859,62,2026-12-17,Prometheus Metric Exporter for OpenTelemetry
+ua-parser-builtins,860,18,2026-10-02,Precompiled rules for User Agent Parser
+wandb,861,341,2026-12-18,A CLI and library for interacting with the Weights & Biases API.
+cfn-lint,862,488,2026-12-17,Checks CloudFormation templates for practices and behaviour that could potentially be improved
+opentelemetry-distro,863,70,2026-12-17,OpenTelemetry Python Distro
+pydot,864,29,2025-06-17,Python interface to Graphviz's Dot
+tld,865,53,2026-03-06,Extract the top-level domain (TLD) from the URL given.
+opt-einsum,866,15,2024-09-26,Path optimization of einsum functions.
+texttable,867,36,2026-12-28,module to create simple ASCII tables
+whitenoise,868,60,2026-02-27,Radically simplified static file serving for WSGI applications
+azure-storage-file-datalake,869,71,2026-10-30,Microsoft Azure File DataLake Storage Client Library for Python
+pybind11,870,68,2026-08-06,Seamless operability between C++11 and Python
+mlflow-tracing,871,56,2026-12-21,"MLflow Tracing SDK is an open-source, lightweight Python package that only includes the minimum set of dependencies and functionality to instrument your code/models/agents with MLflow Tracing."
+requests-mock,872,27,2024-03-29,Mock out responses from the requests package
+mammoth,873,87,2026-12-05,Convert Word documents from docx to simple and clean HTML and Markdown
+great-expectations,874,373,2026-11-12,Always know what to expect from your data.
+vulture,875,56,2026-03-25,Find dead code
+slack-bolt,876,138,2026-12-16,The Bolt Framework for Python
+hatch-vcs,877,7,2025-05-27,Hatch plugin for versioning with your preferred VCS
+id,878,12,2026-02-04,A tool for generating OIDC identities
+genson,879,15,2026-07-06,"GenSON is a powerful, user-friendly JSON Schema generator."
+torchvision,880,63,2026-10-28,image and video datasets and models for torch deep learning
+aws-requests-auth,881,15,2020-05-27,AWS signature version 4 signing process for the python requests module
+ghapi,882,67,2026-12-27,A python client for the GitHub API
+ansible-core,883,372,2026-11-30,Radically simple IT automation
+rdflib,884,48,2026-02-13,"RDFLib is a Python library for working with RDF, a simple yet powerful language for representing information."
+alabaster,885,30,2024-07-26,"A light, configurable Sphinx theme"
+firebase-admin,886,65,2026-11-12,Firebase Admin Python SDK
+ftfy,887,55,2024-10-26,"Fixes mojibake and other problems with Unicode, after the fact"
+pycares,888,50,2026-10-20,Python interface for c-ares
+google-pasta,889,10,2020-03-13,pasta is an AST-based Python refactoring library
+cobble,890,5,2024-06-01,Create data objects
+service-identity,891,12,2026-05-30,Service identity verification for pyOpenSSL & cryptography.
+jwcrypto,892,35,2026-12-15,Implementation of JOSE Web standards
+flask-login,893,25,2023-10-30,User authentication and session management for Flask.
+cairosvg,894,67,2026-09-07,A Simple SVG Converter based on Cairo
+kafka-python,895,84,2026-11-06,Pure Python client for Apache Kafka
+cairocffi,896,35,2024-06-18,cffi-based cairo bindings for Python
+pathvalidate,897,84,2025-06-15,pathvalidate is a Python library to sanitize/validate a string such as filenames/file-paths/etc.
+sphinxcontrib-jsmath,898,3,2026-10-20,sphinxcontrib-jsmath is a sphinx extension which renders displayed maths in HTML via JavaScript
+oscrypto,899,24,2022-03-18,"TLS (SSL) sockets, key generation, encryption, decryption, signing, verification and KDFs using the OS crypto libraries. Does not require a compiler, and relies on the OS for patching. Works on Window"
+py-cpuinfo,900,27,2022-10-25,Get CPU info with pure Python
+datamodel-code-generator,901,322,2026-12-28,Datamodel Code Generator
+langcodes,902,23,2026-12-22,Tools for labeling human languages with IETF language tags
+sphinxcontrib-serializinghtml,903,12,2024-07-29,"sphinxcontrib-serializinghtml is a sphinx extension which outputs ""serialized"" HTML files (json and pickle)"
+immutabledict,904,22,2026-02-15,Immutable wrapper around dictionaries (a fork of frozendict)
+mkdocs,905,69,2024-08-30,Project documentation with Markdown.
+opentelemetry-instrumentation-botocore,906,77,2026-12-17,OpenTelemetry Botocore instrumentation
+logfire,907,210,2026-12-19,Pydantic Logfire Python SDK and command-line interface
+courlan,908,33,2026-11-16,"Filter, clean, and sample URLs for web crawling, with spam, content type, and language filters."
+cmake,909,129,2026-12-27,"CMake is an open-source, cross-platform family of tools designed to build, test and package software"
+sphinxcontrib-qthelp,910,10,2024-07-29,sphinxcontrib-qthelp is a sphinx extension which outputs QtHelp documents
+sphinxcontrib-devhelp,911,8,2024-07-29,sphinxcontrib-devhelp is a sphinx extension which outputs Devhelp documents
+tensorboard,912,63,2026-12-03,TensorBoard lets you watch Tensors Flow
+ghp-import,913,33,2022-05-02,Copy your docs directly to the gh-pages branch.
+aiodns,914,27,2026-05-20,Simple DNS resolver for asyncio
+pbr,915,106,2025-11-03,Python Build Reasonableness
+sphinxcontrib-htmlhelp,916,12,2024-07-29,sphinxcontrib-htmlhelp is a sphinx extension which renders HTML help files
+sphinxcontrib-applehelp,917,10,2024-07-29,sphinxcontrib-applehelp is a Sphinx extension which outputs Apple help books
+nvidia-cudnn-cu12,918,80,2026-12-02,NVIDIA cuDNN runtime libraries
+pyyaml-env-tag,919,3,2025-05-13,A custom YAML tag for referencing environment variables in YAML files.
+hydra-core,920,64,2026-10-25,A framework for elegantly configuring complex applications
+azure-servicebus,921,63,2026-10-08,Microsoft Azure Service Bus Client Library for Python
+onnx,922,58,2026-12-18,Open Neural Network Exchange
+htmldate,923,61,2026-10-02,Fast and robust extraction of original and updated publication dates from URLs and web pages.
+tox,924,360,2026-12-19,tox is a generic virtualenv management and test command line tool
+cron-descriptor,925,63,2026-12-27,A Python library that converts cron expressions into human readable strings.
+skops,926,19,2026-09-24,"A set of tools, related to machine learning in production."
+tree-sitter-javascript,927,8,2025-09-01,JavaScript grammar for tree-sitter
+flit-core,928,29,2026-10-27,Distribution-building parts of Flit. See flit package for more information
+natsort,929,59,2023-06-20,Simple yet flexible natural sorting in Python.
+huey,930,95,2026-12-29,a little task queue
+opentelemetry-propagator-aws-xray,931,3,2024-08-05,AWS X-Ray Propagator for OpenTelemetry
+parse,932,60,2026-10-20,parse() is the opposite of format()
+nvidia-cublas-cu12,933,25,2026-10-30,CUBLAS native runtime libraries
+trafilatura,934,55,2026-11-23,"Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML."
+mkdocs-get-deps,935,4,2026-03-10,An extra command for MkDocs that infers required PyPI packages from `plugins` in mkdocs.yml
+pyserial,936,17,2020-11-23,Python Serial Port Extension
+bs4,937,3,2024-01-17,Dummy package for Beautiful Soup (beautifulsoup4)
+aws-xray-sdk,938,37,2026-10-30,The AWS X-Ray SDK for Python (the SDK) enables Python developers to record and emit information from within their applications to the AWS X-Ray service.
+django-filter,939,49,2026-10-03,Django-filter is a reusable Django application for allowing users to filter querysets dynamically.
+formulaic,940,32,2026-06-02,An implementation of Wilkinson formulas.
+progressbar2,941,113,2026-11-17,A Python Progressbar library to provide visual (yet text based) progress to long running operations.
+langchain-classic,942,11,2026-11-23,Building applications with LLMs through composability
+python-utils,943,67,2026-12-07,Python Utils is a module with some convenient utilities not included with the standard Python install
+pathlib-abc,944,12,2025-10-10,Backport of pathlib ABCs
+opentelemetry-instrumentation-grpc,945,77,2026-12-17,OpenTelemetry gRPC instrumentation
+jira,946,68,2025-07-28,Python library for interacting with JIRA via REST APIs.
+asyncssh,947,95,2026-12-19,AsyncSSH: Asynchronous SSHv2 client and server library
+interface-meta,948,16,2026-04-30,`interface_meta` provides a convenient way to expose an extensible API with enforced method signatures and consistent documentation.
+deptry,949,85,2026-03-18,"A command line utility to check for unused, missing and transitive dependencies in a Python project."
+qdrant-client,950,129,2026-12-21,Client library for the Qdrant vector search engine
+typer-slim,951,41,2026-02-16,"Typer, build great CLIs. Easy to code. Based on Python type hints."
+pyclipper,952,21,2025-12-01,Cython wrapper for the C++ translation of the Angus Johnson's Clipper library (ver. 6.4.2)
+jsonpickle,953,64,2026-12-27,jsonpickle encodes/decodes any Python object to/from JSON
+hyperlink,954,12,2021-01-08,"A featureful, immutable, and correct URL for Python."
+python-hcl2,955,60,2026-12-16,A parser for HCL2
+youtube-transcript-api,956,37,2026-12-03,"This is a python API which allows you to get the transcripts/subtitles for a given YouTube video. It also works for automatically generated subtitles, supports translating subtitles and it does not re"
+ray,957,158,2026-12-05,"Ray provides a simple, universal API for building distributed applications."
+django-stubs-ext,958,47,2026-12-25,Monkey-patching and extensions for django-stubs
+rfc8785,959,8,2024-09-27,A pure-Python implementation of RFC 8785 (JSON Canonicalization Scheme)
+drf-spectacular,960,67,2026-07-06,Sane and flexible OpenAPI 3 schema generation for Django REST framework
+sagemaker,961,707,2026-12-24,Open source library for training and deploying models on Amazon SageMaker.
+pytest-html,962,59,2026-01-19,pytest plugin for generating HTML reports
+bitarray,963,132,2026-12-18,efficient arrays of booleans -- C extension
+mkdocs-material,964,446,2026-12-17,Documentation that simply works
+yfinance,965,152,2026-12-17,Download market data from Yahoo! Finance API
+cronsim,966,14,2026-11-23,Cron expression parser and evaluator
+feedparser,967,27,2026-07-30,"Universal feed parser, handles RSS 0.9x, RSS 1.0, RSS 2.0, CDF, Atom 0.3, and Atom 1.0 feeds"
+detect-installer,968,1,2026-02-23,Detect how a Python package was installed and get the correct upgrade command
+trino,969,39,2026-12-11,Client for the Trino distributed SQL Engine
+nvidia-ml-py,970,43,2026-12-10,Python Bindings for the NVIDIA Management Library
+pydub,971,67,2021-03-10,Manipulate audio with an simple and easy high level interface
+sqlalchemy-utils,972,218,2026-10-09,Various utility functions for SQLAlchemy.
+pyspnego,973,42,2026-12-02,Windows Negotiate Authentication Client and Server
+prometheus-fastapi-instrumentator,974,46,2026-12-09,Instrument your FastAPI app with Prometheus metrics
+pypdf2,975,66,2022-12-31,"A pure-python PDF library capable of splitting, merging, cropping, and transforming PDF files"
+databricks-labs-blueprint,976,41,2026-11-03,Common libraries for Databricks Labs
+ldap3,977,34,2021-07-18,A strictly RFC 4510 conforming LDAP V3 pure Python client library
+pyathena,978,195,2026-12-04,Python DB API 2.0 (PEP 249) client for Amazon Athena
+nvidia-cuda-nvrtc-cu12,979,23,2025-06-05,NVRTC native runtime libraries
+groq,980,54,2026-08-26,The official Python library for the groq API
+justext,981,13,2026-12-21,Heuristic based boilerplate removal tool
+pandas-gbq,982,75,2026-12-16,Google BigQuery connector for pandas
+python-levenshtein,983,27,2026-12-17,Python extension for computing string edit distances and similarities.
+mkdocs-material-extensions,984,11,2023-11-22,Extension pack for Python Markdown and MkDocs Material.
+dockerfile-parse,985,19,2023-07-18,Python library for Dockerfile manipulation
+frozendict,986,41,2026-10-30,A simple immutable dictionary
+opentelemetry-resourcedetector-gcp,987,15,2026-07-24,Google Cloud Resource Detector for OpenTelemetry
+tree-sitter-typescript,988,5,2024-11-11,TypeScript and TSX grammars for tree-sitter
+backrefs,989,68,2026-12-19,A wrapper around re and regex that adds additional back references.
+readchar,990,40,2026-04-06,Library to easily read single chars and key strokes
+paginate,991,13,2024-08-25,Divides large result sets into pages for easier browsing
+nvidia-cufft-cu12,992,21,2025-06-05,CUFFT native runtime libraries
+opentelemetry-resource-detector-azure,993,9,2026-11-19,Azure Resource Detector for OpenTelemetry
+pyrfc3339,994,8,2026-11-28,Generate and parse RFC 3339 timestamps
+tyro,995,126,2026-11-04,"CLI interfaces & config objects, from types"
+aiokafka,996,38,2026-10-28,Kafka integration with asyncio
+google-cloud-kms,997,84,2026-11-12,Google Cloud Kms API client library
+nvidia-cusparse-cu12,998,21,2025-06-05,CUSPARSE native runtime libraries
+trimesh,999,1033,2026-12-21,"Import, export, process, analyze and view triangular meshes."
+nvidia-cusolver-cu12,1000,21,2025-06-05,CUDA solver native runtime libraries
+sounddevice,1001,36,2026-08-17,Play and Record Sound with Python
+cachebox,1002,67,2026-12-09,The fastest memoizing and caching Python library written in Rust
+ratelimit,1003,11,2018-12-17,API rate limit decorator
+tree-sitter-python,1004,9,2025-09-11,Python grammar for tree-sitter
+types-cffi,1005,49,2026-12-20,Typing stubs for cffi
+neo4j,1006,117,2026-10-15,Neo4j Bolt driver for Python
+py-vapid,1007,33,2026-01-05,Simple VAPID header generation library
+python-gitlab,1008,128,2026-12-23,The python wrapper for the GitLab REST and GraphQL APIs.
+azure-core-tracing-opentelemetry,1009,13,2026-05-01,Microsoft Azure Core OpenTelemetry plugin Library for Python
+nvidia-nvjitlink-cu12,1010,22,2025-06-05,Nvidia JIT LTO Library
+readme-renderer,1011,38,2026-08-28,readme_renderer is a library for rendering readme descriptions for Warehouse
+types-pyopenssl,1012,48,2024-07-22,Typing stubs for pyOpenSSL
+django-extensions,1013,125,2025-04-11,Extensions for Django
+swebench,1014,119,2026-08-18,The official SWE-bench package - a benchmark for evaluating LMs on software engineering
+types-urllib3,1015,40,2023-07-20,Typing stubs for urllib3
+types-cachetools,1016,46,2026-07-13,Typing stubs for cachetools
+opencensus-context,1017,5,2022-08-03,OpenCensus Runtime Context
+nvidia-cuda-cccl,1018,14,2026-11-04,CUDA CCCL
+twine,1019,60,2026-07-27,Collection of utilities for publishing packages on PyPI
+resend,1020,103,2026-12-23,Resend Python SDK
+icalendar,1021,93,2026-12-08,RFC 5545 compatible parser and generator of iCalendar files
+nvidia-curand-cu12,1022,21,2025-05-01,CURAND native runtime libraries
+pydata-google-auth,1023,21,2026-12-14,PyData helpers for authenticating to Google APIs
+pyqwest,1024,22,2026-12-18,"A modern, high-performance HTTP client for Python and Rust."
+pikepdf,1025,286,2026-12-29,"Read, write, repair, and transform PDFs in Python, powered by qpdf"
+django-stubs,1026,87,2026-12-25,Mypy stubs for Django
+django-storages,1027,46,2025-04-02,Support for many storage backends in Django
+opencensus,1028,41,2024-01-03,A stats collection and distributed tracing framework
+aws-lambda-powertools,1029,540,2026-12-23,Powertools for AWS Lambda (Python) is a developer toolkit to implement Serverless best practices and increase developer velocity.
+mypy-boto3-sqs,1030,606,2026-12-14,Type annotations for boto3 SQS 1.45.0 service generated with mypy-boto3-builder 8.12.0
+nvidia-cuda-runtime-cu12,1031,21,2025-06-05,CUDA Runtime native Libraries
+aiolimiter,1032,8,2026-09-07,"asyncio rate limiter, a leaky bucket implementation"
+rich-argparse,1033,24,2026-05-01,Rich help formatters for argparse and optparse
+griffecli,1034,11,2026-12-21,"Signatures for entire Python programs. Extract the structure, the frame, the skeleton of your project, to generate API documentation or find breaking changes in your API."
+pika,1035,58,2026-12-15,Pika Python AMQP Client Library
+nvidia-cuda-cupti-cu12,1036,21,2025-06-05,CUDA profiling tools runtime libs.
+pyelftools,1037,14,2026-05-29,Library for analyzing ELF files and DWARF debugging information
+pydocket,1038,111,2026-12-28,A distributed background task system for Python functions
+a2a-sdk,1039,70,2026-12-08,A2A Python SDK
+opentelemetry-instrumentation-asyncpg,1040,77,2026-12-17,OpenTelemetry instrumentation for AsyncPG
+optuna,1041,81,2026-11-16,A hyperparameter optimization framework
+types-redis,1042,152,2024-10-04,Typing stubs for redis
+pywebpush,1043,53,2026-08-29,WebPush publication library
+soxr,1044,39,2026-11-29,"High quality, one-dimensional sample-rate conversion library"
+jsonlines,1045,11,2023-09-01,Library with helpers for the jsonlines file format
+rich-click,1046,65,2026-09-05,Format click help output nicely with rich
+google-cloud-spanner,1047,130,2026-12-10,Google Cloud Spanner API client library
+crcmod,1048,6,2010-06-27,CRC Generator
+opentelemetry-semantic-conventions-ai,1049,51,2026-03-26,OpenTelemetry Semantic Conventions Extension for Large Language Models
+mini-swe-agent,1050,63,2026-12-18,Mini SWE Agent - A simple AI software engineering agent
+fasteners,1051,24,2025-08-11,A python package that provides useful locks
+tensorboard-data-server,1052,10,2023-10-23,Fast data loading for TensorBoard
+pip-tools,1053,129,2026-11-16,pip-tools keeps your pinned dependencies fresh.
+azure-monitor-opentelemetry,1054,46,2026-12-14,Microsoft Azure Monitor Opentelemetry Distro Client Library for Python
+numexpr,1055,63,2026-07-18,Fast numerical expression evaluator for NumPy
+cdp-use,1056,13,2026-02-22,Type safe generator/client library for CDP
+h3,1057,45,2026-11-18,Uber's hierarchical hexagonal geospatial indexing system
+incremental,1058,17,2025-11-28,A CalVer version manager that supports the future.
+grpc-interceptor,1059,17,2023-11-16,Simplifies gRPC interceptors
+nvidia-curand,1060,15,2026-12-07,NVIDIA cuRAND library
+chevron,1061,28,2021-01-02,Mustache templating language renderer
+langgraph-checkpoint-postgres,1062,55,2026-12-29,Library with a Postgres implementation of LangGraph checkpoint saver.
+poetry-plugin-export,1063,24,2026-11-21,Poetry plugin to export the dependencies to various formats
+google-cloud-storage-control,1064,29,2026-10-22,Google Cloud Storage Control API client library
+geopandas,1065,64,2026-12-02,Geographic pandas extensions
+avro,1066,36,2026-08-17,Avro is a serialization and RPC framework.
+pylatexenc,1067,44,2026-12-28,Simple LaTeX parser providing latex-to-unicode and unicode-to-latex conversion
+twisted,1068,114,2026-10-30,An asynchronous networking framework written in Python
+mistralai,1069,125,2026-12-22,Python Client SDK for the Mistral AI API.
+paho-mqtt,1070,23,2026-11-04,MQTT version 5.0/3.1.1 client class
+watchtower,1071,42,2025-02-25,Python CloudWatch Logging
+makefun,1072,54,2025-05-09,Small library to dynamically create python functions.
+syrupy,1073,138,2026-12-29,Pytest Snapshot Test Utility
+opentelemetry-instrumentation-celery,1074,77,2026-12-17,OpenTelemetry Celery Instrumentation
+mysqlclient,1075,47,2026-11-18,Python interface to MySQL
+keyrings.google-artifactregistry-auth,1076,7,2023-03-01,Keyring backend for Google Auth tokens
+pyogrio,1077,21,2026-06-26,Vectorized spatial vector file format I/O using GDAL/OGR
+sshtunnel,1078,29,2026-10-09,Pure python SSH tunnels
+jaxlib,1079,91,2026-12-21,XLA library for JAX
+parameterized,1080,11,2023-03-27,Parameterized testing with any Python test framework
+jpype1,1081,37,2026-11-30,A Python to Java bridge
+pfzy,1082,8,2022-01-28,Python port of the fzy fuzzy string matching algorithm
+segno,1083,48,2025-03-12,QR Code and Micro QR Code generator for Python
+jupyter-console,1084,26,2023-03-06,Jupyter terminal console
+nvidia-nvtx-cu12,1085,21,2025-06-05,NVIDIA Tools Extension
+jax,1086,200,2026-12-21,"Differentiate, compile, and transform Numpy code."
+pytest-playwright,1087,40,2026-10-08,A pytest wrapper with fixtures for Playwright to automate web browsers
+inquirerpy,1088,14,2022-06-27,Python port of Inquirer.js (A collection of common interactive command-line user interfaces)
+constantly,1089,4,2023-10-28,Symbolic constants in Python
+pytest-randomly,1090,39,2026-11-08,Pytest plugin to randomly order tests and control random.seed.
+uritools,1091,51,2026-12-08,"URI parsing, classification and composition"
+msrestazure,1092,52,2024-04-10,AutoRest swagger generator Python client runtime. Azure-specific module.
+django-redis,1093,70,2026-06-02,Full featured redis cache backend for Django.
+jupyter,1094,4,2024-08-30,Jupyter metapackage. Install all the Jupyter components in one go.
+pytest-repeat,1095,13,2025-04-07,pytest plugin for repeating tests
+toposort,1096,12,2023-02-25,Implements a topological sort algorithm.
+automat,1097,14,2025-04-16,Self-service finite-state machines for the programmer on the go.
+sseclient-py,1098,15,2026-12-12,Server-Sent Events client for Python
+pydeequ,1099,16,2026-09-14,PyDeequ - Unit Tests for Data
+ipdb,1100,46,2023-03-09,IPython-enabled pdb
+torchmetrics,1101,73,2026-03-09,PyTorch native Metrics
+granian,1102,123,2026-12-29,A Rust HTTP server for Python applications
+vcrpy,1103,92,2026-12-20,Automatically mock your HTTP interactions to simplify and speed up testing
+html2text,1104,41,2025-04-15,Turn HTML into equivalent Markdown-structured text.
+python-ulid,1105,24,2026-11-17,Universally unique lexicographically sortable identifier
+ezdxf,1106,236,2026-10-16,A Python package to create/manipulate DXF drawings.
+webauthn,1107,49,2026-12-18,Pythonic WebAuthn
+polyfactory,1108,55,2026-12-29,Mock data generation factories
+google-cloud-tasks,1109,69,2026-10-01,Google Cloud Tasks API client library
+asgi-lifespan,1110,15,2023-03-28,Programmatic startup/shutdown of ASGI apps.
+pywavelets,1111,28,2026-09-07,"PyWavelets, wavelet transform module"
+mypy-boto3-dynamodb,1112,670,2026-11-10,Type annotations for boto3 DynamoDB 1.44.0 service generated with mypy-boto3-builder 8.12.0
+launchdarkly-eventsource,1113,20,2026-12-22,LaunchDarkly SSE Client
+faiss-cpu,1114,32,2026-12-04,A library for efficient similarity search and clustering of dense vectors.
+lockfile,1115,5,2015-11-25,Platform-independent file locking module
+meson,1116,184,2026-12-22,A high performance build system
+python-gnupg,1117,35,2026-09-29,A wrapper for the Gnu Privacy Guard (GPG or GnuPG)
+flask-sqlalchemy,1118,35,2023-09-11,Add SQLAlchemy support to your Flask application.
+obstore,1119,41,2026-06-25,
+binaryornot,1120,10,2026-03-08,Ultra-lightweight pure Python package to check if a file is binary or text.
+dbt-semantic-interfaces,1121,84,2026-02-10,The shared semantic layer definitions that dbt-core and MetricFlow use
+geventhttpclient,1122,54,2026-12-26,HTTP client library for gevent
+lightning-utilities,1123,38,2026-02-22,Lightning toolbox for across the our ecosystem.
+langchain-google-community,1124,30,2026-12-15,An integration package connecting miscellaneous Google's products and LangChain
+colorclass,1125,13,2021-12-09,"Colorful worry-free console applications for Linux, Mac OS X, and Windows."
+types-paramiko,1126,93,2026-12-26,Typing stubs for paramiko
+azure-cosmos,1127,78,2026-12-16,Microsoft Azure Cosmos Client Library for Python
+xarray,1128,108,2026-12-03,N-D labeled arrays and datasets in Python
+opensearch-protobufs,1129,24,2026-08-14,Protocol Buffer definitions for OpenSearch gRPC APIs
+prek,1130,97,2026-12-21,"A fast Git hook manager written in Rust, designed as a drop-in alternative to pre-commit, reimagined."
+resvg_py,1131,22,2026-12-24,
+nvidia-cusparselt-cu12,1132,7,2025-09-05,NVIDIA cuSPARSELt
+kubernetes-asyncio,1133,75,2026-12-06,Kubernetes Asynchronous Python Client
+ollama,1134,46,2026-12-03,The official Python client for Ollama.
+jsonpath-python,1135,13,2026-05-07,A lightweight and powerful JSONPath implementation for Python
+audioop-lts,1136,7,2026-12-15,LTS Port of Python audioop
+pathos,1137,18,2026-01-20,parallel graph management and execution in heterogeneous computing
+aiohttp-cors,1138,12,2025-03-31,CORS support for aiohttp
+aiosmtplib,1139,43,2026-12-24,asyncio SMTP client
+langdetect,1140,11,2021-05-07,Language detection library ported from Google's language-detection.
+pox,1141,19,2026-01-19,utilities for filesystem exploration and automated builds
+tree-sitter-bash,1142,6,2025-12-02,Bash grammar for tree-sitter
+ppft,1143,16,2026-01-19,distributed and parallel Python
+geoip2,1144,46,2026-11-17,MaxMind GeoIP API
+openinference-semantic-conventions,1145,48,2026-12-03,OpenInference Semantic Conventions
+mutagen,1146,64,2026-06-25,read and write audio tags for many formats
+mypy-boto3-lambda,1147,669,2026-12-17,Type annotations for boto3 Lambda 1.45.2 service generated with mypy-boto3-builder 8.12.0
+types-aiobotocore-s3,1148,93,2026-10-24,Type annotations for aiobotocore S3 3.10.0 service generated with mypy-boto3-builder 8.12.0
+mypy-boto3-secretsmanager,1149,626,2026-12-14,Type annotations for boto3 SecretsManager 1.45.0 service generated with mypy-boto3-builder 8.12.0
+rtree,1150,31,2025-08-13,R-Tree spatial index for Python GIS
+easygui,1151,11,2022-04-01,"EasyGUI is a module for very simple, very easy GUI programming in Python. EasyGUI is different from other GUI generators in that EasyGUI is NOT event-driven. Instead, all GUI interactions are invoked "
+clickhouse-driver,1152,37,2026-07-17,Python driver with native interface for ClickHouse
+smdebug-rulesconfig,1153,8,2020-12-18,SMDebug RulesConfig
+oletools,1154,43,2024-07-02,"Python tools to analyze security characteristics of MS Office and OLE files (also called Structured Storage, Compound File Binary Format or Compound Document File Format), for Malware Analysis and Inc"
+google-cloud-bigtable,1155,112,2026-12-10,Google Cloud Bigtable API client library
+pyrate-limiter,1156,66,2026-11-26,Python rate limiter with pluggable algorithms and backends
+google-ads,1157,104,2026-12-09,Client library for the Google Ads API
+types-aiobotocore,1158,95,2026-10-24,Type annotations for aiobotocore 3.10.0 generated with mypy-boto3-builder 8.12.0
+rq,1159,101,2026-12-10,"RQ is a simple, lightweight, library for creating background jobs, and processing them."
+pcodedmp,1160,4,2019-07-30,A VBA p-code disassembler
+burner-redis,1161,8,2026-05-08,"An embedded, in-process Redis-compatible database"
+monotonic,1162,13,2021-04-09,An implementation of time.monotonic() for Python 2 & < 3.3
+pglast,1163,123,2026-11-19,PostgreSQL Languages AST and statements prettifier
+inflate64,1164,15,2026-12-26,deflate64 compression/decompression library
+cloudevents,1165,38,2026-06-11,CloudEvents Python SDK
+pytest-httpx,1166,55,2026-12-25,Send responses to httpx2 and httpx.
+python-calamine,1167,40,2026-12-29,Python binding for Rust's library for reading excel and odf file - calamine
+pyroscope-io,1168,62,2026-12-07,Pyroscope Python integration
+pyrefly,1169,163,2026-12-08,A fast type checker and language server for Python with powerful IDE features
+pytest-benchmark,1170,52,2026-11-01,A ``pytest`` fixture for benchmarking code. It will group the tests into rounds that are calibrated to the chosen timer.
+opentelemetry-instrumentation-system-metrics,1171,60,2026-12-17,OpenTelemetry System Metrics Instrumentation
+google-cloud-speech,1172,99,2026-10-01,Google Cloud Speech API client library
+azure-mgmt-resource,1173,82,2026-06-24,Microsoft Azure Resource Management Client Library for Python
+simpleeval,1174,27,2026-09-12,"A simple, safe single expression evaluator library."
+gast,1175,24,2025-11-29,Python AST that abstracts the underlying Python version
+http-ece,1176,27,2026-12-17,Encrypted Content Encoding for HTTP
+scantree,1177,6,2024-08-03,"Flexible recursive directory iterator: scandir meets glob(""**"", recursive=True)"
+snowflake-snowpark-python,1178,84,2026-12-09,Snowflake Snowpark for Python
+launchdarkly-server-sdk,1179,88,2026-12-21,LaunchDarkly SDK for Python
+dirhash,1180,9,2024-08-03,Python module and CLI for hashing of file system directories.
+librosa,1181,50,2026-12-14,Python module for audio and music processing
+junitparser,1182,53,2026-09-01,Manipulates JUnit/xUnit Result XML files
+geographiclib,1183,28,2025-08-21,The geodesic routines from GeographicLib
+altgraph,1184,22,2025-11-21,Python graph (network) package
+types-boto3,1185,499,2026-12-23,Type annotations for boto3 1.45.8 generated with mypy-boto3-builder 8.12.0
+uuid7,1186,1,2021-12-29,"UUID version 7, generating time-sorted UUIDs with 200ns time resolution and 48 bits of randomness"
+azure-batch,1187,38,2026-12-02,Microsoft Corporation Azure Batch Client Library for Python
+openinference-instrumentation,1188,86,2026-12-11,OpenInference instrumentation utilities
+pytorch-lightning,1189,223,2026-09-10,PyTorch Lightning is the lightweight PyTorch wrapper for ML researchers. Scale your models. Write less boilerplate.
+py7zr,1190,167,2026-12-25,Pure python 7-zip library
+dunamai,1191,63,2026-11-09,Dynamic version generation
+kfp,1192,161,2026-12-02,Kubeflow Pipelines SDK
+ffmpeg-python,1193,20,2019-07-06,Python bindings for FFmpeg - with complex filtering support
+asyncer,1194,23,2026-11-13,"Asyncer, async and await, focused on developer experience."
+pyppmd,1195,29,2026-12-05,PPMd compression/decompression library
+compressed-rtf,1196,8,2025-03-24,Compressed Rich Text Format (RTF) compression and decompression package
+num2words,1197,16,2025-07-28,Modules to convert numbers to words. Easily extensible.
+uvicorn-worker,1198,5,2025-09-20,Uvicorn worker for Gunicorn! ✨
+timm,1199,83,2026-12-08,PyTorch Image Models
+pybcj,1200,14,2026-07-16,bcj filter library
+acryl-datahub,1201,1348,2025-01-23,"DataHub ingestion framework and CLI — connect, extract, and push metadata from 50+ data sources into your DataHub catalog"
+pyinstaller-hooks-contrib,1202,79,2026-12-07,Community maintained hooks for PyInstaller
+line-bot-sdk,1203,83,2026-12-03,LINE Messaging API SDK for Python
+pyproject-api,1204,45,2026-12-17,API to interact with the python pyproject.toml based projects
+pytest-socket,1205,16,2026-08-19,Pytest Plugin to disable socket calls during tests
+locust,1206,1133,2026-12-29,Developer-friendly load testing framework
+sqlfluff,1207,161,2026-12-17,The SQL Linter for Humans
+agent-detector,1208,5,2026-09-02,Detect AI coding agents from their execution environment or User-Agent
+multivolumefile,1209,11,2021-04-29,multi volume file wrapper library
+zizmor,1210,78,2026-11-22,Static analysis for GitHub Actions
+keras,1211,127,2026-12-03,Multi-backend Keras
+pyinstaller,1212,76,2026-09-12,PyInstaller bundles a Python application and all its dependencies into a single package.
+geopy,1213,61,2026-07-12,Python Geocoding Toolbox
+blessed,1214,78,2026-11-20,"Easy, practical library for making terminal apps, by providing an elegant, well-documented interface for Terminals."
+iso8601,1215,25,2023-10-03,Simple module to parse ISO 8601 dates
+google-adk,1216,108,2026-12-17,Agent Development Kit
+minio,1217,112,2025-11-27,MinIO Python SDK for Amazon S3 Compatible Cloud Storage
+mypy-boto3-sts,1218,611,2026-12-14,Type annotations for boto3 STS 1.45.0 service generated with mypy-boto3-builder 8.12.0
+colorful,1219,39,2025-10-29,"Terminal string styling done right, in Python."
+harbor-rewardkit,1220,16,2026-11-01,Lightweight grading toolkit for environment-based tasks.
+cel-python,1221,10,2026-01-31,Pure Python implementation of Google Common Expression Language
+pandera,1222,131,2026-12-17,A light-weight and flexible data validation and testing tool for statistical data objects.
+elevenlabs,1223,187,2026-12-22,
+argparse,1224,19,2015-09-14,Python command-line parsing library
+aliyun-python-sdk-core,1225,95,2026-08-18,The core module of Aliyun Python SDK.
+detect-secrets,1226,38,2024-05-06,Tool for detecting secrets in the codebase
+expiringdict,1227,9,2022-06-21,Dictionary with auto-expiring values for caching purposes
+contextlib2,1228,14,2021-06-27,Backports and enhancements for the contextlib module
+gepa,1229,36,2026-07-15,"A framework for optimizing textual system components (AI prompts, code snippets, etc.) using LLM-based reflection and Pareto-efficient evolutionary search."
+dependency-injector,1230,262,2026-06-18,Dependency injection framework for Python
+google-cloud-run,1231,45,2026-11-12,Google Cloud Run API client library
+google-cloud-dataproc,1232,93,2026-12-10,Google Cloud Dataproc API client library
+pydantic-evals,1233,329,2026-12-28,"Framework for evaluating stochastic code execution, especially code making use of LLMs"
+aws-cdk.asset-awscli-v1,1234,343,2026-12-21,A library that contains the AWS CLI for use in Lambda Layers
+pysftp,1235,9,2016-07-06,A friendly face on SFTP
+extract-msg,1236,140,2026-12-29,Extracts emails and attachments saved in Microsoft Outlook's .msg files
+edge-tts,1237,73,2026-12-26,Use Microsoft Edge's online text-to-speech service from Python or the command line
+dagster-pipes,1238,198,2026-12-18,Toolkit for Dagster integrations with transform logic outside of Dagster
+primp,1239,39,2026-12-29,HTTP client that can impersonate web browsers
+ebcdic,1240,7,2026-03-03,Additional EBCDIC codecs
+cohere,1241,281,2026-12-15,
+wtforms,1242,38,2026-11-01,Form validation and rendering for Python web development.
+gremlinpython,1243,80,2026-11-30,Gremlin-Python for Apache TinkerPop
+cloud-sql-python-connector,1244,70,2026-12-22,Google Cloud SQL Python Connector library
+httpx-ws,1245,29,2026-11-14,WebSockets support for HTTPX
+langchain-aws,1246,105,2026-12-16,An integration package connecting AWS and LangChain
+python-frontmatter,1247,23,2026-05-20,Parse and manage posts with YAML (or other) frontmatter
+jellyfish,1248,48,2026-10-16,
+uuid6,1249,17,2025-07-04,New time-based UUID formats which are suited for use as a database key
+tensorflow,1250,160,2026-12-22,TensorFlow is an open source machine learning framework for everyone.
+junit-xml,1251,10,2020-02-22,Creates JUnit XML test result documents that can be read by tools such as Jenkins
+python-snappy,1252,19,2024-08-29,Python library for the snappy compression library from Google
+adlfs,1253,89,2026-08-11,Access Azure Blobs and Data Lake Storage (ADLS) Gen2 with fsspec and dask
+fuzzywuzzy,1254,27,2020-02-13,Fuzzy string matching in python
+opentelemetry-instrumentation-psycopg,1255,37,2026-12-17,OpenTelemetry psycopg instrumentation
+deltalake,1256,106,2026-11-22,Native Delta Lake Python binding based on delta-rs with Pandas integration
+user-agents,1257,12,2020-08-23,"A library to identify devices (phones, tablets) and their capabilities by parsing browser user agent strings."
+types-openpyxl,1258,96,2026-12-29,Typing stubs for openpyxl
+mypy-boto3-ec2,1259,961,2026-12-23,Type annotations for boto3 EC2 1.45.8 service generated with mypy-boto3-builder 8.12.0
+dagster,1260,755,2026-12-18,"Dagster is an orchestration platform for the development, production, and observation of data assets."
+firecrawl-anydoc,1261,15,2026-11-18,"Convert documents (doc, docx, odt, rtf, epub, pdf, presentations, spreadsheets, csv) to GitHub-Flavored Markdown"
+feedparser-sgmllib,1262,5,2026-12-21,sgmllib from Python 2.7. For feedparser use only.
+rtfde,1263,7,2025-12-09,A library for extracting HTML content from RTF encapsulated HTML as commonly found in the exchange MSG email format.
+metricflow,1264,98,2026-11-16,Translates a simple metric definition into reusable SQL and executes it against the SQL engine of your choice.
+coolname,1265,13,2026-04-23,Random name and slug generator
+instructor,1266,100,2026-11-26,"Extract, validate, and stream structured LLM outputs in Python with Pydantic."
+mypy-boto3-cloudformation,1267,644,2026-12-18,Type annotations for boto3 CloudFormation 1.45.4 service generated with mypy-boto3-builder 8.12.0
+datetime,1268,40,2025-11-25,"This package provides a DateTime data type, as known from Zope. Unless you need to communicate with Zope APIs, you're probably better off using Python's built-in datetime module."
+netaddr,1269,40,2024-05-28,A network address manipulation library for Python
+pyxlsb,1270,11,2026-12-29,Excel 2007-2010 Binary Workbook (xlsb) parser
+office365-rest-python-client,1271,63,2026-11-07,Microsoft 365 & Microsoft Graph Library for Python
+roman-numerals,1272,8,2025-12-17,Manipulate well-formed Roman numerals
+aiomysql,1273,29,2025-10-22,MySQL driver for asyncio.
+puremagic,1274,38,2026-12-24,Pure python implementation of magic file detection
+dagster-shared,1275,108,2026-12-18,Shared code between dagster and dagster-dg-core.
+gcloud-aio-auth,1276,74,2026-11-04,Python Client for Google Cloud Auth
+azure-data-tables,1277,19,2025-05-06,Microsoft Azure Azure Data Tables Client Library for Python
+amplitude-analytics,1278,22,2026-10-15,The official Amplitude backend Python SDK for server-side instrumentation.
+dpath,1279,54,2024-06-12,Filesystem-like pathing and searching for dictionaries
+patchelf,1280,26,2026-11-03,A small utility to modify the dynamic linker and RPATH of ELF executables.
+workos,1281,188,2026-12-21,WorkOS Python Client
+microsoft-kiota-http,1282,79,2026-12-08,Core abstractions for kiota generated libraries in Python
+ifaddr,1283,10,2022-06-15,Cross-platform network interface and IP address enumeration library
+microsoft-kiota-authentication-azure,1284,58,2026-12-08,Core abstractions for kiota generated libraries in Python
+microsoft-kiota-abstractions,1285,83,2026-12-08,Core abstractions for kiota generated libraries in Python
+e2b,1286,384,2026-12-23,E2B SDK that give agents cloud environments
+svix,1287,240,2026-11-30,Svix webhooks API client and webhook verification library
+sentinels,1288,9,2025-08-12,Various objects to denote special meanings in python
+python-bidi,1289,22,2026-12-29,Python Bidi layout wrapping the Rust crate unicode-bidi
+apprise,1290,80,2026-12-06,Push Notifications that work with just about every platform!
+giturlparse,1291,11,2026-12-02,A Git URL parsing module (supports parsing and rewriting)
+meson-python,1292,33,2026-10-01,The Python build backend for Meson projects
+aliyun-python-sdk-kms,1293,25,2024-08-30,The kms module of Aliyun Python sdk.
+deepagents,1294,170,2026-12-27,"Production-ready, extensible agent harness with a built-in filesystem and context management, sub-agent delegation, skills, and long-term memory."
+opencv-contrib-python,1295,72,2026-11-17,Wrapper package for OpenCV python bindings.
+gcloud-aio-storage,1296,53,2026-12-16,Python Client for Google Cloud Storage
+std-uritemplate,1297,56,2026-12-10,std-uritemplate implementation for Python
+google-cloud-vision,1298,93,2026-10-01,Google Cloud Vision API client library
+jsonschema-rs,1299,156,2026-12-27,A high-performance JSON Schema validator for Python
+pydash,1300,80,2026-08-29,"The kitchen sink of Python utility libraries for doing ""stuff"" in a functional way. Based on the Lo-Dash Javascript library."
+etils,1301,40,2026-11-02,Collection of common python utils
+dj-database-url,1302,26,2026-12-18,Use Database URLs in your Django Application.
+django-timezone-field,1303,31,2026-06-06,"A Django app providing DB, form, and REST framework fields for zoneinfo and pytz timezone objects."
+python-crontab,1304,70,2026-08-29,Python Crontab API
+timeout-decorator,1305,10,2020-11-15,Timeout decorator
+peft,1306,41,2026-11-19,Parameter-Efficient Fine-Tuning (PEFT)
+rank-bm25,1307,4,2022-02-16,Various BM25 algorithms for document ranking
+mongomock,1308,45,2024-11-16,Fake pymongo stub for testing simple MongoDB-dependent code
+types-deprecated,1309,31,2026-09-28,Typing stubs for Deprecated
+azure-storage-file-share,1310,67,2026-10-29,Microsoft Corporation Azure Storage File Share Client Library for Python
+tree-sitter-c,1311,15,2026-04-22,C grammar for tree-sitter
+protobuf-py-ext,1312,9,2026-10-22,Native extension for protobuf-py
+pycrypto,1313,13,2014-06-20,Cryptographic modules for Python.
+mypy-boto3-rds,1314,740,2026-12-16,Type annotations for boto3 RDS 1.45.1 service generated with mypy-boto3-builder 8.12.0
+bottle,1315,86,2026-11-28,Fast and simple WSGI-framework for small web-applications.
+harbor,1316,263,2026-12-28,A framework for evaluating and optimizing agents and models using sandboxed environments.
+fastparquet,1317,55,2026-11-27,Python support for Parquet file format
+microsoft-kiota-serialization-json,1318,74,2026-12-08,Core abstractions for kiota generated libraries in Python
+xmlsec,1319,38,2025-11-11,Python bindings for the XML Security Library
+cytoolz,1320,29,2026-10-08,Cython implementation of Toolz: High performance functional utilities
+shap,1321,117,2026-10-16,A unified approach to explain the output of any machine learning model.
+c7n-org,1322,69,2026-10-01,Cloud Custodian - Parallel Execution
+azure-ai-documentintelligence,1323,7,2025-03-27,Microsoft Azure AI Document Intelligence Client Library for Python
+django-debug-toolbar,1324,85,2026-12-07,A configurable set of panels that display various debug information about the current request/response.
+microsoft-kiota-serialization-text,1325,56,2026-12-08,Core abstractions for kiota generated libraries in Python
+typesafe-sdk,1326,10,2026-11-25,Python SDK for TypeSafe AI API.
+thefuzz,1327,4,2024-01-19,Fuzzy string matching in python
+livekit-protocol,1328,57,2026-12-18,Python protocol stubs for LiveKit
+tritonclient,1329,82,2026-12-22,Python client library and utilities for communicating with Triton Inference Server
+azure-mgmt-compute,1330,109,2026-12-09,Microsoft Azure Compute Management Client Library for Python
+xlwt,1331,11,2017-08-22,"Library to create spreadsheet files compatible with MS Excel 97/2000/XP/2003 XLS files, on any platform, with Python 2.6, 2.7, 3.3+"
+motor,1332,57,2025-05-14,Non-blocking MongoDB driver for Tornado or asyncio
+scikit-build-core,1333,77,2026-12-18,Build backend for CMake based projects
+memray,1334,37,2026-11-26,A memory profiler for Python applications
+livekit-api,1335,39,2026-12-18,Python Server API for LiveKit
+protobuf-py,1336,10,2026-10-22,Idiomatic Protocol Buffers for Python.
+pypika,1337,217,2026-02-04,A SQL query builder API for Python
+pyproject-metadata,1338,24,2026-07-04,PEP 621 metadata parsing
+red-black-tree-mod,1339,9,2023-12-26,Flexible python implementation of red black trees
+google-cloud-compute,1340,88,2026-12-03,Google Cloud Compute API client library
+apache-airflow-providers-common-sql,1341,170,2026-12-23,Provider package apache-airflow-providers-common-sql for Apache Airflow
+mutmut,1342,67,2026-12-02,mutation testing for Python 3
+ortools,1343,78,2026-01-14,Google OR-Tools python libraries and modules
+protobuf3-to-dict,1344,6,2017-02-23,Ben Hodgson: A teeny Python library for creating Python dicts from protocol buffers and the reverse. Useful as an intermediate step before serialisation (e.g. to JSON). Kapor: upgrade it to PB3 and PY
+google-cloud-trace,1345,62,2026-10-01,Google Cloud Trace API client library
+azure-keyvault-certificates,1346,34,2026-10-28,Microsoft Corporation Key Vault Certificates Client Library for Python
+korean-lunar-calendar,1347,10,2026-06-15,Convert the Korean lunar calendar to/from the Gregorian solar calendar (KARI standard).
+slicer,1348,8,2024-03-09,A small package for big slicing.
+whenever,1349,91,2026-12-17,"Type-safe datetimes for Python that get DST right, in Rust or pure Python"
+restrictedpython,1350,48,2026-11-04,RestrictedPython is a defined subset of the Python language which allows to provide a program input into a trusted environment.
+prefect,1351,961,2026-12-22,Workflow orchestration and management.
+python-daemon,1352,47,2024-12-03,Library to implement a well-behaved Unix daemon process.
+ag-ui-protocol,1353,29,2026-12-28,
+json-rpc,1354,52,2026-12-05,JSON-RPC transport implementation
+flask-wtf,1355,52,2026-04-23,"Form rendering, validation, and CSRF protection for Flask with WTForms."
+azure-mgmt-storage,1356,71,2026-10-16,Microsoft Azure Storage Management Client Library for Python
+python-socks,1357,43,2026-11-18,"Proxy (SOCKS4, SOCKS5, HTTP CONNECT) client for Python"
+google-ai-generativelanguage,1358,43,2026-10-01,Google Ai Generativelanguage API client library
+statsd,1359,24,2022-11-06,A simple statsd client.
+partial-json-parser,1360,16,2025-11-17,Parse partial JSON generated by LLM
+browser-harness,1361,19,2026-12-07,"The simplest, thinnest, and most powerful harness to control your real browser with your agent."
+fetch-use,1362,7,2026-04-09,Python client for Browser-Use Fetch HTTP service
+atpublic,1363,30,2026-10-13,Keep all y'all's __all__'s in sync
+pyinstrument,1364,57,2026-11-27,Call stack profiler for Python. Shows you why your code is slow!
+bottleneck,1365,56,2026-11-12,Fast NumPy array functions written in C
+kaleido,1366,39,2026-11-18,Plotly graph export library
+google-cloud-iam,1367,61,2026-11-05,Google Cloud Iam API client library
+pint,1368,69,2026-10-19,Physical quantities module
+pytest-base-url,1369,9,2024-01-31,pytest plugin for URL based testing
+pickleshare,1370,12,2018-09-25,Tiny 'shelve'-like database with concurrency support
+opentelemetry-exporter-gcp-trace,1371,17,2026-08-19,Google Cloud Trace exporter for OpenTelemetry
+msgraph-core,1372,30,2026-10-06,Core component of the Microsoft Graph Python SDK
+connectrpc,1373,10,2026-12-10,Server and client runtime library for Connect RPC
+django-environ,1374,25,2026-06-18,A package that allows you to utilize 12factor inspired environment variables to configure your Django application.
+flower,1375,34,2026-09-22,Celery Flower
+pytest-sugar,1376,32,2025-08-23,"pytest-sugar is a plugin for pytest that changes the default look and feel of pytest (e.g. progressbar, show tests that fail instantly)."
+ansible,1377,449,2026-12-01,Radically simple IT automation
+jaydebeapi,1378,15,2020-06-12,Use JDBC database drivers from Python 2/3 or Jython with a DB-API.
+types-croniter,1379,64,2026-12-29,Typing stubs for croniter
+microsoft-kiota-serialization-multipart,1380,52,2026-12-08,Core abstractions for kiota generated libraries in Python
+microsoft-kiota-serialization-form,1381,53,2026-12-08,Core abstractions for kiota generated libraries in Python
+types-html5lib,1382,47,2026-12-26,Typing stubs for html5lib
+z3-solver,1383,60,2026-12-05,an efficient SMT solver library
+arro3-core,1384,31,2026-06-11,
+google-cloud-dlp,1385,91,2026-10-01,Google Cloud Dlp API client library
+azure-eventhub,1386,66,2025-10-30,Microsoft Azure Event Hubs Client Library for Python
+plumbum,1387,33,2026-07-22,Plumbum: shell combinators library
+flexparser,1388,6,2024-11-07,Parsing made fun ... using typing.
+pytest-json-report,1389,24,2022-03-15,A pytest plugin to report test results as JSON files
+flexcache,1390,3,2024-03-09,Saves and loads to the cache a transformed versions of a source object.
+pefile,1391,15,2024-08-26,Python PE parsing module
+pamqp,1392,38,2026-11-16,RabbitMQ Focused AMQP low-level library
+azure-monitor-query,1393,18,2025-07-30,Microsoft Corporation Azure Monitor Query Client Library for Python
+dbt-core-experimental-parser,1394,23,2026-12-03,Build analytics the way engineers build applications
+tree-sitter-rust,1395,10,2026-03-27,Rust grammar for tree-sitter
+fastembed,1396,48,2026-12-14,"Fast, light, accurate library built for retrieval embedding generation"
+dotenv,1397,5,2025-02-19,Deprecated package
+pytzdata,1398,22,2020-07-13,The Olson timezone database for Python.
+pgpy,1399,15,2022-11-24,Pretty Good Privacy for Python
+aliyun-trace,1400,4,2025-06-20,Aliyun Trace
+aliyun-semantic-conventions,1401,2,2025-03-13,Aliyun Semantic Conventions
+types-psycopg2,1402,74,2026-12-26,Typing stubs for psycopg2
+nemo-relay,1403,64,2026-12-22,Python bindings for the NeMo Relay agent runtime.
+priority,1404,9,2021-06-27,A pure-Python implementation of the HTTP/2 priority tree
+py-rust-stemmers,1405,8,2026-05-22,Fast and parallel snowball stemmer
+azure-datalake-store,1406,52,2025-06-03,Azure Data Lake Store Filesystem Client Library for Python
+types-boto3-s3,1407,50,2026-11-19,Type annotations for boto3 S3 1.44.6 service generated with mypy-boto3-builder 8.12.0
+types-psutil,1408,95,2026-12-23,Typing stubs for psutil
+striprtf,1409,35,2026-10-24,A simple library to convert rtf to text
+jsii,1410,214,2026-12-21,Python client for jsii runtime
+backcall,1411,2,2020-06-09,Specifications for callback functions passed in to an API
+pyzipper,1412,10,2026-05-14,AES encryption for zipfile.
+constructs,1413,1331,2026-08-03,A programming model for software-defined state
+libclang,1414,16,2024-03-17,"Clang Python Bindings, mirrored from the official LLVM repo: https://github.com/llvm/llvm-project/tree/main/clang/bindings/python, to make the installation process easier."
+auth0-python,1415,92,2026-12-17,Auth0 Python SDK - Management and Authentication APIs
+standardwebhooks,1416,7,2026-12-04,Standard Webhooks library for verifying and signing webhooks from Python
+markdown2,1417,61,2026-12-01,A fast and complete Python implementation of Markdown
+tree-sitter-java,1418,7,2024-12-21,Java grammar for tree-sitter
+astor,1419,14,2019-12-10,Read/rewrite/write Python ASTs
+aws-msk-iam-sasl-signer-python,1420,3,2025-03-05,Amazon MSK Library in Python for SASL/OAUTHBEARER Auth
+dagster-graphql,1421,704,2026-12-18,The GraphQL API for Dagster.
+mando,1422,14,2024-10-20,Create Python CLI apps with little to no effort at all!
+elementpath,1423,87,2026-08-08,XPath 1.0/2.0/3.0/3.1 parsers and selectors for ElementTree and lxml
+radon,1424,55,2023-03-26,Code Metrics in Python
+pypng,1425,22,2022-07-15,Pure Python library for saving and loading PNG images
+dash,1426,224,2026-11-27,A Python framework for building reactive web-apps. Developed by Plotly.
+word2number,1427,4,2017-06-02,Convert number words eg. three hundred and forty two to numbers (342).
+openai-harmony,1428,8,2025-11-05,OpenAI's response format for its open-weight model series gpt-oss
+nvidia-cufile-cu12,1429,5,2025-06-05,cuFile GPUDirect libraries
+djangorestframework-simplejwt,1430,48,2025-07-21,A minimal JSON Web Token authentication plugin for Django REST Framework
+publication,1431,3,2019-01-15,Publication helps you maintain public-api-friendly modules by preventing unintentional access to private implementation details via introspection.
+astunparse,1432,11,2019-12-22,An AST unparser for Python
+braintrust,1433,311,2026-12-21,SDK for integrating Braintrust
+aws-sam-translator,1434,126,2026-11-19,AWS SAM Translator is a library that transform SAM templates into AWS CloudFormation templates
+cssutils,1435,71,2026-04-27,A CSS Cascading Style Sheets library for Python
+smbprotocol,1436,41,2026-12-22,Interact with a server using the SMB 2/3 Protocol
+marshmallow-enum,1437,6,2019-08-21,Enum field for Marshmallow
+tree-sitter-go,1438,9,2025-08-29,Go grammar for tree-sitter
+eth-hash,1439,22,2026-03-25,"eth-hash: The Ethereum hashing function, keccak256, sometimes (erroneously) called sha3"
+supervisor,1440,52,2025-08-23,A system for controlling process state under UNIX
+cookiecutter,1441,42,2026-03-04,"A command-line utility that creates projects from project templates, e.g. creating a Python package project from a Python package project template."
+livekit,1442,127,2026-12-18,Python Real-time SDK for LiveKit
+autopep8,1443,83,2026-12-26,A tool that automatically formats Python code to conform to the PEP 8 style guide
+parsimonious,1444,14,2025-11-12,(Soon to be) the fastest pure-Python PEG parser I could muster
+atlassian-python-api,1445,242,2026-12-23,Python Atlassian REST API Wrapper
+eth-utils,1446,63,2026-03-25,eth-utils: Common utility functions for python code that interacts with Ethereum
+numcodecs,1447,56,2026-12-23,A Python package providing buffer compression and transformation codecs for use in data storage and communication applications.
+djangorestframework-stubs,1448,45,2026-11-02,PEP-484 stubs for django-rest-framework
+hypercorn,1449,57,2025-11-08,A ASGI Server based on Hyper libraries and inspired by Gunicorn
+click-default-group,1450,7,2023-08-04,click_default_group
+google-cloud-translate,1451,84,2026-12-10,Google Cloud Translate API client library
+browser-use,1452,161,2026-12-08,"Stealth browser infrastructure for AI agents: the open-source browser agent on raw CDP, cloud or local Chrome"
+chromadb,1453,130,2026-05-05,Chroma.
+pywin32-ctypes,1454,8,2024-08-14,A (partial) reimplementation of pywin32 using ctypes/cffi
+w3lib,1455,41,2026-11-05,Library of web-related functions
+eth-typing,1456,39,2026-03-25,eth-typing: Common type annotations for ethereum python packages
+google-generativeai,1457,29,2025-12-16,Google Generative AI High level API client library and tools.
+fabric,1458,131,2026-04-06,High level SSH command execution
+daytona_api_client,1459,329,2026-12-23,Daytona
+pytest-testmon,1460,103,2026-12-08,selects tests affected by changed files and methods
+daytona_api_client_async,1461,300,2026-12-23,Daytona
+python-stdnum,1462,35,2026-01-04,Python module to handle standardized numbers and codes
+tree-sitter-c-sharp,1463,11,2026-12-24,C# grammar for tree-sitter
+parse-type,1464,12,2025-08-11,Simplifies to build parse types based on the parse module
+google-cloud-texttospeech,1465,72,2026-10-01,Google Cloud Texttospeech API client library
+waitress,1466,52,2024-11-16,Waitress WSGI server
+bazel-runfiles,1467,134,2026-12-01,
+xmlschema,1468,115,2026-06-30,An XML Schema validator and decoder
+daytona_toolbox_api_client,1469,191,2026-12-23,Daytona Toolbox API
+daytona_toolbox_api_client_async,1470,191,2026-12-23,Daytona Toolbox API
+scp,1471,32,2026-10-06,scp module for paramiko
+configparser,1472,32,2026-10-22,Updated configparser from stdlib for earlier Pythons.
+azure-ai-projects,1473,37,2026-12-16,Microsoft Corporation Azure AI Projects Client Library for Python
+dagster-webserver,1474,219,2026-12-18,Web UI for dagster.
+types-aiofiles,1475,65,2026-12-20,Typing stubs for aiofiles
+pyopengl,1476,52,2026-12-13,Standard OpenGL bindings for Python
+apache-tvm-ffi,1477,86,2026-11-11,tvm ffi
+opentelemetry-instrumentation-kafka-python,1478,56,2026-12-17,OpenTelemetry Kafka-Python instrumentation
+types-markdown,1479,85,2026-12-29,Typing stubs for Markdown
+pyluach,1480,21,2025-09-09,A Python package for dealing with Hebrew (Jewish) calendar dates.
+pkgutil_resolve_name,1481,4,2021-07-21,Resolve a name to an object.
+latex2mathml,1482,176,2026-09-07,Pure Python library for LaTeX to MathML conversion
+django-celery-beat,1483,21,2026-02-28,Database-backed Periodic Tasks.
+nats-py,1484,35,2026-11-17,NATS client for Python
+requests-ntlm,1485,14,2024-06-09,This package allows for HTTP NTLM authentication using the requests library.
+autobahn,1486,166,2026-12-23,"WebSocket client & server library, WAMP real-time framework"
+multitasking,1487,13,2026-04-23,Non-blocking Python methods using decorators
+mypy-protobuf,1488,46,2026-04-28,Generate mypy stub files from protobuf specs
+aiormq,1489,131,2026-12-26,Pure python AMQP asynchronous client library
+aio-pika,1490,234,2026-12-26,Wrapper around the aiormq for asyncio and humans
+highspy,1491,21,2026-12-02,A thin set of pybind11 wrappers to HiGHS
+rasterio,1492,176,2026-09-30,Fast and direct raster I/O for use with NumPy
+python3-saml,1493,28,2023-10-09,Saml Python Toolkit. Add SAML support to your Python software using this library
+catboost,1494,112,2026-02-18,CatBoost Python Package
+funcy,1495,52,2026-09-10,A fancy and practical functional tools
+poethepoet,1496,87,2026-10-15,A task runner that works well with poetry and uv.
+mangum,1497,75,2026-08-22,AWS Lambda support for ASGI applications
+grpcio-reflection,1498,284,2026-12-14,Standard Protobuf Reflection Service for gRPC
+jsondiff,1499,14,2024-08-29,Diff JSON and JSON-like structures in Python
+pebble,1500,105,2026-10-04,Threading and multiprocessing eye-candy.
+pynndescent,1501,37,2026-12-20,Nearest Neighbor Descent
+umap-learn,1502,48,2026-12-18,Uniform Manifold Approximation and Projection
+ddgs,1503,48,2026-12-29,Dux Distributed Global Search. A metasearch library that aggregates results from diverse web search services.
+sqlalchemy-bigquery,1504,42,2026-12-03,SQLAlchemy dialect for BigQuery
+sqlite-vec,1505,69,2026-03-31,
+xyzservices,1506,31,2026-09-04,Source of XYZ tiles providers
+rustworkx,1507,14,2026-07-30,A High-Performance Graph Library for Python
+deepmerge,1508,25,2026-11-27,A toolset for deeply merging Python dictionaries.
+jinja2-humanize-extension,1509,9,2026-11-25,a jinja2 extension to use humanize library inside jinja2 templates
+python-oxmsg,1510,3,2025-02-03,Extract attachments from Outlook .msg files.
+pep517,1511,16,2023-11-08,Wrappers to build Python packages using PEP 517 hooks
+aiocache,1512,45,2024-09-25,multi backend asyncio cache
+asteval,1513,45,2026-08-21,"Safe, minimalistic evaluator of python expression using ast module"
+aws-cdk-lib,1514,416,2026-12-28,Version 2 of the AWS Cloud Development Kit library
+affine,1515,24,2026-08-28,Matrices describing affine transformation of the plane
+mkdocstrings,1516,79,2026-10-19,"Automatic documentation from sources, for MkDocs."
+txaio,1517,46,2026-12-23,Compatibility API between asyncio/Twisted/Trollius
+mkdocs-autorefs,1518,21,2026-10-22,Automatically link across pages in MkDocs.
+daytona,1519,318,2026-12-29,Daytona Python SDK.
+circuitbreaker,1520,14,2026-12-15,Python Circuit Breaker pattern implementation
+bedrock-agentcore,1521,80,2026-12-01,An SDK for using Bedrock AgentCore
+mkdocstrings-python,1522,108,2026-12-21,A Python handler for mkdocstrings.
+flask-limiter,1523,113,2025-12-06,Rate limiting for flask applications
+eth-abi,1524,40,2026-08-22,"eth_abi: Python utilities for working with Ethereum ABI definitions, especially encoding and decoding"
+codespell,1525,26,2026-07-15,Fix common misspellings in text files
+mixpanel,1526,36,2026-12-03,Official Mixpanel library for Python
+audioread,1527,29,2025-10-26,"Multi-library, cross-platform audio decoding."
+rapidocr,1528,34,2026-12-08,Awesome OCR Library
+types-webencodings,1529,13,2026-12-23,Typing stubs for webencodings
+jq,1530,44,2026-10-18,jq is a lightweight and flexible JSON processor.
+pyahocorasick,1531,32,2026-04-27,"pyahocorasick is a fast and memory efficient library for exact or approximate multi-pattern string search. With the ``ahocorasick.Automaton`` class, you can find multiple key string occurrences at onc"
+python-decouple,1532,12,2023-03-01,Strict separation of settings from code.
+allure-python-commons,1533,88,2026-12-28,Contains the API for end users as well as helper functions and classes to build Allure adapters for Python test frameworks
+python-telegram-bot,1534,157,2026-06-12,We have made you a wrapper you can't refuse
+hexbytes,1535,19,2026-08-21,"hexbytes: Python `bytes` subclass that decodes hex, with a readable console output"
+msgraph-sdk,1536,84,2026-12-16,The Microsoft Graph Python SDK
+django-ipware,1537,47,2026-11-29,A Django application to retrieve a client's real IP address.
+google-cloud-language,1538,72,2026-10-01,Google Cloud Language API client library
+rlp,1539,48,2026-08-21,rlp: A package for Recursive Length Prefix encoding and decoding
+aniso8601,1540,38,2025-04-18,A library for parsing ISO 8601 strings.
+imagehash,1541,25,2026-12-13,Image Hashing library
+aws-cdk.cloud-assembly-schema,1542,717,2026-12-22,Schema for the protocol between CDK framework and CDK CLI
+channels,1543,73,2025-11-20,"Brings async, event-driven capabilities to Django."
+fake-useragent,1544,40,2025-04-14,Up-to-date simple useragent faker with real world database
+rdkit,1545,54,2026-11-30,A collection of chemoinformatics and machine-learning software written in C++ and Python
+publicsuffixlist,1546,450,2026-12-24,publicsuffixlist implement
+marko,1547,49,2026-12-07,A markdown parser with high extensibility.
+django-allauth,1548,151,2026-12-27,"Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication."
+aws-cdk.asset-node-proxy-agent-v6,1549,7,2026-09-08,@aws-cdk/asset-node-proxy-agent-v6
+dagster-postgres,1550,657,2022-08-26,A Dagster integration for postgres
+url-normalize,1551,17,2026-12-27,URL normalization for Python
+lance-namespace-urllib3-client,1552,52,2026-09-14,Lance Namespace Specification
+sqlalchemy-spanner,1553,34,2026-12-04,SQLAlchemy dialect integrated into Cloud Spanner database
+zstd,1554,51,2025-06-23,ZSTD Bindings for Python
+lance-namespace,1555,51,2026-09-14,Lance Namespace interface and plugin registry
+yt-dlp-ejs,1556,12,2026-12-05,External JavaScript for yt-dlp supporting many runtimes
+strawberry-graphql,1557,1176,2026-12-24,A library for creating GraphQL APIs
+tokenize-rt,1558,19,2025-05-23,A wrapper around the stdlib `tokenize` which roundtrips.
+django-phonenumber-field,1559,43,2026-12-15,An international phone number field for django models.
+starkbank-ecdsa,1560,23,2026-12-17,A lightweight and fast pure python ECDSA library
+userpath,1561,14,2024-02-29,Cross-platform tool for adding locations to the user PATH
+cachelib,1562,28,2026-11-10,A collection of cache libraries in the same API interface.
+editorconfig,1563,14,2025-06-09,EditorConfig File Locator and Interpreter for Python
+pprintpp,1564,10,2018-07-01,A drop-in replacement for pprint that's actually pretty
+anytree,1565,37,2025-04-08,Powerful and Lightweight Python Tree Data Structure with various plugins
+google-cloud-videointelligence,1566,74,2026-10-01,Google Cloud Videointelligence API client library
+langchain-mcp-adapters,1567,32,2026-08-06,Make Anthropic Model Context Protocol (MCP) tools compatible with LangChain and LangGraph agents.
+enum-compat,1568,3,2019-10-14,enum/enum34 compatibility package
+exa-py,1569,136,2026-12-18,Python SDK for Exa API.
+screeninfo,1570,22,2026-12-17,Fetch location and size of physical screens.
+crc32c,1571,27,2026-09-11,A python package implementing the crc32c algorithm in hardware and software
+types-defusedxml,1572,11,2026-12-26,Typing stubs for defusedxml
+types-tqdm,1573,73,2026-12-27,Typing stubs for tqdm
+python-ipware,1574,14,2026-11-29,A Python package to retrieve a client's real IP address.
+selectolax,1575,72,2022-09-19,"A fast HTML5 parser with CSS selectors, written in Cython, using the Lexbor engine."
+ciso8601,1576,21,2026-11-09,Fast ISO8601 date time parser for Python written in C
+google-cloud-dataplex,1577,63,2026-11-12,Google Cloud Dataplex API client library
+nanoid,1578,4,2018-11-20,"A tiny, secure, URL-friendly, unique string ID generator for Python"
+firecrawl-py,1579,225,2026-12-17,"Python SDK for Firecrawl, the knowledge infrastructure to make your agents smarter. Search, scrape and interact with the web, plus Firecrawl Alexandria, our library of everything else."
+pyfiglet,1580,18,2025-08-15,Pure-python FIGlet implementation
+tree-sitter-cpp,1581,10,2024-11-11,C++ grammar for tree-sitter
+pyzstd,1582,25,2026-11-29,Support for Zstandard (zstd) compression
+zxing-cpp,1583,17,2026-12-28,Python bindings for the zxing-cpp barcode library
+pydantic-ai,1584,379,2026-12-28,"AI Agent Framework, the Pydantic way"
+azure-kusto-data,1585,99,2026-12-17,Kusto Data Client: query Azure Data Explorer and Microsoft Fabric Eventhouse with KQL
+jinxed,1586,16,2026-11-20,Jinxed Terminal Library
+python3-openid,1587,13,2020-06-29,OpenID support for modern servers and consumers.
+exchange_calendars,1588,50,2026-11-29,Calendars for securities exchanges
+presidio-analyzer,1589,111,2026-10-27,Presidio Analyzer package
+databricks-cli,1590,53,2023-10-05,A command line interface for Databricks
+unicodecsv,1591,11,2015-09-22,"Python2's stdlib csv module is nice, but it doesn't support unicode. This module is a drop-in replacement which *does*."
+numpy-financial,1592,6,2026-09-15,Simple financial functions
+django-oauth-toolkit,1593,53,2026-12-03,OAuth 2.0 authorization server for Django
+tavily-python,1594,69,2026-10-06,Python wrapper for the Tavily API
+zarr,1595,123,2026-12-23,"An implementation of chunked, compressed, N-dimensional arrays for Python"
+sh,1596,55,2026-07-25,Python subprocess replacement
+dbt-snowflake,1597,216,2026-12-03,The Snowflake adapter plugin for dbt
+osqp,1598,48,2026-06-12,OSQP: The Operator Splitting QP Solver
+disposable-email-domains,1599,304,2026-12-28,A set of disposable email domains
+openai-whisper,1600,19,2025-06-26,Robust Speech Recognition via Large-Scale Weak Supervision
+timezonefinder,1601,86,2026-12-29,"Python package for offline timezone lookup of WGS84 coordinates, with no polygon simplification"
+jsbeautifier,1602,116,2026-06-30,JavaScript unobfuscator and beautifier.
+dlt,1603,195,2026-12-22,dlt is an open-source python-first scalable data loading library that does not require any backend to run.
+optree,1604,30,2026-08-20,Optimized PyTree Utilities.
+fastapi-sso,1605,50,2026-12-28,"FastAPI plugin to enable SSO to most common providers (such as Facebook login, Google login and login via Microsoft Office 365 Account)"
+azure-mgmt-authorization,1606,23,2023-07-25,Microsoft Azure Authorization Management Client Library for Python
+dspy,1607,118,2026-12-18,The framework for programming—rather than prompting—language models.
+latex2sympy2-extended,1608,24,2026-01-10,Convert LaTeX math to SymPy expressions
+pulp,1609,70,2026-12-23,"PuLP is an LP modeler written in python. PuLP can generate MPS or LP files and call GLPK, COIN CLP/CBC, CPLEX, and GUROBI to solve linear problems."
+pipenv,1610,454,2026-12-28,Python Development Workflow for Humans.
+eth-keys,1611,24,2026-08-21,eth-keys: Common API for Ethereum key operations
+choreographer,1612,28,2026-09-16,Devtools Protocol implementation for chrome.
+azure-keyvault,1613,17,2022-03-29,Microsoft Azure Key Vault Client Libraries for Python
+docling-core,1614,200,2026-12-07,A python library to define and validate data types in Docling.
+opentelemetry-sdk-extension-aws,1615,18,2024-12-24,AWS SDK extension for OpenTelemetry
+asyncio,1616,8,2025-08-05,Deprecated backport of asyncio; use the stdlib package instead
+tree-sitter-yaml,1617,4,2025-10-07,YAML grammar for tree-sitter
+diffusers,1618,105,2026-12-29,State-of-the-art diffusion in PyTorch.
+discord.py,1619,88,2026-03-03,A Python wrapper for the Discord API
+diff-match-patch,1620,8,2024-10-21,Repackaging of Google's Diff Match and Patch libraries.
+arabic-reshaper,1621,22,2026-11-02,Reconstruct Arabic sentences to be used in applications that do not support Arabic
+subprocess-tee,1622,18,2024-06-17,subprocess-tee
+eth-account,1623,44,2026-08-23,eth-account: Sign Ethereum transactions and messages with local private keys
+types-tabulate,1624,27,2026-12-23,Typing stubs for tabulate
+allure-pytest,1625,88,2026-12-28,Allure pytest integration
+math-verify,1626,18,2026-01-10,HuggingFace library for verifying mathematical answers
+vtk,1627,45,2026-12-21,"VTK is an open-source toolkit for 3D computer graphics, image processing, and visualization"
+azure-mgmt-network,1628,100,2026-12-24,Microsoft Azure Network Management Client Library for Python
+mypy-boto3-ssm,1629,640,2026-12-14,Type annotations for boto3 SSM 1.45.0 service generated with mypy-boto3-builder 8.12.0
+opentelemetry-instrumentation-starlette,1630,79,2026-12-17,OpenTelemetry Starlette Instrumentation
+eth-rlp,1631,15,2026-08-22,eth-rlp: RLP definitions for common Ethereum objects in Python
+schedule,1632,27,2024-05-25,Job scheduling for humans.
+ansible-compat,1633,75,2026-11-25,Ansible compatibility goodies
+glfw,1634,65,2026-12-09,A ctypes-based wrapper for GLFW3.
+arq,1635,65,2026-04-16,Job queues in python with asyncio and redis
+gradio-client,1636,123,2026-10-02,Python library for easily interacting with trained machine learning models
+opentelemetry-instrumentation-pymongo,1637,77,2026-12-17,OpenTelemetry pymongo instrumentation
+dataclasses,1638,8,2020-11-13,A backport of the dataclasses module for Python 3.6
+opentelemetry-instrumentation-asyncio,1639,38,2026-12-17,OpenTelemetry instrumentation for asyncio
+types-aioboto3,1640,36,2025-10-31,Type annotations for aioboto3 15.5.0 generated with mypy-boto3-builder 8.11.0
+apache-airflow-providers-common-compat,1641,81,2026-12-23,Provider package apache-airflow-providers-common-compat for Apache Airflow
+mujoco,1642,61,2026-12-16,MuJoCo Physics Simulator
+docker-pycreds,1643,7,2018-11-29,Python bindings for the docker credentials store API
+eth-keyfile,1644,14,2026-08-21,A library for handling the encrypted keyfiles used to store ethereum private keys
+protego,1645,16,2026-09-21,Pure-Python robots.txt parser with support for modern conventions
+mypy-boto3-glue,1646,743,2026-12-16,Type annotations for boto3 Glue 1.45.1 service generated with mypy-boto3-builder 8.12.0
+avro-python3,1647,12,2021-03-17,Avro is a serialization and RPC framework.
+ckzg,1648,17,2026-07-09,Python bindings for C-KZG-4844
+asynctest,1649,21,2019-05-14,Enhance the standard unittest package with features for testing asyncio libraries
+sphinx-rtd-theme,1650,66,2026-12-17,Read the Docs theme for Sphinx
+google-cloud-build,1651,82,2026-12-10,Google Cloud Build API client library
+valkey,1652,17,2026-10-12,Python client for Valkey forked from redis-py
+tree-sitter-language-pack,1653,126,2026-12-27,Pre-compiled tree-sitter grammars for 461 programming languages
+databricks-labs-dqx,1654,34,2026-11-06,Data Quality eXtended (DQX) is a Python library for data quality checks and data quality monitoring
+construct,1655,76,2023-11-29,A powerful declarative symmetric parser/builder for binary data
+myst-parser,1656,72,2026-12-17,"An extended [CommonMark](https://spec.commonmark.org/) compliant parser,"
+cross-web,1657,9,2026-11-11,A library for working with web frameworks
+apted,1658,5,2026-12-14,APTED algorithm for the Tree Edit Distance
+gradio,1659,720,2026-12-17,Python library for easily interacting with trained machine learning models
+phonenumberslite,1660,279,2026-12-21,"Python version of Google's common library for parsing, formatting, storing and validating international phone numbers."
+odfpy,1661,11,2020-01-18,Python API and tools to manipulate OpenDocument files
+turbopuffer,1662,155,2026-12-21,The official Python library for the turbopuffer API
+codeowners,1663,15,2026-06-28,Codeowners parser for Python
+voluptuous,1664,51,2025-12-18,Python data validation library
+jieba,1665,32,2020-01-20,Chinese Words Segmentation Utilities
+xgrammar,1666,57,2026-11-09,"Efficient, Flexible and Portable Structured Generation"
+zss,1667,6,2018-03-12,Tree edit distance using the Zhang Shasha algorithm
+pydicom,1668,43,2026-03-19,A pure Python package for reading and writing DICOM data
+wadler-lindig,1669,9,2026-10-25,A Wadler–Lindig pretty-printer for Python.
+lancedb,1670,133,2026-11-30,"Embedded database for vector, full-text and hybrid search on Lance tables"
+python-crfsuite,1671,26,2025-12-23,Python binding for CRFsuite
+logfire-sdk,1672,18,2026-12-19,The best Python observability tool! 🪵🔥
+kaitaistruct,1673,10,2025-09-08,Kaitai Struct declarative parser generator for binary data: runtime library for Python
+webdriver-manager,1674,61,2026-06-04,Library provides the way to automatically manage drivers for different browsers
+spdx-tools,1675,26,2026-03-13,SPDX parser and tools.
+addict,1676,31,2020-11-21,Addict is a dictionary whose items can be set using both attribute and item syntax.
+functions-framework,1677,43,2026-12-05,An open source FaaS (Function as a service) framework for writing portable Python functions -- brought to you by the Google Cloud Functions team.
+torchaudio,1678,45,2026-10-28,An audio package for PyTorch
+azure-appconfiguration,1679,31,2026-11-30,Microsoft Corporation Azure App Configuration Data Client Library for Python
+tach,1680,133,2026-05-12,A Python tool to maintain a modular package architecture.
+svglib,1681,36,2026-12-16,A pure-Python library for reading and converting SVG
+oldest-supported-numpy,1682,28,2023-12-21,"Meta-package that provides the oldest NumPy that supports a given Python version and platform. If wheels for the platform became available on PyPI only for a more recent NumPy version, then that NumPy"
+channels-redis,1683,30,2025-07-22,Redis-backed ASGI channel layer implementation
+pastel,1684,4,2020-09-16,Bring colors to your terminal.
+flask-babel,1685,20,2026-12-28,Adds i18n/l10n support for Flask applications.
+python-box,1686,72,2026-12-24,Advanced Python dictionaries with dot notation access
+pyhanko,1687,62,2026-11-19,Tools for stamping and signing PDF files
+schemathesis,1688,525,2026-12-22,"Adaptive API testing for OpenAPI, GraphQL, and gRPC"
+hypothesis-graphql,1689,33,2026-11-21,Hypothesis strategies for GraphQL queries
+sphinxcontrib-jquery,1690,5,2023-03-14,Extension to include jQuery on newer Sphinx releases
+blobfile,1691,81,2026-12-08,"Read S3, GCS, ABS and local paths with the same interface, clone of tensorflow.io.gfile"
+jaxtyping,1692,54,2026-06-13,Type annotations and runtime checking for shape and dtype of JAX/NumPy/PyTorch/etc. arrays.
+unittest-xml-reporting,1693,44,2026-01-07,unittest-based test runner with Ant/JUnit like XML reporting.
+regress,1694,18,2026-09-05,Python bindings to Rust's regress ECMA regular expressions library
+azure-mgmt-keyvault,1695,40,2026-10-09,Microsoft Azure Keyvault Management Client Library for Python
+apache-airflow-providers-snowflake,1696,201,2026-12-23,Provider package apache-airflow-providers-snowflake for Apache Airflow
+pyside6-essentials,1697,45,2026-12-01,Python bindings for the Qt cross-platform application and UI framework (Essentials)
+harfile,1698,10,2026-12-22,Writer for HTTP Archive (HAR) files
+shellcheck-py,1699,15,2026-12-16,Python wrapper around invoking shellcheck (https://www.shellcheck.net/)
+google-cloud-batch,1700,73,2026-12-10,Google Cloud Batch API client library
+nvidia-cutlass-dsl-libs-base,1701,22,2026-12-28,NVIDIA CUTLASS Python DSL
+enum34,1702,30,2020-03-10,"Python 3.4 Enum backported to 3.3, 3.2, 3.1, 2.7, 2.6, 2.5, and 2.4"
+bokeh,1703,288,2026-11-05,Interactive plots and applications in the browser from Python
+github3.py,1704,53,2023-04-26,Python wrapper for the GitHub API(http://developer.github.com/v3)
+slackclient,1705,52,2022-04-22,Slack API clients for Web API and RTM API (Legacy) - Please use https://pypi.org/project/slack-sdk/ instead.
+pydantic-ai-harness,1706,74,2026-12-28,The official capability SDK and harness for Pydantic AI
+cligj,1707,10,2021-05-28,Click params for commmand line interfaces to GeoJSON
+databricks-connect,1708,474,2026-11-20,Databricks Connect Client
+google-cloud-discoveryengine,1709,64,2026-12-07,Google Cloud Discoveryengine API client library
+opentelemetry-instrumentation-sqlite3,1710,78,2026-12-17,OpenTelemetry SQLite3 instrumentation
+apache-airflow,1711,311,2026-12-11,"Programmatically author, schedule and monitor data pipelines"
+litellm-proxy-extras,1712,207,2026-12-23,Additional files for the LiteLLM Proxy. Reduces the size of the main litellm package.
+pympler,1713,18,2024-06-28,"A development tool to measure, monitor and analyze the memory behavior of Python objects."
+uv-dynamic-versioning,1714,20,2026-08-18,Dynamic versioning based on VCS tags for uv/hatch project
+daytona_analytics_api_client,1715,48,2026-12-23,Daytona Analytics API
+daytona_analytics_api_client_async,1716,48,2026-12-23,Daytona Analytics API
+geoalchemy2,1717,66,2026-11-04,Using SQLAlchemy with Spatial Databases
+rfc3987,1718,11,2018-07-29,Parsing and validation of URIs (RFC 3986) and IRIs (RFC 3987)
+opentelemetry-exporter-gcp-monitoring,1719,16,2026-08-19,Google Cloud Monitoring exporter for OpenTelemetry
+google-cloud-container,1720,103,2026-10-01,Google Cloud Container API client library
+doclang,1721,16,2026-12-10,DocLang reference toolkit
+appium-python-client,1722,170,2026-12-29,Python client for Appium
+multimethod,1723,27,2026-07-29,Multiple argument dispatching.
+azure-search-documents,1724,60,2026-11-11,Microsoft Corporation Azure Search Documents Client Library for Python
+janus,1725,23,2026-11-15,Mixed sync-async queue to interoperate between asyncio tasks and classic threads
+looker-sdk,1726,97,2026-11-09,Looker REST API
+bitstring,1727,57,2026-10-11,"Simple construction, analysis and modification of binary data: bit arrays, bitfields and unaligned binary formats."
+intervaltree,1728,17,2025-12-24,Editable interval tree data structure for Python 2 and 3
+func-timeout,1729,12,2019-08-19,Python module which allows you to specify timeouts when calling any existing function. Also provides support for stoppable-threads
+celery-redbeat,1730,25,2026-07-27,A Celery Beat Scheduler using Redis for persistent storage
+pyhanko-certvalidator,1731,63,2026-12-24,Validates X.509 certificates and paths; forked from wbond/certvalidator
+mpire,1732,26,2024-05-07,"A Python package for easy multiprocessing, but faster than multiprocessing"
+apispec,1733,125,2026-11-04,A pluggable API specification generator. Currently supports the OpenAPI Specification (f.k.a. the Swagger specification).
+pygtrie,1734,19,2026-09-14,A pure Python trie data structure implementation.
+lxml-stubs,1735,7,2024-01-10,Type annotations for the lxml package
+azure-mgmt-datafactory,1736,49,2026-07-08,Microsoft Azure Datafactory Management Client Library for Python
+pyshp,1737,55,2026-12-14,Pure Python read/write support for ESRI Shapefile format
+mypy-boto3-bedrock-runtime,1738,62,2026-12-14,Type annotations for boto3 BedrockRuntime 1.45.0 service generated with mypy-boto3-builder 8.12.0
+litellm-enterprise,1739,126,2026-12-18,Package for LiteLLM Enterprise features
+pyhcl,1740,40,2023-09-01,HCL configuration parser for python
+premailer,1741,66,2021-08-02,Turns CSS blocks into style attributes
+pylsqpack,1742,40,2026-12-22,Python wrapper for the ls-qpack QPACK library
+titlecase,1743,24,2023-09-23,Python Port of John Gruber's titlecase.pl
+mathruler,1744,1,2025-02-22,
+mistral_common,1745,53,2026-11-02,Mistral-common is a library of common utilities for Mistral AI.
+aioquic,1746,59,2026-12-19,An implementation of QUIC and HTTP/3
+zxcvbn,1747,6,2025-02-19,
+types-pymysql,1748,62,2026-12-29,Typing stubs for PyMySQL
+speechrecognition,1749,78,2026-12-25,"Library for performing speech recognition, with support for several engines and APIs, online and offline."
+pyhive,1750,28,2023-08-17,Python interface to Hive
+pydantic-monty,1751,45,2026-11-24,"Monty, the Python sandbox: bindings plus the worker binary"
+pulumi,1752,5121,2026-12-23,Pulumi's Python SDK
+checkov,1753,3797,2026-12-28,Infrastructure as code static analysis
+port-for,1754,18,2026-10-05,Utility that helps with local TCP ports management. It can find an unused TCP localhost port and remember the association.
+configobj,1755,19,2024-09-21,"Config file reading, writing and validation."
+pytest-dotenv,1756,9,2020-06-16,A py.test plugin that parses environment files before running tests
+voyageai,1757,26,2026-12-07,
+donfig,1758,13,2024-05-23,Python package for configuring a python package
+pyarrow-stubs,1759,54,2024-08-30,Type annotations for pyarrow
+python-tds,1760,64,2025-09-13,Python DBAPI driver for MSSQL using pure Python TDS (Tabular Data Stream) protocol implementation
+ansible-lint,1761,275,2026-11-25,Checks playbooks for practices and behavior that could potentially be improved
+orderedmultidict,1762,18,2025-11-18,Ordered Multivalue Dictionary
+opencensus-ext-azure,1763,32,2025-06-03,OpenCensus Azure Monitor Exporter
+dirtyjson,1764,6,2022-11-28,JSON decoder for Python that can extract data from the muck
+django-otp,1765,93,2026-12-10,A pluggable framework for adding two-factor authentication to Django using one-time passwords.
+azure-mgmt-cosmosdb,1766,68,2026-11-26,Microsoft Azure Cosmosdb Management Client Library for Python
+tablib,1767,51,2026-07-31,"Format agnostic tabular data library (XLS, JSON, YAML, CSV, etc.)"
+mirakuru,1768,43,2026-12-04,Process executor (not only) for tests.
+furl,1769,51,2025-03-09,URL manipulation made simple.
+browser-use-sdk,1770,51,2026-12-28,"Official Python SDK for Browser Use Cloud: hosted cloud browsers for AI agents (CDP) and a browser agent API, from $0.06/browser-hour."
+azure-mgmt-containerregistry,1771,58,2026-11-26,Microsoft Azure Containerregistry Management Client Library for Python
+imbalanced-learn,1772,40,2026-06-07,Toolbox for imbalanced dataset in machine learning
+llama-index-core,1773,259,2026-11-13,Interface between LLMs and your data
+rapidocr-onnxruntime,1774,87,2025-01-17,A cross platform OCR Library based on OnnxRuntime.
+stamina,1775,12,2026-11-15,Production-grade retries made easy.
+azure-mgmt-monitor,1776,36,2025-07-28,Microsoft Azure Monitor Client Library for Python
+blockbuster,1777,39,2026-10-09,Utility to detect blocking calls in the async event loop
+nose,1778,14,2015-06-02,nose extends unittest to make testing easier
+biopython,1779,66,2026-12-16,Freely available tools for computational molecular biology.
+opentelemetry-processor-baggage,1780,36,2026-12-17,OpenTelemetry Baggage Span Processor
+polib,1781,30,2023-02-23,A library to manipulate gettext files (po and mo files).
+shiboken6,1782,61,2026-12-01,Python/C++ bindings helper module
+google-analytics-data,1783,64,2026-10-01,Google Analytics Data API client library
+social-auth-core,1784,65,2026-12-10,Python social authentication made simple.
+azure-mgmt-web,1785,47,2026-12-18,Microsoft Azure Web Management Client Library for Python
+pyaml,1786,83,2026-07-04,PyYAML-based module to produce a bit more pretty and readable YAML-serialized data
+django-celery-results,1787,20,2025-04-10,Celery result backends for Django.
+mail-parser,1788,86,2026-12-26,"A tool that parses emails by enhancing the Python standard library, extracting all details into a comprehensive object."
+azure-functions,1789,109,2026-11-11,Python library for Azure Functions.
+pyiceberg-core,1790,27,2026-11-03,
+expression,1791,65,2026-12-03,Practical functional programming for Python 3.12+
+grpcio-gcp,1792,4,2018-09-10,gRPC extensions for Google Cloud Platform
+azure-storage-common,1793,11,2019-08-02,Microsoft Azure Storage Common Client Library for Python
+clarabel,1794,16,2025-06-11,Clarabel Conic Interior Point Solver for Rust / Python
+dbt-postgres,1795,278,2026-07-16,The set of adapter protocols and base functionality that supports integration with dbt-core
+aioresponses,1796,29,2026-06-23,Mock out requests made by ClientSession from aiohttp package
+web3,1797,253,2026-08-31,web3: A Python library for interacting with Ethereum
+anyascii,1798,13,2025-06-29,Unicode to ASCII transliteration
+tensorflow-estimator,1799,47,2023-11-07,TensorFlow Estimator.
+mypy-boto3-ecs,1800,701,2026-12-17,Type annotations for boto3 ECS 1.45.2 service generated with mypy-boto3-builder 8.12.0
+django-simple-history,1801,54,2026-07-22,Store model history and view/revert changes from admin site.
+rembg,1802,120,2026-12-24,Remove image background
+tensorboardx,1803,26,2026-04-03,TensorBoardX lets you watch Tensors Flow without Tensorflow
+aiohttp_socks,1804,48,2026-08-12,Proxy connector for aiohttp
+cftime,1805,39,2026-12-18,Time-handling functionality from netcdf4-python
+google-cloud-bigquery-datatransfer,1806,68,2026-10-01,Google Cloud Bigquery Datatransfer API client library
+azure-mgmt-msi,1807,13,2025-07-21,Microsoft Azure Msi Management Client Library for Python
+curlify,1808,11,2025-05-25,Convert Requests request objects to curl commands.
+nvidia-nvshmem-cu12,1809,14,2026-12-08,NVIDIA NVSHMEM library
+bubus,1810,22,2025-08-30,Advanced Pydantic-powered event bus with async support
+pyaes,1811,9,2017-09-20,Pure-Python Implementation of the AES block-cipher and common modes of operation
+pymatting,1812,20,2026-09-08,Python package for alpha matting.
+azure-mgmt-containerservice,1813,108,2026-12-23,Microsoft Azure Containerservice Management Client Library for Python
+celery-types,1814,35,2026-03-12,Type stubs for Celery and its related packages
+weaviate-client,1815,301,2026-11-30,A python native Weaviate client
+django-ninja,1816,91,2026-11-08,Django Ninja - Fast Django REST framework
+probableparsing,1817,1,2016-12-19,Common methods for propbable parsers
+scs,1818,51,2026-12-17,Splitting conic solver
+gguf,1819,26,2026-05-06,Read and write ML models in GGUF for GGML
+docling-parse,1820,124,2026-12-11,Simple package to extract text with coordinates from programmatic PDFs
+ultralytics,1821,940,2026-12-28,"Ultralytics YOLO 🚀 for SOTA object detection, instance segmentation, semantic segmentation, depth estimation, classification, pose estimation, oriented object detection, and multi-object tracking."
+scipy-stubs,1822,46,2026-12-24,The official type stubs for SciPy
+optype,1823,39,2026-12-28,Building Blocks for Precise & Flexible Type Hints
+asgi-correlation-id,1824,31,2026-06-09,Middleware correlating project logs to individual requests
+oci,1825,406,2026-12-22,Oracle Cloud Infrastructure Python SDK
+dynaconf,1826,100,2026-08-05,The dynamic configurator for your Python Project
+nvidia-cutlass-dsl,1827,37,2026-12-28,NVIDIA CUTLASS Python DSL
+cuda-python,1828,49,2026-12-08,CUDA Python: Performance meets Productivity
+opentelemetry-instrumentation-aiokafka,1829,34,2026-12-17,OpenTelemetry aiokafka instrumentation
+publicsuffix2,1830,13,2019-12-21,Get a public suffix for a domain name using the Public Suffix List. Forked from and using the same API as the publicsuffix package.
+bashlex,1831,16,2023-01-18,Python parser for bash
+cvxpy,1832,151,2026-12-20,A domain-specific language for modeling convex optimization problems in Python.
+pytest-aiohttp,1833,15,2026-06-07,Pytest plugin for aiohttp support
+social-auth-app-django,1834,37,2026-12-10,"Python Social Authentication, Django integration."
+logistro,1835,17,2025-11-01,Simple wrapper over logging for a couple basic features
+mypy-boto3-iam,1836,632,2026-12-17,Type annotations for boto3 IAM 1.45.3 service generated with mypy-boto3-builder 8.12.0
+bc-detect-secrets,1837,97,2026-11-25,Tool for detecting secrets in the codebase
+livekit-blingfire,1838,6,2026-11-17,BlingFire bindings for livekit-agents
+opentelemetry-util-genai,1839,9,2026-12-16,OpenTelemetry GenAI Utils
+cuda-core,1840,21,2026-11-18,cuda.core: pythonic CUDA module
+pyhumps,1841,36,2022-10-21,"🐫 Convert strings (and dictionary keys) between snake case, camel case and pascal case in Python. Inspired by Humps for Node"
+semchunk,1842,36,2026-06-13,A Python library for splitting text into smaller chunks while preserving as much local semantic context as possible.
+usaddress,1843,39,2025-08-07,Parse US addresses using conditional random fields
+livekit-agents,1844,242,2026-12-22,A powerful framework for building realtime voice AI agents
+yapf,1845,72,2024-11-14,A formatter for Python code
+patchright,1846,36,2026-12-29,Undetected Python version of the Playwright testing and automation library.
+daphne,1847,64,2026-07-21,Django ASGI (HTTP/WebSocket) server
+dependency-groups,1848,12,2026-08-22,A tool for resolving PEP 735 Dependency Group data
+patch-ng,1849,9,2026-04-23,Library to parse and apply unified diffs.
+moviepy,1850,89,2025-05-21,Video editing with Python
+netcdf4,1851,92,2026-12-18,Provides an object-oriented python interface to the netCDF version 4 library
+pytest-postgresql,1852,52,2026-12-04,Postgresql fixtures and fixture factories for Pytest.
+libtmux,1853,175,2026-11-28,"Typed library that provides an ORM wrapper for tmux, a terminal multiplexer."
+aiomultiprocess,1854,11,2024-04-23,AsyncIO version of the standard multiprocessing module
+proglog,1855,13,2025-05-09,"Log and progress bar manager for console, notebooks, web..."
+pydantic-monty-runtime,1856,26,2026-11-24,The monty CLI binary — spawned as worker subprocesses by pydantic-monty
+aws-encryption-sdk,1857,38,2026-09-04,AWS Encryption SDK implementation for Python
+sqlparams,1858,17,2025-01-25,Convert between various DB API 2.0 parameter styles.
+yaspin,1859,46,2026-09-18,Yet Another Terminal Spinner
+google-cloud-storage-transfer,1860,44,2026-10-01,Google Cloud Storage Transfer API client library
+pyyaml-ft,1861,3,2025-06-10,YAML parser and emitter for Python with support for free-threading
+pytest-forked,1862,13,2026-08-08,run tests in isolated forked subprocesses
+google-cloud-dataform,1863,42,2026-12-15,Google Cloud Dataform API client library
+azure-mgmt-containerinstance,1864,29,2026-12-10,Microsoft Azure Containerinstance Management Client Library for Python
+pytest-order,1865,19,2026-06-13,pytest plugin to run tests in a specific order
+numpy-typing-compat,1866,76,2026-12-09,Static typing compatibility layer for older versions of NumPy
+policy-sentry,1867,86,2026-12-13,Generate locked-down AWS IAM Policies
+asyncstdlib,1868,31,2026-03-20,The missing async toolbox
+sly,1869,6,2022-10-25,"""SLY - Sly Lex Yacc"""
+azure-ai-agents,1870,18,2025-08-05,Microsoft Corporation Azure AI Agents Client Library for Python
+memory-profiler,1871,58,2022-11-15,A module for monitoring memory usage of a python program
+namex,1872,10,2025-05-26,A simple utility to separate the implementation of your Python package and its public API surface.
+pipdeptree,1873,117,2026-12-15,Command line utility to show dependency tree of packages.
+pydantic-monty-client,1874,20,2026-11-24,Python client for the Monty sandbox
+a2wsgi,1875,36,2026-12-04,Convert WSGI app to ASGI app or ASGI app to WSGI app.
+iso3166,1876,17,2026-09-03,Self-contained ISO 3166-1 country definitions.
+formulas,1877,38,2026-03-11,Parse and compile Excel formulas and workbooks in python code.
+dbos,1878,613,2026-12-18,Ultra-lightweight durable execution in Python
+azure-devops,1879,25,2023-11-20,Python wrapper around the Azure DevOps 7.x APIs
+dagster-cloud-cli,1880,304,2026-12-18,
+pycurl,1881,65,2026-12-11,PycURL -- A Python Interface To The cURL library
+sherpa-onnx,1882,195,2026-12-09,
+bc-python-hcl2,1883,46,2026-11-23,A parser for HCL2
+lru-dict,1884,13,2025-11-02,An Dict like LRU container.
+applicationinsights,1885,22,2021-04-22,This project extends the Application Insights API surface to support Python.
+cloudsplaining,1886,53,2026-06-14,AWS IAM Security Assessment tool that identifies violations of least privilege and generates a risk-prioritized HTML report
+thrift-sasl,1887,10,2021-05-26,Thrift SASL Python module that implements SASL transports for Thrift (`TSaslClientTransport`).
+pycep-parser,1888,146,2026-08-09,A Python based Bicep parser
+schedula,1889,168,2026-03-04,"Produce a plan that dispatches calls based on a graph of functions, satisfying data dependencies."
+dictdiffer,1890,17,2026-07-16,Dictdiffer is a library that helps you to diff and patch dictionaries.
+hubspot-api-client,1891,63,2026-11-02,HubSpot API client
+sherpa-onnx-core,1892,60,2026-12-09,Core shared libraries for sherpa-onnx
+pex,1893,536,2026-12-24,The PEX packaging toolchain.
+capstone,1894,37,2026-05-28,Capstone disassembly engine
+databricks-agents,1895,58,2026-06-02,Mosaic AI Agent Framework SDK
+opentelemetry-instrumentation-boto3sqs,1896,50,2026-12-17,Boto3 SQS service tracing for OpenTelemetry
+rouge-score,1897,9,2022-07-22,Pure python implementation of ROUGE-1.5.5.
+flask-caching,1898,32,2026-09-04,Adds caching support to Flask applications.
+apache-airflow-providers-slack,1899,139,2026-12-23,Provider package apache-airflow-providers-slack for Apache Airflow
+jaconv,1900,14,2026-02-08,"Pure-Python Japanese character interconverter for Hiragana, Katakana, Hankaku, Zenkaku and more"
+flask-jwt-extended,1901,92,2026-05-13,Extended JWT integration with Flask
+apache-airflow-providers-ssh,1902,140,2026-11-23,Provider package apache-airflow-providers-ssh for Apache Airflow
+docling-slim,1903,81,2026-12-23,"Modular version of the Docling package: SDK and CLI for parsing PDF, DOCX, HTML, and more, to a unified document representation for powering downstream workflows such as gen AI applications."
+docxtpl,1904,101,2025-11-13,Python docx template engine
+lingua-language-detector,1905,23,2026-03-09,"An accurate natural language detection library, suitable for short text and mixed-language text"
+django-axes,1906,169,2026-12-20,Keep track of failed login attempts in Django-powered sites.
+zeroconf,1907,284,2026-05-16,A pure python implementation of multicast DNS service discovery
+terminaltables,1908,17,2021-12-07,Generate simple tables in terminals from a nested list of strings.
+opentelemetry-instrumentation-jinja2,1909,77,2026-12-17,OpenTelemetry jinja2 instrumentation
+onnx-ir,1910,23,2026-12-07,Efficient in-memory representation for ONNX
+pure-sasl,1911,16,2019-10-14,Pure Python client SASL implementation
+urwid,1912,124,2026-12-17,A full-featured console (xterm et al.) user interface library
+setuptools-rust,1913,67,2026-11-30,Setuptools Rust extension plugin
+docling-ibm-models,1914,68,2026-12-16,This package contains the AI models used by the Docling PDF conversion package
+djlint,1915,266,2026-12-28,"HTML template linter and formatter (Django, Jinja, Twig, Nunjucks, Handlebars, Mustache, Liquid, Go templates, Angular, Tera, Askama, Mako)"
+google-cloud-workflows,1916,55,2026-10-01,Google Cloud Workflows API client library
+bc-jsonpath-ng,1917,5,2023-11-26,"A final implementation of JSONPath for Python that aims to be standard compliant, including arithmetic and binary comparison operators and providing clear AST for metaprogramming."
+sgmllib3k,1918,1,2010-08-24,Py3k port of sgmllib.
+stringcase,1919,7,2017-08-06,String case converter.
+ndg-httpsclient,1920,13,2018-07-23,Provides enhanced HTTPS support for httplib and urllib2 using PyOpenSSL
+gprof2dot,1921,16,2026-12-05,Generate a dot graph from the output of several profilers.
+dagster-aws,1922,695,2022-08-26,Package for AWS-specific Dagster framework solid and resource components.
+mypy-boto3-ecr,1923,623,2026-11-30,Type annotations for boto3 ECR 1.44.15 service generated with mypy-boto3-builder 8.12.0
+requests-cache,1924,99,2026-12-16,A persistent cache for python requests
+llguidance,1925,94,2026-12-17,Bindings for the Low-level Guidance (llguidance) Rust library for use within Guidance
+reductoai,1926,30,2026-12-08,The official Python library for the reducto API
+ultralytics-thop,1927,48,2026-12-25,Ultralytics THOP package for fast computation of PyTorch model FLOPs and parameters.
+flask-session,1928,18,2024-03-26,Server-side session support for Flask
+polyleven,1929,10,2026-10-15,A fast C-implemented library for Levenshtein distance
+clang-format,1930,85,2026-12-16,Clang-Format is an LLVM-based code formatting tool
+pygit2,1931,93,2026-12-20,Python bindings for libgit2.
+connect-python,1932,13,2026-03-19,Server and client runtime library for Connect RPC
+recurring-ical-events,1933,74,2026-12-09,"Calculate recurrence times of events, todos, alarms and journals based on icalendar RFC5545."
+django-prometheus,1934,175,2026-05-26,Django middlewares to monitor your application with Prometheus.io.
+lightning,1935,186,2022-07-18,"The Deep Learning framework to train, deploy, and ship AI products Lightning fast."
+banks,1936,39,2026-12-28,A prompt programming language
+x-wr-timezone,1937,11,2026-12-09,Repair Google Calendar - This Python module and CLI program makes ICS/iCalendar files using X-WR-TIMEZONE compatible with the RFC 5545 standard.
+pymsteams,1938,22,2025-01-07,Format messages and post to Microsoft Teams.
+dbt-spark,1939,105,2026-11-18,The Apache Spark adapter plugin for dbt
+safehttpx,1940,11,2026-12-17,A small Python library created to help developers protect their applications from Server Side Request Forgery (SSRF) attacks.
+gcloud-aio-bigquery,1941,34,2026-11-04,Python Client for Google Cloud BigQuery
+azure-mgmt-sql,1942,79,2026-07-01,Microsoft Azure Sql Management Client Library for Python
+cadquery-ocp-proxy,1943,6,2026-12-26,Proxy package to track cadquery_ocp / cadquery_ocp_novtk version
+apache-airflow-providers-cncf-kubernetes,1944,250,2026-12-23,Provider package apache-airflow-providers-cncf-kubernetes for Apache Airflow
+pytest-recording,1945,29,2026-11-15,A pytest plugin powered by VCR.py to record and replay HTTP traffic
+types-aiobotocore-sqs,1946,86,2026-10-24,Type annotations for aiobotocore SQS 3.10.0 service generated with mypy-boto3-builder 8.12.0
+pdfkit,1947,9,2021-11-14,Wkhtmltopdf python wrapper to convert html to pdf using the webkit rendering engine and qt
+gymnasium,1948,21,2026-10-05,A standard API for reinforcement learning and a diverse set of reference environments (formerly Gym).
+azure-mgmt-redis,1949,28,2025-01-20,Microsoft Azure Redis Cache Management Client Library for Python
+llama-index-workflows,1950,64,2026-06-30,"An event-driven, async-first, step-based way to control the execution flow of AI applications like Agents."
+openfeature-sdk,1951,30,2026-11-30,Standardizing Feature Flagging for Everyone
+autoevals,1952,137,2026-12-13,Universal library for evaluating AI models
+django-csp,1953,23,2025-04-02,Django Content Security Policy support.
+django-model-utils,1954,43,2024-09-04,Django model mixins and utilities
+google-cloud-datastore,1955,89,2026-12-04,Google Cloud Datastore API client library
+pwdlib,1956,8,2026-11-15,Modern password hashing for Python
+astropy,1957,171,2026-11-17,Astronomy and astrophysics core library
+livekit-local-inference,1958,9,2026-11-17,LiveKit on-device inference (end-of-turn detector + streaming VAD)
+prance,1959,47,2026-07-19,Resolving Swagger/OpenAPI 2.0 and 3.0.0 Parser
+apache-airflow-providers-smtp,1960,96,2026-12-23,Provider package apache-airflow-providers-smtp for Apache Airflow
+mitmproxy,1961,91,2026-12-15,"An interactive, SSL/TLS-capable intercepting proxy for HTTP/1, HTTP/2, and WebSockets."
+pytest-subtests,1962,22,2025-10-20,unittest subTest() support and subtests fixture
+azure-mgmt-loganalytics,1963,28,2026-12-15,Microsoft Azure Loganalytics Management Client Library for Python
+django-appconf,1964,13,2025-11-08,A helper class for handling configuration defaults of packaged apps gracefully.
+pi-heif,1965,30,2026-06-10,Python interface for libheif library
+py-cpuinfo2,1966,3,2026-03-25,Get CPU info with pure Python
+mdformat,1967,49,2025-10-16,CommonMark compliant Markdown formatter
+distributed,1968,270,2026-11-23,Distributed scheduler for Dask
+portkey-ai,1969,108,2026-07-23,Python client library for the Portkey API
+types-six,1970,59,2026-10-08,Typing stubs for six
+cadquery-ocp,1971,19,2026-12-26,Python wrapper for Open CASCADE Technology 3D geometry library based on the official CadQuery/OCP sources
+openapi-python-client,1972,107,2026-11-07,Generate modern Python clients from OpenAPI
+pyhocon,1973,75,2026-03-20,HOCON parser for Python
+teradatasql,1974,196,2026-11-17,Teradata SQL Driver for Python
+editor,1975,23,2026-09-19,🖋 Open the default text editor 🖋
+pyte,1976,18,2023-11-12,Simple VTXXX-compatible terminal emulator.
+vercel-runtime,1977,51,2026-12-22,
+llama-index-instrumentation,1978,10,2026-08-29,Instrumentation and Observability for LlamaIndex
+xmod,1979,22,2026-05-09,🌱 Turn any object into a module 🌱
+apache-airflow-providers-mysql,1980,148,2026-12-08,Provider package apache-airflow-providers-mysql for Apache Airflow
+pycocotools,1981,13,2025-12-15,Official APIs for the MS-COCO dataset
+multipledispatch,1982,16,2023-06-27,Multiple dispatch
+opentelemetry-propagator-b3,1983,71,2026-12-17,OpenTelemetry B3 Propagator
+pip-licenses,1984,83,2026-12-12,Dump the software license list of Python packages installed with pip.
+parver,1985,11,2026-07-30,Parse and manipulate version numbers.
+nvidia-cutlass-dsl-libs-cu12,1986,12,2026-12-28,NVIDIA CUTLASS Python DSL
+kestra,1987,21,2026-11-27,"Kestra is an infinitely scalable orchestration and scheduling platform, creating, running, scheduling, and monitoring millions of complex pipelines."
+onepassword-sdk,1988,18,2026-12-01,The 1Password Python SDK offers programmatic read access to your secrets in 1Password in an interface native to Python.
+autoflake,1989,64,2026-08-22,Removes unused imports and unused variables
+google-cloud-redis,1990,56,2026-10-01,Google Cloud Redis API client library
+dbt-bigquery,1991,216,2026-12-03,The BigQuery adapter plugin for dbt
+aiologic,1992,22,2026-06-27,GIL-powered* locking library for Python
+pinecone,1993,107,2026-12-18,Pinecone Python SDK
+pytest_httpserver,1994,36,2026-11-10,pytest-httpserver is a httpserver for pytest
+click-log,1995,14,2022-03-13,Logging integration for Click
+dagster-k8s,1996,646,2022-08-26,A Dagster integration for k8s
+lmnr,1997,234,2026-12-10,"Python SDK for Laminar, the open-source observability platform for AI agents, with flow-1, its own model for agent trace analysis"
+azure-mgmt-recoveryservices,1998,22,2026-11-03,Microsoft Azure Recoveryservices Management Client Library for Python
+fastapi-pagination,1999,104,2026-12-26,FastAPI pagination
+icdiff,2000,17,2026-02-08,improved colored diff

@@ -1,0 +1,11 @@
+repository,author,reading,note
+mozilla-services/markus,other protocol,not reachable,
+lastmile-ai/aiconfig,other protocol,not reachable,"library later left out, its repository is archived"
+testcontainers/testcontainers-node,no call,not reachable,
+liquibase/liquibase-bigquery,no call,not reachable,
+kiegroup/droolsjbpm-integration,no call,not reachable,
+quarkiverse/quarkus-vault,no call,not reachable,
+Graylog2/graylog2-server,no call,not reachable,
+oxia-db/oxia-client-java,other protocol,not reachable,
+lukas-krecan/ShedLock,no call,not reachable,
+neufeldtech/secretmessage-go,no call,not reachable,

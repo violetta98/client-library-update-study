@@ -1,0 +1,7 @@
+repository,library,written,range,source
+vite-hub/vitehub,@google-cloud/storage,catalog:storage,^7.19.0,pnpm-workspace.yaml
+freelensapp/freelens,@kubernetes/client-node,catalog:,2.0.0-rc.1,pnpm-workspace.yaml
+livekit/node-sdks,livekit-server-sdk,workspace:*,,the library is a package of the same repository
+pkishorez/monorepo,@opentelemetry/exporter-metrics-otlp-http,catalog:,0.223.0,pnpm-workspace.yaml
+onmax/unagent,@pinecone-database/pinecone,catalog:vector,^7.0.0,pnpm-workspace.yaml
+psteinroe/supabase-cache-helpers,@supabase/supabase-js,catalog:,2.90.0,pnpm-workspace.yaml

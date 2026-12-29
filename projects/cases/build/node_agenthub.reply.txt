@@ -1,0 +1,18 @@
+event: interaction.created
+data: {"event_type": "interaction.created", "interaction": {"id": "1", "status": "in_progress"}}
+
+event: step.start
+data: {"event_type": "step.start", "index": 0, "step": {"type": "model_output"}}
+
+event: step.delta
+data: {"event_type": "step.delta", "index": 0, "delta": {"type": "text", "text": "a"}}
+
+event: step.stop
+data: {"event_type": "step.stop", "index": 0}
+
+event: interaction.completed
+data: {"event_type": "interaction.completed", "interaction": {"id": "1", "status": "completed", "usage": {"total_input_tokens": 1, "total_output_tokens": 1}}}
+
+event: done
+data: [DONE]
+

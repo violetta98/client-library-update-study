@@ -1,0 +1,46 @@
+language,question,projects,of,percent,low,high
+Python,sets a time limit near the call,154,326,47.2,41.9,52.7
+Python,sets retries near the call,116,326,35.6,30.6,40.9
+Python,sets both,92,326,28.2,23.6,33.3
+Python,sets neither,148,326,45.4,40.1,50.8
+Python,has a test of a network failure near the call,152,326,46.6,41.3,52.0
+Python,sets neither and has no such test,106,326,32.5,27.7,37.8
+Python,fixed version or lock file,234,326,71.8,66.7,76.4
+Python,update bot,165,326,50.6,45.2,56.0
+Python,"update bot, no such test",80,326,24.5,20.2,29.5
+Node.js,sets a time limit near the call,149,340,43.8,38.6,49.1
+Node.js,sets retries near the call,133,340,39.1,34.1,44.4
+Node.js,sets both,103,340,30.3,25.7,35.4
+Node.js,sets neither,161,340,47.4,42.1,52.7
+Node.js,has a test of a network failure near the call,146,340,42.9,37.8,48.3
+Node.js,sets neither and has no such test,119,340,35.0,30.1,40.2
+Node.js,fixed version or lock file,330,340,97.1,94.7,98.4
+Node.js,update bot,163,340,47.9,42.7,53.2
+Node.js,"update bot, no such test",87,340,25.6,21.2,30.5
+Java,sets a time limit near the call,144,274,52.6,46.6,58.4
+Java,sets retries near the call,127,274,46.4,40.5,52.3
+Java,sets both,105,274,38.3,32.8,44.2
+Java,sets neither,108,274,39.4,33.8,45.3
+Java,has a test of a network failure near the call,138,274,50.4,44.5,56.2
+Java,sets neither and has no such test,81,274,29.6,24.5,35.2
+Java,fixed version or lock file,261,274,95.3,92.1,97.2
+Java,update bot,124,274,45.3,39.5,51.2
+Java,"update bot, no such test",54,274,19.7,15.4,24.8
+Go,sets a time limit near the call,114,231,49.4,43.0,55.8
+Go,sets retries near the call,80,231,34.6,28.8,41.0
+Go,sets both,62,231,26.8,21.5,32.9
+Go,sets neither,99,231,42.9,36.6,49.3
+Go,has a test of a network failure near the call,115,231,49.8,43.4,56.2
+Go,sets neither and has no such test,73,231,31.6,25.9,37.9
+Go,fixed version or lock file,231,231,100.0,98.4,100
+Go,update bot,124,231,53.7,47.2,60.0
+Go,"update bot, no such test",56,231,24.2,19.2,30.2
+All,sets a time limit near the call,561,1171,47.9,45.1,50.8
+All,sets retries near the call,456,1171,38.9,36.2,41.8
+All,sets both,362,1171,30.9,28.3,33.6
+All,sets neither,516,1171,44.1,41.2,46.9
+All,has a test of a network failure near the call,551,1171,47.1,44.2,49.9
+All,sets neither and has no such test,379,1171,32.4,29.7,35.1
+All,fixed version or lock file,1056,1171,90.2,88.3,91.8
+All,update bot,576,1171,49.2,46.3,52.1
+All,"update bot, no such test",277,1171,23.7,21.3,26.2

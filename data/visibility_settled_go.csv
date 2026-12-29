@@ -1,0 +1,7 @@
+id,notes,commits,real,reason
+go-002,hint,,,names the new version of the package that makes the requests
+go-057,clear,,,names the field format and its new meaning
+go-080,clear,,yes,the notes name the span flags; the body grows by the six bytes of that field
+go-038,,,yes,the upload now sends two more requests
+go-039,clear,,yes,the upload sends two requests fewer; the notes say that the blind write is back
+go-028,,hint,,touches the product check only

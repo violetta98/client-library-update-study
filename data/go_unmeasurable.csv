@@ -1,0 +1,138 @@
+library,version,operation,reason
+code.gitea.io/sdk/gitea,v0.11.3,read,not installed
+code.gitea.io/sdk/gitea,v0.12.2,read,not installed
+code.gitea.io/sdk/gitea,v0.11.3,write,not installed
+code.gitea.io/sdk/gitea,v0.12.2,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.9.6,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.10.1,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.11.0,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.12.1,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.13.4,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.14.5,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.15.1,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.16.2,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.17.0,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.18.1,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.19.0,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.20.0,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.9.6,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.10.1,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.11.0,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.12.1,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.13.4,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.14.5,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.15.1,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.16.2,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.17.0,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.18.1,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.19.0,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/azcore,v0.20.0,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.1.0,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.5.1,read,not installed
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.1.0,write,not installed
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.5.1,write,not installed
+github.com/go-telegram/bot,v0.2.2,read,not installed
+github.com/go-telegram/bot,v0.2.2,write,not installed
+github.com/google/go-github,v87.0.0,read,not installed
+github.com/google/go-github,v87.0.0,write,not installed
+github.com/hetznercloud/hcloud-go,v2.53.0,read,not installed
+github.com/hetznercloud/hcloud-go,v2.53.0,write,not installed
+github.com/imroc/req,v3.22.1,read,not installed
+github.com/imroc/req,v3.23.0,read,not installed
+github.com/imroc/req,v3.24.1,read,not installed
+github.com/imroc/req,v3.25.0,read,not installed
+github.com/imroc/req,v3.26.7,read,not installed
+github.com/imroc/req,v3.27.0,read,not installed
+github.com/imroc/req,v3.28.1,read,not installed
+github.com/imroc/req,v3.29.0,read,not installed
+github.com/imroc/req,v3.30.0,read,"panic: qtls.ConnectionState doesn't match
+
+goroutine 1 [running]:
+github.com/marten-seemann/qtls-go1-19.init.0()
+	/root/go/pkg/mod/github.com/marten-seemann/qtls-go1-19@v0.1.1/unsafe.go:11 +0x2f8
+"
+github.com/imroc/req,v3.31.2,read,not installed
+github.com/imroc/req,v3.32.3,read,not installed
+github.com/imroc/req,v3.33.3,read,not installed
+github.com/imroc/req,v3.34.0,read,not installed
+github.com/imroc/req,v3.35.2,read,not installed
+github.com/imroc/req,v3.36.2,read,not installed
+github.com/imroc/req,v3.37.2,read,not installed
+github.com/imroc/req,v3.38.0,read,not installed
+github.com/imroc/req,v3.39.0,read,not installed
+github.com/imroc/req,v3.40.1,read,not installed
+github.com/imroc/req,v3.22.1,write,not installed
+github.com/imroc/req,v3.23.0,write,not installed
+github.com/imroc/req,v3.24.1,write,not installed
+github.com/imroc/req,v3.25.0,write,not installed
+github.com/imroc/req,v3.26.7,write,not installed
+github.com/imroc/req,v3.27.0,write,not installed
+github.com/imroc/req,v3.28.1,write,not installed
+github.com/imroc/req,v3.29.0,write,not installed
+github.com/imroc/req,v3.30.0,write,"panic: qtls.ConnectionState doesn't match
+
+goroutine 1 [running]:
+github.com/marten-seemann/qtls-go1-19.init.0()
+	/root/go/pkg/mod/github.com/marten-seemann/qtls-go1-19@v0.1.1/unsafe.go:11 +0x2f8
+"
+github.com/imroc/req,v3.31.2,write,not installed
+github.com/imroc/req,v3.32.3,write,not installed
+github.com/imroc/req,v3.33.3,write,not installed
+github.com/imroc/req,v3.34.0,write,not installed
+github.com/imroc/req,v3.35.2,write,not installed
+github.com/imroc/req,v3.36.2,write,not installed
+github.com/imroc/req,v3.37.2,write,not installed
+github.com/imroc/req,v3.38.0,write,not installed
+github.com/imroc/req,v3.39.0,write,not installed
+github.com/imroc/req,v3.40.1,write,not installed
+github.com/larksuite/oapi-sdk-go,v1.0.9,read,not installed
+github.com/larksuite/oapi-sdk-go,v1.1.48,read,not installed
+github.com/larksuite/oapi-sdk-go,v2.0.11,read,not installed
+github.com/larksuite/oapi-sdk-go,v1.0.9,write,not installed
+github.com/larksuite/oapi-sdk-go,v1.1.48,write,not installed
+github.com/larksuite/oapi-sdk-go,v2.0.11,write,not installed
+github.com/linode/linodego,v1.69.1,read,not installed
+github.com/linode/linodego,v1.69.1,write,not installed
+github.com/meilisearch/meilisearch-go,v0.8.4,read,not installed
+github.com/meilisearch/meilisearch-go,v0.9.1,read,not installed
+github.com/meilisearch/meilisearch-go,v0.11.1,read,not installed
+github.com/meilisearch/meilisearch-go,v0.12.1,read,not installed
+github.com/meilisearch/meilisearch-go,v0.13.1,read,not installed
+github.com/meilisearch/meilisearch-go,v0.14.1,read,not installed
+github.com/meilisearch/meilisearch-go,v0.8.4,write,not installed
+github.com/meilisearch/meilisearch-go,v0.9.1,write,not installed
+github.com/meilisearch/meilisearch-go,v0.11.1,write,not installed
+github.com/meilisearch/meilisearch-go,v0.12.1,write,not installed
+github.com/meilisearch/meilisearch-go,v0.13.1,write,not installed
+github.com/meilisearch/meilisearch-go,v0.14.1,write,not installed
+github.com/meilisearch/meilisearch-go,v0.15.0,write,"*meilisearch.Error: (path ""POST /indexes"" with method ""CreateIndex"")"
+github.com/meilisearch/meilisearch-go,v0.16.2,write,"*meilisearch.Error: unaccepted status code found: 202 expected: [201], MeilisearchApiError Message:  (path ""POST /indexes"" with method ""CreateIndex"")"
+github.com/meilisearch/meilisearch-go,v0.17.0,write,"*meilisearch.Error: unaccepted status code found: 202 expected: [201], MeilisearchApiError Message:  (path ""POST /indexes"" with method ""CreateIndex"")"
+github.com/meilisearch/meilisearch-go,v0.18.0,write,"*meilisearch.Error: unable to unmarshal body from response: '{""taskUid"": 1, ""indexUid"": ""a"", ""status"": ""enqueued"", ""type"": ""indexCreation"", ""enqueuedAt"": ""2026-01-01T00:00:00Z"", ""uid"": ""a"", ""name"": ""a"", ""primaryKey"": null}' status code: 202 (path ""POST /indexes"" with method ""CreateIndex""): parse err"
+github.com/meilisearch/meilisearch-go,v0.19.2,write,"*meilisearch.Error: unable to unmarshal body from response: '{""taskUid"": 1, ""indexUid"": ""a"", ""status"": ""enqueued"", ""type"": ""indexCreation"", ""enqueuedAt"": ""2026-01-01T00:00:00Z"", ""uid"": ""a"", ""name"": ""a"", ""primaryKey"": null}' status code: 202 (path ""POST /indexes"" with method ""CreateIndex""): parse err"
+github.com/mymmrac/telego,v0.8.1,read,not installed
+github.com/mymmrac/telego,v0.8.1,write,not installed
+github.com/ollama/ollama,v0.0.21,read,not installed
+github.com/ollama/ollama,v0.0.21,write,not installed
+github.com/sashabaranov/go-openai,v1.3.3,read,not installed
+github.com/sashabaranov/go-openai,v1.3.3,write,not installed
+github.com/tencentcloud/tencentcloud-sdk-go,v3.0.233+incompatible,read,not installed
+github.com/tencentcloud/tencentcloud-sdk-go,v3.0.233+incompatible,write,not installed
+google.golang.org/api,v0.280.0,read,not installed
+google.golang.org/api,v0.280.0,write,not installed
+oras.land/oras-go,v0.1.0,read,not installed
+oras.land/oras-go,v0.2.0,read,not installed
+oras.land/oras-go,v0.3.0,read,not installed
+oras.land/oras-go,v0.4.0,read,not installed
+oras.land/oras-go,v0.5.0,read,not installed
+oras.land/oras-go,v1.0.0,read,not installed
+oras.land/oras-go,v1.1.1,read,not installed
+oras.land/oras-go,v1.2.7,read,not installed
+oras.land/oras-go,v0.1.0,write,not installed
+oras.land/oras-go,v0.2.0,write,not installed
+oras.land/oras-go,v0.3.0,write,not installed
+oras.land/oras-go,v0.4.0,write,not installed
+oras.land/oras-go,v0.5.0,write,not installed
+oras.land/oras-go,v1.0.0,write,not installed
+oras.land/oras-go,v1.1.1,write,not installed
+oras.land/oras-go,v1.2.7,write,not installed

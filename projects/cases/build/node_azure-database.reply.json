@@ -1,0 +1,11 @@
+{
+ "id": "a",
+ "_rid": "a",
+ "Databases": [],
+ "writableLocations": [],
+ "readableLocations": [],
+ "enableMultipleWriteLocations": false,
+ "userConsistencyPolicy": {
+  "defaultConsistencyLevel": "Session"
+ }
+}

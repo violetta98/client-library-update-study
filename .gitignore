@@ -1,0 +1,12 @@
+# recordings from Zenodo and computed results
+raw/
+raw.zip
+out/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store

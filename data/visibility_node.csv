@@ -1,0 +1,168 @@
+id,library,old,new,date,kind,change
+node-001,@amplitude/analytics-node,1.1.7,1.2.0,2023-06-08,outcome,write once_reset: 1 1 1 1 1 attempts; None s => 1 1 1 1 1 attempts; 0.0 s
+node-002,@amplitude/analytics-node,1.3.9,1.4.0,2025-07-15,request,"body meaning $.client_upload_time: None => ""TIME"""
+node-003,@amplitude/analytics-node,1.5.69,1.5.70,2026-08-12,attempts,more: 1 => 12 (write stall)
+node-004,@anthropic-ai/sdk,0.137.0,1.0.0,2026-10-21,request,header authorization: None => Bearer x | header x-api-key: x => None
+node-005,@apollo/client,3.14.0,4.0.0,2025-08-21,request,"header accept: */* => application/graphql-response+json,application/json;q=0.9"
+node-006,@apollo/client,3.4.16,3.4.17,2021-11-08,request,"body meaning $.query: ""mutation {\n  a\n}\n"" => ""mutation {\n  a\n}"" | body meaning $.query: ""{\n  a\n}\n"" => ""{\n  a\n}"""
+node-007,@aws-sdk/client-dynamodb,3.1164.0,3.1165.0,2026-11-09,attempts,more: 3 => 4 (read 429_ra) | more: 3 => 4 (read 503) | more: 3 => 4 (read reset) | more: 3 => 4 (write 429_ra) | more: 3 => 4 (write 503) | more: 3 => 4 (write reset)
+node-008,@azure/core-rest-pipeline,1.0.4,1.1.0,2021-06-30,attempts,more: 2 => 4 (read 429_ra) | more: 2 => 4 (write 429_ra)
+node-009,@azure/core-rest-pipeline,1.2.0,1.3.0,2021-09-02,attempts,more: 1 => 11 (read reset) | more: 1 => 11 (write reset) | more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset)
+node-010,@azure/core-rest-pipeline,1.3.2,1.4.0,2022-01-06,attempts,more: 4 => 11 (read 429_ra) | more: 4 => 11 (write 429_ra)
+node-011,@azure/core-rest-pipeline,1.6.0,1.7.0,2022-03-21,attempts,fewer: 11 => 4 (read 429_ra) | fewer: 11 => 4 (read 503) | fewer: 11 => 4 (read reset) | fewer: 11 => 4 (write 429_ra) | fewer: 11 => 4 (write 503) | fewer: 11 => 4 (write reset)
+node-012,@azure/cosmos,3.10.6,4.2.0,2024-11-19,attempts,fewer: 11 => 1 (read stall)
+node-013,@azure/cosmos,4.2.0,4.3.0,2025-03-18,request,header x-ms-cosmos-sdk-supportedcapabilities: None => 1
+node-014,@azure/storage-blob,12.1.2,12.2.0,2020-09-09,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 4 (read reset) | more: 1 => 4 (write reset)
+node-015,@azure/storage-blob,12.1.2,12.2.0,2020-09-09,waiting limit,removed: 300.71 s => None s (read stall) | removed: 300.71 s => None s (write stall)
+node-016,@azure/storage-blob,12.5.0,12.6.0,2021-06-09,request,header accept: */* => application/xml | header x-ms-encryption-algorithm: None => AES256
+node-017,@azure/storage-blob,12.8.0,12.9.0,2022-03-11,request,header x-ms-encryption-algorithm: AES256 => None
+node-018,@browserbasehq/sdk,2.6.0,2.7.0,2026-02-26,request,header content-type: application/json => None
+node-019,@bugsnag/node,7.15.1,7.16.0,2022-01-25,request,body meaning $.events[0].featureFlags: None => []
+node-020,@bugsnag/node,8.6.0,8.8.0,2026-01-20,request,body meaning $.events[0].response: None => {}
+node-021,@clickhouse/client,0.2.10,0.3.0,2024-03-18,waiting limit,shorter: 300.0 s => 30.0 s (read stall) | shorter: 300.0 s => 30.0 s (write stall)
+node-022,@clickhouse/client,0.3.1,0.4.0,2026-01-09,request,query meaning enable_http_compression: 1 => None
+node-023,@clickhouse/client,0.3.1,1.0.0,2024-04-02,request,query meaning enable_http_compression: 1 => None
+node-024,@clickhouse/client,1.24.1,1.25.0,2026-11-04,request,"body meaning: SELECT 1 
+FORMAT JSON => SELECT 1 | query meaning default_format: None => JSON"
+node-025,@discordjs/rest,1.3.0,1.4.0,2022-11-28,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 4 (read reset) | more: 1 => 4 (write reset)
+node-026,@elastic/elasticsearch,7.13.0,7.14.0,2021-08-11,request,method: None => GET | method: None => POST | method: POST => GET | number of requests: 1 => 2 | path: /a/_doc => / | path: /a/_doc/1 => / | path: None => /a/_doc | path: None => /a/_doc/1 | body meaning $.a: 1 => None | body meaning $.a: None => 1 | header content-type: None => application/json | header content-type: application/json => None
+node-027,@elastic/elasticsearch,7.17.0,8.0.0,2022-02-11,request,"method: GET => None | method: GET => POST | method: POST => None | number of requests: 2 => 1 | path: / => /a/_doc | path: / => /a/_doc/1 | path: /a/_doc => None | path: /a/_doc/1 => None | body meaning $.a: 1 => None | body meaning $.a: None => 1 | header accept: None => application/vnd.elasticsearch+json; compatible-with=8 | header accept: None => application/vnd.elasticsearch+json; compatible-with=8,text/plain"
+node-028,@elastic/elasticsearch,7.17.13,7.17.14,2024-07-02,attempts,fewer: 4 => 1 (read stall) | fewer: 4 => 1 (write stall)
+node-029,@elastic/elasticsearch,8.13.1,8.14.0,2024-06-17,attempts,fewer: 4 => 1 (read stall) | fewer: 4 => 1 (write stall)
+node-168,@elastic/elasticsearch,8.19.0,9.0.0,2025-04-15,request,"header accept: application/vnd.elasticsearch+json; compatible-with=8 => application/vnd.elasticsearch+json; compatible-with=9 | header accept: application/vnd.elasticsearch+json; compatible-with=8,text/plain => application/vnd.elasticsearch+json; compatible-with=9,text/plain | header content-type: application/vnd.elasticsearch+json; compatible-with=8 => application/vnd.elasticsearch+json; compatible-with=9"
+node-169,@elastic/elasticsearch,8.19.0,9.0.0,2025-04-15,waiting limit,removed: 30.46 s => None s (read stall) | removed: 30.46 s => None s (write stall)
+node-032,@elastic/elasticsearch,8.19.1,8.19.2,2026-07-07,waiting limit,longer: 30.46 s => 600.91 s (read stall) | longer: 30.46 s => 600.91 s (write stall)
+node-033,@elastic/elasticsearch,9.1.1,9.2.0,2025-10-23,request,header content-type: None => application/json
+node-034,@elastic/elasticsearch,9.4.0,9.4.1,2026-05-20,request,header content-type: application/json => application/vnd.elasticsearch+json; compatible-with=9
+node-035,@google-cloud/bigquery,5.9.1,5.9.2,2021-11-16,attempts,more: 3 => 4 (read reset) | more: 3 => 4 (read stall) | more: 3 => 4 (write reset) | more: 3 => 4 (write stall)
+node-036,@google-cloud/bigquery,7.9.4,8.0.0,2025-04-29,attempts,fewer: 4 => 1 (read stall) | fewer: 4 => 1 (write stall)
+node-037,@google-cloud/storage,6.12.0,7.0.0,2023-08-03,attempts,fewer: 4 => 1 (read stall) | fewer: 4 => 1 (write stall)
+node-038,@google-cloud/storage,8.0.1,8.1.0,2026-09-08,request,header x-goog-gcs-idempotency-token: None => UUID
+node-039,@google-cloud/storage,8.4.0,9.0.0,2026-11-12,attempts,more: 4 => 100926 (write 503) | more: 4 => 103416 (write 429_ra) | more: 4 => 105251 (read 503) | more: 4 => 105936 (read 429_ra) | more: 4 => 84588 (write reset) | more: 4 => 90391 (read reset)
+node-040,@google/genai,2.28.0,2.29.0,2026-10-13,waiting limit,removed: 300.73 s => None s (read stall) | removed: 300.74 s => None s (write stall)
+node-043,@hubspot/api-client,13.5.0,14.0.0,2026-06-30,waiting limit,added: None s => 300.76 s (write stall) | added: None s => 300.77 s (read stall)
+node-044,@hubspot/api-client,5.0.0,6.0.1,2022-05-12,request,"header accept: application/json => application/json, */*;q=0.8"
+node-045,@hubspot/api-client,8.9.0,9.0.0,2023-06-08,request,body meaning $.associations: None => []
+node-046,@kubernetes/client-node,0.22.3,1.1.2,2025-04-08,request,"header accept: application/json => application/json, */*;q=0.8"
+node-047,@kubernetes/client-node,1.4.0,2.0.0,2026-08-12,waiting limit,added: None s => 300.76 s (read stall) | added: None s => 300.76 s (write stall)
+node-048,@libsql/client,0.12.0,0.13.0,2024-09-19,waiting limit,removed: 300.73 s => None s (write stall) | removed: 300.78 s => None s (read stall)
+node-049,@libsql/client,0.13.0,0.14.0,2024-09-20,waiting limit,added: None s => 300.75 s (read stall) | added: None s => 300.75 s (write stall)
+node-050,@libsql/client,0.3.1,0.3.3,2023-09-11,request,body meaning $.baton: null => None | header content-type: text/plain;charset=UTF-8 => application/json
+node-051,@libsql/client,0.5.6,0.6.0,2024-03-28,waiting limit,added: None s => 300.75 s (read stall) | added: None s => 300.75 s (write stall)
+node-052,@netlify/blobs,6.5.0,7.0.0,2024-03-07,request,path: /x/s/k => /x/site:s/k
+node-053,@octokit/rest,19.0.3,19.0.4,2022-08-15,waiting limit,added: None s => 300.71 s (read stall) | added: None s => 300.72 s (write stall)
+node-054,@openfga/sdk,0.9.2,0.9.3,2026-02-27,request,"header accept: application/json, text/plain, */* => application/json"
+node-055,@openfga/sdk,0.9.5,0.9.6,2026-05-11,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 4 (read 429_ra) | more: 1 => 4 (read 503) | more: 1 => 4 (read reset) | more: 1 => 4 (read stall) | more: 1 => 4 (write 429_ra) | more: 1 => 4 (write 503) | more: 1 => 4 (write reset) | more: 1 => 4 (write stall)
+node-056,@openrouter/sdk,0.11.2,0.12.0,2026-04-12,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 26 (read 503) | more: 1 => 26 (read reset) | more: 1 => 26 (write 503) | more: 1 => 26 (write reset) | more: 1 => 3 (read stall) | more: 1 => 3 (write stall)
+node-057,@openrouter/sdk,0.11.2,0.12.0,2026-04-12,request,body meaning $.temperature: 1 => None | body meaning $.top_p: 1 => None
+node-058,@openrouter/sdk,0.8.0,0.9.11,2026-02-23,request,body meaning $.temperature: None => 1 | body meaning $.top_p: None => 1
+node-059,@opentelemetry/exporter-metrics-otlp-http,0.208.0,0.209.0,2026-01-08,attempts,more: 1 => 2 (write once_reset) | more: 1 => 5 (write reset)
+node-060,@opentelemetry/exporter-metrics-otlp-http,0.301.2,0.302.0,2026-12-02,request,body meaning $.resourceMetrics[0].resource.droppedAttributesCount: 0 => None
+node-061,@opentelemetry/exporter-metrics-otlp-http,0.52.1,0.53.0,2024-08-28,attempts,more: 3 => 5 (write 503)
+node-062,@opentelemetry/exporter-trace-otlp-http,0.205.0,0.206.0,2025-10-06,request,body meaning $.resourceSpans[0].scopeSpans[0].spans[0].flags: None => 257
+node-063,@opentelemetry/exporter-trace-otlp-http,0.208.0,0.209.0,2026-01-08,attempts,more: 1 => 2 (write once_reset) | more: 1 => 5 (write reset)
+node-064,@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,2026-12-02,request,body meaning $.resourceSpans[0].resource.droppedAttributesCount: 0 => None | body meaning $.resourceSpans[0].scopeSpans[0].spans[0].droppedAttributesCount: 0 => None | body meaning $.resourceSpans[0].scopeSpans[0].spans[0].droppedEventsCount: 0 => None | body meaning $.resourceSpans[0].scopeSpans[0].spans[0].droppedLinksCount: 0 => None | body meaning $.resourceSpans[0].scopeSpans[0].spans[0].events: [] => None | body meaning $.resourceSpans[0].scopeSpans[0].spans[0].links: [] => None | body meaning $.resourceSpans[0].scopeSpans[0].spans[0].status.code: 0 => None | body meaning $.resourceSpans[0].scopeSpans[0].spans[0].status: None => {}
+node-065,@opentelemetry/exporter-trace-otlp-http,0.52.1,0.53.0,2024-08-28,attempts,more: 4 => 5 (write 503)
+node-066,@pinecone-database/pinecone,6.1.4,7.0.0,2026-01-31,attempts,more: 1 => 4 (read 503) | more: 1 => 4 (write 503)
+node-067,@pinecone-database/pinecone,8.2.0,9.0.0,2026-09-09,request,"body meaning $.deployment.cloud: None => ""aws"" | body meaning $.deployment.deployment_type: None => ""managed"" | body meaning $.deployment.region: None => ""us-east-1"" | body meaning $.dimension: 2 => None | body meaning $.metric: ""cosine"" => None | body meaning $.schema.fields._values.dimension: None => 2 | body meaning $.schema.fields._values.metric: None => ""cosine"" | body meaning $.schema.fields._values.type: None => ""dense_vector"" | body meaning $.spec.serverless.cloud: ""aws"" => None | body meaning $.spec.serverless.region: ""us-east-1"" => None"
+node-068,@pinecone-database/pinecone,9.0.0,9.1.0,2026-10-20,attempts,more: 1 => 3 (read stall) | more: 1 => 3 (write stall)
+node-069,@sanity/client,7.26.2,8.0.0,2026-08-12,attempts,fewer: 3 => 1 (read stall)
+node-070,@sanity/client,7.26.2,8.0.0,2026-08-12,request,header accept: application/json => */*
+node-071,@segment/analytics-node,1.1.0,1.1.1,2023-09-08,request,"body meaning $.sentAt: None => ""TIME"""
+node-072,@segment/analytics-node,1.3.0,2.0.0,2024-01-29,request,"body meaning $.writeKey: None => ""x"" | header authorization: Basic eDo= => None"
+node-073,@segment/analytics-node,3.0.0,3.1.0,2026-04-29,attempts,more: 4 => 11 (write 503) | more: 4 => 11 (write reset) | more: 4 => 11 (write stall) | more: 4 => 31 (write 429_ra)
+node-074,@segment/analytics-node,3.0.0,3.1.0,2026-04-29,request,header authorization: None => Basic eDo=
+node-171,@sentry/node,10.75.2,11.0.0,2026-09-23,request,"body meaning $[2].exception.values[0].mechanism.handled: None => true | body meaning $[2].exception.values[0].mechanism.synthetic: None => true | body meaning $[2].exception.values[0].mechanism.type: None => ""generic"" | body meaning $[2].exception.values[0].value: None => ""a"""
+node-075,@slack/web-api,7.19.0,8.0.0,2026-07-14,attempts,more: 1 => 3 (read stall) | more: 1 => 3 (write stall)
+node-076,@slack/web-api,7.19.0,8.0.0,2026-07-14,request,"header accept: application/json, text/plain, */* => application/json"
+node-077,@slack/webhook,6.0.0,6.1.0,2022-01-12,request,body meaning $.timeout: None => 0 | header content-type: application/json;charset=utf-8 => application/json
+node-078,@slack/webhook,7.2.0,8.0.0,2026-07-14,request,"body meaning $.timeout: 0 => None | header accept: application/json, text/plain, */* => */*"
+node-079,@slack/webhook,7.2.0,8.0.0,2026-07-14,waiting limit,added: None s => 300.71 s (write stall)
+node-080,@supabase/supabase-js,2.101.1,2.102.0,2026-04-07,attempts,more: 1 => 2 (read once_reset) | more: 1 => 3 (read stall) | more: 1 => 4 (read 503) | more: 1 => 4 (read reset)
+node-081,@trpc/client,11.5.0,11.5.1,2025-09-05,request,header content-type: application/json => None
+node-082,@upstash/redis,1.13.1,1.14.0,2022-10-10,request,header upstash-encoding: None => base64
+node-083,@upstash/redis,1.32.0,1.33.0,2024-07-16,request,"path: / => /pipeline | body meaning $[0]: ""get"" => None | body meaning $[0]: ""incr"" => None | body meaning $[0][0]: None => ""get"" | body meaning $[0][0]: None => ""incr"" | body meaning $[0][1]: None => ""a"" | body meaning $[1]: ""a"" => None"
+node-084,@upstash/redis,1.39.0,1.40.0,2026-10-26,request,header upstash-encoding: base64 => None
+node-085,@upstash/redis,1.5.0,1.6.0,2022-05-30,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 3 (read stall) | more: 1 => 3 (write stall) | more: 1 => 6 (read reset) | more: 1 => 6 (write reset)
+node-086,@urql/core,2.3.3,2.3.4,2021-10-27,request,"body meaning $.query: ""mutation {\n  a\n}\n"" => ""mutation {\n  a\n}"" | body meaning $.query: ""{\n  a\n}\n"" => ""{\n  a\n}"""
+node-087,@urql/core,2.4.4,2.5.0,2022-05-24,request,"header accept: */* => application/graphql+json, application/json"
+node-088,@urql/core,3.1.1,3.2.0,2023-03-07,request,"header accept: application/graphql+json, application/json => multipart/mixed, application/graphql-response+json, application/graphql+json, ap"
+node-089,@urql/core,3.2.2,4.0.0,2023-03-31,request,"header accept: multipart/mixed, application/graphql-response+json, application/graphql+json, ap => application/graphql-response+json, application/graphql+json, application/json, t"
+node-090,@vercel/blob,0.18.0,0.19.0,2024-01-18,attempts,more: 1 => 10 (write reset) | more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 3 (read stall) | more: 1 => 3 (write stall) | more: 1 => 9 (read reset)
+node-091,@vercel/blob,0.27.1,0.27.2,2025-02-27,request,path: /a.txt => / | query meaning pathname: None => a.txt
+node-092,@vercel/blob,2.2.0,2.3.0,2026-02-19,request,header x-vercel-blob-access: None => public
+node-093,@vercel/blob,2.3.3,2.4.0,2026-05-18,request,header x-vercel-blob-store-id: None => x
+node-094,@workos-inc/node,10.7.0,10.8.0,2026-07-17,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 4 (read 429_ra) | more: 1 => 4 (read 503) | more: 1 => 4 (read reset) | more: 1 => 4 (read stall) | more: 1 => 4 (write 429_ra) | more: 1 => 4 (write 503) | more: 1 => 4 (write reset) | more: 1 => 4 (write stall)
+node-095,@workos-inc/node,10.7.0,10.8.0,2026-07-17,request,header idempotency-key: None => retry-UUID
+node-096,ably,1.2.0,1.2.1,2020-06-09,request,body meaning $[0].id: None => (varies)
+node-097,ably,2.6.0,2.6.1,2025-01-13,request,body meaning $[0].action: None => 0 | body meaning $[0].size: None => 2
+node-098,algoliasearch,5.57.0,5.59.0,2026-09-09,attempts,more: 1 => 4 (read 429_ra) | more: 1 => 4 (write 429_ra)
+node-099,cloudflare,4.4.1,4.5.0,2025-07-16,request,header content-type: application/json => None
+node-100,contentful,9.1.4,9.1.5,2021-12-01,attempts,fewer: 1100 => 6 (read 429_ra) | more: 1 => 6 (read 503)
+node-101,e2b,2.41.0,2.42.0,2026-08-19,request,body meaning $.autoPause: false => None | body meaning $.autoResume.enabled: false => None
+node-102,e2b,2.49.0,2.49.1,2026-09-10,attempts,more: 1 => 4 (read 429_ra) | more: 1 => 4 (write 429_ra)
+node-103,e2b,2.49.0,2.49.1,2026-09-10,waiting limit,longer: 59.94 s => 300.69 s (write stall) | longer: 59.94 s => 300.7 s (read stall)
+node-104,e2b,2.50.0,2.51.0,2026-09-18,request,path: /sandboxes => /v2/sandboxes | body meaning $.allow_internet_access: true => None | body meaning $.secure: true => None | body meaning $.timeout: 300 => None
+node-105,e2b,2.51.0,2.52.0,2026-10-01,attempts,more: 1 => 2 (read once_reset) | more: 1 => 4 (read 503) | more: 1 => 4 (read reset) | more: 1 => 4 (write 503)
+node-106,e2b,2.59.0,2.60.0,2026-10-26,attempts,fewer: 2 => 1 (read once_reset) | fewer: 4 => 1 (read reset)
+node-107,ethers,6.12.2,6.13.0,2024-06-04,waiting limit,added: None s => 300.0 s (read stall) | added: None s => 300.0 s (write stall)
+node-108,exa-js,1.10.2,2.0.0,2025-10-28,request,body meaning $.contents.text.maxCharacters: None => 10000
+node-109,exa-js,1.4.5,1.4.6,2025-01-22,waiting limit,added: None s => 300.7 s (write stall)
+node-110,gaxios,5.1.3,6.0.0,2023-07-12,request,header accept: application/json => */*
+node-111,graphql-request,2.0.0,3.0.0,2020-08-05,waiting limit,removed: 300.7 s => None s (write stall) | removed: 300.71 s => None s (read stall)
+node-112,graphql-request,6.1.0,7.0.0,2024-05-09,request,"header accept: */* => application/graphql-response+json, application/json"
+node-113,graphql-request,6.1.0,7.0.0,2024-05-09,waiting limit,added: None s => 300.69 s (read stall) | added: None s => 300.69 s (write stall)
+node-114,groq-sdk,0.26.0,0.27.0,2025-07-11,request,header content-type: application/json => None
+node-115,ioredis,5.11.1,6.0.0,2026-07-31,attempts,fewer: 12563 => 4314 (write reset) | fewer: 12572 => 4379 (read reset)
+node-116,ioredis,5.11.1,6.0.0,2026-07-31,request,method: GET => INFO | method: INCR => INFO | method: INFO => HELLO | method: None => GET | method: None => INCR | number of requests: 2 => 3 | body meaning $: None => 3 | body meaning: None => a | body meaning: a => 
+node-117,ioredis,6.0.0,6.1.0,2026-11-23,request,method: GET => INFO | method: INCR => INFO | method: INFO => CLIENT | method: None => GET | method: None => INCR | number of requests: 3 => 4 | body meaning:  => MAINT_NOTIFICATIONS ON moving-endpoint-type internal-ip | body meaning: None => a | body meaning: a => 
+node-118,jsforce,1.11.1,3.1.0,2024-04-09,attempts,more: 1 => 2 (read once_reset) | more: 1 => 6 (read reset)
+node-119,jsforce,3.1.0,3.2.0,2024-04-23,attempts,more: 1 => 6 (read 429_ra) | more: 1 => 6 (read 503)
+node-120,jsforce,3.10.0,3.10.1,2025-08-07,waiting limit,longer: 59.99 s => 300.68 s (write stall) | longer: 59.99 s => 300.7 s (read stall)
+node-121,jsforce,3.9.4,3.9.5,2025-07-28,waiting limit,added: None s => 59.99 s (read stall) | added: None s => 59.99 s (write stall)
+node-122,ky,1.1.3,1.2.0,2024-01-07,attempts,more: 2 => 3 (read 429_ra) | more: 2 => 3 (read 503) | more: 2 => 3 (read reset)
+node-123,langfuse,3.17.0,3.18.0,2024-08-08,request,"body meaning $.batch[0].body.timestamp: None => ""TIME"""
+node-124,langfuse,3.37.4,3.37.5,2025-06-23,waiting limit,shorter: 48.98 s => 28.98 s (write stall)
+node-170,langsmith,0.1.68,0.2.0,2024-10-25,waiting limit,longer: 107.83 s => 172.31 s (read stall) | longer: 95.11 s => 171.56 s (write stall)
+node-126,langsmith,0.3.61,0.3.62,2025-08-20,waiting limit,shorter: 171.56 s => 89.98 s (write stall) | shorter: 172.31 s => 89.98 s (read stall)
+node-127,langsmith,0.3.62,0.3.63,2025-08-21,attempts,more: 1 => 5 (read 429_ra) | more: 1 => 5 (read 503) | more: 1 => 5 (write 429_ra) | more: 1 => 5 (write 503)
+node-128,langsmith,0.3.81,0.3.82,2025-11-27,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 5 (read reset) | more: 1 => 5 (write reset)
+node-129,langsmith,0.5.10,0.5.11,2026-03-18,request,"body meaning $.extra.source: None => ""sdk"""
+node-130,livekit-server-sdk,0.5.1,0.5.8,2021-12-30,request,"body meaning $.metadata: None => """" | header content-type: application/json;charset=utf-8 => application/json"
+node-131,livekit-server-sdk,0.5.7,0.5.8,2021-12-30,request,body meaning $.names: None => [] | body meaning $: {} => None | header content-type: application/json;charset=utf-8 => application/json
+node-132,livekit-server-sdk,1.2.6,1.2.7,2023-10-20,request,body meaning $.maxPlayoutDelay: None => 0 | body meaning $.minPlayoutDelay: None => 0 | body meaning $.syncStreams: None => false
+node-133,livekit-server-sdk,1.2.7,2.0.0,2024-02-05,request,"body meaning $.names: [] => None | body meaning $: None => {} | header accept: application/json, text/plain, */* => */* | header content-type: application/json => application/json;charset=UTF-8"
+node-134,livekit-server-sdk,1.2.7,2.0.0,2024-02-05,waiting limit,added: None s => 300.68 s (read stall) | added: None s => 300.7 s (write stall)
+node-135,livekit-server-sdk,1.2.7,2.0.1,2024-02-12,request,"body meaning $.emptyTimeout: 0 => None | body meaning $.maxParticipants: 0 => None | body meaning $.maxPlayoutDelay: 0 => None | body meaning $.metadata: """" => None | body meaning $.minPlayoutDelay: 0 => None | body meaning $.nodeId: """" => None | body meaning $.syncStreams: false => None | header accept: application/json, text/plain, */* => */* | header content-type: application/json => application/json;charset=UTF-8"
+node-136,livekit-server-sdk,2.12.0,2.13.0,2025-05-13,waiting limit,shorter: 300.69 s => 59.98 s (write stall) | shorter: 300.7 s => 59.98 s (read stall)
+node-137,livekit-server-sdk,2.16.0,2.17.0,2026-07-08,waiting limit,shorter: 59.98 s => 9.98 s (read stall) | shorter: 59.98 s => 9.98 s (write stall)
+node-138,mailgun.js,12.0.1,12.0.2,2025-05-27,waiting limit,added: None s => 60.0 s (read stall) | added: None s => 60.0 s (write stall)
+node-139,mailgun.js,12.0.3,12.1.0,2025-09-25,request,header content-type: None => application/x-www-form-urlencoded
+node-140,mailgun.js,12.0.3,12.1.0,2025-09-25,waiting limit,removed: 60.0 s => None s (read stall) | removed: 60.0 s => None s (write stall)
+node-141,mailgun.js,6.0.1,7.0.0,2022-05-19,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (read reset)
+node-142,mailgun.js,6.0.1,7.0.0,2022-05-19,request,"header accept: */* => application/json, text/plain, */*"
+node-143,mailgun.js,6.0.1,7.0.0,2022-05-19,waiting limit,removed: 9.99 s => None s (read stall)
+node-144,mailgun.js,6.0.1,8.1.0,2023-02-23,request,"header accept: */* => application/json, text/plain, */*"
+node-145,mailgun.js,6.0.1,8.1.0,2023-02-23,waiting limit,removed: 9.99 s => None s (write stall)
+node-146,minio,8.0.4,8.0.7,2026-02-27,attempts,more: 1 => 2 (read 429_ra) | more: 1 => 2 (read 503) | more: 1 => 2 (write 429_ra) | more: 1 => 2 (write 503)
+node-147,notifications-node-client,4.9.0,5.0.0,2020-09-07,request,"header accept: application/json => application/json, text/plain, */* | header content-type: application/json => application/json;charset=utf-8"
+node-148,notifications-node-client,5.1.0,5.1.1,2022-01-27,request,header content-type: application/json;charset=utf-8 => application/json
+node-149,ofetch,1.0.1,1.1.0,2023-06-06,outcome,read once_reset: 2 2 2 2 2 attempts; 0.01 s => 2 2 2 2 2 attempts; 0.01 s
+node-150,openapi-fetch,0.11.3,0.12.0,2024-08-30,request,header content-type: application/json => None
+node-151,posthog-node,5.52.3,5.52.4,2026-09-15,request,"body meaning $.evaluation_runtime: None => ""server"""
+node-152,posthog-node,5.72.0,5.73.0,2026-11-13,request,query meaning v: 2 => 4
+node-153,posthog-node,5.74.0,6.0.0,2026-11-17,attempts,more: 4 => 8 (write reset)
+node-154,posthog-node,5.74.0,6.0.0,2026-11-17,request,"path: /batch/ => /i/v1/analytics/events | body meaning $.api_key: ""x"" => None | body meaning $.batch[0].options: None => {} | body meaning $.created_at: None => ""TIME"" | body meaning $.sent_at: ""TIME"" => None | header authorization: None => Bearer x"
+node-155,postmark,2.3.5,2.5.0,2020-03-05,request,body meaning $: null => None | header content-type: application/json => None | header content-type: application/json => application/json;charset=utf-8
+node-156,postmark,2.5.1,2.5.2,2020-04-29,waiting limit,longer: 30.0 s => 60.0 s (read stall) | longer: 30.0 s => 60.0 s (write stall)
+node-157,postmark,2.6.1,2.7.6,2021-06-23,waiting limit,longer: 60.0 s => 180.0 s (read stall) | longer: 60.0 s => 180.0 s (write stall)
+node-158,postmark,2.7.7,2.7.8,2021-09-14,request,header content-type: application/json;charset=utf-8 => application/json
+node-159,postmark,3.1.1,3.1.2,2023-11-02,request,body meaning $: None => null | header content-type: None => application/json
+node-160,postmark,4.0.7,5.0.0,2026-07-08,request,body meaning $: null => None
+node-161,redis,5.12.1,6.0.0,2026-05-28,request,method: GET => HELLO | method: INCR => HELLO | method: None => CLIENT | method: None => GET | method: None => INCR | number of requests: 1 => 3 | body meaning $: None => 3 | body meaning: None => MAINT_NOTIFICATIONS ON moving-endpoint-type external-ip | body meaning: None => a | body meaning: a => None
+node-162,stripe,16.12.0,17.0.0,2024-10-01,attempts,more: 2 => 3 (read 503) | more: 2 => 3 (read reset) | more: 2 => 3 (read stall) | more: 2 => 3 (write 503) | more: 2 => 3 (write reset) | more: 2 => 3 (write stall)
+node-163,svix,2.8.0,2.9.0,2026-10-23,waiting limit,added: None s => 45.15 s (read stall) | added: None s => 45.15 s (write stall)
+node-164,typesense,0.11.2,0.12.0,2021-04-29,waiting limit,longer: 10.2 s => 20.2 s (read stall) | longer: 10.2 s => 20.2 s (write stall)
+node-165,typesense,0.6.1,0.6.2,2020-08-28,waiting limit,shorter: 20.2 s => 10.2 s (read stall) | shorter: 20.2 s => 10.2 s (write stall)
+node-166,typesense,0.7.1,0.8.0,2020-10-25,request,body meaning $: {} => None
+node-167,typesense,1.3.0,1.4.0,2022-08-02,waiting limit,shorter: 20.2 s => 10.2 s (read stall) | shorter: 20.2 s => 10.2 s (write stall)

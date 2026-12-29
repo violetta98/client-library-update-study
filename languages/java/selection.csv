@@ -1,0 +1,299 @@
+package,rank,rule,decision,reason,dependent_repos,stars
+org.springframework:spring-web,40,A,selected,meets the rule,219590,
+com.squareup.okhttp3:okhttp,45,A,selected,meets the rule,202068,
+redis.clients:jedis,123,A,selected,meets the rule,87620,
+com.aliyun.oss:aliyun-sdk-oss,349,A,selected,meets the rule,22609,
+com.amazonaws:aws-java-sdk-s3,368,A,selected,meets the rule,21556,
+org.glassfish.jersey.core:jersey-client,381,A,selected,meets the rule,20513,
+software.amazon.awssdk:s3,467,A,selected,meets the rule,16315,
+software.amazon.awssdk:sqs,515,A,selected,meets the rule,14449,
+org.elasticsearch.client:elasticsearch-rest-high-level-client,537,A,selected,meets the rule,13867,
+org.apache.solr:solr-solrj,556,A,selected,meets the rule,13337,
+org.redisson:redisson,561,A,selected,meets the rule,13062,
+org.apache.httpcomponents.client5:httpclient5,567,A,selected,meets the rule,12893,
+software.amazon.awssdk:ses,569,A,selected,meets the rule,12819,
+io.minio:minio,585,A,selected,meets the rule,12522,
+com.qiniu:qiniu-java-sdk,603,A,selected,meets the rule,12280,
+com.aliyun:aliyun-java-sdk-core,637,A,selected,meets the rule,11249,
+org.jboss.resteasy:resteasy-client,722,A,selected,meets the rule,9723,
+io.lettuce:lettuce-core,728,A,selected,meets the rule,9480,
+com.stripe:stripe-java,759,A,selected,meets the rule,8995,
+io.micronaut:micronaut-http-client,760,A,selected,meets the rule,8962,
+org.eclipse.jetty:jetty-client,810,A,selected,meets the rule,8138,
+com.google.http-client:google-http-client,833,A,selected,meets the rule,7679,
+com.google.cloud:google-cloud-storage,879,A,selected,meets the rule,7233,
+org.elasticsearch.client:elasticsearch-rest-client,929,A,selected,meets the rule,6690,
+io.vertx:vertx-web-client,1135,A,selected,meets the rule,5220,
+io.fabric8:kubernetes-client,1193,A,selected,meets the rule,4975,
+org.apache.cxf:cxf-rt-rs-client,1217,A,selected,meets the rule,4866,
+software.amazon.awssdk:dynamodb,1327,A,selected,meets the rule,4332,
+com.github.docker-java:docker-java,1346,A,selected,meets the rule,4243,
+org.keycloak:keycloak-admin-client,1393,A,selected,meets the rule,4092,
+io.github.openfeign:feign-core,1406,A,selected,meets the rule,4037,9797
+com.maxmind.geoip2:geoip2,1412,A,selected,meets the rule,4006,868
+org.web3j:core,1413,A,selected,meets the rule,4006,
+com.ctrip.framework.apollo:apollo-client,1486,A,selected,meets the rule,3725,
+io.projectreactor.netty:reactor-netty,1508,A,selected,meets the rule,3658,
+org.kohsuke:github-api,1523,A,selected,meets the rule,3613,
+io.opentelemetry:opentelemetry-exporter-otlp,1541,A,selected,meets the rule,3530,
+org.asynchttpclient:async-http-client,1546,A,selected,meets the rule,3512,
+com.amazonaws:aws-java-sdk-sqs,1682,A,selected,meets the rule,3119,
+com.azure:azure-storage-blob,1705,A,selected,meets the rule,3075,
+co.elastic.clients:elasticsearch-java,1793,A,selected,meets the rule,2850,
+com.google.cloud:google-cloud-translate,1805,A,selected,meets the rule,2839,
+com.github.binarywang:weixin-java-mp,1889,A,selected,meets the rule,2694,
+com.cloudinary:cloudinary-http5,,A,selected,successor of com.cloudinary:cloudinary-http44 (rank 761),1417,177
+com.konghq:unirest-java-core,,A,selected,"successor of com.konghq:unirest-java (rank 1568), renamed in version 4",280,2698
+io.ktor:ktor-client-cio-jvm,,A,selected,the Maven artifact of io.ktor:ktor-client-cio (rank 1001),869,14632
+org.telegram:telegrambots-client,,A,selected,"client part of org.telegram:telegrambots (rank 753), split off in version 7",674,5580
+ca.uhn.hapi.fhir:hapi-fhir-client,,B,selected,official or most used client of the service,790,2472
+com.alibaba:dashscope-sdk-java,,B,selected,official or most used client of the service,779,
+com.aliyun:dysmsapi20170525,,B,selected,official or most used client of the service,1078,104
+com.anthropic:anthropic-java,,B,selected,official or most used client of the service,542,401
+com.auth0:auth0,,B,selected,official or most used client of the service,652,318
+com.azure:azure-core-http-netty,,B,selected,HTTP layer of the Azure clients; its counterparts were studied in Python and Node.js,581,2564
+com.braintreepayments.gateway:braintree-java,,B,selected,official or most used client of the service,706,168
+com.clickhouse:clickhouse-jdbc,,B,selected,official or most used client of the service,1183,1638
+com.github.pengrad:java-telegram-bot-api,,B,selected,official or most used client of the service,2217,1951
+com.google.cloud:google-cloud-bigquery,,B,selected,official or most used client of the service,2139,2111
+com.google.genai:google-genai,,B,selected,official or most used client of the service,974,402
+com.huaweicloud:esdk-obs-java,,B,selected,official or most used client of the service,607,153
+com.influxdb:influxdb-client-java,,B,selected,official or most used client of the service,1224,476
+com.mailjet:mailjet-client,,B,selected,official or most used client of the service,531,74
+com.microsoft.graph:microsoft-graph,,B,selected,official or most used client of the service,728,445
+com.openai:openai-java,,B,selected,official or most used client of the service,700,1589
+com.restfb:restfb,,B,selected,official or most used client of the service,1316,782
+com.slack.api:slack-api-client,,B,selected,official or most used client of the service,915,604
+com.tencentcloudapi:tencentcloud-sdk-java,,B,selected,official or most used client of the service,1403,584
+dev.langchain4j:langchain4j-ollama,,B,selected,official or most used client of the service,696,13568
+dev.langchain4j:langchain4j-open-ai,,B,selected,official or most used client of the service,1556,13568
+io.kubernetes:client-java,,B,selected,official or most used client of the service,2137,4024
+io.sentry:sentry,,B,selected,official or most used client of the service,1271,1363
+io.zipkin.reporter2:zipkin-sender-okhttp3,,B,selected,official or most used client of the service,704,130
+net.snowflake:snowflake-jdbc,,B,selected,official or most used client of the service,1241,203
+org.apache.pulsar:pulsar-client-admin,,B,selected,official or most used client of the service,663,15413
+org.gitlab4j:gitlab4j-api,,B,selected,official or most used client of the service,584,1156
+org.springframework.vault:spring-vault-core,,B,selected,official or most used client of the service,719,310
+se.michaelthelin.spotify:spotify-web-api-java,,B,selected,official or most used client of the service,968,1074
+com.squareup.retrofit2:retrofit,31,A,excluded,thin wrapper of com.squareup.okhttp3:okhttp,270306,
+org.seleniumhq.selenium:selenium-java,33,A,excluded,"thin wrapper of org.seleniumhq.selenium:selenium-remote-driver, which controls a browser driver",243775,
+org.apache.httpcomponents:httpclient,46,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",201419,
+org.springframework.cloud:spring-cloud-starter-netflix-eureka-client,82,A,excluded,part of a server framework,127594,
+io.rest-assured:rest-assured,98,A,excluded,test tool,114524,
+org.jsoup:jsoup,100,A,excluded,"reads web pages, not a client of a separate service",111153,
+org.springframework.cloud:spring-cloud-starter-openfeign,106,A,excluded,thin wrapper of io.github.openfeign:feign-core inside a framework,105522,
+io.github.bonigarcia:webdrivermanager,122,A,excluded,fixed address or HTTPS only,88544,
+cn.hutool:hutool-all,159,A,excluded,HTTP is a side feature,61394,
+org.apache.httpcomponents:httpcore,163,A,excluded,"low-level network library, not an HTTP client",60550,
+commons-httpclient:commons-httpclient,215,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",42587,
+com.squareup.okhttp:okhttp,225,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",41165,
+org.seleniumhq.selenium:selenium-chrome-driver,309,A,excluded,"thin wrapper of org.seleniumhq.selenium:selenium-remote-driver, which controls a browser driver",25440,
+com.squareup.retrofit:retrofit,335,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",23552,
+com.google.api-client:google-api-client,382,A,excluded,thin wrapper of com.google.http-client:google-http-client,20478,
+com.codeborne:selenide,392,A,excluded,"thin wrapper of org.seleniumhq.selenium:selenium-remote-driver, which controls a browser driver",20106,
+com.sun.jersey:jersey-client,394,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",20029,
+com.rabbitmq:amqp-client,403,A,excluded,gRPC or another binary protocol,19470,
+io.appium:java-client,421,A,excluded,"thin wrapper of org.seleniumhq.selenium:selenium-remote-driver, which controls a browser driver",18452,
+com.amazonaws:aws-java-sdk,465,A,excluded,vendor cap: at most four libraries of one vendor family; same protocol as a selected client,16344,
+net.sourceforge.htmlunit:htmlunit,469,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",16183,
+com.facebook.android:facebook-android-sdk,491,A,excluded,Android only,15505,
+org.apache.hbase:hbase-client,493,A,excluded,gRPC or another binary protocol,15394,
+org.apache.cxf:cxf-rt-transports-http,505,A,excluded,same client as org.apache.cxf:cxf-rt-rs-client,14841,
+com.loopj.android:android-async-http,535,A,excluded,Android only,13888,
+org.apache.httpcomponents:httpasyncclient,541,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",13771,
+com.google.firebase:firebase-admin,543,A,excluded,fixed address or HTTPS only,13676,617
+com.baidu.aip:java-sdk,572,A,excluded,fixed address or HTTPS only,12764,
+com.squareup.okhttp3:okhttp-urlconnection,573,A,excluded,thin wrapper of com.squareup.okhttp3:okhttp,12750,
+org.apache.cxf:cxf-rt-frontend-jaxws,584,A,excluded,same client as org.apache.cxf:cxf-rt-rs-client,12523,
+de.codecentric:spring-boot-admin-starter-client,586,A,excluded,part of a server framework,12518,
+software.amazon.awssdk:eventbridge,587,A,excluded,vendor cap: at most four libraries of one vendor family; same protocol as a selected client,12504,
+org.springframework:spring-webflux,612,A,excluded,thin wrapper of io.projectreactor.netty:reactor-netty,11989,60401
+io.netty:netty-codec-http,626,A,excluded,"low-level network library, not an HTTP client",11576,
+org.apache.httpcomponents:fluent-hc,646,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",11036,
+org.seleniumhq.selenium:selenium-remote-driver,663,A,excluded,"controls a browser driver, not a client of a separate service",10744,
+com.mcxiaoke.volley:library,667,A,excluded,Android only,10638,
+com.jayway.restassured:rest-assured,682,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",10267,
+net.dv8tion:JDA,697,A,excluded,needs a permanent WebSocket connection,10018,
+org.twitter4j:twitter4j-core,701,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",9968,
+com.mashape.unirest:unirest-java,750,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",9113,
+org.telegram:telegrambots,753,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",9062,
+com.cloudinary:cloudinary-http44,761,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",8930,
+org.elasticsearch.client:transport,771,A,excluded,gRPC or another binary protocol,8792,
+com.amazonaws:aws-java-sdk-dynamodb,792,A,excluded,vendor cap: at most four libraries of one vendor family; same protocol as a selected client,8411,
+com.twilio.sdk:twilio,795,A,excluded,fixed address or HTTPS only,8354,527
+com.qcloud:cos_api,834,A,excluded,"only two minor lines, and the older one cannot use a local address",7659,
+org.springframework.cloud:spring-cloud-config-client,882,A,excluded,part of a server framework,7205,
+com.alipay.sdk:alipay-sdk-java,926,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",6719,
+com.google.auth:google-auth-library-oauth2-http,990,A,excluded,vendor cap: at most four libraries of one vendor family,6234,
+net.java.dev.jets3t:jets3t,997,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",6218,
+org.apache.httpcomponents:httpclient-cache,1002,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",6157,
+io.socket:socket.io-client,1042,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",5789,
+com.alibaba.nacos:nacos-client,1045,A,excluded,gRPC or another binary protocol,5757,33607
+com.sun.xml.ws:jaxws-rt,1077,A,excluded,"SOAP runtime for servers and clients, not a client of a separate service",5537,
+com.sendgrid:sendgrid-java,1118,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",5301,
+com.razorpay:razorpay-java,1143,A,excluded,fixed address or HTTPS only,5175,
+com.google.oauth-client:google-oauth-client,1154,A,excluded,thin wrapper of com.google.http-client:google-http-client,5139,
+io.github.openfeign:feign-okhttp,1208,A,excluded,thin wrapper of com.squareup.okhttp3:okhttp,4912,
+com.ning:async-http-client,1224,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",4828,
+com.google.maps:google-maps-services,1227,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",4824,
+org.springframework.integration:spring-integration-http,1231,A,excluded,part of a server framework,4816,
+com.xuxueli:xxl-job-core,1245,A,excluded,part of a server framework,4735,
+com.google.apis:google-api-services-drive,1276,A,excluded,version numbers have no comparable minor lines,4569,
+io.searchbox:jest,1280,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",4541,
+org.apache.hadoop:hadoop-aws,1336,A,excluded,wrapper of the AWS SDK,4281,
+com.amazonaws:aws-java-sdk-sts,1345,A,excluded,vendor cap: at most four libraries of one vendor family; same protocol as a selected client,4248,
+io.ktor:ktor-client-android,1351,A,excluded,Android only,4222,
+org.influxdb:influxdb-java,1356,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",4204,
+com.amazonaws:amazon-kinesis-client,1375,A,excluded,wrapper of the AWS SDK,4154,
+com.github.scribejava:scribejava-apis,1441,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",3869,
+com.microsoft.azure:azure-storage,1450,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",3829,
+org.neo4j.driver:neo4j-java-driver,1490,A,excluded,gRPC or another binary protocol,3717,
+io.quarkus:quarkus-rest-client,1494,A,excluded,part of a server framework,3701,
+com.konghq:unirest-java,1568,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",3443,
+com.github.wechatpay-apiv3:wechatpay-apache-httpclient,1603,A,excluded,answers must be signed with a key of the service,3339,
+com.google.apis:google-api-services-sheets,1606,A,excluded,version numbers have no comparable minor lines,3335,
+net.serenity-bdd:serenity-rest-assured,1618,A,excluded,test tool,3293,
+com.amazonaws:aws-java-sdk-ec2,1641,A,excluded,vendor cap: at most four libraries of one vendor family; same protocol as a selected client,3236,
+io.ktor:ktor-client-okhttp,1719,A,excluded,thin wrapper of com.squareup.okhttp3:okhttp,3019,
+io.github.openfeign:feign-httpclient,1721,A,excluded,thin wrapper of an unselected client; adds only the transport,3017,
+org.eclipse.aether:aether-transport-http,1732,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",3000,
+org.apache.jena:jena-arq,1743,A,excluded,HTTP is a side feature,2963,
+com.google.apis:google-api-services-calendar,1757,A,excluded,version numbers have no comparable minor lines,2931,
+software.amazon.awssdk:sts,1764,A,excluded,vendor cap: at most four libraries of one vendor family; same protocol as a selected client,2922,
+com.nimbusds:oauth2-oidc-sdk,1781,A,excluded,HTTP is a side feature,2877,
+com.google.cloud:google-cloud-vision,1783,A,excluded,gRPC or another binary protocol,2874,
+com.couchbase.client:java-client,1789,A,excluded,gRPC or another binary protocol,2862,
+org.codehaus.groovy.modules.http-builder:http-builder,1792,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",2856,
+org.springframework.cloud:spring-cloud-openfeign-core,1802,A,excluded,thin wrapper of io.github.openfeign:feign-core inside a framework,2842,
+com.google.apis:google-api-services-youtube,1828,A,excluded,version numbers have no comparable minor lines,2809,
+org.apache.oltu.oauth2:org.apache.oltu.oauth2.client,1847,A,excluded,"fewer than 10 final releases since 2020, or none since 2025",2780,
+com.stripe:stripe-android,1877,A,excluded,Android only,2721,
+com.google.cloud:google-cloud-pubsub,1904,A,excluded,gRPC or another binary protocol,2649,
+com.google.cloud:google-cloud-language,1927,A,excluded,gRPC or another binary protocol,2588,
+com.azure:azure-identity,1973,A,excluded,fixed address or HTTPS only,2512,
+org.htmlunit:htmlunit,,A,excluded,"browser without a window, not a client of a separate service",536,949
+com.adyen:adyen-java-api-library,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",48,148
+com.algolia:algoliasearch,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",40,52
+com.amplitude:java-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",8,11
+com.apify:apify-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",0,3
+com.apollographql.apollo:apollo-runtime,,B,excluded,needs generated code; mostly used on Android,1009,3970
+com.arangodb:arangodb-java-driver,,B,excluded,the default protocol is HTTP/2,615,210
+com.atlassian.jira:jira-rest-java-client-core,,B,excluded,not on Maven Central,,
+com.azure:azure-cosmos,,B,excluded,"default mode uses a binary TCP protocol, not HTTP",758,2564
+com.azure:azure-data-appconfiguration,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",109,2564
+com.azure:azure-data-tables,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",150,2564
+com.azure:azure-search-documents,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",159,2564
+com.azure:azure-storage-queue,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",274,2564
+com.baidubce:bce-java-sdk,,B,excluded,"only one minor line, so no update to compare",502,71
+com.bandwidth.sdk:bandwidth-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",12,7
+com.bettercloud:vault-java-driver,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",532,342
+com.box:box-java-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",313,172
+com.brevo:brevo,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",42,15
+com.bugsnag:bugsnag,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",,
+com.chargebee:chargebee-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",27,33
+com.checkout:checkout-sdk-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",4,27
+com.clickhouse:clickhouse-http-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",260,1638
+com.clickhouse:client-v2,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",46,1638
+com.cloudbees.thirdparty:zendesk-java-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",67,159
+com.cohere:cohere-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",26,30
+com.configcat:configcat-java-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",10,24
+com.contentful.java:java-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",76,83
+com.contentstack.sdk:java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",14,3
+com.courier:courier-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",14,10
+com.databricks:databricks-sdk-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",31,60
+com.datadoghq:datadog-api-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",43,75
+com.deepl.api:deepl-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",139,145
+com.descope:java-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",4,55
+com.docusign:docusign-esign-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",461,121
+com.dropbox.core:dropbox-core-sdk,,B,excluded,fixed address or HTTPS only,2283,632
+com.easypost:easypost-api-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",18,56
+com.ecwid.consul:consul-api,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",,
+com.facebook.business.sdk:facebook-java-business-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",72,473
+com.flagsmith:flagsmith-java-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",15,28
+com.force.api:force-partner-api,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",423,275
+com.github.seratch:notion-sdk-jvm-core,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",,
+com.github.xeroapi:xero-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",13,90
+com.gocardless:gocardless-pro,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",10,24
+com.ibm.cloud:cloudant,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",27,28
+com.ibm.cos:ibm-cos-java-sdk-s3,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",10,35
+com.ibm.watson:ibm-watson,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",234,598
+com.influxdb:influxdb3-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",24,43
+com.infobip:infobip-api-java-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",67,46
+com.iyzipay:iyzipay-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",60,112
+com.langchain.smith:langsmith-java,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",,
+com.langfuse:langfuse-java,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",,
+com.larksuite.oapi:oapi-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",114,314
+com.launchdarkly:launchdarkly-java-server-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",119,9
+com.linecorp.bot:line-bot-messaging-api-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",22,646
+com.lithic.api:lithic-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",0,21
+com.mailersend:java-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",47,32
+com.mailgun:mailgun-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",95,33
+com.manticoresearch:manticoresearch,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",5,26940
+com.marklogic:marklogic-client-api,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",87,61
+com.meilisearch.sdk:meilisearch-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",171,248
+com.mercadopago:sdk-java,,B,excluded,fixed address or HTTPS only,602,176
+com.messagebird:messagebird-api,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",63,58
+com.microsoft.kiota:microsoft-kiota-http-okHttp,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",54,38
+com.mixpanel:mixpanel-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",99,56
+com.okta.sdk:okta-sdk-api,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",97,164
+com.onesignal:onesignal-java-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",0,14
+com.optimizely.ab:core-httpclient-impl,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",12,44
+com.oracle.oci.sdk:oci-java-sdk-objectstorage-generated,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",31,244
+com.orbitz.consul:consul-client,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",1070,570
+com.plaid:plaid-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",145,149
+com.plivo:plivo-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",67,39
+com.posthog.java:posthog,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",,
+com.posthog:posthog-server,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",5,94
+com.postmarkapp:postmark,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",19,45
+com.pubnub:pubnub-gson,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",232,16
+com.pusher:pusher-http-java,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",,
+com.rabbitmq:http-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",269,149
+com.recurly.v3:api-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",0,34
+com.resend:resend-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",410,45
+com.rollbar:rollbar-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",98,78
+com.segment.analytics.java:analytics,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",379,126
+com.squareup:square,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",71,71
+com.stytch.java:sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",2,16
+com.svix:svix,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",20,3542
+com.telnyx.sdk:telnyx,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",10,16
+com.twitter:twitter-api-java-sdk,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",142,280
+com.volcengine:ve-tos-java-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",17,15
+com.volcengine:volcengine-java-sdk-ark-runtime,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",126,89
+com.vonage:server-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",22,104
+com.workos:workos,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",6,26
+com.yahoo.vespa:vespa-feed-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",31,7226
+dev.langchain4j:langchain4j-anthropic,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",200,13568
+dev.langchain4j:langchain4j-mistral-ai,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",100,13568
+io.ably:ably-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",29,101
+io.apicurio:apicurio-registry-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",171,978
+io.camunda:zeebe-client-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",329,4390
+io.dapr:dapr-sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",341,301
+io.getstream:stream-chat-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",18,25
+io.getunleash:unleash-client-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",105,141
+io.github.binance:binance-connector-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",136,583
+io.github.jopenlibs:vault-java-driver,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",25,46
+io.intercom:intercom-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",63,70
+io.lakefs:sdk,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",3,5626
+io.livekit:livekit-server,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",130,88
+io.pinecone:pinecone-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",109,51
+io.prometheus:prometheus-metrics-exporter-pushgateway,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",26,2289
+io.qdrant:client,,B,excluded,gRPC or another binary protocol,201,100
+io.split.client:java-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",31,28
+io.trino:trino-client,,B,excluded,"version numbers have one part (such as 484), so the version rule finds no minor lines",307,13482
+io.trino:trino-jdbc,,B,excluded,"version numbers have one part (such as 484), so the version rule finds no minor lines",1000,13482
+io.unitycatalog:unitycatalog-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",0,4386
+io.weaviate:client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",86,34
+io.zipkin.reporter2:zipkin-sender-urlconnection,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",318,130
+net.authorize:anet-java-sdk,,B,excluded,"fewer than 10 final releases since 2020, or none since 2025",,
+org.apache.iceberg:iceberg-core,,B,excluded,table format library; the REST catalog is a side feature,1105,
+org.apache.pinot:pinot-java-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",131,47
+org.apache.pulsar:pulsar-client,,B,excluded,gRPC or another binary protocol,2207,15413
+org.camunda.bpm:camunda-external-task-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",290,60
+org.eclipse.rdf4j:rdf4j-repository-sparql,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",130,427
+org.jfrog.artifactory.client:artifactory-java-client-services,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",310,330
+org.kiwiproject:consul-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",14,17
+org.knowm.xchange:xchange-core,,B,excluded,"common interface to many services, not the client of one",277,4099
+org.mlflow:mlflow-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",93,30521
+org.opensearch.client:opensearch-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",361,165
+org.opensearch.client:opensearch-rest-client,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository); the stars belong to a repository with other products",341,14158
+org.typesense:typesense-java,,B,excluded,"below the popularity floor (500 dependent repositories or 2,000 stars of its own repository)",40,90

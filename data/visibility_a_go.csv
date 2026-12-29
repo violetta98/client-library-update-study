@@ -1,0 +1,82 @@
+id,notes,commits,real,quote
+go-001,no notes,clear,yes,Support ObjectFormatName when creating a repository (#696)
+go-002,none,none,,"""Updated to latest azcore"" and RetryReaderOptions do not point to retrying 429"
+go-003,none,hint,yes,[azblob] migrate to typespec (#26501)
+go-006,hint,hint,yes,add support for new API version 2026-10-21
+go-007,hint,none,,Make Retry Behavior 2.1 the default for standard and adaptive retry modes
+go-008,clear,none,yes,This release enables customers to call SQS using AWS JSON-1.0 protocol.
+go-009,clear,none,yes,Revert previous SQS protocol change.
+go-010,clear,none,yes,This release enables customers to call SQS using AWS JSON-1.0 protocol.
+go-011,clear,clear,yes,Send opt-in query-compatible header for applicable services.
+go-012,hint,hint,,Make Retry Behavior 2.1 the default
+go-013,hint,none,,Make Retry Behavior 2.1 the default for standard and adaptive retry modes
+go-014,hint,none,,Make Retry Behavior 2.1 the default for standard and adaptive retry modes
+go-015,none,hint,yes,feat(components): add omitempty and use TextInputStyle
+go-016,clear,clear,yes,"Removed `omitempty` from `Embeds` in `InteractionResponseData`, `MessageSend` and `MessageEdit`"
+go-084,clear,clear,yes,"Removed `omitempty` from `Embeds` in `InteractionResponseData`, `MessageSend` and `MessageEdit`"
+go-018,clear,none,yes,Add `MessageSend.StickerIDs`
+go-019,hint,hint,,more resilient rate limit handling
+go-020,clear,none,,The SDK now creates a default `http.Client` with a 10-minute `ResponseHeaderTimeout` on the transport.
+go-021,none,none,,no line on retries or the HTTP client
+go-085,none,none,yes,reason: nothing on the content-type of client requests
+go-023,clear,none,yes,client: Keep image references in canonical format where possible.
+go-024,hint,hint,,Fixed of by one error in the retry mechanism of the client (#242)
+go-025,hint,hint,,the client performs a required product check before the first API call is executed
+go-026,clear,hint,yes,The product check requires a single HTTP request to the `info` API.
+go-027,hint,hint,,the `retryOnTimeout` has been replaced with a `retryOnError` callback
+go-028,hint,hint,yes,Client: Validate product only on successful responses (#370)
+go-029,clear,clear,yes,Remove support for the `/store` endpoint
+go-030,hint,clear,yes,Attach the `X-Sentry-Auth` header to `/envelope` requests (#709)
+go-031,hint,hint,yes,Tracing without performance improvements (#862)
+go-032,none,none,yes,no line on the empty user field
+go-033,clear,clear,yes,send http.NoBody if all params fields are empty.
+go-034,hint,hint,yes,use io.Pipe for build request (#205)
+go-035,clear,hint,yes,fields are all omitted) is sent without a body and without a multipart
+go-036,clear,clear,,Retry ECONNRESET errors (#1415)
+go-037,hint,hint,,Use the default retry predicate in transport
+go-038,no notes,none,artefact,"the same manifest values appear on both sides, only their place in the order changed"
+go-039,hint,hint,artefact,"the same manifest values on both sides, only the order changed; ""Restore blind-write to remote.Put"" is the hint"
+go-040,clear,clear,,transport: retry HTTP 429 (Too Many Requests)
+go-041,clear,clear,,Add retry when commiting a manifest (#1041)
+go-042,none,clear,yes,Fix XSS Vulnerability where content-type header wasn't explicitly set in API requests
+go-043,none,clear,yes,Manual Backport of add charset (#22598) (#22629)
+go-044,clear,clear,yes,The `Content-Type` header is now always set when a body is present in a request.
+go-045,hint,hint,,All interfaces in the v2 module are completely new
+go-046,clear,hint,yes,The v2 module no longer makes an initial request in order to decode and store platform configuration.
+go-047,hint,hint,,All interfaces in the v2 module are completely new
+go-048,none,none,,backoff is mentioned only for LifetimeWatcher and token renewal
+go-049,none,clear,yes,refactor: add accept application/json header to requests (#672)
+go-050,none,none,yes,"""add repo update"" says nothing on the name in the create request"
+go-051,hint,none,,"The retry, logging, and error handling layers changed along with the HTTP client rewrite."
+go-052,hint,clear,yes,Set contentTypeJSON for POST and PUT requests
+go-053,clear,clear,yes,MeiliSearch v0.25.0 uses Authorization header instead of X-Meili-API-Key
+go-054,none,clear,yes,Add support for tags and description in vhost create/modify
+go-055,clear,clear,yes,fix: declare aws-chunked content encoding on streaming uploads
+go-056,none,hint,,Bump github.com/valyala/fasthttp from 1.56.0 to 1.57.0
+go-057,clear,hint,yes,provide a JSON schema object in the `format` parameter
+go-058,clear,clear,yes,request header add X-Qiniu-Date
+go-059,hint,hint,yes,Features/api generator (#122)
+go-060,hint,none,,为 HTTP 客户端新增防劫持能力
+go-061,none,none,,no line on retries or the HTTP client
+go-062,hint,no notes,yes,RESP3 notifications support & Hitless notifications handling
+go-063,clear,clear,yes,Remove Token from the message body
+go-064,clear,clear,yes,Content-type fix
+go-065,clear,clear,yes,fix: always serialize stream field in request JSON
+go-066,clear,clear,yes,Make GetConversationsParameters.ExcludeArchived optional
+go-067,none,clear,,Respect max retry count when no timeout (#1468)
+go-068,none,none,,"only an option for the transport timeout is mentioned, no line on retries"
+go-069,none,hint,,"""retry 429 error code (#731)"" is listed together with its revert (#744)"
+go-070,none,hint,yes,SNOW-911181: Add parameter to disable query context cache (#912)
+go-071,none,hint,,Fix retry backoff period for non-auth requests (#1051)
+go-072,clear,clear,yes,Automatically send an idempotency key on all outgoing post requests
+go-073,clear,hint,,Libs/Go: Fix request retries not working
+go-074,clear,clear,,Change the default request timeout to 15 seconds
+go-075,hint,hint,yes,added support for application/json content type in request body
+go-076,hint,hint,,Make RetryIfFunc handle request errors
+go-077,hint,hint,,Bump github.com/hashicorp/go-retryablehttp from 0.7.1 to 0.7.2
+go-078,clear,clear,,Increase default client timeouts (#373)
+go-079,clear,clear,,Retry temporary HTTP request failures
+go-080,hint,none,artefact,"unreadable binary body that shows no field; notes ""Add span flags to OTLP spans"" may be the cause"
+go-081,clear,clear,,otlptracehttp: retry transient network errors such as EOF (#9300)
+go-086,no notes,clear,yes,Use protobuf for core clients
+go-083,clear,clear,,retry on connection reset by peer and unexpected EOF

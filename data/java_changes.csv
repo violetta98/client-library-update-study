@@ -1,0 +1,1116 @@
+library,old,new,level,date,operation,kind,what,before,after
+ca.uhn.hapi.fhir:hapi-fhir-client,7.2.3,7.4.5,minor,2024-10-22,read,request,0: header accept-charset,utf-8,None
+ca.uhn.hapi.fhir:hapi-fhir-client,7.2.3,7.4.5,minor,2024-10-22,read,request,1: header accept-charset,utf-8,None
+ca.uhn.hapi.fhir:hapi-fhir-client,7.2.3,7.4.5,minor,2024-10-22,write,request,0: header accept-charset,utf-8,None
+ca.uhn.hapi.fhir:hapi-fhir-client,7.2.3,7.4.5,minor,2024-10-22,write,request,1: header accept-charset,utf-8,None
+co.elastic.clients:elasticsearch-java,7.15.2,7.16.3,minor,2022-01-13,read,request,0: header accept,None,application/vnd.elasticsearch+json; compatible-with=7
+co.elastic.clients:elasticsearch-java,7.16.3,8.0.1,major,2022-02-28,read,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=7,application/vnd.elasticsearch+json; compatible-with=8
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,read,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,read,request,0: header accept-encoding,None,"deflate, gzip, x-gzip"
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,read,request,0: header content-type,None,application/vnd.elasticsearch+json; compatible-with=9
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,read,failure,reset: attempts,"1 attempts, 0.01 s, IOException: Connection reset / java.net.SocketException: Co","2 attempts, 0.02 s, IOException: Connection reset / java.net.SocketException: Co"
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,read,failure,stall: limit appeared or disappeared,"1 attempts, 30.05 s, SocketTimeoutException: 30,000 milliseconds timeout on conne","1 attempts, >=660 s, censored"
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,read,failure,once_reset: outcome,"1 attempts, 0.01 s, IOException: Connection reset / java.net.SocketException: Co","2 attempts, 0.04 s, ok"
+co.elastic.clients:elasticsearch-java,9.3.9,9.4.10,minor,2026-11-17,read,request,0: header accept-encoding,"deflate, gzip, x-gzip",None
+co.elastic.clients:elasticsearch-java,7.15.2,7.16.3,minor,2022-01-13,write,request,0: header accept,None,application/vnd.elasticsearch+json; compatible-with=7
+co.elastic.clients:elasticsearch-java,7.15.2,7.16.3,minor,2022-01-13,write,request,0: header content-type,application/json; charset=UTF-8,application/vnd.elasticsearch+json; compatible-with=7
+co.elastic.clients:elasticsearch-java,7.16.3,7.17.29,minor,2025-05-27,write,request,0: header transfer-encoding,None,chunked
+co.elastic.clients:elasticsearch-java,7.16.3,8.0.1,major,2022-02-28,write,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=7,application/vnd.elasticsearch+json; compatible-with=8
+co.elastic.clients:elasticsearch-java,7.16.3,8.0.1,major,2022-02-28,write,request,0: header content-type,application/vnd.elasticsearch+json; compatible-with=7,application/vnd.elasticsearch+json; compatible-with=8
+co.elastic.clients:elasticsearch-java,8.8.2,8.9.2,minor,2023-09-06,write,request,0: header transfer-encoding,None,chunked
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,write,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,write,request,0: header accept-encoding,None,"deflate, gzip, x-gzip"
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,write,request,0: header content-type,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,major,2026-02-26,write,failure,stall: limit appeared or disappeared,"1 attempts, 30.04 s, SocketTimeoutException: 30,000 milliseconds timeout on conne","1 attempts, >=660 s, censored"
+co.elastic.clients:elasticsearch-java,9.3.9,9.4.10,minor,2026-11-17,write,request,0: header accept-encoding,"deflate, gzip, x-gzip",None
+com.alibaba:dashscope-sdk-java,2.5.1,2.6.10,minor,2024-12-09,write,failure,stall: waiting limit,"1 attempts, 60.01 s, ApiException: {'statusCode':500,'message':'timeout','code':'","1 attempts, 300.01 s, ApiException: {'statusCode':-1,'message':'SocketTimeoutExcep"
+com.alibaba:dashscope-sdk-java,2.9.2,2.10.1,minor,2024-01-17,write,failure,stall: waiting limit,"1 attempts, 60.02 s, ApiException: {'statusCode':500,'message':'timeout','code':'","1 attempts, 300.01 s, ApiException: {'statusCode':500,'message':'timeout','code':'"
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,read,request,0: body bytes,Action=ListQueues&Version=2012-11-05,{}
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,read,request,0: body meaning $,None,{}
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,read,request,0: body meaning Action,ListQueues,None
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,read,request,0: body meaning Version,2012-11-05,None
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,read,request,0: header content-type,application/x-www-form-urlencoded; charset=utf-8,application/x-amz-json-1.0
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,read,request,0: header x-amz-target,None,AmazonSQS.ListQueues
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,read,request,0: header x-amzn-query-mode,None,true
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,write,request,0: body bytes,Action=CreateQueue&Version=2012-11-05&QueueName=a,"{""QueueName"":""a""}"
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,write,request,0: body meaning $.QueueName,None,"""a"""
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,write,request,0: body meaning Action,CreateQueue,None
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,write,request,0: body meaning QueueName,a,None
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,write,request,0: body meaning Version,2012-11-05,None
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,write,request,0: header content-type,application/x-www-form-urlencoded; charset=utf-8,application/x-amz-json-1.0
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,write,request,0: header x-amz-target,None,AmazonSQS.CreateQueue
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,minor,2025-12-29,write,request,0: header x-amzn-query-mode,None,true
+com.anthropic:anthropic-java,2.75.0,3.0.0,major,2026-10-21,read,request,0: header anthropic-version,2023-06-01,2026-10-21
+com.anthropic:anthropic-java,2.75.0,3.0.0,major,2026-10-21,read,request,0: header authorization,None,Bearer a
+com.anthropic:anthropic-java,2.75.0,3.0.0,major,2026-10-21,read,request,0: header x-api-key,a,None
+com.anthropic:anthropic-java,2.75.0,3.0.0,major,2026-10-21,write,request,0: header anthropic-version,2023-06-01,2026-10-21
+com.anthropic:anthropic-java,2.75.0,3.0.0,major,2026-10-21,write,request,0: header authorization,None,Bearer a
+com.anthropic:anthropic-java,2.75.0,3.0.0,major,2026-10-21,write,request,0: header x-api-key,a,None
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,read,request,0: header accept,None,application/json
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,read,request,0: header content-type,application/json,None
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,read,request,0: path,/api/v2/roles/a,/roles/a
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,read,failure,503: attempts,"1 attempts, 0.02 s, APIException: Request failed with status code 503: {message=","3 attempts, 2.99 s, ManagementApiException: Error with status code 503"
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,read,failure,429_ra: attempts,"4 attempts, 0.74 s, RateLimitException: Request failed with status code 429: {me","3 attempts, 4.13 s, TooManyRequestsError: TooManyRequestsError"
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,read,failure,reset: attempts,"4 attempts, 0.78 s, Auth0Exception: Failed to execute request / java.net.SocketE","1 attempts, 0.0 s, ManagementException: Network error executing HTTP request / "
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,read,failure,stall: attempts,"4 attempts, 40.64 s, Auth0Exception: Failed to execute request / java.net.SocketT","1 attempts, 59.99 s, ManagementException: Network error executing HTTP request / "
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,read,failure,once_reset: outcome,"2 attempts, 0.13 s, ok","1 attempts, 0.0 s, ManagementException: Network error executing HTTP request / "
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,write,request,0: header accept,None,application/json
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,write,request,0: path,/api/v2/roles,/roles
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,write,failure,503: attempts,"1 attempts, 0.02 s, APIException: Request failed with status code 503: {message=","3 attempts, 2.82 s, ManagementApiException: Error with status code 503"
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,write,failure,429_ra: attempts,"4 attempts, 0.71 s, RateLimitException: Request failed with status code 429: {me","3 attempts, 4.02 s, TooManyRequestsError: TooManyRequestsError"
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,write,failure,reset: attempts,"4 attempts, 0.7 s, Auth0Exception: Failed to execute request / java.net.SocketE","1 attempts, 0.0 s, ManagementException: Network error executing HTTP request / "
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,write,failure,stall: attempts,"4 attempts, 40.69 s, Auth0Exception: Failed to execute request / java.net.SocketT","1 attempts, 59.99 s, ManagementException: Network error executing HTTP request / "
+com.auth0:auth0,2.27.0,3.0.0,major,2026-01-09,write,failure,once_reset: outcome,"2 attempts, 0.14 s, ok","1 attempts, 0.0 s, ManagementException: Network error executing HTTP request / "
+com.azure:azure-core-http-netty,1.5.4,1.6.3,minor,2020-10-30,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 60.0 s, ReactiveException: java.util.concurrent.TimeoutException: Ch"
+com.azure:azure-core-http-netty,1.9.2,1.10.2,minor,2021-08-06,read,failure,reset: attempts,"2 attempts, 0.01 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce","1 attempts, 0.01 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+com.azure:azure-core-http-netty,1.9.2,1.10.2,minor,2021-08-06,read,failure,once_reset: outcome,"2 attempts, 0.03 s, ok","1 attempts, 0.0 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+com.azure:azure-core-http-netty,1.5.4,1.6.3,minor,2020-10-30,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 60.0 s, ReactiveException: java.util.concurrent.TimeoutException: Ch"
+com.azure:azure-core-http-netty,1.9.2,1.10.2,minor,2021-08-06,write,failure,reset: attempts,"2 attempts, 0.01 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce","1 attempts, 0.01 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+com.azure:azure-core-http-netty,1.9.2,1.10.2,minor,2021-08-06,write,failure,once_reset: outcome,"2 attempts, 0.01 s, ok","1 attempts, 0.0 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+com.azure:azure-storage-blob,12.7.0,12.8.0,minor,2020-08-13,read,request,0: header x-ms-version,2019-07-07,2019-12-12
+com.azure:azure-storage-blob,12.8.0,12.9.0,minor,2020-11-11,read,request,0: header x-ms-version,2019-12-12,2020-02-10
+com.azure:azure-storage-blob,12.8.0,12.9.0,minor,2020-11-11,read,failure,stall: attempts,"1 attempts, >=660 s, censored","4 attempts, 284.02 s, ReactiveException: java.util.concurrent.TimeoutException: Ch"
+com.azure:azure-storage-blob,12.9.0,12.10.2,minor,2021-03-26,read,request,0: header x-ms-version,2020-02-10,2020-04-08
+com.azure:azure-storage-blob,12.10.2,12.11.1,minor,2021-05-14,read,request,0: header accept,*/*,application/xml
+com.azure:azure-storage-blob,12.10.2,12.11.1,minor,2021-05-14,read,request,0: header x-ms-version,2020-04-08,2020-06-12
+com.azure:azure-storage-blob,12.11.1,12.12.0,minor,2021-06-09,read,request,0: header x-ms-version,2020-06-12,2020-08-04
+com.azure:azure-storage-blob,12.11.1,12.12.0,minor,2021-06-09,read,failure,reset: attempts,"8 attempts, 44.03 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce","4 attempts, 44.03 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+com.azure:azure-storage-blob,12.13.0,12.14.4,minor,2022-02-11,read,request,0: header x-ms-version,2020-08-04,2020-10-02
+com.azure:azure-storage-blob,12.14.4,12.15.0,minor,2022-03-09,read,request,0: header x-ms-version,2020-10-02,2021-04-10
+com.azure:azure-storage-blob,12.16.1,12.17.1,minor,2022-06-09,read,request,0: header x-ms-version,2021-04-10,2021-06-08
+com.azure:azure-storage-blob,12.17.1,12.18.0,minor,2022-07-07,read,request,0: header x-ms-version,2021-06-08,2021-08-06
+com.azure:azure-storage-blob,12.19.1,12.20.3,minor,2023-02-09,read,request,0: header x-ms-version,2021-08-06,2021-10-04
+com.azure:azure-storage-blob,12.19.1,12.20.3,minor,2023-02-09,read,failure,429_ra: attempts,"1 attempts, 0.04 s, BlobStorageException: Status code 429, '{'error':{'message':","4 attempts, 44.06 s, BlobStorageException: Status code 429, '{'error':{'message':"
+com.azure:azure-storage-blob,12.20.3,12.21.1,minor,2023-03-18,read,request,0: header x-ms-version,2021-10-04,2021-12-02
+com.azure:azure-storage-blob,12.21.1,12.22.3,minor,2023-06-15,read,request,0: header x-ms-version,2021-12-02,2022-11-02
+com.azure:azure-storage-blob,12.22.3,12.23.1,minor,2023-08-22,read,request,0: header x-ms-version,2022-11-02,2023-01-03
+com.azure:azure-storage-blob,12.23.1,12.24.1,minor,2023-10-25,read,request,0: header x-ms-version,2023-01-03,2023-08-03
+com.azure:azure-storage-blob,12.24.1,12.25.4,minor,2024-04-24,read,request,0: header x-ms-version,2023-08-03,2023-11-03
+com.azure:azure-storage-blob,12.25.4,12.26.1,minor,2024-06-07,read,request,0: header x-ms-version,2023-11-03,2024-05-04
+com.azure:azure-storage-blob,12.26.1,12.27.1,minor,2024-08-25,read,request,0: header x-ms-version,2024-05-04,2024-08-04
+com.azure:azure-storage-blob,12.27.1,12.28.1,minor,2024-10-09,read,request,0: header x-ms-version,2024-08-04,2024-11-04
+com.azure:azure-storage-blob,12.28.1,12.29.1,minor,2025-03-04,read,request,0: header x-ms-version,2024-11-04,2025-01-05
+com.azure:azure-storage-blob,12.29.1,12.30.1,minor,2025-06-21,read,request,0: header x-ms-version,2025-01-05,2025-05-05
+com.azure:azure-storage-blob,12.30.1,12.31.3,minor,2025-09-26,read,request,0: header x-ms-version,2025-05-05,2025-07-05
+com.azure:azure-storage-blob,12.31.3,12.32.0,minor,2025-10-21,read,request,0: header x-ms-version,2025-07-05,2025-11-05
+com.azure:azure-storage-blob,12.32.0,12.33.4,minor,2026-05-06,read,request,0: header x-ms-version,2025-11-05,2026-02-06
+com.azure:azure-storage-blob,12.33.4,12.34.0,minor,2026-05-15,read,request,0: header x-ms-version,2026-02-06,2026-04-06
+com.azure:azure-storage-blob,12.34.0,12.35.2,minor,2026-10-06,read,request,0: header x-ms-version,2026-04-06,2026-06-06
+com.azure:azure-storage-blob,12.35.2,12.36.1,minor,2026-11-02,read,request,0: header x-ms-version,2026-06-06,2026-10-06
+com.azure:azure-storage-blob,12.7.0,12.8.0,minor,2020-08-13,write,request,0: header x-ms-version,2019-07-07,2019-12-12
+com.azure:azure-storage-blob,12.8.0,12.9.0,minor,2020-11-11,write,request,0: header x-ms-version,2019-12-12,2020-02-10
+com.azure:azure-storage-blob,12.8.0,12.9.0,minor,2020-11-11,write,failure,stall: attempts,"1 attempts, >=660 s, censored","4 attempts, 284.02 s, ReactiveException: java.util.concurrent.TimeoutException: Ch"
+com.azure:azure-storage-blob,12.9.0,12.10.2,minor,2021-03-26,write,request,0: header x-ms-version,2020-02-10,2020-04-08
+com.azure:azure-storage-blob,12.10.2,12.11.1,minor,2021-05-14,write,request,0: header accept,*/*,application/xml
+com.azure:azure-storage-blob,12.10.2,12.11.1,minor,2021-05-14,write,request,0: header x-ms-version,2020-04-08,2020-06-12
+com.azure:azure-storage-blob,12.11.1,12.12.0,minor,2021-06-09,write,request,0: header x-ms-version,2020-06-12,2020-08-04
+com.azure:azure-storage-blob,12.11.1,12.12.0,minor,2021-06-09,write,failure,reset: attempts,"8 attempts, 44.04 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce","4 attempts, 44.03 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+com.azure:azure-storage-blob,12.13.0,12.14.4,minor,2022-02-11,write,request,0: header x-ms-version,2020-08-04,2020-10-02
+com.azure:azure-storage-blob,12.14.4,12.15.0,minor,2022-03-09,write,request,0: header x-ms-version,2020-10-02,2021-04-10
+com.azure:azure-storage-blob,12.16.1,12.17.1,minor,2022-06-09,write,request,0: header x-ms-version,2021-04-10,2021-06-08
+com.azure:azure-storage-blob,12.17.1,12.18.0,minor,2022-07-07,write,request,0: header x-ms-version,2021-06-08,2021-08-06
+com.azure:azure-storage-blob,12.19.1,12.20.3,minor,2023-02-09,write,request,0: header x-ms-version,2021-08-06,2021-10-04
+com.azure:azure-storage-blob,12.19.1,12.20.3,minor,2023-02-09,write,failure,429_ra: attempts,"1 attempts, 0.03 s, BlobStorageException: Status code 429, '{'error':{'message':","4 attempts, 44.07 s, BlobStorageException: Status code 429, '{'error':{'message':"
+com.azure:azure-storage-blob,12.20.3,12.21.1,minor,2023-03-18,write,request,0: header x-ms-version,2021-10-04,2021-12-02
+com.azure:azure-storage-blob,12.21.1,12.22.3,minor,2023-06-15,write,request,0: header x-ms-version,2021-12-02,2022-11-02
+com.azure:azure-storage-blob,12.22.3,12.23.1,minor,2023-08-22,write,request,0: header x-ms-version,2022-11-02,2023-01-03
+com.azure:azure-storage-blob,12.23.1,12.24.1,minor,2023-10-25,write,request,0: header x-ms-version,2023-01-03,2023-08-03
+com.azure:azure-storage-blob,12.24.1,12.25.4,minor,2024-04-24,write,request,0: header x-ms-version,2023-08-03,2023-11-03
+com.azure:azure-storage-blob,12.25.4,12.26.1,minor,2024-06-07,write,request,0: header x-ms-version,2023-11-03,2024-05-04
+com.azure:azure-storage-blob,12.26.1,12.27.1,minor,2024-08-25,write,request,0: header x-ms-version,2024-05-04,2024-08-04
+com.azure:azure-storage-blob,12.27.1,12.28.1,minor,2024-10-09,write,request,0: header x-ms-version,2024-08-04,2024-11-04
+com.azure:azure-storage-blob,12.28.1,12.29.1,minor,2025-03-04,write,request,0: header x-ms-version,2024-11-04,2025-01-05
+com.azure:azure-storage-blob,12.29.1,12.30.1,minor,2025-06-21,write,request,0: header x-ms-version,2025-01-05,2025-05-05
+com.azure:azure-storage-blob,12.30.1,12.31.3,minor,2025-09-26,write,request,0: header x-ms-version,2025-05-05,2025-07-05
+com.azure:azure-storage-blob,12.31.3,12.32.0,minor,2025-10-21,write,request,0: header x-ms-version,2025-07-05,2025-11-05
+com.azure:azure-storage-blob,12.32.0,12.33.4,minor,2026-05-06,write,request,0: header x-ms-version,2025-11-05,2026-02-06
+com.azure:azure-storage-blob,12.33.4,12.34.0,minor,2026-05-15,write,request,0: header x-ms-version,2026-02-06,2026-04-06
+com.azure:azure-storage-blob,12.34.0,12.35.2,minor,2026-10-06,write,request,0: header x-ms-version,2026-04-06,2026-06-06
+com.azure:azure-storage-blob,12.35.2,12.36.1,minor,2026-11-02,write,request,0: header x-ms-version,2026-06-06,2026-10-06
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,read,request,0: header authorization,None,Basic ZGVmYXVsdDph
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,read,request,0: header cache-control,no-cache,None
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,read,request,0: header pragma,no-cache,None
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,read,request,0: header transfer-encoding,None,chunked
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,read,request,0: header x-clickhouse-key,a,None
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,read,request,0: header x-clickhouse-user,default,None
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,read,failure,reset: attempts,"2 attempts, 0.0 s, SQLException: Connection reset / java.net.SocketException: C","1 attempts, 0.0 s, SQLException: Connection reset / java.net.ConnectException: "
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,read,failure,once_reset: outcome,"2 attempts, 0.03 s, ok","1 attempts, 0.01 s, SQLException: Connection reset / java.net.ConnectException: "
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,request,0: header accept,*/*,None
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,request,0: header accept-encoding,None,"deflate, gzip, x-gzip"
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,request,0: header content-type,text/plain; charset=UTF-8,text/plain
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,request,0: query bytes,extremes=0&query_id=UUID,query_id=UUID&wait_end_of_query=0&async_insert=0
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,request,0: query meaning async_insert,None,0
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,request,0: query meaning extremes,0,None
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,request,0: query meaning wait_end_of_query,None,0
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,failure,503: attempts,"1 attempts, 0.02 s, SQLException: {'error':{'message':'injected','type':'injecte","2 attempts, 1.02 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess"
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,failure,429_ra: attempts,"1 attempts, 0.01 s, SQLException: {'error':{'message':'injected','type':'injecte","2 attempts, 2.01 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess"
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,read,failure,stall: limit appeared or disappeared,"1 attempts, 30.04 s, SQLException: Read timed out / java.net.ConnectException: Re","1 attempts, >=660 s, censored"
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,read,request,0: header accept-encoding,"deflate, gzip, x-gzip",None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,read,request,0: header transfer-encoding,chunked,None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,read,request,0: query bytes,query_id=UUID&wait_end_of_query=0&async_insert=0,query_id=UUID&async_insert=0&wait_end_of_query=0
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,read,failure,503: attempts,"2 attempts, 1.02 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess","1 attempts, 0.04 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess"
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,read,failure,429_ra: attempts,"2 attempts, 2.01 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess","1 attempts, 0.05 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess"
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,read,request,0: header accept-encoding,"deflate, gzip, x-gzip",None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,read,request,0: header transfer-encoding,chunked,None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,read,request,0: query bytes,query_id=UUID&wait_end_of_query=0&async_insert=0,query_id=UUID
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,read,request,0: query meaning async_insert,0,None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,read,request,0: query meaning wait_end_of_query,0,None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,read,failure,503: attempts,"2 attempts, 1.02 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess","4 attempts, 0.02 s, SQLException: Query request failed (attempt: 4, duration: 50"
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,read,failure,429_ra: attempts,"2 attempts, 2.01 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess","1 attempts, 0.01 s, SQLException: Unexpected result status 429 / com.clickhouse."
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,write,request,0: header authorization,None,Basic ZGVmYXVsdDph
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,write,request,0: header cache-control,no-cache,None
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,write,request,0: header pragma,no-cache,None
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,write,request,0: header transfer-encoding,None,chunked
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,write,request,0: header x-clickhouse-key,a,None
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,write,request,0: header x-clickhouse-user,default,None
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,write,failure,reset: attempts,"2 attempts, 0.01 s, SQLException: Connection reset / java.net.SocketException: C","1 attempts, 0.01 s, SQLException: Connection reset / java.net.ConnectException: "
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,minor,2024-12-31,write,failure,once_reset: outcome,"2 attempts, 0.04 s, ok","1 attempts, 0.01 s, SQLException: Connection reset / java.net.ConnectException: "
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,request,0: header accept,*/*,None
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,request,0: header accept-encoding,None,"deflate, gzip, x-gzip"
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,request,0: header content-type,text/plain; charset=UTF-8,text/plain
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,request,0: query bytes,extremes=0&query_id=UUID,query_id=UUID&wait_end_of_query=0&async_insert=0
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,request,0: query meaning async_insert,None,0
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,request,0: query meaning extremes,0,None
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,request,0: query meaning wait_end_of_query,None,0
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,failure,503: attempts,"1 attempts, 0.02 s, SQLException: {'error':{'message':'injected','type':'injecte","2 attempts, 1.02 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess"
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,failure,429_ra: attempts,"1 attempts, 0.01 s, SQLException: {'error':{'message':'injected','type':'injecte","2 attempts, 2.03 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess"
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,minor,2025-05-16,write,failure,stall: limit appeared or disappeared,"1 attempts, 30.03 s, SQLException: Read timed out / java.net.ConnectException: Re","1 attempts, >=660 s, censored"
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,write,request,0: header accept-encoding,"deflate, gzip, x-gzip",None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,write,request,0: header transfer-encoding,chunked,None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,write,request,0: query bytes,query_id=UUID&wait_end_of_query=0&async_insert=0,query_id=UUID&async_insert=0&wait_end_of_query=0
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,write,failure,503: attempts,"2 attempts, 1.02 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess","1 attempts, 0.02 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess"
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,minor,2026-08-25,write,failure,429_ra: attempts,"2 attempts, 2.03 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess","1 attempts, 0.01 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess"
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,write,request,0: header accept-encoding,"deflate, gzip, x-gzip",None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,write,request,0: header transfer-encoding,chunked,None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,write,request,0: query bytes,query_id=UUID&wait_end_of_query=0&async_insert=0,query_id=UUID
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,write,request,0: query meaning async_insert,0,None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,write,request,0: query meaning wait_end_of_query,0,None
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,write,failure,503: attempts,"2 attempts, 1.02 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess","4 attempts, 0.02 s, SQLException: Query request failed (attempt: 4, duration: 50"
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,minor,2026-08-17,write,failure,429_ra: attempts,"2 attempts, 2.03 s, SQLException: Code: 0. DB::Exception: <Unreadable error mess","1 attempts, 0.02 s, SQLException: Unexpected result status 429 / com.clickhouse."
+com.cloudinary:cloudinary-http5,2.4.0,2.5.0,minor,2026-09-28,write,request,0: header content-type,multipart/form-data; boundary=B charset=UTF-8,multipart/form-data; charset=ISO-8859-1; boundary=B
+com.ctrip.framework.apollo:apollo-client,2.2.0,2.3.0,minor,2024-08-10,read,failure,503: attempts,"6 attempts, 3.01 s, Exception: no remote configuration","2 attempts, 1.01 s, Exception: no remote configuration"
+com.ctrip.framework.apollo:apollo-client,2.2.0,2.3.0,minor,2024-08-10,read,failure,429_ra: attempts,"6 attempts, 3.01 s, Exception: no remote configuration","2 attempts, 1.01 s, Exception: no remote configuration"
+com.ctrip.framework.apollo:apollo-client,2.2.0,2.3.0,minor,2024-08-10,read,failure,reset: attempts,"12 attempts, 3.02 s, Exception: no remote configuration","4 attempts, 1.02 s, Exception: no remote configuration"
+com.ctrip.framework.apollo:apollo-client,2.2.0,2.3.0,minor,2024-08-10,read,failure,stall: attempts,"6 attempts, 33.05 s, Exception: no remote configuration","2 attempts, 11.01 s, Exception: no remote configuration"
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,read,failure,503: attempts,"1 attempts, 0.02 s, WxErrorException:      0,      HTTP/1.1 503 Service Unavaila","6 attempts, 31.03 s, WxRuntimeException:               "
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,read,failure,429_ra: attempts,"1 attempts, 0.04 s, WxErrorException:      0,      HTTP/1.1 429 Too Many Request","6 attempts, 31.05 s, WxRuntimeException:               "
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,read,failure,reset: attempts,"1 attempts, 0.03 s, WxErrorException:      0,      Connection reset / java.net.S","6 attempts, 31.03 s, WxRuntimeException:               "
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,read,failure,stall: attempts,"1 attempts, 5.01 s, WxErrorException:      0,      Read timed out / java.net.Soc","6 attempts, 61.04 s, WxRuntimeException:               "
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,read,failure,once_reset: outcome,"1 attempts, 0.02 s, WxErrorException:      0,      Connection reset / java.net.S","2 attempts, 1.01 s, ok"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,read,failure,503: attempts,"6 attempts, 31.03 s, WxRuntimeException:               ","1 attempts, 0.05 s, WxErrorException: HTTP/1.1 503 Service Unavailable / org.apa"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,read,failure,429_ra: attempts,"6 attempts, 31.05 s, WxRuntimeException:               ","1 attempts, 0.01 s, WxErrorException: HTTP/1.1 429 Too Many Requests / org.apach"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,read,failure,reset: attempts,"6 attempts, 31.03 s, WxRuntimeException:               ","1 attempts, 0.01 s, WxErrorException: Connection reset / java.net.SocketExceptio"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,read,failure,stall: attempts,"6 attempts, 61.04 s, WxRuntimeException:               ","1 attempts, 5.06 s, WxErrorException: Read timed out / java.net.SocketTimeoutExc"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,read,failure,once_reset: outcome,"2 attempts, 1.01 s, ok","1 attempts, 0.03 s, WxErrorException: Connection reset / java.net.SocketExceptio"
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,write,failure,503: attempts,"1 attempts, 0.01 s, WxErrorException:      0,      HTTP/1.1 503 Service Unavaila","6 attempts, 31.02 s, WxRuntimeException:               "
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,write,failure,429_ra: attempts,"1 attempts, 0.04 s, WxErrorException:      0,      HTTP/1.1 429 Too Many Request","6 attempts, 31.03 s, WxRuntimeException:               "
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,write,failure,reset: attempts,"1 attempts, 0.01 s, WxErrorException:      0,      Connection reset / java.net.S","6 attempts, 31.02 s, WxRuntimeException:               "
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,write,failure,stall: attempts,"1 attempts, 5.01 s, WxErrorException:      0,      Read timed out / java.net.Soc","6 attempts, 61.05 s, WxRuntimeException:               "
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,major,2020-11-29,write,failure,once_reset: outcome,"1 attempts, 0.0 s, WxErrorException:      0,      Connection reset / java.net.S","2 attempts, 1.04 s, ok"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,write,failure,503: attempts,"6 attempts, 31.02 s, WxRuntimeException:               ","1 attempts, 0.03 s, WxErrorException: HTTP/1.1 503 Service Unavailable / org.apa"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,write,failure,429_ra: attempts,"6 attempts, 31.03 s, WxRuntimeException:               ","1 attempts, 0.01 s, WxErrorException: HTTP/1.1 429 Too Many Requests / org.apach"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,write,failure,reset: attempts,"6 attempts, 31.02 s, WxRuntimeException:               ","1 attempts, 0.03 s, WxErrorException: Connection reset / java.net.SocketExceptio"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,write,failure,stall: attempts,"6 attempts, 61.05 s, WxRuntimeException:               ","1 attempts, 5.01 s, WxErrorException: Read timed out / java.net.SocketTimeoutExc"
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,minor,2021-06-02,write,failure,once_reset: outcome,"2 attempts, 1.04 s, ok","1 attempts, 0.01 s, WxErrorException: Connection reset / java.net.SocketExceptio"
+com.github.binarywang:weixin-java-mp,4.7.0,4.8.0,minor,2026-01-03,write,request,1: header content-type,application/json; charset=utf-8,application/json; charset=UTF-8
+com.github.pengrad:java-telegram-bot-api,4.9.0,5.0.1,major,2020-11-29,write,request,0: body bytes,text=a&chat_id=1,chat_id=1&text=a
+com.google.cloud:google-cloud-bigquery,2.67.0,2.68.0,minor,2026-07-07,read,failure,503: attempts,"1 attempts, 0.02 s, BigQueryException: injected / com.google.api.client.googleap","6 attempts, 18.26 s, BigQueryException: injected / com.google.api.client.googleap"
+com.google.cloud:google-cloud-storage,2.52.3,2.53.3,minor,2025-07-11,write,failure,reset: attempts,"6 attempts, 49.97 s, StorageException: Connection reset / java.net.SocketExceptio","5 attempts, 49.97 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.55.0,2.56.0,minor,2025-08-25,write,failure,reset: attempts,"5 attempts, 49.62 s, StorageException: Connection reset / java.net.SocketExceptio","6 attempts, 49.97 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.57.0,2.58.1,minor,2025-10-06,write,failure,reset: attempts,"6 attempts, 49.94 s, StorageException: Connection reset / java.net.SocketExceptio","5 attempts, 49.95 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.62.1,2.63.0,minor,2026-02-13,write,failure,reset: attempts,"5 attempts, 49.93 s, StorageException: Connection reset / java.net.SocketExceptio","6 attempts, 49.81 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.64.1,2.66.0,minor,2026-04-13,write,failure,reset: attempts,"6 attempts, 49.95 s, StorageException: Connection reset / java.net.SocketExceptio","5 attempts, 49.92 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.67.0,2.68.0,minor,2026-05-06,write,failure,reset: attempts,"5 attempts, 49.94 s, StorageException: Connection reset / java.net.SocketExceptio","6 attempts, 49.63 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.69.0,2.70.0,minor,2026-07-07,write,failure,reset: attempts,"6 attempts, 49.95 s, StorageException: Connection reset / java.net.SocketExceptio","5 attempts, 49.97 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.71.0,2.72.0,minor,2026-08-24,write,failure,reset: attempts,"5 attempts, 49.94 s, StorageException: Connection reset / java.net.SocketExceptio","6 attempts, 49.93 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.76.0,2.77.0,minor,2026-11-05,write,failure,reset: attempts,"6 attempts, 49.96 s, StorageException: Connection reset / java.net.SocketExceptio","5 attempts, 49.95 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.78.0,2.79.0,minor,2026-11-17,write,failure,reset: attempts,"5 attempts, 49.96 s, StorageException: Connection reset / java.net.SocketExceptio","6 attempts, 49.94 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.cloud:google-cloud-storage,2.80.0,2.81.0,minor,2026-12-12,write,failure,reset: attempts,"6 attempts, 49.96 s, StorageException: Connection reset / java.net.SocketExceptio","5 attempts, 49.87 s, StorageException: Connection reset / java.net.SocketExceptio"
+com.google.genai:google-genai,1.80.0,2.0.0,major,2026-11-06,read,request,0: path,/v1beta/models/m,/v1/models/m
+com.google.genai:google-genai,1.80.0,2.0.0,major,2026-11-06,write,request,0: path,/v1beta/models/m:generateContent,/v1/models/m:generateContent
+com.influxdb:influxdb-client-java,6.7.0,6.8.0,minor,2023-03-29,write,request,0: header content-encoding,identity,None
+com.konghq:unirest-java-core,4.3.2,4.4.12,minor,2025-07-09,read,failure,stall: limit appeared or disappeared,"1 attempts, 9.95 s, UnirestException: java.net.http.HttpTimeoutException: reques","1 attempts, >=660 s, censored"
+com.konghq:unirest-java-core,4.3.2,4.4.12,minor,2025-07-09,write,failure,stall: limit appeared or disappeared,"1 attempts, 9.97 s, UnirestException: java.net.http.HttpTimeoutException: reques","1 attempts, >=660 s, censored"
+com.mailjet:mailjet-client,4.4.0,4.5.0,minor,2020-05-01,read,failure,stall: waiting limit,"1 attempts, 8.02 s, MailjetSocketTimeoutException: Socket Timeout","1 attempts, 0.02 s, MailjetSocketTimeoutException: Socket Timeout"
+com.mailjet:mailjet-client,4.5.0,4.6.0,minor,2020-11-02,read,failure,stall: waiting limit,"1 attempts, 0.02 s, MailjetSocketTimeoutException: Socket Timeout","1 attempts, 8.02 s, MailjetClientCommunicationException: Unexpected response fro"
+com.mailjet:mailjet-client,4.6.0,5.0.0,major,2020-12-07,read,request,0: header accept-charset,UTF-8,None
+com.mailjet:mailjet-client,4.6.0,5.0.0,major,2020-12-07,read,request,0: header accept-encoding,None,gzip
+com.mailjet:mailjet-client,4.6.0,5.0.0,major,2020-12-07,read,failure,reset: attempts,"2 attempts, 0.01 s, MailjetClientCommunicationException: Unexpected response fro","1 attempts, 0.01 s, MailjetClientCommunicationException: Connection Exception / "
+com.mailjet:mailjet-client,4.6.0,5.0.0,major,2020-12-07,read,failure,once_reset: outcome,"2 attempts, 0.0 s, ok","1 attempts, 0.01 s, MailjetClientCommunicationException: Connection Exception / "
+com.mailjet:mailjet-client,4.4.0,4.5.0,minor,2020-05-01,write,failure,stall: waiting limit,"1 attempts, 8.02 s, MailjetSocketTimeoutException: Socket Timeout","1 attempts, 0.04 s, MailjetSocketTimeoutException: Socket Timeout"
+com.mailjet:mailjet-client,4.5.0,4.6.0,minor,2020-11-02,write,failure,stall: waiting limit,"1 attempts, 0.04 s, MailjetSocketTimeoutException: Socket Timeout","1 attempts, 8.02 s, MailjetClientCommunicationException: Unexpected response fro"
+com.mailjet:mailjet-client,4.6.0,5.0.0,major,2020-12-07,write,request,0: header accept-charset,UTF-8,None
+com.mailjet:mailjet-client,4.6.0,5.0.0,major,2020-12-07,write,request,0: header accept-encoding,None,gzip
+com.mailjet:mailjet-client,4.6.0,5.0.0,major,2020-12-07,write,failure,reset: attempts,"2 attempts, 0.02 s, MailjetClientCommunicationException: Unexpected response fro","1 attempts, 0.01 s, MailjetClientCommunicationException: Connection Exception / "
+com.mailjet:mailjet-client,4.6.0,5.0.0,major,2020-12-07,write,failure,once_reset: outcome,"2 attempts, 0.0 s, ok","1 attempts, 0.01 s, MailjetClientCommunicationException: Connection Exception / "
+com.maxmind.geoip2:geoip2,2.16.1,3.0.2,major,2022-10-31,read,request,0: header accept-encoding,"deflate, gzip",None
+com.maxmind.geoip2:geoip2,2.16.1,3.0.2,major,2022-10-31,read,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+com.maxmind.geoip2:geoip2,2.16.1,3.0.2,major,2022-10-31,read,request,0: header upgrade,None,h2c
+com.maxmind.geoip2:geoip2,2.16.1,3.0.2,major,2022-10-31,read,failure,reset: attempts,"4 attempts, 0.13 s, SocketException: Connection reset","2 attempts, 0.03 s, IOException: HTTP/1.1 header parser received no bytes / java"
+com.maxmind.geoip2:geoip2,5.0.2,5.1.0,minor,2026-05-12,read,failure,reset: attempts,"2 attempts, 0.0 s, IOException: HTTP/1.1 header parser received no bytes / java","4 attempts, 0.01 s, IOException: HTTP/1.1 header parser received no bytes / java"
+com.qiniu:qiniu-java-sdk,7.8.0,7.9.5,minor,2022-03-28,read,request,0: header authorization,QBox,Qiniu
+com.qiniu:qiniu-java-sdk,7.8.0,7.9.5,minor,2022-03-28,read,request,0: header content-type,None,application/x-www-form-urlencoded
+com.qiniu:qiniu-java-sdk,7.8.0,7.9.5,minor,2022-03-28,read,request,0: method,GET,POST
+com.qiniu:qiniu-java-sdk,7.10.4,7.11.0,minor,2022-06-10,read,request,0: header x-qiniu-date,None,TIME
+com.qiniu:qiniu-java-sdk,7.11.0,7.12.1,minor,2022-12-08,write,failure,503: attempts,"1 attempts, 0.01 s, QiniuException: POST http://127.0.0.1:42869/   {ResponseInfo","5 attempts, 0.02 s, QiniuException: failed after retry times / com.qiniu.common."
+com.qiniu:qiniu-java-sdk,7.11.0,7.12.1,minor,2022-12-08,write,failure,reset: attempts,"1 attempts, 0.01 s, QiniuException: java.net.SocketException: Connection reset o","5 attempts, 0.01 s, QiniuException: failed after retry times / com.qiniu.common."
+com.qiniu:qiniu-java-sdk,7.11.0,7.12.1,minor,2022-12-08,write,failure,stall: attempts,"1 attempts, 30.01 s, QiniuException: java.net.SocketTimeoutException: timeout on ","5 attempts, 150.01 s, QiniuException: failed after retry times / com.qiniu.common."
+com.qiniu:qiniu-java-sdk,7.11.0,7.12.1,minor,2022-12-08,write,failure,once_reset: outcome,"1 attempts, 0.01 s, QiniuException: java.net.SocketException: Connection reset o","2 attempts, 0.0 s, ok"
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,minor,2023-08-02,write,request,0: header x-qiniu-date,None,TIME
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,minor,2023-08-02,write,failure,503: attempts,"5 attempts, 0.02 s, QiniuException: failed after retry times / com.qiniu.common.","1 attempts, 0.31 s, QiniuException: Unrecognized IPv6 address format / java.net."
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,minor,2023-08-02,write,failure,reset: attempts,"5 attempts, 0.01 s, QiniuException: failed after retry times / com.qiniu.common.","1 attempts, 0.31 s, QiniuException: Unrecognized IPv6 address format / java.net."
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,minor,2023-08-02,write,failure,stall: attempts,"5 attempts, 150.02 s, QiniuException: failed after retry times / com.qiniu.common.","1 attempts, 30.31 s, QiniuException: Unrecognized IPv6 address format / java.net."
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,minor,2023-08-02,write,failure,once_reset: outcome,"2 attempts, 0.0 s, ok","1 attempts, 0.31 s, QiniuException: Unrecognized IPv6 address format / java.net."
+com.qiniu:qiniu-java-sdk,7.15.1,7.16.0,minor,2024-09-13,write,failure,503: attempts,"1 attempts, 0.31 s, QiniuException: Unrecognized IPv6 address format / java.net.","2 attempts, 0.32 s, QiniuException: POST http://127.0.0.1:34689/   {ResponseInfo"
+com.qiniu:qiniu-java-sdk,7.15.1,7.16.0,minor,2024-09-13,write,failure,reset: attempts,"1 attempts, 0.31 s, QiniuException: Unrecognized IPv6 address format / java.net.","2 attempts, 0.31 s, QiniuException: java.net.SocketException: Connection reset o"
+com.qiniu:qiniu-java-sdk,7.15.1,7.16.0,minor,2024-09-13,write,failure,stall: attempts,"1 attempts, 30.31 s, QiniuException: Unrecognized IPv6 address format / java.net.","2 attempts, 60.31 s, QiniuException: java.net.SocketTimeoutException: timeout on "
+com.qiniu:qiniu-java-sdk,7.15.1,7.16.0,minor,2024-09-13,write,failure,once_reset: outcome,"1 attempts, 0.31 s, QiniuException: Unrecognized IPv6 address format / java.net.","2 attempts, 0.31 s, ok"
+com.qiniu:qiniu-java-sdk,7.16.0,7.17.0,minor,2024-10-31,write,failure,503: attempts,"2 attempts, 0.32 s, QiniuException: POST http://127.0.0.1:34689/   {ResponseInfo","4 attempts, 0.92 s, QiniuException: POST http://127.0.0.1:46721/   {ResponseInfo"
+com.qiniu:qiniu-java-sdk,7.16.0,7.17.0,minor,2024-10-31,write,failure,reset: attempts,"2 attempts, 0.31 s, QiniuException: java.net.SocketException: Connection reset o","4 attempts, 0.91 s, QiniuException: java.net.SocketException: Connection reset o"
+com.qiniu:qiniu-java-sdk,7.16.0,7.17.0,minor,2024-10-31,write,failure,stall: attempts,"2 attempts, 60.31 s, QiniuException: java.net.SocketTimeoutException: timeout on ","4 attempts, 120.91 s, QiniuException: java.net.SocketTimeoutException: timeout on "
+com.restfb:restfb,2024.3.0,2024.4.0,minor,2024-05-28,read,request,0: path,/v19.0/me,/v20.0/me
+com.restfb:restfb,2024.13.0,2024.14.0,minor,2024-10-04,read,request,0: path,/v20.0/me,/v21.0/me
+com.restfb:restfb,2024.16.0,2025.1.0,major,2025-01-29,read,request,0: path,/v21.0/me,/v22.0/me
+com.restfb:restfb,2025.11.0,2025.12.0,minor,2025-06-03,read,request,0: path,/v22.0/me,/v23.0/me
+com.restfb:restfb,2025.14.0,2025.15.0,minor,2025-10-20,read,request,0: path,/v23.0/me,/v24.0/me
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,read,request,0: header accept,*/*,None
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,read,request,0: header cache-control,no-cache,None
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,read,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,read,request,0: header pragma,no-cache,None
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,read,request,0: header upgrade,None,h2c
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,read,request,0: path,/v24.0/me,/v25.0/me
+com.restfb:restfb,2026.8.0,2026.9.0,minor,2026-08-13,read,request,0: path,/v25.0/me,/v26.0/me
+com.restfb:restfb,2026.9.0,2026.10.0,minor,2026-11-23,read,request,0: path,/v26.0/me,/v27.0/me
+com.restfb:restfb,2024.3.0,2024.4.0,minor,2024-05-28,write,request,0: path,/v19.0/me/feed,/v20.0/me/feed
+com.restfb:restfb,2024.13.0,2024.14.0,minor,2024-10-04,write,request,0: path,/v20.0/me/feed,/v21.0/me/feed
+com.restfb:restfb,2024.16.0,2025.1.0,major,2025-01-29,write,request,0: path,/v21.0/me/feed,/v22.0/me/feed
+com.restfb:restfb,2025.11.0,2025.12.0,minor,2025-06-03,write,request,0: path,/v22.0/me/feed,/v23.0/me/feed
+com.restfb:restfb,2025.14.0,2025.15.0,minor,2025-10-20,write,request,0: path,/v23.0/me/feed,/v24.0/me/feed
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,write,request,0: header accept,*/*,None
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,write,request,0: header cache-control,no-cache,None
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,write,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,write,request,0: header pragma,no-cache,None
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,write,request,0: header upgrade,None,h2c
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,write,request,0: path,/v24.0/me/feed,/v25.0/me/feed
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,write,failure,reset: attempts,"2 attempts, 0.03 s, FacebookNetworkException: A network error occurred while try","1 attempts, 0.01 s, FacebookNetworkException: A network error occurred while try"
+com.restfb:restfb,2025.15.0,2026.1.0,major,2026-02-19,write,failure,once_reset: outcome,"2 attempts, 0.03 s, ok","1 attempts, 0.0 s, FacebookNetworkException: A network error occurred while try"
+com.restfb:restfb,2026.8.0,2026.9.0,minor,2026-08-13,write,request,0: path,/v25.0/me/feed,/v26.0/me/feed
+com.restfb:restfb,2026.9.0,2026.10.0,minor,2026-11-23,write,request,0: path,/v26.0/me/feed,/v27.0/me/feed
+com.stripe:stripe-java,26.12.0,27.0.0,major,2024-10-01,read,request,0: header stripe-version,2024-06-20,2024-09-30.acacia
+com.stripe:stripe-java,26.12.0,27.0.0,major,2024-10-01,read,failure,503: attempts,"1 attempts, 0.09 s, ApiException: injected","3 attempts, 1.45 s, ApiException: injected"
+com.stripe:stripe-java,26.12.0,27.0.0,major,2024-10-01,read,failure,stall: attempts,"1 attempts, 80.09 s, ApiConnectionException: IOException during API request to St","3 attempts, 241.62 s, ApiConnectionException: IOException during API request to St"
+com.stripe:stripe-java,27.1.2,28.0.1,major,2024-11-07,read,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia
+com.stripe:stripe-java,28.0.1,28.1.0,minor,2024-11-22,read,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia
+com.stripe:stripe-java,28.1.0,28.2.0,minor,2024-12-18,read,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia
+com.stripe:stripe-java,28.2.0,28.3.1,minor,2025-02-07,read,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia
+com.stripe:stripe-java,28.3.1,28.4.0,minor,2025-02-24,read,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia
+com.stripe:stripe-java,28.4.0,29.0.0,major,2025-04-01,read,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil
+com.stripe:stripe-java,29.0.0,29.1.0,minor,2025-04-30,read,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil
+com.stripe:stripe-java,29.1.0,29.2.0,minor,2025-05-28,read,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil
+com.stripe:stripe-java,29.2.0,29.3.0,minor,2025-07-01,read,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil
+com.stripe:stripe-java,29.3.0,29.4.0,minor,2025-07-30,read,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil
+com.stripe:stripe-java,29.4.0,29.5.0,minor,2025-08-27,read,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil
+com.stripe:stripe-java,29.5.0,30.0.0,major,2025-09-30,read,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover
+com.stripe:stripe-java,30.0.0,30.1.0,minor,2025-10-29,read,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover
+com.stripe:stripe-java,30.2.0,31.0.0,major,2025-11-18,read,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover
+com.stripe:stripe-java,31.0.0,31.1.0,minor,2025-12-16,read,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover
+com.stripe:stripe-java,31.2.0,31.3.0,minor,2026-01-28,read,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover
+com.stripe:stripe-java,31.3.0,31.4.1,minor,2026-03-06,read,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover
+com.stripe:stripe-java,31.4.1,32.0.0,major,2026-03-26,read,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia
+com.stripe:stripe-java,32.0.0,32.1.0,minor,2026-04-24,read,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia
+com.stripe:stripe-java,32.1.0,32.2.0,minor,2026-06-01,read,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia
+com.stripe:stripe-java,33.0.0,33.1.1,minor,2026-07-16,read,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia
+com.stripe:stripe-java,33.1.1,33.2.0,minor,2026-07-29,read,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia
+com.stripe:stripe-java,33.3.0,33.4.2,minor,2026-09-09,read,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia
+com.stripe:stripe-java,33.4.2,34.0.0,major,2026-10-01,read,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive
+com.stripe:stripe-java,34.0.0,34.1.0,minor,2026-10-29,read,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive
+com.stripe:stripe-java,34.1.0,34.2.0,minor,2026-11-19,read,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive
+com.stripe:stripe-java,34.2.0,35.0.0,major,2026-12-17,read,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive
+com.stripe:stripe-java,26.12.0,27.0.0,major,2024-10-01,write,request,0: header stripe-version,2024-06-20,2024-09-30.acacia
+com.stripe:stripe-java,26.12.0,27.0.0,major,2024-10-01,write,failure,503: attempts,"1 attempts, 0.09 s, ApiException: injected","3 attempts, 1.42 s, ApiException: injected"
+com.stripe:stripe-java,26.12.0,27.0.0,major,2024-10-01,write,failure,stall: attempts,"1 attempts, 80.08 s, ApiConnectionException: IOException during API request to St","3 attempts, 241.49 s, ApiConnectionException: IOException during API request to St"
+com.stripe:stripe-java,27.1.2,28.0.1,major,2024-11-07,write,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia
+com.stripe:stripe-java,28.0.1,28.1.0,minor,2024-11-22,write,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia
+com.stripe:stripe-java,28.1.0,28.2.0,minor,2024-12-18,write,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia
+com.stripe:stripe-java,28.2.0,28.3.1,minor,2025-02-07,write,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia
+com.stripe:stripe-java,28.3.1,28.4.0,minor,2025-02-24,write,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia
+com.stripe:stripe-java,28.4.0,29.0.0,major,2025-04-01,write,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil
+com.stripe:stripe-java,29.0.0,29.1.0,minor,2025-04-30,write,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil
+com.stripe:stripe-java,29.1.0,29.2.0,minor,2025-05-28,write,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil
+com.stripe:stripe-java,29.2.0,29.3.0,minor,2025-07-01,write,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil
+com.stripe:stripe-java,29.3.0,29.4.0,minor,2025-07-30,write,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil
+com.stripe:stripe-java,29.4.0,29.5.0,minor,2025-08-27,write,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil
+com.stripe:stripe-java,29.5.0,30.0.0,major,2025-09-30,write,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover
+com.stripe:stripe-java,30.0.0,30.1.0,minor,2025-10-29,write,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover
+com.stripe:stripe-java,30.2.0,31.0.0,major,2025-11-18,write,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover
+com.stripe:stripe-java,31.0.0,31.1.0,minor,2025-12-16,write,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover
+com.stripe:stripe-java,31.2.0,31.3.0,minor,2026-01-28,write,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover
+com.stripe:stripe-java,31.3.0,31.4.1,minor,2026-03-06,write,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover
+com.stripe:stripe-java,31.4.1,32.0.0,major,2026-03-26,write,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia
+com.stripe:stripe-java,32.0.0,32.1.0,minor,2026-04-24,write,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia
+com.stripe:stripe-java,32.1.0,32.2.0,minor,2026-06-01,write,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia
+com.stripe:stripe-java,33.0.0,33.1.1,minor,2026-07-16,write,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia
+com.stripe:stripe-java,33.1.1,33.2.0,minor,2026-07-29,write,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia
+com.stripe:stripe-java,33.3.0,33.4.2,minor,2026-09-09,write,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia
+com.stripe:stripe-java,33.4.2,34.0.0,major,2026-10-01,write,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive
+com.stripe:stripe-java,34.0.0,34.1.0,minor,2026-10-29,write,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive
+com.stripe:stripe-java,34.1.0,34.2.0,minor,2026-11-19,write,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive
+com.stripe:stripe-java,34.2.0,35.0.0,major,2026-12-17,write,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive
+dev.langchain4j:langchain4j-ollama,0.32.0,0.33.0,minor,2024-07-24,write,request,0: body bytes,"{""model"":""m"",""messages"":[{""role"":""USER"",""content"":""a""}],""options"":{},""stream"":false}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : { },
+  ""stream"" : false
+}"
+dev.langchain4j:langchain4j-ollama,0.32.0,0.33.0,minor,2024-07-24,write,request,0: body meaning $.messages[0].role,"""USER""","""user"""
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,major,2026-06-15,write,request,0: body bytes,"{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : { },
+  ""stream"" : false
+}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : {
+    ""stop"" : [ ]
+  },
+  ""stream"" : false,
+  ""tools"" : [ ]
+}"
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,major,2026-06-15,write,request,0: body meaning $.options,{},None
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,major,2026-06-15,write,request,0: body meaning $.options.stop,None,[]
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,major,2026-06-15,write,request,0: body meaning $.tools,None,[]
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,major,2026-06-15,write,request,0: header accept-encoding,gzip,None
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,major,2026-06-15,write,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,major,2026-06-15,write,request,0: header upgrade,None,h2c
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,major,2025-08-07,write,request,0: body bytes,"{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : { },
+  ""stream"" : false
+}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : {
+    ""stop"" : [ ]
+  },
+  ""stream"" : false,
+  ""tools"" : [ ]
+}"
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,major,2025-08-07,write,request,0: body meaning $.options,{},None
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,major,2025-08-07,write,request,0: body meaning $.options.stop,None,[]
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,major,2025-08-07,write,request,0: body meaning $.tools,None,[]
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,major,2025-08-07,write,request,0: header accept-encoding,gzip,None
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,major,2025-08-07,write,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,major,2025-08-07,write,request,0: header upgrade,None,h2c
+dev.langchain4j:langchain4j-ollama,1.22.0,1.23.0,minor,2026-10-28,write,request,0: header http2-settings,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,None
+dev.langchain4j:langchain4j-ollama,1.22.0,1.23.0,minor,2026-10-28,write,request,0: header upgrade,h2c,None
+dev.langchain4j:langchain4j-open-ai,0.23.0,0.24.0,minor,2023-11-12,write,request,0: body bytes,"{""model"":""m"",""messages"":[{""role"":""user"",""content"":""a""}],""temperature"":0.7}","{
+  ""model"": ""m"",
+  ""messages"": [
+    {
+      ""role"": ""user"",
+      ""content"": ""a""
+    }
+  ],
+  ""temperature"": 0.7
+}"
+dev.langchain4j:langchain4j-open-ai,0.23.0,0.24.0,minor,2023-11-12,write,failure,stall: waiting limit,"3 attempts, 31.98 s, RuntimeException: java.lang.RuntimeException: java.io.Interr","3 attempts, 181.97 s, RuntimeException: java.lang.RuntimeException: java.io.Interr"
+dev.langchain4j:langchain4j-open-ai,0.33.0,0.34.0,minor,2024-09-05,write,request,0: body bytes,"{
+  ""model"": ""m"",
+  ""messages"": [
+    {
+      ""role"": ""user"",
+      ""content"": ""a""
+    }
+  ],
+  ""temperature"": 0.7
+}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""temperature"" : 0.7
+}"
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,major,2025-05-20,write,request,0: body bytes,"{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""temperature"" : 0.7
+}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""stream"" : false
+}"
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,major,2025-05-20,write,request,0: body meaning $.stream,None,false
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,major,2025-05-20,write,request,0: body meaning $.temperature,0.7,None
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,major,2025-05-20,write,request,0: header accept-encoding,gzip,None
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,major,2025-05-20,write,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,major,2025-05-20,write,request,0: header upgrade,None,h2c
+dev.langchain4j:langchain4j-open-ai,1.22.0,1.23.0,minor,2026-10-28,write,request,0: header http2-settings,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,None
+dev.langchain4j:langchain4j-open-ai,1.22.0,1.23.0,minor,2026-10-28,write,request,0: header upgrade,h2c,None
+io.fabric8:kubernetes-client,6.4.1,6.5.1,minor,2023-03-20,read,failure,503: attempts,"1 attempts, 0.08 s, KubernetesClientException: Failure executing: GET at: http:/","9 attempts, 15.0 s, KubernetesClientException: An error has occurred. / java.uti"
+io.fabric8:kubernetes-client,6.5.1,6.6.2,minor,2023-05-15,read,failure,reset: attempts,"1 attempts, 0.0 s, KubernetesClientException: Operation: [list]  for kind: [Nam","11 attempts, 19.15 s, KubernetesClientException: Operation: [list]  for kind: [Nam"
+io.fabric8:kubernetes-client,6.5.1,6.6.2,minor,2023-05-15,read,failure,stall: attempts,"1 attempts, 10.01 s, KubernetesClientException: Operation: [list]  for kind: [Nam","11 attempts, 129.14 s, KubernetesClientException: Operation: [list]  for kind: [Nam"
+io.fabric8:kubernetes-client,6.5.1,6.6.2,minor,2023-05-15,read,failure,once_reset: outcome,"1 attempts, 0.01 s, KubernetesClientException: Operation: [list]  for kind: [Nam","2 attempts, 0.18 s, ok"
+io.fabric8:kubernetes-client,6.6.2,6.7.2,minor,2023-06-15,read,failure,429_ra: attempts,"1 attempts, 0.07 s, KubernetesClientException: Failure executing: GET at: http:/","11 attempts, 19.18 s, KubernetesClientException: Failure executing: GET at: http:/"
+io.fabric8:kubernetes-client,6.12.1,7.0.1,major,2024-12-18,read,request,0: header accept-encoding,gzip,None
+io.fabric8:kubernetes-client,6.12.1,7.0.1,major,2024-12-18,read,failure,stall: attempts,"11 attempts, 129.12 s, KubernetesClientException: Operation: [list]  for kind: [Nam","1 attempts, 10.0 s, KubernetesClientException: The timeout period of 10000ms has"
+io.fabric8:kubernetes-client,6.4.1,6.5.1,minor,2023-03-20,write,failure,503: attempts,"1 attempts, 0.03 s, KubernetesClientException: Failure executing: POST at: http:","9 attempts, 14.99 s, KubernetesClientException: An error has occurred. / java.uti"
+io.fabric8:kubernetes-client,6.5.1,6.6.2,minor,2023-05-15,write,failure,reset: attempts,"1 attempts, 0.01 s, KubernetesClientException: An error has occurred. / java.io.","11 attempts, 19.13 s, KubernetesClientException: An error has occurred. / java.io."
+io.fabric8:kubernetes-client,6.5.1,6.6.2,minor,2023-05-15,write,failure,stall: attempts,"1 attempts, 10.01 s, KubernetesClientException: An error has occurred. / java.io.","11 attempts, 129.14 s, KubernetesClientException: An error has occurred. / java.io."
+io.fabric8:kubernetes-client,6.5.1,6.6.2,minor,2023-05-15,write,failure,once_reset: outcome,"1 attempts, 0.0 s, KubernetesClientException: An error has occurred. / java.io.","2 attempts, 0.15 s, ok"
+io.fabric8:kubernetes-client,6.6.2,6.7.2,minor,2023-06-15,write,failure,429_ra: attempts,"1 attempts, 0.04 s, KubernetesClientException: Failure executing: POST at: http:","11 attempts, 19.17 s, KubernetesClientException: Failure executing: POST at: http:"
+io.fabric8:kubernetes-client,6.12.1,7.0.1,major,2024-12-18,write,request,0: header accept-encoding,gzip,None
+io.fabric8:kubernetes-client,6.12.1,7.0.1,major,2024-12-18,write,request,0: header content-type,application/json; charset=utf-8,application/json
+io.fabric8:kubernetes-client,6.12.1,7.0.1,major,2024-12-18,write,failure,stall: attempts,"11 attempts, 129.11 s, KubernetesClientException: An error has occurred. / java.io.","1 attempts, 10.0 s, KubernetesClientException: The timeout period of 10000ms has"
+io.ktor:ktor-client-cio-jvm,3.1.3,3.4.5,minor,2026-12-17,read,request,0: header accept-charset,UTF-8,None
+io.ktor:ktor-client-cio-jvm,3.1.3,3.5.4,minor,2026-12-17,read,request,0: header accept-charset,UTF-8,None
+io.ktor:ktor-client-cio-jvm,3.1.3,3.6.3,minor,2026-12-17,read,request,0: header accept-charset,UTF-8,None
+io.ktor:ktor-client-cio-jvm,3.1.3,3.4.5,minor,2026-12-17,write,request,0: header accept-charset,UTF-8,None
+io.ktor:ktor-client-cio-jvm,3.1.3,3.5.4,minor,2026-12-17,write,request,0: header accept-charset,UTF-8,None
+io.ktor:ktor-client-cio-jvm,3.1.3,3.6.3,minor,2026-12-17,write,request,0: header accept-charset,UTF-8,None
+io.kubernetes:client-java,18.0.1,20.0.1,major,2024-03-13,read,request,0: header content-type,application/json,None
+io.kubernetes:client-java,18.0.1,20.0.1,major,2024-03-13,write,request,0: body bytes,"{""metadata"":{""name"":""a""}}","{""metadata"":{""annotations"":{},""labels"":{},""name"":""a""}}"
+io.kubernetes:client-java,18.0.1,20.0.1,major,2024-03-13,write,request,0: body meaning $.metadata.annotations,None,{}
+io.kubernetes:client-java,18.0.1,20.0.1,major,2024-03-13,write,request,0: body meaning $.metadata.labels,None,{}
+io.kubernetes:client-java,21.0.2,22.0.1,major,2025-02-11,write,request,0: body bytes,"{""metadata"":{""annotations"":{},""labels"":{},""name"":""a""}}","{""metadata"":{""annotations"":{},""finalizers"":[],""labels"":{},""name"":""a"",""ownerReferences"":[]}}"
+io.kubernetes:client-java,21.0.2,22.0.1,major,2025-02-11,write,request,0: body meaning $.metadata.finalizers,None,[]
+io.kubernetes:client-java,21.0.2,22.0.1,major,2025-02-11,write,request,0: body meaning $.metadata.ownerReferences,None,[]
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,0: body bytes,a,3
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,0: body meaning,a,None
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,0: body meaning $,None,3
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,0: method,GET,HELLO
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,1: body bytes,None,a
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,1: body meaning,None,a
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,1: method,None,GET
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,1: path,None,
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,1: query bytes,None,
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,read,request,number of requests,1,2
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,read,request,1: body bytes,a,MAINT_NOTIFICATIONS on moving-endpoint-type internal-ip
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,read,request,1: body meaning,a,MAINT_NOTIFICATIONS on moving-endpoint-type internal-ip
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,read,request,1: method,GET,CLIENT
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,read,request,2: body bytes,None,a
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,read,request,2: body meaning,None,a
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,read,request,2: method,None,GET
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,read,request,2: path,None,
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,read,request,2: query bytes,None,
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,read,request,number of requests,2,3
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,0: body bytes,a,3
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,0: body meaning,a,None
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,0: body meaning $,None,3
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,0: method,INCR,HELLO
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,1: body bytes,None,a
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,1: body meaning,None,a
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,1: method,None,INCR
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,1: path,None,
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,1: query bytes,None,
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,major,2022-01-11,write,request,number of requests,1,2
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,write,request,1: body bytes,a,MAINT_NOTIFICATIONS on moving-endpoint-type internal-ip
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,write,request,1: body meaning,a,MAINT_NOTIFICATIONS on moving-endpoint-type internal-ip
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,write,request,1: method,INCR,CLIENT
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,write,request,2: body bytes,None,a
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,write,request,2: body meaning,None,a
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,write,request,2: method,None,INCR
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,write,request,2: path,None,
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,write,request,2: query bytes,None,
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,major,2026-05-15,write,request,number of requests,2,3
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,read,request,0: header content-md5,None,1B2M2Y8AsgTpgAmY7PhCfg==
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.0 s, SocketTimeoutException: timeout / java.net.SocketException: "
+io.minio:minio,8.6.0,9.0.4,major,2026-10-30,read,failure,503: attempts,"1 attempts, 0.05 s, InvalidResponseException: Non-XML response from server. Resp","5 attempts, 2.1 s, InvalidResponseException: Non-XML response from server. Resp"
+io.minio:minio,8.6.0,9.0.4,major,2026-10-30,read,failure,429_ra: attempts,"1 attempts, 0.04 s, InvalidResponseException: Non-XML response from server. Resp","5 attempts, 0.96 s, InvalidResponseException: Non-XML response from server. Resp"
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: body bytes,"1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+
+",
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: body meaning,"1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+
+",
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: header accept-encoding,gzip,identity
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: header content-encoding,aws-chunked,None
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: header content-md5,None,1B2M2Y8AsgTpgAmY7PhCfg==
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: header content-type,text/plain,application/octet-stream
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: header x-amz-content-sha256,STREAMING-AWS4-HMAC-SHA256-PAYLOAD,UUIDUUID
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: header x-amz-decoded-content-length,1,None
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: method,PUT,POST
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: query bytes,,uploads=
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,0: query meaning uploads,None,
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: body bytes,None,a
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: body meaning,None,a
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: header accept-encoding,None,identity
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: header authorization,None,AWS4-HMAC-SHA256
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: header content-md5,None,DMF1ucDxtqgxw5niaXcmYQ==
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: header content-type,None,application/octet-stream
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: header x-amz-content-sha256,None,UUIDUUID
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: header x-amz-date,None,TIME
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: method,None,PUT
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: path,None,/bucket/k
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: query bytes,None,uploadId=u&partNumber=1
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: query meaning partNumber,None,1
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,1: query meaning uploadId,None,u
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: body bytes,None,"<CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part><PartNumber>1</PartNumber><ETag>a</ETag></Part></CompleteMultipartUpload>"
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: body meaning,None,"<CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part><PartNumber>1</PartNumber><ETag>a</ETag></Part></CompleteMultipartUpload>"
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: header accept-encoding,None,identity
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: header authorization,None,AWS4-HMAC-SHA256
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: header content-md5,None,SRwj0AteatVDuLbOe/rJ7w==
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: header content-type,None,application/octet-stream
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: header x-amz-content-sha256,None,UUIDUUID
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: header x-amz-date,None,TIME
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: method,None,POST
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: path,None,/bucket/k
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: query bytes,None,uploadId=u
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,2: query meaning uploadId,None,u
+io.minio:minio,6.0.13,7.0.2,major,2020-04-21,write,request,number of requests,1,3
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,0: body bytes,,a
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,0: body meaning,,a
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,0: header content-md5,1B2M2Y8AsgTpgAmY7PhCfg==,DMF1ucDxtqgxw5niaXcmYQ==
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,0: method,POST,PUT
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,0: query bytes,uploads=,
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,0: query meaning uploads,,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: body bytes,a,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: body meaning,a,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: header accept-encoding,identity,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: header authorization,AWS4-HMAC-SHA256,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: header content-md5,DMF1ucDxtqgxw5niaXcmYQ==,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: header content-type,application/octet-stream,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: header x-amz-content-sha256,UUIDUUID,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: header x-amz-date,TIME,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: method,PUT,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: path,/bucket/k,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: query bytes,uploadId=u&partNumber=1,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: query meaning partNumber,1,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,1: query meaning uploadId,u,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: body bytes,"<CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part><PartNumber>1</PartNumber><ETag>a</ETag></Part></CompleteMultipartUpload>",None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: body meaning,"<CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part><PartNumber>1</PartNumber><ETag>a</ETag></Part></CompleteMultipartUpload>",None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: header accept-encoding,identity,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: header authorization,AWS4-HMAC-SHA256,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: header content-md5,SRwj0AteatVDuLbOe/rJ7w==,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: header content-type,application/octet-stream,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: header x-amz-content-sha256,UUIDUUID,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: header x-amz-date,TIME,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: method,POST,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: path,/bucket/k,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: query bytes,uploadId=u,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,2: query meaning uploadId,u,None
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,request,number of requests,3,1
+io.minio:minio,7.0.2,7.1.4,minor,2020-09-24,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.0 s, SocketTimeoutException: timeout / java.net.SocketException: "
+io.minio:minio,8.3.9,8.4.6,minor,2022-11-20,write,request,0: header content-md5,DMF1ucDxtqgxw5niaXcmYQ==,None
+io.minio:minio,8.6.0,9.0.4,major,2026-10-30,write,request,0: header x-amz-checksum-crc32c,None,wdBDMA==
+io.minio:minio,8.6.0,9.0.4,major,2026-10-30,write,request,0: header x-amz-sdk-checksum-algorithm,None,crc32c
+io.minio:minio,8.6.0,9.0.4,major,2026-10-30,write,failure,503: attempts,"1 attempts, 0.03 s, InvalidResponseException: Non-XML response from server. Resp","5 attempts, 1.74 s, InvalidResponseException: Non-XML response from server. Resp"
+io.minio:minio,8.6.0,9.0.4,major,2026-10-30,write,failure,429_ra: attempts,"1 attempts, 0.04 s, InvalidResponseException: Non-XML response from server. Resp","5 attempts, 2.05 s, InvalidResponseException: Non-XML response from server. Resp"
+io.opentelemetry:opentelemetry-exporter-otlp,1.40.0,1.41.0,minor,2024-08-09,write,failure,503: attempts,"1 attempts, 0.03 s, Exception: export failed","5 attempts, 4.38 s, Exception: export failed"
+io.opentelemetry:opentelemetry-exporter-otlp,1.40.0,1.41.0,minor,2024-08-09,write,failure,429_ra: attempts,"1 attempts, 0.04 s, Exception: export failed","5 attempts, 5.84 s, Exception: export failed"
+io.opentelemetry:opentelemetry-exporter-otlp,1.46.0,1.47.0,minor,2025-02-07,write,failure,reset: attempts,"1 attempts, 0.01 s, Exception: export failed","5 attempts, 2.46 s, Exception: export failed"
+io.opentelemetry:opentelemetry-exporter-otlp,1.46.0,1.47.0,minor,2025-02-07,write,failure,once_reset: outcome,"1 attempts, 0.02 s, Exception: export failed","2 attempts, 0.68 s, ok"
+io.opentelemetry:opentelemetry-exporter-otlp,1.60.1,1.61.0,minor,2026-04-10,write,request,0: header accept-encoding,gzip,"gzip, identity"
+io.projectreactor.netty:reactor-netty,0.8.23.RELEASE,0.9.25.RELEASE,minor,2021-11-09,read,failure,reset: attempts,"2 attempts, 0.01 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce","1 attempts, 0.02 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+io.projectreactor.netty:reactor-netty,0.8.23.RELEASE,0.9.25.RELEASE,minor,2021-11-09,read,failure,once_reset: outcome,"2 attempts, 0.11 s, ok","1 attempts, 0.0 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+io.projectreactor.netty:reactor-netty,0.8.23.RELEASE,0.9.25.RELEASE,minor,2021-11-09,write,failure,reset: attempts,"2 attempts, 0.02 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce","1 attempts, 0.0 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+io.projectreactor.netty:reactor-netty,0.8.23.RELEASE,0.9.25.RELEASE,minor,2021-11-09,write,failure,once_reset: outcome,"2 attempts, 0.01 s, ok","1 attempts, 0.02 s, ReactiveException: io.netty.channel.unix.Errors$NativeIoExce"
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,minor,2021-01-12,read,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JAVA_VERSION"":""21.0.13.1"",""JAVA_","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""password"":""****"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,minor,2021-01-12,read,request,1: body bytes,"{""sqlText"":""SELECT 1"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false}","{""sqlText"":""SELECT 1"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}"
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,minor,2021-01-12,read,request,1: body meaning $.asyncExec,None,false
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,minor,2023-10-31,read,request,0: header accept-encoding,"deflate, gzip",
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,minor,2023-10-31,read,request,1: body bytes,"{""sqlText"":""SELECT 1"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}","{""sqlText"":""SELECT 1"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""queryContextDTO"":null,""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}"
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,minor,2023-10-31,read,request,1: body meaning $.queryContextDTO,None,null
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,minor,2023-10-31,read,failure,429_ra: attempts,"1 attempts, 0.01 s, SnowflakeSQLException: JDBC driver encountered communication","52 attempts, >=660 s, censored"
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,minor,2024-01-25,read,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""password"":""****"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""pass"
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,minor,2024-01-25,read,failure,503: attempts,"64 attempts, >=660 s, censored","9 attempts, 62.01 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,minor,2024-01-25,read,failure,429_ra: attempts,"52 attempts, >=660 s, censored","9 attempts, 27.59 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,minor,2024-01-25,read,failure,reset: attempts,"73 attempts, >=660 s, censored","9 attempts, 77.33 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,minor,2025-07-21,read,failure,503: attempts,"9 attempts, 58.04 s, SnowflakeSQLException: JDBC driver encountered communication","8 attempts, 7.04 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,minor,2025-07-21,read,failure,429_ra: attempts,"9 attempts, 49.55 s, SnowflakeSQLException: JDBC driver encountered communication","8 attempts, 7.01 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,minor,2025-07-21,read,failure,reset: attempts,"9 attempts, 69.09 s, SnowflakeSQLException: JDBC driver encountered communication","8 attempts, 7.02 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.26.1,3.27.1,minor,2025-10-30,read,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""pass","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""PLAT"
+net.snowflake:snowflake-jdbc,3.27.1,3.28.0,minor,2025-12-15,read,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""PLAT","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""CORE_LOAD_ERROR"":""Minicore is still loading"","
+net.snowflake:snowflake-jdbc,3.28.0,4.0.2,major,2026-03-12,read,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""CORE_LOAD_ERROR"":""Minicore is still loading"",","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_ID"":""12"",""PRETTY_NAME"":"
+net.snowflake:snowflake-jdbc,4.1.0,4.2.0,minor,2026-05-07,read,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_ID"":""12"",""PRETTY_NAME"":","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""LIBC_FAMILY"":""glibc"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_I"
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,read,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""LIBC_FAMILY"":""glibc"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_I","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI"
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,read,request,0: body meaning $.data.SESSION_PARAMETERS,{},None
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,read,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountOrgProvided,None,false
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,read,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountProvided,None,true
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,read,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountWithRegion,None,false
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,read,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.hostProvided,None,true
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,read,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.regionProvided,None,false
+net.snowflake:snowflake-jdbc,4.3.4,4.4.2,minor,2026-12-10,read,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI"
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,minor,2021-01-12,write,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JAVA_VERSION"":""21.0.13.1"",""JAVA_","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""password"":""****"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,minor,2021-01-12,write,request,1: body bytes,"{""sqlText"":""INSERT INTO a VALUES (1)"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false}","{""sqlText"":""INSERT INTO a VALUES (1)"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}"
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,minor,2021-01-12,write,request,1: body meaning $.asyncExec,None,false
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,minor,2023-10-31,write,request,0: header accept-encoding,"deflate, gzip",
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,minor,2023-10-31,write,request,1: body bytes,"{""sqlText"":""INSERT INTO a VALUES (1)"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}","{""sqlText"":""INSERT INTO a VALUES (1)"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""queryContextDTO"":null,""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}"
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,minor,2023-10-31,write,request,1: body meaning $.queryContextDTO,None,null
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,minor,2023-10-31,write,failure,429_ra: attempts,"1 attempts, 0.02 s, SnowflakeSQLException: JDBC driver encountered communication","54 attempts, >=660 s, censored"
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,minor,2024-01-25,write,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""password"":""****"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""pass"
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,minor,2024-01-25,write,failure,503: attempts,"69 attempts, >=660 s, censored","9 attempts, 20.98 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,minor,2024-01-25,write,failure,429_ra: attempts,"54 attempts, >=660 s, censored","9 attempts, 32.52 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,minor,2024-01-25,write,failure,reset: attempts,"59 attempts, >=660 s, censored","9 attempts, 50.54 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,minor,2025-07-21,write,failure,503: attempts,"9 attempts, 27.67 s, SnowflakeSQLException: JDBC driver encountered communication","8 attempts, 7.01 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,minor,2025-07-21,write,failure,429_ra: attempts,"9 attempts, 42.25 s, SnowflakeSQLException: JDBC driver encountered communication","8 attempts, 7.02 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,minor,2025-07-21,write,failure,reset: attempts,"9 attempts, 64.9 s, SnowflakeSQLException: JDBC driver encountered communication","8 attempts, 7.02 s, SnowflakeSQLException: JDBC driver encountered communication"
+net.snowflake:snowflake-jdbc,3.26.1,3.27.1,minor,2025-10-30,write,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""pass","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""PLAT"
+net.snowflake:snowflake-jdbc,4.1.0,4.2.0,minor,2026-05-07,write,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_ID"":""12"",""PRETTY_NAME"":","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""LIBC_FAMILY"":""glibc"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_I"
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,write,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""LIBC_FAMILY"":""glibc"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_I","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI"
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,write,request,0: body meaning $.data.SESSION_PARAMETERS,{},None
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,write,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountOrgProvided,None,false
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,write,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountProvided,None,true
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,write,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountWithRegion,None,false
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,write,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.hostProvided,None,true
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,minor,2026-09-03,write,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.regionProvided,None,false
+net.snowflake:snowflake-jdbc,4.3.4,4.4.2,minor,2026-12-10,write,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI"
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,read,request,0: header cache-control,no-cache,None
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,read,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,read,request,0: header pragma,no-cache,None
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,read,request,0: header upgrade,None,h2c
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,read,request,0: header cache-control,no-cache,None
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,read,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,read,request,0: header pragma,no-cache,None
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,read,request,0: header upgrade,None,h2c
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,read,failure,reset: attempts,"2 attempts, 0.01 s, ProcessingException: java.net.SocketException: SocketExcepti","4 attempts, 0.03 s, ProcessingException: java.io.IOException: IOException invoki"
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,read,failure,stall: attempts,"1 attempts, 60.07 s, ProcessingException: java.net.SocketTimeoutException: Socket","2 attempts, 59.99 s, ProcessingException: java.net.http.HttpTimeoutException: Htt"
+org.apache.cxf:cxf-rt-rs-client,4.0.11,4.1.10,minor,2026-12-04,read,failure,reset: attempts,"4 attempts, 0.03 s, ProcessingException: java.io.IOException: IOException invoki","2 attempts, 0.02 s, ProcessingException: java.io.IOException: IOException invoki"
+org.apache.cxf:cxf-rt-rs-client,4.0.11,4.1.10,minor,2026-12-04,read,failure,stall: attempts,"2 attempts, 59.99 s, ProcessingException: java.net.http.HttpTimeoutException: Htt","1 attempts, 59.98 s, ProcessingException: java.net.http.HttpTimeoutException: Htt"
+org.apache.cxf:cxf-rt-rs-client,4.0.11,4.2.5,minor,2026-12-04,read,failure,reset: attempts,"4 attempts, 0.03 s, ProcessingException: java.io.IOException: IOException invoki","2 attempts, 0.02 s, ProcessingException: java.io.IOException: IOException invoki"
+org.apache.cxf:cxf-rt-rs-client,4.0.11,4.2.5,minor,2026-12-04,read,failure,stall: attempts,"2 attempts, 59.99 s, ProcessingException: java.net.http.HttpTimeoutException: Htt","1 attempts, 59.99 s, ProcessingException: java.net.http.HttpTimeoutException: Htt"
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,write,request,0: header cache-control,no-cache,None
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,write,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,write,request,0: header pragma,no-cache,None
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,write,request,0: header upgrade,None,h2c
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,write,failure,reset: attempts,"2 attempts, 0.02 s, ProcessingException: java.net.SocketException: SocketExcepti","1 attempts, 0.01 s, ProcessingException: java.io.IOException: IOException invoki"
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,minor,2026-12-04,write,failure,once_reset: outcome,"2 attempts, 0.01 s, ok","1 attempts, 0.01 s, ProcessingException: java.io.IOException: IOException invoki"
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,write,request,0: header cache-control,no-cache,None
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,write,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,write,request,0: header pragma,no-cache,None
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,write,request,0: header upgrade,None,h2c
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,write,failure,reset: attempts,"2 attempts, 0.02 s, ProcessingException: java.net.SocketException: SocketExcepti","1 attempts, 0.02 s, ProcessingException: java.io.IOException: IOException invoki"
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,major,2026-02-10,write,failure,once_reset: outcome,"2 attempts, 0.01 s, ok","1 attempts, 0.01 s, ProcessingException: java.io.IOException: IOException invoki"
+org.apache.pulsar:pulsar-client-admin,2.5.2,2.6.4,minor,2021-05-28,read,failure,reset: attempts,"1 attempts, 0.0 s, PulsarAdminException: org.apache.pulsar.shade.javax.ws.rs.Pr","6 attempts, 0.01 s, PulsarAdminException: java.util.concurrent.CompletionExcepti"
+org.apache.pulsar:pulsar-client-admin,2.5.2,2.6.4,minor,2021-05-28,read,failure,once_reset: outcome,"1 attempts, 0.01 s, PulsarAdminException: org.apache.pulsar.shade.javax.ws.rs.Pr","2 attempts, 0.02 s, ok"
+org.apache.pulsar:pulsar-client-admin,3.2.4,3.3.9,minor,2025-09-23,read,request,0: header accept-encoding,None,gzip
+org.apache.pulsar:pulsar-client-admin,4.2.6,5.0.2,major,2026-12-18,read,failure,reset: attempts,"6 attempts, 0.04 s, PulsarAdminException: org.apache.pulsar.client.admin.interna","36 attempts, 0.05 s, PulsarAdminException: org.apache.pulsar.shade.org.apache.pul"
+org.apache.pulsar:pulsar-client-admin,2.5.2,2.6.4,minor,2021-05-28,write,failure,reset: attempts,"1 attempts, 0.0 s, PulsarAdminException: org.apache.pulsar.shade.javax.ws.rs.Pr","6 attempts, 0.02 s, PulsarAdminException: java.util.concurrent.CompletionExcepti"
+org.apache.pulsar:pulsar-client-admin,2.5.2,2.6.4,minor,2021-05-28,write,failure,once_reset: outcome,"1 attempts, 0.0 s, PulsarAdminException: org.apache.pulsar.shade.javax.ws.rs.Pr","2 attempts, 0.02 s, ok"
+org.apache.pulsar:pulsar-client-admin,3.2.4,3.3.9,minor,2025-09-23,write,request,0: header accept-encoding,None,gzip
+org.apache.pulsar:pulsar-client-admin,4.2.6,5.0.2,major,2026-12-18,write,failure,reset: attempts,"6 attempts, 0.06 s, PulsarAdminException: org.apache.pulsar.client.admin.interna","36 attempts, 0.04 s, PulsarAdminException: org.apache.pulsar.shade.org.apache.pul"
+org.apache.solr:solr-solrj,8.10.1,9.0.0,major,2022-05-11,read,request,0: header solr-request-context,None,CLIENT
+org.apache.solr:solr-solrj,8.10.1,9.0.0,major,2022-05-11,read,request,0: header solr-request-type,None,QUERY
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,read,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,read,request,0: header solr-request-context,CLIENT,None
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,read,request,0: header solr-request-type,QUERY,None
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,read,request,0: header upgrade,None,h2c
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,read,request,0: query bytes,q=*%3A*&wt=xml&version=2.2,q=*%3A*&wt=xml
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,read,request,0: query meaning version,2.2,None
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,read,failure,reset: attempts,"4 attempts, 0.0 s, SolrServerException: IOException occurred when talking to se","2 attempts, 0.01 s, IOException: HTTP/1.1 header parser received no bytes / java"
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,read,failure,stall: waiting limit,"1 attempts, 120.1 s, SolrServerException: Timeout occurred while waiting response","1 attempts, 599.95 s, SolrServerException: Timeout occurred while waiting response"
+org.apache.solr:solr-solrj,10.0.0,10.1.0,minor,2026-10-27,read,request,0: header solr-request-context,None,CLIENT
+org.apache.solr:solr-solrj,10.0.0,10.1.0,minor,2026-10-27,read,request,0: header solr-request-type,None,QUERY
+org.apache.solr:solr-solrj,8.10.1,9.0.0,major,2022-05-11,write,request,0: header solr-request-context,None,CLIENT
+org.apache.solr:solr-solrj,8.10.1,9.0.0,major,2022-05-11,write,request,0: header solr-request-type,None,UPDATE
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: body bytes,"Ãà&paramsÀà&delByQ à'docsMap?  à""id!1 ",
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: body meaning,"Ãà&paramsÀà&delByQ à'docsMap?  à""id!1 ",
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: header content-type,application/javabin,application/json; charset=UTF-8
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: header solr-request-context,CLIENT,None
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: header solr-request-type,UPDATE,None
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: header transfer-encoding,chunked,None
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: header upgrade,None,h2c
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: method,POST,HEAD
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: query bytes,wt=xml&version=2.2,
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: query meaning version,2.2,None
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,0: query meaning wt,xml,None
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: body bytes,None,"Ãà&params à&delByQ à'docsMap?  à""id!1 "
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: body meaning,None,"Ãà&params à&delByQ à'docsMap?  à""id!1 "
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: header content-type,None,application/javabin
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: header transfer-encoding,None,chunked
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: header upgrade,None,h2c
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: method,None,POST
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: path,None,/solr/a/update
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: query bytes,None,wt=xml
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,1: query meaning wt,None,xml
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,request,number of requests,1,2
+org.apache.solr:solr-solrj,9.10.1,10.0.0,major,2026-03-03,write,failure,stall: waiting limit,"1 attempts, 120.1 s, SolrServerException: Timeout occurred while waiting response","1 attempts, 599.99 s, SolrServerException: Timeout occurred while waiting response"
+org.apache.solr:solr-solrj,10.0.0,10.1.0,minor,2026-10-27,write,request,0: header solr-request-context,None,CLIENT
+org.apache.solr:solr-solrj,10.0.0,10.1.0,minor,2026-10-27,write,request,0: header solr-request-type,None,QUERY
+org.apache.solr:solr-solrj,10.0.0,10.1.0,minor,2026-10-27,write,request,1: header solr-request-context,None,CLIENT
+org.apache.solr:solr-solrj,10.0.0,10.1.0,minor,2026-10-27,write,request,1: header solr-request-type,None,UPDATE
+org.asynchttpclient:async-http-client,2.16.1,3.0.15,major,2026-11-25,read,failure,reset: attempts,"1 attempts, 0.0 s, ExecutionException: java.net.SocketException: Connection res","6 attempts, 0.01 s, ExecutionException: java.net.SocketException: Connection res"
+org.asynchttpclient:async-http-client,2.16.1,3.0.15,major,2026-11-25,read,failure,once_reset: outcome,"1 attempts, 0.0 s, ExecutionException: java.net.SocketException: Connection res","2 attempts, 0.01 s, ok"
+org.asynchttpclient:async-http-client,2.16.1,3.0.15,major,2026-11-25,write,failure,reset: attempts,"1 attempts, 0.0 s, ExecutionException: java.net.SocketException: Connection res","6 attempts, 0.01 s, ExecutionException: java.net.SocketException: Connection res"
+org.asynchttpclient:async-http-client,2.16.1,3.0.15,major,2026-11-25,write,failure,once_reset: outcome,"1 attempts, 0.0 s, ExecutionException: java.net.SocketException: Connection res","2 attempts, 0.01 s, ok"
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,read,request,0: path,/a/_doc/1,/
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,read,request,1: body bytes,None,
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,read,request,1: body meaning,None,
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,read,request,1: method,None,GET
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,read,request,1: path,None,/a/_doc/1
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,read,request,1: query bytes,None,
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,read,request,number of requests,1,2
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,0: body bytes,"{""a"":1}",
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,0: body meaning,None,
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,0: body meaning $.a,1,None
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,0: header content-type,application/json,None
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,0: method,POST,GET
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,0: path,/a/_doc,/
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,0: query bytes,timeout=1m,
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,0: query meaning timeout,1m,None
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,1: body bytes,None,"{""a"":1}"
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,1: body meaning $.a,None,1
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,1: header content-type,None,application/json
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,1: method,None,POST
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,1: path,None,/a/_doc
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,1: query bytes,None,timeout=1m
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,1: query meaning timeout,None,1m
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,minor,2021-09-20,write,request,number of requests,1,2
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso"
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessAcceptableAaguids,None,null
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessAttestationConveyancePreference,None,null
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessAuthenticatorAttachment,None,null
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessAvoidSameAuthenticatorRegister,None,null
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessCreateTimeout,None,null
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessRequireResidentKey,None,null
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessRpEntityName,None,null
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessRpId,None,null
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessSignatureAlgorithms,None,null
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,major,2020-04-14,write,request,1: body meaning $.webAuthnPolicyPasswordlessUserVerificationRequirement,None,null
+org.keycloak:keycloak-admin-client,9.0.3,10.0.2,major,2020-06-02,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso"
+org.keycloak:keycloak-admin-client,9.0.3,10.0.2,major,2020-06-02,write,request,1: body meaning $.clientSessionIdleTimeout,None,null
+org.keycloak:keycloak-admin-client,9.0.3,10.0.2,major,2020-06-02,write,request,1: body meaning $.clientSessionMaxLifespan,None,null
+org.keycloak:keycloak-admin-client,10.0.2,11.0.3,major,2020-11-05,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso"
+org.keycloak:keycloak-admin-client,10.0.2,11.0.3,major,2020-11-05,write,request,1: body meaning $.clientOfflineSessionIdleTimeout,None,null
+org.keycloak:keycloak-admin-client,10.0.2,11.0.3,major,2020-11-05,write,request,1: body meaning $.clientOfflineSessionMaxLifespan,None,null
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,major,2021-05-25,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso"
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,major,2021-05-25,write,request,1: body meaning $.clientPolicies,None,null
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,major,2021-05-25,write,request,1: body meaning $.clientProfiles,None,null
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,major,2021-05-25,write,request,1: body meaning $.defaultRole,None,null
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,major,2021-05-25,write,request,1: body meaning $.oauth2DeviceCodeLifespan,None,null
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,major,2021-05-25,write,request,1: body meaning $.oauth2DevicePollingInterval,None,null
+org.keycloak:keycloak-admin-client,13.0.1,14.0.0,major,2021-06-18,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso"
+org.keycloak:keycloak-admin-client,19.0.3,20.0.5,major,2023-02-21,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso"
+org.keycloak:keycloak-admin-client,19.0.3,20.0.5,major,2023-02-21,write,request,1: body meaning $.otpPolicyCodeReusable,None,null
+org.keycloak:keycloak-admin-client,22.0.5,23.0.7,major,2024-02-22,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso"
+org.keycloak:keycloak-admin-client,22.0.5,23.0.7,major,2024-02-22,write,request,1: body meaning $.localizationTexts,None,null
+org.keycloak:keycloak-admin-client,22.0.5,23.0.7,major,2024-02-22,write,request,1: body meaning $.webAuthnPolicyExtraOrigins,None,null
+org.keycloak:keycloak-admin-client,22.0.5,23.0.7,major,2024-02-22,write,request,1: body meaning $.webAuthnPolicyPasswordlessExtraOrigins,None,null
+org.keycloak:keycloak-admin-client,23.0.7,24.0.5,major,2024-06-04,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso"
+org.keycloak:keycloak-admin-client,23.0.7,24.0.5,major,2024-06-04,write,request,1: body meaning $.firstBrokerLoginFlow,None,null
+org.keycloak:keycloak-admin-client,23.0.7,24.0.5,major,2024-06-04,write,request,1: body meaning $.maxTemporaryLockouts,None,null
+org.keycloak:keycloak-admin-client,24.0.5,25.0.6,major,2024-09-19,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso"
+org.keycloak:keycloak-admin-client,24.0.5,25.0.6,major,2024-09-19,write,request,1: body meaning $.organizations,None,null
+org.keycloak:keycloak-admin-client,24.0.5,25.0.6,major,2024-09-19,write,request,1: body meaning $.organizationsEnabled,None,null
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""realm"":""a""}"
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.accessCodeLifespan,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.accessCodeLifespanLogin,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.accessCodeLifespanUserAction,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.accessTokenLifespan,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.accessTokenLifespanForImplicitFlow,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.accountTheme,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.actionTokenGeneratedByAdminLifespan,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.actionTokenGeneratedByUserLifespan,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.adminEventsDetailsEnabled,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.adminEventsEnabled,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.adminTheme,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.applicationScopeMappings,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.applications,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.attributes,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.authenticationFlows,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.authenticatorConfig,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.browserFlow,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.browserSecurityHeaders,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.bruteForceProtected,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.certificate,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientAuthenticationFlow,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientOfflineSessionIdleTimeout,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientOfflineSessionMaxLifespan,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientPolicies,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientProfiles,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientScopeMappings,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientScopes,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientSessionIdleTimeout,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientSessionMaxLifespan,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clientTemplates,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.clients,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.codeSecret,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.components,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.defaultDefaultClientScopes,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.defaultGroups,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.defaultLocale,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.defaultOptionalClientScopes,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.defaultRole,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.defaultRoles,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.defaultSignatureAlgorithm,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.directGrantFlow,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.displayName,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.displayNameHtml,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.dockerAuthenticationFlow,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.duplicateEmailsAllowed,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.editUsernameAllowed,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.emailTheme,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.enabled,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.enabledEventTypes,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.eventsEnabled,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.eventsExpiration,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.eventsListeners,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.failureFactor,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.federatedUsers,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.firstBrokerLoginFlow,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.groups,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.id,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.identityProviderMappers,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.identityProviders,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.internationalizationEnabled,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.keycloakVersion,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.localizationTexts,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.loginTheme,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.loginWithEmailAllowed,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.maxDeltaTimeSeconds,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.maxFailureWaitSeconds,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.maxTemporaryLockouts,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.minimumQuickLoginWaitSeconds,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.notBefore,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.oauth2DeviceCodeLifespan,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.oauth2DevicePollingInterval,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.oauthClients,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.offlineSessionIdleTimeout,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.offlineSessionMaxLifespan,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.offlineSessionMaxLifespanEnabled,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.organizations,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.organizationsEnabled,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.otpPolicyAlgorithm,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.otpPolicyCodeReusable,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.otpPolicyDigits,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.otpPolicyInitialCounter,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.otpPolicyLookAheadWindow,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.otpPolicyPeriod,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.otpPolicyType,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.otpSupportedApplications,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.passwordCredentialGrantAllowed,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.passwordPolicy,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.permanentLockout,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.privateKey,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.protocolMappers,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.publicKey,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.quickLoginCheckMilliSeconds,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.refreshTokenMaxReuse,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.registrationAllowed,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.registrationEmailAsUsername,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.registrationFlow,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.rememberMe,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.requiredActions,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.requiredCredentials,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.resetCredentialsFlow,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.resetPasswordAllowed,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.revokeRefreshToken,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.roles,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.scopeMappings,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.smtpServer,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.social,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.socialProviders,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.sslRequired,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.ssoSessionIdleTimeout,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.ssoSessionIdleTimeoutRememberMe,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.ssoSessionMaxLifespan,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.ssoSessionMaxLifespanRememberMe,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.supportedLocales,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.updateProfileOnInitialSocialLogin,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.userFederationMappers,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.userFederationProviders,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.userManagedAccessAllowed,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.users,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.verifyEmail,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.waitIncrementSeconds,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyAcceptableAaguids,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyAttestationConveyancePreference,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyAuthenticatorAttachment,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyAvoidSameAuthenticatorRegister,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyCreateTimeout,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyExtraOrigins,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessAcceptableAaguids,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessAttestationConveyancePreference,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessAuthenticatorAttachment,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessAvoidSameAuthenticatorRegister,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessCreateTimeout,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessExtraOrigins,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessRequireResidentKey,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessRpEntityName,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessRpId,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessSignatureAlgorithms,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyPasswordlessUserVerificationRequirement,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyRequireResidentKey,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyRpEntityName,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyRpId,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicySignatureAlgorithms,null,None
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,major,2026-11-12,write,request,1: body meaning $.webAuthnPolicyUserVerificationRequirement,null,None
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,read,request,0: header accept,*/*,application/vnd.github.v3+json
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,read,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,read,request,0: header upgrade,None,h2c
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,read,failure,reset: attempts,"6 attempts, 0.22 s, HttpException: Server returned HTTP response code: -1, messa","2 attempts, 0.02 s, HttpException: Server returned HTTP response code: -1, messa"
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,read,failure,stall: attempts,"3 attempts, 30.25 s, HttpException: Server returned HTTP response code: -1, messa","1 attempts, >=660 s, censored"
+org.kohsuke:github-api,1.322,1.323,minor,2024-07-01,read,request,0: header accept,application/vnd.github.v3+json,application/vnd.github+json
+org.kohsuke:github-api,1.322,1.323,minor,2024-07-01,read,request,0: header x-github-api-version,None,2022-11-28
+org.kohsuke:github-api,1.323,1.324,minor,2024-08-19,read,failure,429_ra: attempts,"1 attempts, 0.03 s, HttpException: {'error':{'message':'injected','type':'inject","3 attempts, 6.02 s, GHIOException: Ran out of retries for URL: http://127.0.0.1:"
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,write,request,0: header accept,*/*,application/vnd.github.v3+json
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,write,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,write,request,0: header upgrade,None,h2c
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,write,failure,reset: attempts,"6 attempts, 0.27 s, HttpException: Server returned HTTP response code: -1, messa","1 attempts, 0.0 s, HttpException: Server returned HTTP response code: -1, messa"
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,write,failure,stall: attempts,"3 attempts, 30.25 s, HttpException: Server returned HTTP response code: -1, messa","1 attempts, >=660 s, censored"
+org.kohsuke:github-api,1.135,1.300,minor,2021-11-22,write,failure,once_reset: outcome,"2 attempts, 0.08 s, ok","1 attempts, 0.0 s, HttpException: Server returned HTTP response code: -1, messa"
+org.kohsuke:github-api,1.322,1.323,minor,2024-07-01,write,request,0: header accept,application/vnd.github.v3+json,application/vnd.github+json
+org.kohsuke:github-api,1.322,1.323,minor,2024-07-01,write,request,0: header x-github-api-version,None,2022-11-28
+org.kohsuke:github-api,1.323,1.324,minor,2024-08-19,write,failure,429_ra: attempts,"1 attempts, 0.02 s, HttpException: {'error':{'message':'injected','type':'inject","3 attempts, 6.02 s, GHIOException: Ran out of retries for URL: http://127.0.0.1:"
+org.redisson:redisson,3.47.0,3.48.0,minor,2025-05-27,read,failure,reset: attempts,"4 attempts, 17.11 s, RedisResponseTimeoutException: Redis server response timeout","5 attempts, 20.91 s, RedisResponseTimeoutException: Redis server response timeout"
+org.redisson:redisson,3.47.0,3.48.0,minor,2025-05-27,read,failure,stall: attempts,"4 attempts, 17.18 s, RedisResponseTimeoutException: Redis server response timeout","5 attempts, 21.02 s, RedisResponseTimeoutException: Redis server response timeout"
+org.redisson:redisson,3.51.0,3.52.0,minor,2025-09-25,read,failure,stall: attempts,"5 attempts, 20.73 s, RedisResponseTimeoutException: Redis server response timeout","1 attempts, 20.68 s, RedisResponseTimeoutException: Redis server response timeout"
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,read,request,50: body bytes,a,test1 test2
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,read,request,50: body meaning,a,test1 test2
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,read,request,50: method,GET,MGET
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,read,request,51: body bytes,None,a
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,read,request,51: body meaning,None,a
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,read,request,51: method,None,GET
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,read,request,51: path,None,
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,read,request,51: query bytes,None,
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,read,request,number of requests,51,52
+org.redisson:redisson,4.2.0,4.3.1,minor,2026-04-06,read,request,50: body bytes,test1 test2,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2"
+org.redisson:redisson,4.2.0,4.3.1,minor,2026-04-06,read,request,50: body meaning,test1 test2,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2"
+org.redisson:redisson,4.2.0,4.3.1,minor,2026-04-06,read,request,50: method,MGET,EVAL
+org.redisson:redisson,4.3.1,4.4.0,minor,2026-05-12,read,request,50: body bytes,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2","redis.call('get', KEYS[1]) redis.call('get', KEYS[2]) 2 test1 test2"
+org.redisson:redisson,4.3.1,4.4.0,minor,2026-05-12,read,request,50: body meaning,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2","redis.call('get', KEYS[1]) redis.call('get', KEYS[2]) 2 test1 test2"
+org.redisson:redisson,3.48.0,3.49.0,minor,2025-06-04,write,failure,reset: attempts,"1 attempts, 3.02 s, RedisResponseTimeoutException: Redis server response timeout","0 attempts, None s, IllegalArgumentException: tickDuration : 0 (expected: > 0)"
+org.redisson:redisson,3.49.0,3.50.0,minor,2025-06-17,write,failure,reset: attempts,"0 attempts, None s, IllegalArgumentException: tickDuration : 0 (expected: > 0)","1 attempts, 3.01 s, RedisResponseTimeoutException: Redis server response timeout"
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,write,request,50: body bytes,a,test1 test2
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,write,request,50: body meaning,a,test1 test2
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,write,request,50: method,INCR,MGET
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,write,request,51: body bytes,None,a
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,write,request,51: body meaning,None,a
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,write,request,51: method,None,INCR
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,write,request,51: path,None,
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,write,request,51: query bytes,None,
+org.redisson:redisson,3.52.0,4.0.0,major,2025-12-16,write,request,number of requests,51,52
+org.redisson:redisson,4.2.0,4.3.1,minor,2026-04-06,write,request,50: body bytes,test1 test2,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2"
+org.redisson:redisson,4.2.0,4.3.1,minor,2026-04-06,write,request,50: body meaning,test1 test2,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2"
+org.redisson:redisson,4.2.0,4.3.1,minor,2026-04-06,write,request,50: method,MGET,EVAL
+org.redisson:redisson,4.3.1,4.4.0,minor,2026-05-12,write,request,50: body bytes,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2","redis.call('get', KEYS[1]) redis.call('get', KEYS[2]) 2 test1 test2"
+org.redisson:redisson,4.3.1,4.4.0,minor,2026-05-12,write,request,50: body meaning,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2","redis.call('get', KEYS[1]) redis.call('get', KEYS[2]) 2 test1 test2"
+org.springframework.vault:spring-vault-core,3.2.1,4.0.5,major,2026-11-19,read,request,0: header accept,"application/json, application/*+json",*/*
+org.springframework.vault:spring-vault-core,3.2.1,4.1.2,major,2026-11-19,read,request,0: header accept,"application/json, application/*+json",*/*
+org.springframework.vault:spring-vault-core,2.1.5.RELEASE,2.2.3.RELEASE,minor,2020-12-10,write,request,0: header content-type,application/json;charset=UTF-8,application/json
+org.springframework.vault:spring-vault-core,3.2.1,4.0.5,major,2026-11-19,write,request,0: header accept,"application/json, application/*+json",*/*
+org.springframework.vault:spring-vault-core,3.2.1,4.1.2,major,2026-11-19,write,request,0: header accept,"application/json, application/*+json",*/*
+org.springframework:spring-web,5.1.20.RELEASE,5.2.25.RELEASE,minor,2023-07-13,write,request,0: header accept-charset,"big5, big5-hkscs, cesu-8, euc-jp, euc-kr, gb18030, gb2312, gbk, ibm-thai, ibm00858, ibm01140, ibm01141, ibm01142, ibm01143, ibm01144, ibm01145, ibm01146, ibm01147, ibm01148, ibm01149, ibm037, ibm1026, ibm1047, ibm273, ibm277, ibm278, ibm280, ibm284, ibm285, ibm290, ibm297, ibm420, ibm424, ibm437, ib",None
+org.telegram:telegrambots-client,10.3.0,10.4.0,minor,2026-11-24,write,request,0: body bytes,"{""chat_id"":""1"",""text"":""a"",""method"":""sendmessage""}","{""chat_id"":""1"",""method"":""sendmessage"",""text"":""a""}"
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,read,request,0: header accept-encoding,"deflate, gzip",None
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,read,failure,503: attempts,"1 attempts, 0.03 s, ServiceUnavailableException: injected","2 attempts, 1.02 s, ServiceUnavailableException: injected"
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,read,failure,429_ra: attempts,"1 attempts, 0.03 s, TooManyRequestsException: injected","2 attempts, 2.02 s, TooManyRequestsException: injected"
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,read,failure,reset: attempts,"4 attempts, 0.02 s, SocketException: Connection reset","2 attempts, 0.01 s, SocketException: Connection reset"
+se.michaelthelin.spotify:spotify-web-api-java,6.3.0,6.4.1,minor,2020-10-31,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 180.11 s, SocketTimeoutException: Read timed out"
+se.michaelthelin.spotify:spotify-web-api-java,8.2.1,8.3.6,minor,2024-02-28,read,failure,429_ra: attempts,"2 attempts, 2.03 s, TooManyRequestsException: injected","1 attempts, 0.03 s, TooManyRequestsException: injected"
+se.michaelthelin.spotify:spotify-web-api-java,8.4.1,8.5.0,minor,2024-12-03,read,request,0: header upgrade,None,TLS/1.2
+se.michaelthelin.spotify:spotify-web-api-java,9.1.1,9.2.0,minor,2025-03-29,read,request,0: header upgrade,TLS/1.2,None
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,write,request,0: header accept-encoding,"deflate, gzip",None
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,write,request,0: header via,1.1 localhost (Apache-HttpClient (cache)),None
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,write,failure,503: attempts,"1 attempts, 0.02 s, ServiceUnavailableException: injected","2 attempts, 1.01 s, ServiceUnavailableException: injected"
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,write,failure,429_ra: attempts,"1 attempts, 0.03 s, TooManyRequestsException: injected","2 attempts, 2.02 s, TooManyRequestsException: injected"
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,write,failure,reset: attempts,"1 attempts, 0.0 s, SocketException: Connection reset","2 attempts, 0.01 s, SocketException: Connection reset"
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,major,2020-04-22,write,failure,once_reset: outcome,"1 attempts, 0.0 s, SocketException: Connection reset","2 attempts, 0.0 s, ok"
+se.michaelthelin.spotify:spotify-web-api-java,6.3.0,6.4.1,minor,2020-10-31,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 180.1 s, SocketTimeoutException: Read timed out"
+se.michaelthelin.spotify:spotify-web-api-java,8.2.1,8.3.6,minor,2024-02-28,write,failure,429_ra: attempts,"2 attempts, 2.01 s, TooManyRequestsException: injected","1 attempts, 0.01 s, TooManyRequestsException: injected"
+se.michaelthelin.spotify:spotify-web-api-java,9.4.0,10.0.0,major,2026-09-07,write,request,0: body bytes,{},
+se.michaelthelin.spotify:spotify-web-api-java,9.4.0,10.0.0,major,2026-09-07,write,request,0: body meaning,None,
+se.michaelthelin.spotify:spotify-web-api-java,9.4.0,10.0.0,major,2026-09-07,write,request,0: body meaning $,{},None
+se.michaelthelin.spotify:spotify-web-api-java,9.4.0,10.0.0,major,2026-09-07,write,request,0: header content-type,application/json,None
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,major,2026-11-19,write,request,0: body bytes,,"{""ids"":[""1""]}"
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,major,2026-11-19,write,request,0: body meaning,,None
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,major,2026-11-19,write,request,0: body meaning $.ids[0],None,"""1"""
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,major,2026-11-19,write,request,0: header content-type,None,application/json
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,major,2026-11-19,write,request,0: query bytes,ids=1,
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,major,2026-11-19,write,request,0: query meaning ids,1,None
+software.amazon.awssdk:dynamodb,2.24.13,2.25.70,minor,2024-06-10,read,request,0: header x-amz-content-sha256,None,UUIDUUID
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,minor,2026-11-11,read,failure,503: attempts,"9 attempts, 4.8 s, DynamoDbException: Service returned HTTP status code 503 (Se","4 attempts, 0.17 s, DynamoDbException: Service returned HTTP status code 503 (Se"
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,minor,2026-11-11,read,failure,429_ra: attempts,"9 attempts, 60.57 s, DynamoDbException: Service returned HTTP status code 429 (Se","4 attempts, 1.01 s, DynamoDbException: Service returned HTTP status code 429 (Se"
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,minor,2026-11-11,read,failure,reset: attempts,"9 attempts, 2.81 s, SdkClientException: Unable to execute HTTP request: Connecti","4 attempts, 0.14 s, SdkClientException: Unable to execute HTTP request: Connecti"
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,minor,2026-11-11,read,failure,stall: attempts,"9 attempts, 274.04 s, SdkClientException: Unable to execute HTTP request: Read tim","4 attempts, 120.19 s, SdkClientException: Unable to execute HTTP request: Read tim"
+software.amazon.awssdk:dynamodb,2.24.13,2.25.70,minor,2024-06-10,write,request,0: header x-amz-content-sha256,None,UUIDUUID
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,minor,2026-11-11,write,failure,503: attempts,"9 attempts, 2.64 s, DynamoDbException: Service returned HTTP status code 503 (Se","4 attempts, 0.07 s, DynamoDbException: Service returned HTTP status code 503 (Se"
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,minor,2026-11-11,write,failure,429_ra: attempts,"9 attempts, 59.63 s, DynamoDbException: Service returned HTTP status code 429 (Se","4 attempts, 3.08 s, DynamoDbException: Service returned HTTP status code 429 (Se"
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,minor,2026-11-11,write,failure,reset: attempts,"9 attempts, 3.59 s, SdkClientException: Unable to execute HTTP request: Connecti","4 attempts, 0.1 s, SdkClientException: Unable to execute HTTP request: Connecti"
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,minor,2026-11-11,write,failure,stall: attempts,"9 attempts, 272.76 s, SdkClientException: Unable to execute HTTP request: Read tim","4 attempts, 120.24 s, SdkClientException: Unable to execute HTTP request: Read tim"
+software.amazon.awssdk:s3,2.29.52,2.30.38,minor,2025-03-11,read,request,0: header x-amz-checksum-crc32,None,AAAAAA==
+software.amazon.awssdk:s3,2.57.13,2.58.0,minor,2026-11-11,read,failure,503: attempts,"4 attempts, 0.6 s, S3Exception: (Service: S3, Status Code: 503, Request ID: nul","3 attempts, 0.1 s, S3Exception: (Service: S3, Status Code: 503, Request ID: nul"
+software.amazon.awssdk:s3,2.57.13,2.58.0,minor,2026-11-11,read,failure,429_ra: attempts,"4 attempts, 6.06 s, S3Exception: (Service: S3, Status Code: 429, Request ID: nul","3 attempts, 2.07 s, S3Exception: (Service: S3, Status Code: 429, Request ID: nul"
+software.amazon.awssdk:s3,2.57.13,2.58.0,minor,2026-11-11,read,failure,reset: attempts,"4 attempts, 0.41 s, SdkClientException: Unable to execute HTTP request: Connecti","3 attempts, 0.11 s, SdkClientException: Unable to execute HTTP request: Connecti"
+software.amazon.awssdk:s3,2.57.13,2.58.0,minor,2026-11-11,read,failure,stall: attempts,"4 attempts, 120.63 s, SdkClientException: Unable to execute HTTP request: Read tim","3 attempts, 90.2 s, SdkClientException: Unable to execute HTTP request: Read tim"
+software.amazon.awssdk:s3,2.29.52,2.30.38,minor,2025-03-11,write,request,0: body bytes,"1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+
+","1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+x-amz-checksum-crc32:6Le+Qw==
+x-amz-trailer-signature:UUIDUUID
+
+"
+software.amazon.awssdk:s3,2.29.52,2.30.38,minor,2025-03-11,write,request,0: body meaning,"1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+
+","1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+x-amz-checksum-crc32:6Le+Qw==
+x-amz-trailer-signature:UUIDUUID
+
+"
+software.amazon.awssdk:s3,2.29.52,2.30.38,minor,2025-03-11,write,request,0: header x-amz-content-sha256,STREAMING-AWS4-HMAC-SHA256-PAYLOAD,STREAMING-AWS4-HMAC-SHA256-PAYLOAD-TRAILER
+software.amazon.awssdk:s3,2.29.52,2.30.38,minor,2025-03-11,write,request,0: header x-amz-sdk-checksum-algorithm,None,CRC32
+software.amazon.awssdk:s3,2.29.52,2.30.38,minor,2025-03-11,write,request,0: header x-amz-trailer,None,x-amz-checksum-crc32
+software.amazon.awssdk:s3,2.45.1,2.46.21,minor,2026-07-02,write,request,0: header expect,100-continue,None
+software.amazon.awssdk:s3,2.57.13,2.58.0,minor,2026-11-11,write,failure,503: attempts,"4 attempts, 0.43 s, S3Exception: (Service: S3, Status Code: 503, Request ID: nul","3 attempts, 0.16 s, S3Exception: (Service: S3, Status Code: 503, Request ID: nul"
+software.amazon.awssdk:s3,2.57.13,2.58.0,minor,2026-11-11,write,failure,429_ra: attempts,"4 attempts, 6.05 s, S3Exception: (Service: S3, Status Code: 429, Request ID: nul","3 attempts, 2.17 s, S3Exception: (Service: S3, Status Code: 429, Request ID: nul"
+software.amazon.awssdk:s3,2.57.13,2.58.0,minor,2026-11-11,write,failure,reset: attempts,"4 attempts, 0.28 s, SdkClientException: Unable to execute HTTP request: Connecti","3 attempts, 0.2 s, SdkClientException: Unable to execute HTTP request: Connecti"
+software.amazon.awssdk:s3,2.57.13,2.58.0,minor,2026-11-11,write,failure,stall: attempts,"4 attempts, 120.56 s, SdkClientException: Unable to execute HTTP request: Read tim","3 attempts, 90.17 s, SdkClientException: Unable to execute HTTP request: Read tim"
+software.amazon.awssdk:ses,2.23.21,2.24.13,minor,2024-02-28,read,request,0: header x-amz-content-sha256,None,UUIDUUID
+software.amazon.awssdk:ses,2.57.13,2.58.0,minor,2026-11-11,read,failure,503: attempts,"4 attempts, 0.47 s, SesException: (Service: Ses, Status Code: 503, Request ID: n","3 attempts, 0.11 s, SesException: (Service: Ses, Status Code: 503, Request ID: n"
+software.amazon.awssdk:ses,2.57.13,2.58.0,minor,2026-11-11,read,failure,429_ra: attempts,"4 attempts, 6.05 s, SesException: (Service: Ses, Status Code: 429, Request ID: n","3 attempts, 2.36 s, SesException: (Service: Ses, Status Code: 429, Request ID: n"
+software.amazon.awssdk:ses,2.57.13,2.58.0,minor,2026-11-11,read,failure,reset: attempts,"4 attempts, 0.42 s, SdkClientException: Unable to execute HTTP request: Connecti","3 attempts, 0.06 s, SdkClientException: Unable to execute HTTP request: Connecti"
+software.amazon.awssdk:ses,2.57.13,2.58.0,minor,2026-11-11,read,failure,stall: attempts,"4 attempts, 120.48 s, SdkClientException: Unable to execute HTTP request: Read tim","3 attempts, 90.18 s, SdkClientException: Unable to execute HTTP request: Read tim"
+software.amazon.awssdk:ses,2.23.21,2.24.13,minor,2024-02-28,write,request,0: header x-amz-content-sha256,None,UUIDUUID
+software.amazon.awssdk:ses,2.57.13,2.58.0,minor,2026-11-11,write,failure,503: attempts,"4 attempts, 0.62 s, SesException: (Service: Ses, Status Code: 503, Request ID: n","3 attempts, 0.17 s, SesException: (Service: Ses, Status Code: 503, Request ID: n"
+software.amazon.awssdk:ses,2.57.13,2.58.0,minor,2026-11-11,write,failure,429_ra: attempts,"4 attempts, 6.05 s, SesException: (Service: Ses, Status Code: 429, Request ID: n","3 attempts, 2.26 s, SesException: (Service: Ses, Status Code: 429, Request ID: n"
+software.amazon.awssdk:ses,2.57.13,2.58.0,minor,2026-11-11,write,failure,reset: attempts,"4 attempts, 0.41 s, SdkClientException: Unable to execute HTTP request: Connecti","3 attempts, 0.08 s, SdkClientException: Unable to execute HTTP request: Connecti"
+software.amazon.awssdk:ses,2.57.13,2.58.0,minor,2026-11-11,write,failure,stall: attempts,"4 attempts, 120.42 s, SdkClientException: Unable to execute HTTP request: Read tim","3 attempts, 90.16 s, SdkClientException: Unable to execute HTTP request: Read tim"
+software.amazon.awssdk:sqs,2.23.21,2.24.13,minor,2024-02-28,read,request,0: header x-amz-content-sha256,None,UUIDUUID
+software.amazon.awssdk:sqs,2.28.29,2.29.52,minor,2025-01-14,read,request,0: header x-amzn-query-mode,None,true
+software.amazon.awssdk:sqs,2.57.13,2.58.0,minor,2026-11-11,read,failure,503: attempts,"4 attempts, 0.55 s, SqsException: Service returned HTTP status code 503 (Service","3 attempts, 0.15 s, SqsException: Service returned HTTP status code 503 (Service"
+software.amazon.awssdk:sqs,2.57.13,2.58.0,minor,2026-11-11,read,failure,429_ra: attempts,"4 attempts, 6.07 s, SqsException: Service returned HTTP status code 429 (Service","3 attempts, 1.66 s, SqsException: Service returned HTTP status code 429 (Service"
+software.amazon.awssdk:sqs,2.57.13,2.58.0,minor,2026-11-11,read,failure,reset: attempts,"4 attempts, 0.46 s, SdkClientException: Unable to execute HTTP request: Connecti","3 attempts, 0.13 s, SdkClientException: Unable to execute HTTP request: Connecti"
+software.amazon.awssdk:sqs,2.57.13,2.58.0,minor,2026-11-11,read,failure,stall: attempts,"4 attempts, 120.33 s, SdkClientException: Unable to execute HTTP request: Read tim","3 attempts, 90.19 s, SdkClientException: Unable to execute HTTP request: Read tim"
+software.amazon.awssdk:sqs,2.23.21,2.24.13,minor,2024-02-28,write,request,0: header x-amz-content-sha256,None,UUIDUUID
+software.amazon.awssdk:sqs,2.28.29,2.29.52,minor,2025-01-14,write,request,0: header x-amzn-query-mode,None,true
+software.amazon.awssdk:sqs,2.57.13,2.58.0,minor,2026-11-11,write,failure,503: attempts,"4 attempts, 0.31 s, SqsException: Service returned HTTP status code 503 (Service","3 attempts, 0.18 s, SqsException: Service returned HTTP status code 503 (Service"
+software.amazon.awssdk:sqs,2.57.13,2.58.0,minor,2026-11-11,write,failure,429_ra: attempts,"4 attempts, 6.08 s, SqsException: Service returned HTTP status code 429 (Service","3 attempts, 1.43 s, SqsException: Service returned HTTP status code 429 (Service"
+software.amazon.awssdk:sqs,2.57.13,2.58.0,minor,2026-11-11,write,failure,reset: attempts,"4 attempts, 0.34 s, SdkClientException: Unable to execute HTTP request: Connecti","3 attempts, 0.13 s, SdkClientException: Unable to execute HTTP request: Connecti"
+software.amazon.awssdk:sqs,2.57.13,2.58.0,minor,2026-11-11,write,failure,stall: attempts,"4 attempts, 120.57 s, SdkClientException: Unable to execute HTTP request: Read tim","3 attempts, 90.17 s, SdkClientException: Unable to execute HTTP request: Read tim"

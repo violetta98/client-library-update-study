@@ -1,0 +1,3 @@
+{"relations": [{"uniqueConstraints": [{"name": "PK", "determinants": ["\"ID\""], "isPrimaryKey": true}], "otherFunctionalDependencies": [], "foreignKeys": [],
+  "columns": [{"name": "\"ID\"", "datatype": "NUMBER", "isNullable": false}], "name": ["\"BOOKS\""]}],
+ "metadata": {"dbmsProductName": "Snowflake", "dbmsVersion": "7", "driverName": "Snowflake", "driverVersion": "3.13.26", "quotationString": "\"", "extractionTime": "2026-12-28T00:00:00"}}

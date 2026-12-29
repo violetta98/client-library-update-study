@@ -1,0 +1,24 @@
+--- a/data-prepper-plugins/dynamodb-source-coordination-store/src/main/java/org/opensearch/dataprepper/plugins/sourcecoordinator/dynamodb/DynamoDbClientFactory.java
++++ b/data-prepper-plugins/dynamodb-source-coordination-store/src/main/java/org/opensearch/dataprepper/plugins/sourcecoordinator/dynamodb/DynamoDbClientFactory.java
+@@ -23,11 +23,8 @@
+ 
+ public class DynamoDbClientFactory {
+ 
+-    /**
+-     * Set to infinite retries for ProvisionedThroughputExceededException.
+-     * All other retryable exceptions will retry 10 times due to {@link DdbClientCustomRetryCondition}
+-     */
+-    private static final int DYNAMO_CLIENT_RETRIES = Integer.MAX_VALUE;
++    private static final int DYNAMO_CLIENT_RETRIES = 0;
++    private static final Duration DYNAMO_CLIENT_ATTEMPT_TIMEOUT = Duration.ofSeconds(5);
+     private static final long DYNAMO_CLIENT_BASE_BACKOFF_MILLIS = 1000L;
+     private static final long DYNAMO_CLIENT_MAX_BACKOFF_MILLIS = 60000L;
+ 
+@@ -56,6 +53,7 @@
+ 
+         return ClientOverrideConfiguration.builder()
+                 .retryPolicy(retryPolicy)
++                .apiCallAttemptTimeout(DYNAMO_CLIENT_ATTEMPT_TIMEOUT)
+                 .build();
+     }
+ 

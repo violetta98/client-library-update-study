@@ -1,0 +1,339 @@
+publisher,language,library,changed,updates
+Alibaba,java,com.alibaba:dashscope-sdk-java,2,24
+Alibaba,java,com.aliyun.oss:aliyun-sdk-oss,0,9
+Alibaba,java,com.aliyun:aliyun-java-sdk-core,0,3
+Alibaba,java,com.aliyun:dysmsapi20170525,0,11
+Amazon,go,github.com/aws/aws-sdk-go-v2/service/s3,1,39
+Amazon,go,github.com/aws/aws-sdk-go-v2/service/sqs,5,39
+Amazon,go,github.com/aws/aws-sdk-go-v2/service/sso,1,39
+Amazon,go,github.com/aws/aws-sdk-go-v2/service/sts,1,39
+Amazon,java,com.amazonaws:aws-java-sdk-s3,0,1
+Amazon,java,com.amazonaws:aws-java-sdk-sqs,1,1
+Amazon,java,software.amazon.awssdk:dynamodb,2,39
+Amazon,java,software.amazon.awssdk:s3,2,39
+Amazon,java,software.amazon.awssdk:ses,2,39
+Amazon,java,software.amazon.awssdk:sqs,3,39
+Amazon,node,@aws-sdk/client-dynamodb,1,39
+Amazon,node,@aws-sdk/client-s3,0,39
+Amazon,node,@aws-sdk/client-sns,0,39
+Amazon,node,@aws-sdk/client-sqs,0,39
+Amazon,python,botocore,2,32
+Anthropic,go,github.com/anthropics/anthropic-sdk-go,1,39
+Anthropic,java,com.anthropic:anthropic-java,1,39
+Anthropic,node,@anthropic-ai/sdk,1,39
+Anthropic,python,anthropic,1,39
+Bugsnag,go,github.com/bugsnag/bugsnag-go,0,11
+Bugsnag,node,@bugsnag/node,2,30
+ClickHouse,java,com.clickhouse:clickhouse-jdbc,4,8
+ClickHouse,node,@clickhouse/client,4,32
+Cloudflare,go,github.com/cloudflare/cloudflare-go,3,39
+Cloudflare,node,cloudflare,1,25
+Contentful,node,contentful,1,39
+Contentful,node,contentful-management,0,39
+Databricks,python,databricks-sdk,1,39
+Databricks,python,mlflow-skinny,2,39
+Datadog,node,@datadog/datadog-api-client,0,39
+Datadog,python,datadog,1,22
+Datadog,python,datadog-api-client,0,39
+Docker,go,github.com/docker/docker,3,17
+Docker,python,docker,0,8
+E2B,node,e2b,5,39
+E2B,python,e2b,8,39
+Elastic,go,github.com/elastic/go-elasticsearch,3,38
+Elastic,java,co.elastic.clients:elasticsearch-java,3,28
+Elastic,java,org.elasticsearch.client:elasticsearch-rest-client,0,39
+Elastic,java,org.elasticsearch.client:elasticsearch-rest-high-level-client,1,12
+Elastic,node,@elastic/elasticsearch,8,38
+Elastic,python,elasticsearch,6,38
+ElevenLabs,node,@elevenlabs/elevenlabs-js,0,39
+ElevenLabs,python,elevenlabs,1,39
+Exa,node,exa-js,2,39
+Exa,python,exa-py,2,39
+Firecrawl,node,@mendable/firecrawl-js,0,39
+Firecrawl,python,firecrawl-py,0,39
+Google,go,cloud.google.com/go/bigquery,0,39
+Google,go,cloud.google.com/go/storage,0,39
+Google,go,cloud.google.com/go/translate,0,23
+Google,go,github.com/google/go-containerregistry,7,21
+Google,go,github.com/google/go-github,0,38
+Google,go,google.golang.org/api,0,38
+Google,go,google.golang.org/genai,0,39
+Google,java,com.google.cloud:google-cloud-bigquery,1,39
+Google,java,com.google.cloud:google-cloud-storage,0,39
+Google,java,com.google.cloud:google-cloud-translate,0,39
+Google,java,com.google.genai:google-genai,0,39
+Google,java,com.google.http-client:google-http-client,0,16
+Google,node,@google-cloud/bigquery,2,34
+Google,node,@google-cloud/storage,3,39
+Google,node,@google/genai,1,39
+Google,node,gaxios,1,27
+Google,node,googleapis,0,39
+Google,node,teeny-request,0,10
+Google,python,google-api-python-client,0,39
+Google,python,google-cloud-bigquery,0,39
+Google,python,google-cloud-storage,2,38
+Google,python,google-cloud-translate,0,28
+Google,python,google-genai,0,39
+Groq,node,groq-sdk,1,39
+Groq,python,groq,1,39
+HashiCorp,go,github.com/hashicorp/consul/api,3,32
+HashiCorp,go,github.com/hashicorp/go-retryablehttp,0,1
+HashiCorp,go,github.com/hashicorp/go-tfe,1,39
+HashiCorp,go,github.com/hashicorp/vault/api,1,19
+HubSpot,node,@hubspot/api-client,3,39
+HubSpot,python,hubspot-api-client,0,28
+Hugging Face,python,gradio-client,5,39
+Hugging Face,python,huggingface-hub,4,39
+InfluxData,java,com.influxdb:influxdb-client-java,1,39
+InfluxData,python,influxdb-client,2,39
+Kubernetes,go,k8s.io/client-go,1,23
+Kubernetes,java,io.kubernetes:client-java,2,20
+Kubernetes,node,@kubernetes/client-node,3,14
+Kubernetes,python,kubernetes,1,23
+LangChain,node,langsmith,3,16
+LangChain,python,langgraph-sdk,0,3
+LangChain,python,langsmith,2,18
+LangChain4j,java,dev.langchain4j:langchain4j-ollama,3,35
+LangChain4j,java,dev.langchain4j:langchain4j-open-ai,2,39
+LiveKit,node,livekit-server-sdk,5,26
+LiveKit,python,livekit-api,3,11
+Mailgun,go,github.com/mailgun/mailgun-go,0,39
+Mailgun,node,mailgun.js,4,40
+Meilisearch,go,github.com/meilisearch/meilisearch-go,2,23
+Meilisearch,node,meilisearch,0,39
+Meilisearch,python,meilisearch,4,32
+Microsoft,go,github.com/Azure/azure-sdk-for-go/sdk/azcore,0,27
+Microsoft,go,github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,2,12
+Microsoft,java,com.azure:azure-core-http-netty,2,16
+Microsoft,java,com.azure:azure-storage-blob,4,30
+Microsoft,java,com.microsoft.graph:microsoft-graph,0,39
+Microsoft,node,@azure/core-rest-pipeline,4,25
+Microsoft,node,@azure/cosmos,2,14
+Microsoft,node,@azure/storage-blob,3,30
+Microsoft,node,@microsoft/microsoft-graph-client,0,3
+Microsoft,node,azure-devops-node-api,0,17
+Microsoft,node,typed-rest-client,0,6
+Microsoft,python,azure-appconfiguration,1,3
+Microsoft,python,azure-core,0,39
+Microsoft,python,azure-cosmos,6,13
+Microsoft,python,azure-data-tables,0,7
+Microsoft,python,azure-storage-blob,1,21
+Microsoft,python,azure-storage-file-datalake,1,20
+Microsoft,python,azure-storage-file-share,2,20
+Microsoft,python,azure-storage-queue,2,16
+Microsoft,python,microsoft-kiota-http,1,16
+Microsoft,python,msgraph-core,2,7
+MinIO,go,github.com/minio/minio-go/v7,1,5
+MinIO,java,io.minio:minio,4,10
+MinIO,node,minio,1,2
+MinIO,python,minio,1,4
+Mistral,node,@mistralai/mistralai,0,29
+Mistral,python,mistralai,5,39
+Mixpanel,node,mixpanel,0,14
+Mixpanel,python,mixpanel,2,12
+Okta,java,com.auth0:auth0,1,39
+Okta,node,@openfga/sdk,1,7
+Ollama,go,github.com/ollama/ollama,1,30
+Ollama,node,ollama,0,2
+Ollama,python,ollama,2,6
+OpenAI,go,github.com/openai/openai-go,0,39
+OpenAI,java,com.openai:openai-java,0,39
+OpenAI,node,openai,0,39
+OpenAI,python,openai,0,39
+OpenSearch,node,@opensearch-project/opensearch,0,26
+OpenSearch,python,opensearch-py,0,12
+OpenTelemetry,go,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,3,39
+OpenTelemetry,go,go.opentelemetry.io/otel/exporters/zipkin,0,39
+OpenTelemetry,java,io.opentelemetry:opentelemetry-exporter-otlp,2,38
+OpenTelemetry,node,@opentelemetry/exporter-metrics-otlp-http,3,39
+OpenTelemetry,node,@opentelemetry/exporter-trace-otlp-http,4,39
+OpenTelemetry,python,opentelemetry-exporter-otlp-proto-http,6,37
+Oracle,go,github.com/oracle/oci-go-sdk,0,39
+Oracle,python,oci,0,39
+Pinecone,node,@pinecone-database/pinecone,3,20
+Pinecone,python,pinecone,6,23
+PostHog,node,posthog-node,3,39
+PostHog,python,posthog,2,39
+Qiniu,go,github.com/qiniu/go-sdk,4,24
+Qiniu,java,com.qiniu:qiniu-java-sdk,6,17
+Redis,go,github.com/redis/go-redis/v9,1,24
+Redis,java,io.lettuce:lettuce-core,2,21
+Redis,java,redis.clients:jedis,0,26
+Redis,node,ioredis,2,30
+Redis,node,redis,1,24
+Redis,python,redis,2,25
+Resend,node,resend,0,39
+Resend,python,resend,0,39
+Sentry,go,github.com/getsentry/sentry-go,4,39
+Sentry,java,io.sentry:sentry,0,39
+Sentry,node,@sentry/node,1,39
+Sentry,python,sentry-sdk,1,39
+Slack,java,com.slack.api:slack-api-client,0,39
+Slack,node,@slack/web-api,1,39
+Slack,node,@slack/webhook,2,7
+Slack,python,slack-sdk,1,39
+Snowflake,go,github.com/snowflakedb/gosnowflake,4,21
+Snowflake,java,net.snowflake:snowflake-jdbc,5,22
+Stripe,go,github.com/stripe/stripe-go,0,39
+Stripe,java,com.stripe:stripe-java,1,39
+Stripe,node,stripe,1,39
+Stripe,python,stripe,1,39
+Supabase,node,@supabase/supabase-js,1,39
+Supabase,python,postgrest,5,27
+Supabase,python,storage3,1,26
+Supabase,python,supabase-auth,0,25
+Supabase,python,supabase-functions,2,23
+Svix,go,github.com/svix/svix-webhooks,3,39
+Svix,node,svix,1,39
+Svix,python,svix,1,39
+Tencent,go,github.com/tencentcloud/tencentcloud-sdk-go,0,2
+Tencent,java,com.tencentcloudapi:tencentcloud-sdk-java,0,2
+Twilio,go,github.com/sendgrid/sendgrid-go,0,11
+Twilio,node,@segment/analytics-node,3,9
+Twilio,node,@sendgrid/mail,0,10
+Twilio,python,sendgrid,0,11
+Vercel,node,@vercel/blob,4,40
+Vercel,node,@vercel/edge-config,0,7
+WorkOS,node,@workos-inc/node,1,39
+WorkOS,python,workos,1,39
+go code.gitea.io/sdk/gitea,go,code.gitea.io/sdk/gitea,1,12
+go github.com/andygrunwald/go-jira,go,github.com/andygrunwald/go-jira,0,4
+go github.com/bwmarrin/discordgo,go,github.com/bwmarrin/discordgo,4,9
+go github.com/digitalocean/godo,go,github.com/digitalocean/godo,0,39
+go github.com/fsouza/go-dockerclient,go,github.com/fsouza/go-dockerclient,0,7
+go github.com/go-resty/resty/v2,go,github.com/go-resty/resty/v2,0,15
+go github.com/go-telegram/bot,go,github.com/go-telegram/bot,3,38
+go github.com/gomodule/redigo,go,github.com/gomodule/redigo,0,2
+go github.com/gophercloud/gophercloud,go,github.com/gophercloud/gophercloud,0,39
+go github.com/hasura/go-graphql-client,go,github.com/hasura/go-graphql-client,0,15
+go github.com/hetznercloud/hcloud-go,go,github.com/hetznercloud/hcloud-go,1,38
+go github.com/imroc/req,go,github.com/imroc/req,0,20
+go github.com/ktrysmt/go-bitbucket,go,github.com/ktrysmt/go-bitbucket,1,7
+go github.com/larksuite/oapi-sdk-go,go,github.com/larksuite/oapi-sdk-go,0,15
+go github.com/linode/linodego,go,github.com/linode/linodego,1,38
+go github.com/michaelklishin/rabbit-hole,go,github.com/michaelklishin/rabbit-hole,1,19
+go github.com/mymmrac/telego,go,github.com/mymmrac/telego,1,38
+go github.com/ovh/go-ovh,go,github.com/ovh/go-ovh,0,10
+go github.com/rollbar/rollbar-go,go,github.com/rollbar/rollbar-go,1,1
+go github.com/sashabaranov/go-openai,go,github.com/sashabaranov/go-openai,2,38
+go github.com/slack-go/slack,go,github.com/slack-go/slack,0,30
+go github.com/valyala/fasthttp,go,github.com/valyala/fasthttp,1,39
+go github.com/vmware/govmomi,go,github.com/vmware/govmomi,0,34
+go github.com/vultr/govultr,go,github.com/vultr/govultr,2,39
+go gitlab.com/gitlab-org/api/client-go,go,gitlab.com/gitlab-org/api/client-go,0,39
+go oras.land/oras-go,go,oras.land/oras-go,1,7
+java ca.uhn.hapi.fhir:hapi-fhir-client,java,ca.uhn.hapi.fhir:hapi-fhir-client,0,27
+java com.braintreepayments.gateway:braintree-java,java,com.braintreepayments.gateway:braintree-java,0,39
+java com.cloudinary:cloudinary-http5,java,com.cloudinary:cloudinary-http5,1,8
+java com.ctrip.framework.apollo:apollo-client,java,com.ctrip.framework.apollo:apollo-client,1,6
+java com.github.binarywang:weixin-java-mp,java,com.github.binarywang:weixin-java-mp,2,9
+java com.github.docker-java:docker-java,java,com.github.docker-java:docker-java,0,5
+java com.github.pengrad:java-telegram-bot-api,java,com.github.pengrad:java-telegram-bot-api,0,39
+java com.huaweicloud:esdk-obs-java,java,com.huaweicloud:esdk-obs-java,0,6
+java com.konghq:unirest-java-core,java,com.konghq:unirest-java-core,1,14
+java com.mailjet:mailjet-client,java,com.mailjet:mailjet-client,3,8
+java com.maxmind.geoip2:geoip2,java,com.maxmind.geoip2:geoip2,2,14
+java com.restfb:restfb,java,com.restfb:restfb,1,39
+java com.squareup.okhttp3:okhttp,java,com.squareup.okhttp3:okhttp,0,15
+java io.fabric8:kubernetes-client,java,io.fabric8:kubernetes-client,4,38
+java io.github.openfeign:feign-core,java,io.github.openfeign:feign-core,0,38
+java io.ktor:ktor-client-cio-jvm,java,io.ktor:ktor-client-cio-jvm,0,13
+java io.micronaut:micronaut-http-client,java,io.micronaut:micronaut-http-client,0,30
+java io.projectreactor.netty:reactor-netty,java,io.projectreactor.netty:reactor-netty,1,6
+java io.vertx:vertx-web-client,java,io.vertx:vertx-web-client,0,10
+java io.zipkin.reporter2:zipkin-sender-okhttp3,java,io.zipkin.reporter2:zipkin-sender-okhttp3,0,11
+java org.apache.cxf:cxf-rt-rs-client,java,org.apache.cxf:cxf-rt-rs-client,4,7
+java org.apache.httpcomponents.client5:httpclient5,java,org.apache.httpcomponents.client5:httpclient5,0,7
+java org.apache.pulsar:pulsar-client-admin,java,org.apache.pulsar:pulsar-client-admin,2,14
+java org.apache.solr:solr-solrj,java,org.apache.solr:solr-solrj,3,21
+java org.asynchttpclient:async-http-client,java,org.asynchttpclient:async-http-client,1,6
+java org.eclipse.jetty:jetty-client,java,org.eclipse.jetty:jetty-client,0,3
+java org.gitlab4j:gitlab4j-api,java,org.gitlab4j:gitlab4j-api,0,18
+java org.glassfish.jersey.core:jersey-client,java,org.glassfish.jersey.core:jersey-client,0,21
+java org.jboss.resteasy:resteasy-client,java,org.jboss.resteasy:resteasy-client,0,14
+java org.keycloak:keycloak-admin-client,java,org.keycloak:keycloak-admin-client,9,21
+java org.kohsuke:github-api,java,org.kohsuke:github-api,3,39
+java org.redisson:redisson,java,org.redisson:redisson,5,39
+java org.springframework.vault:spring-vault-core,java,org.springframework.vault:spring-vault-core,3,7
+java org.springframework:spring-web,java,org.springframework:spring-web,0,7
+java org.telegram:telegrambots-client,java,org.telegram:telegrambots-client,0,26
+java org.web3j:core,java,org.web3j:core,0,12
+java se.michaelthelin.spotify:spotify-web-api-java,java,se.michaelthelin.spotify:spotify-web-api-java,5,26
+node @amplitude/analytics-node,node,@amplitude/analytics-node,3,10
+node @apollo/client,node,@apollo/client,2,18
+node @browserbasehq/sdk,node,@browserbasehq/sdk,1,35
+node @deepgram/sdk,node,@deepgram/sdk,0,39
+node @discordjs/rest,node,@discordjs/rest,1,18
+node @gitbeaker/rest,node,@gitbeaker/rest,0,38
+node @hapi/wreck,node,@hapi/wreck,0,4
+node @libsql/client,node,@libsql/client,4,14
+node @linear/sdk,node,@linear/sdk,0,39
+node @neondatabase/serverless,node,@neondatabase/serverless,0,8
+node @netlify/blobs,node,@netlify/blobs,1,33
+node @notionhq/client,node,@notionhq/client,0,39
+node @octokit/rest,node,@octokit/rest,1,37
+node @openrouter/sdk,node,@openrouter/sdk,2,19
+node @sanity/client,node,@sanity/client,1,39
+node @trpc/client,node,@trpc/client,1,38
+node @upstash/redis,node,@upstash/redis,4,39
+node @urql/core,node,@urql/core,4,25
+node ably,node,ably,2,32
+node algoliasearch,node,algoliasearch,1,39
+node axios,node,axios,0,39
+node cross-fetch,node,cross-fetch,0,4
+node dockerode,node,dockerode,0,3
+node ethers,node,ethers,1,27
+node got,node,got,0,35
+node graphql-request,node,graphql-request,2,22
+node inngest,node,inngest,0,39
+node jayson,node,jayson,0,11
+node jsforce,node,jsforce,4,14
+node ky,node,ky,1,34
+node langfuse,node,langfuse,2,39
+node make-fetch-happen,node,make-fetch-happen,0,13
+node minipass-fetch,node,minipass-fetch,0,7
+node needle,node,needle,0,13
+node node-fetch,node,node-fetch,0,4
+node node-fetch-native,node,node-fetch-native,0,7
+node notifications-node-client,node,notifications-node-client,2,13
+node ofetch,node,ofetch,1,6
+node openapi-fetch,node,openapi-fetch,1,17
+node plaid,node,plaid,0,34
+node postmark,node,postmark,4,11
+node superagent,node,superagent,0,14
+node typesense,node,typesense,4,25
+node undici,node,undici,0,39
+node viem,node,viem,0,39
+python aiohttp,python,aiohttp,1,7
+python atlassian-python-api,python,atlassian-python-api,2,39
+python chromadb,python,chromadb,2,7
+python cohere,python,cohere,10,39
+python gcloud-aio-auth,python,gcloud-aio-auth,1,12
+python gcsfs,python,gcsfs,3,39
+python httplib2,python,httplib2,0,9
+python httpx,python,httpx,0,18
+python hvac,python,hvac,1,9
+python jira,python,jira,5,7
+python kubernetes-asyncio,python,kubernetes-asyncio,2,22
+python launchdarkly-server-sdk,python,launchdarkly-server-sdk,1,34
+python line-bot-sdk,python,line-bot-sdk,0,37
+python looker-sdk,python,looker-sdk,0,39
+python notion-client,python,notion-client,0,18
+python office365-rest-python-client,python,office365-rest-python-client,3,7
+python portkey-ai,python,portkey-ai,7,18
+python pycurl,python,pycurl,0,5
+python pygithub,python,pygithub,1,21
+python python-gitlab,python,python-gitlab,0,39
+python python-telegram-bot,python,python-telegram-bot,1,38
+python qdrant-client,python,qdrant-client,0,21
+python reductoai,python,reductoai,3,26
+python requests,python,requests,0,11
+python simple-salesforce,python,simple-salesforce,0,1
+python tavily-python,python,tavily-python,1,3
+python trino,python,trino,7,35
+python tritonclient,python,tritonclient,0,39
+python turbopuffer,python,turbopuffer,1,39
+python urllib3,python,urllib3,0,10
+python voyageai,python,voyageai,3,5
+python web3,python,web3,1,39
+snowplow-tracker,python,snowplow-tracker,0,1

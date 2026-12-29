@@ -1,0 +1,97 @@
+library,version,operation,fault,status
+botocore,1.35.99,read,once_reset,same
+botocore,1.35.99,read,reset,same
+botocore,1.35.99,read,stall,same
+botocore,1.35.99,write,once_reset,same
+botocore,1.35.99,write,reset,same
+botocore,1.35.99,write,stall,same
+botocore,1.36.0,read,once_reset,no run with our server
+botocore,1.36.0,read,reset,no run with our server
+botocore,1.36.0,read,stall,no run with our server
+botocore,1.36.0,write,once_reset,no run with our server
+botocore,1.36.0,write,reset,no run with our server
+botocore,1.36.0,write,stall,no run with our server
+botocore,1.43.127,read,once_reset,same
+botocore,1.43.127,read,reset,same
+botocore,1.43.127,read,stall,same
+botocore,1.43.127,write,once_reset,same
+botocore,1.43.127,write,reset,same
+botocore,1.43.127,write,stall,same
+botocore,1.44.0,read,once_reset,no run with our server
+botocore,1.44.0,read,reset,same
+botocore,1.44.0,read,stall,same
+botocore,1.44.0,write,once_reset,no run with our server
+botocore,1.44.0,write,reset,same
+botocore,1.44.0,write,stall,same
+elasticsearch,7.17.1,read,once_reset,no run with our server
+elasticsearch,7.17.1,read,reset,no run with our server
+elasticsearch,7.17.1,read,stall,no run with our server
+elasticsearch,7.17.1,write,once_reset,no run with our server
+elasticsearch,7.17.1,write,reset,no run with our server
+elasticsearch,7.17.1,write,stall,no run with our server
+elasticsearch,8.0.0,read,once_reset,no run with our server
+elasticsearch,8.0.0,read,reset,no run with our server
+elasticsearch,8.0.0,read,stall,no run with our server
+elasticsearch,8.0.0,write,once_reset,no run with our server
+elasticsearch,8.0.0,write,reset,no run with our server
+elasticsearch,8.0.0,write,stall,no run with our server
+elasticsearch,8.19.3,read,once_reset,same
+elasticsearch,8.19.3,read,reset,same
+elasticsearch,8.19.3,read,stall,same
+elasticsearch,8.19.3,write,once_reset,same
+elasticsearch,8.19.3,write,reset,same
+elasticsearch,8.19.3,write,stall,same
+elasticsearch,9.0.5,read,once_reset,different
+elasticsearch,9.0.5,read,reset,same
+elasticsearch,9.0.5,read,stall,same
+elasticsearch,9.0.5,write,once_reset,different
+elasticsearch,9.0.5,write,reset,same
+elasticsearch,9.0.5,write,stall,same
+elasticsearch,9.5.1,read,once_reset,different
+elasticsearch,9.5.1,read,reset,same
+elasticsearch,9.5.1,read,stall,same
+elasticsearch,9.5.1,write,once_reset,different
+elasticsearch,9.5.1,write,reset,same
+elasticsearch,9.5.1,write,stall,same
+elasticsearch,9.6.0,read,once_reset,no run with our server
+elasticsearch,9.6.0,read,reset,no run with our server
+elasticsearch,9.6.0,read,stall,same
+elasticsearch,9.6.0,write,once_reset,no run with our server
+elasticsearch,9.6.0,write,reset,no run with our server
+elasticsearch,9.6.0,write,stall,same
+minio,7.0.1,read,once_reset,no run with our server
+minio,7.0.1,read,reset,no run with our server
+minio,7.0.1,read,stall,same
+minio,7.0.1,write,once_reset,no run with our server
+minio,7.0.1,write,reset,no run with our server
+minio,7.0.1,write,stall,same
+minio,7.0.2,read,once_reset,no run with our server
+minio,7.0.2,read,reset,no run with our server
+minio,7.0.2,read,stall,same
+minio,7.0.2,write,once_reset,no run with our server
+minio,7.0.2,write,reset,no run with our server
+minio,7.0.2,write,stall,same
+redis,5.3.0,read,once_reset,same
+redis,5.3.0,read,reset,same
+redis,5.3.0,read,stall,no run with our server
+redis,5.3.0,write,once_reset,same
+redis,5.3.0,write,reset,same
+redis,5.3.0,write,stall,no run with our server
+redis,6.0.0,read,once_reset,same
+redis,6.0.0,read,reset,same
+redis,6.0.0,read,stall,same
+redis,6.0.0,write,once_reset,same
+redis,6.0.0,write,reset,same
+redis,6.0.0,write,stall,same
+redis,7.4.1,read,once_reset,same
+redis,7.4.1,read,reset,same
+redis,7.4.1,read,stall,same
+redis,7.4.1,write,once_reset,same
+redis,7.4.1,write,reset,same
+redis,7.4.1,write,stall,same
+redis,8.0.1,read,once_reset,same
+redis,8.0.1,read,reset,same
+redis,8.0.1,read,stall,same
+redis,8.0.1,write,once_reset,same
+redis,8.0.1,write,reset,same
+redis,8.0.1,write,stall,same

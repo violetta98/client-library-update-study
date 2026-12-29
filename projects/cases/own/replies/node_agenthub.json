@@ -1,0 +1,11 @@
+{
+ "body": [
+  [
+   "",
+   "event: interaction.created\ndata: {\"event_type\": \"interaction.created\", \"interaction\": {\"id\": \"1\", \"status\": \"in_progress\"}}\n\nevent: step.start\ndata: {\"event_type\": \"step.start\", \"index\": 0, \"step\": {\"type\": \"model_output\"}}\n\nevent: step.delta\ndata: {\"event_type\": \"step.delta\", \"index\": 0, \"delta\": {\"type\": \"text\", \"text\": \"a\"}}\n\nevent: step.stop\ndata: {\"event_type\": \"step.stop\", \"index\": 0}\n\nevent: interaction.completed\ndata: {\"event_type\": \"interaction.completed\", \"interaction\": {\"id\": \"1\", \"status\": \"completed\", \"usage\": {\"total_input_tokens\": 1, \"total_output_tokens\": 1}}}\n\nevent: done\ndata: [DONE]\n\n"
+  ]
+ ],
+ "headers": {
+  "Content-Type": "text/event-stream"
+ }
+}

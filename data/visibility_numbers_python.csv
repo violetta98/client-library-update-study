@@ -1,0 +1,198 @@
+id,library,old,new,kind
+python-001,aiohttp,3.9.5,3.10.0,attempts
+python-002,anthropic,1.17.0,2.0.0,request
+python-003,atlassian-python-api,3.41.16,3.41.18,attempts
+python-004,atlassian-python-api,3.41.16,3.41.19,attempts
+python-005,atlassian-python-api,4.0.7,5.0.0,attempts
+python-006,azure-appconfiguration,1.8.1,1.9.0,request
+python-007,azure-cosmos,4.14.1,4.14.2,request
+python-008,azure-cosmos,4.2.0,4.3.0,request
+python-009,azure-cosmos,4.3.1,4.4.0,attempts
+python-010,azure-cosmos,4.5.1,4.6.0,attempts
+python-011,azure-cosmos,4.7.0,4.8.0,attempts
+python-012,azure-cosmos,4.9.0,4.14.0,attempts
+python-013,azure-cosmos,4.9.0,4.14.0,request
+python-014,azure-cosmos,4.9.0,4.14.0,waiting limit
+python-015,azure-cosmos,4.9.0,4.15.0,attempts
+python-016,azure-storage-blob,12.13.1,12.14.0,attempts
+python-017,azure-storage-file-datalake,12.8.0,12.9.0,attempts
+python-018,azure-storage-file-share,12.26.0,12.27.0,request
+python-019,azure-storage-file-share,12.9.0,12.10.0,attempts
+python-020,azure-storage-queue,12.17.0,12.18.0,request
+python-021,azure-storage-queue,12.4.0,12.5.0,attempts
+python-022,botocore,1.35.99,1.36.0,request
+python-023,botocore,1.43.127,1.44.0,attempts
+python-024,chromadb,0.6.3,1.0.0,request
+python-025,chromadb,1.1.1,1.2.0,request
+python-026,cohere,4.50,4.51,attempts
+python-027,cohere,4.51,4.52,request
+python-028,cohere,4.52,4.53,request
+python-029,cohere,4.53,4.54,request
+python-030,cohere,4.54,4.55,request
+python-031,cohere,4.55,4.56,request
+python-032,cohere,4.57,5.0.0,attempts
+python-033,cohere,4.57,5.0.0,request
+python-034,cohere,5.1.1,5.1.2,waiting limit
+python-035,cohere,5.20.4,5.20.5,attempts
+python-036,cohere,5.6.2,5.8.0,request
+python-037,databricks-sdk,0.162.0,0.163.0,attempts
+python-038,datadog,0.44.0,0.45.0,request
+python-039,discord-py,2.4.0,2.5.0,attempts
+python-040,e2b,2.28.0,2.28.1,waiting limit
+python-041,e2b,2.41.0,2.42.0,request
+python-042,e2b,2.45.0,2.45.1,waiting limit
+python-043,e2b,2.49.0,2.49.1,attempts
+python-044,e2b,2.50.0,2.51.0,request
+python-045,e2b,2.51.0,2.52.0,attempts
+python-046,e2b,2.59.0,2.60.0,attempts
+python-047,e2b,2.67.0,2.67.1,waiting limit
+python-048,elasticsearch,7.13.4,7.14.0,request
+python-049,elasticsearch,7.15.2,7.16.0,request
+python-050,elasticsearch,7.17.1,8.0.0,attempts
+python-051,elasticsearch,7.17.1,8.0.0,request
+python-052,elasticsearch,8.19.3,9.0.5,request
+python-053,elasticsearch,8.19.3,9.2.1,request
+python-054,elasticsearch,9.5.1,9.6.0,waiting limit
+python-055,elevenlabs,2.58.0,2.59.0,attempts
+python-056,exa-py,1.16.1,2.0.0,request
+python-057,exa-py,2.25.0,2.26.0,waiting limit
+python-058,gcloud-aio-auth,5.3.2,5.4.0,attempts
+python-059,gcsfs,2024.2.0,2024.3.1,request
+python-060,gcsfs,2024.6.1,2024.9.0.post1,attempts
+python-061,gcsfs,2026.8.2,2026.12.0,attempts
+python-062,gcsfs,2026.8.2,2026.12.0,request
+python-063,google-cloud-storage,2.1.0,2.3.0,attempts
+python-064,google-cloud-storage,2.1.0,2.3.0,request
+python-065,google-cloud-storage,2.19.0,3.0.0,attempts
+python-066,google-generativeai,0.2.1,0.2.2,request
+python-067,google-generativeai,0.2.2,0.3.0,attempts
+python-068,google-generativeai,0.2.2,0.3.0,waiting limit
+python-069,google-generativeai,0.5.3,0.5.4,attempts
+python-070,google-generativeai,0.5.3,0.5.4,waiting limit
+python-071,google-generativeai,0.6.0,0.7.0,request
+python-072,gradio-client,0.14.0,0.15.0,request
+python-073,gradio-client,0.16.3,0.16.4,request
+python-074,gradio-client,0.17.0,1.0.1,request
+python-075,gradio-client,0.6.1,0.7.0,request
+python-076,gradio-client,0.7.1,0.7.2,waiting limit
+python-077,gradio-client,0.8.1,0.9.0,request
+python-078,groq,0.30.0,0.31.0,request
+python-079,huggingface-hub,1.31.0,1.32.0,request
+python-080,huggingface-hub,1.4.1,1.5.0,waiting limit
+python-081,huggingface-hub,2.6.0,2.7.0,request
+python-082,huggingface-hub,2.7.0,2.8.0,attempts
+python-083,hvac,0.11.0,0.11.2,request
+python-084,influxdb-client,1.16.0,1.17.0,waiting limit
+python-085,influxdb-client,1.36.1,1.37.0,request
+python-086,jira,3.0.1,3.1.1,attempts
+python-087,jira,3.0.1,3.1.1,request
+python-088,jira,3.1.1,3.3.0,request
+python-089,jira,3.4.0,3.4.1,request
+python-090,jira,3.4.1,3.5.0,attempts
+python-091,jira,3.5.2,3.6.0,request
+python-092,kubernetes,36.0.3,37.0.0,request
+python-093,kubernetes-asyncio,30.1.1,30.3.0,attempts
+python-094,kubernetes-asyncio,31.1.1,32.0.0,waiting limit
+python-095,langsmith,0.7.5,0.7.6,waiting limit
+python-096,launchdarkly-server-sdk,9.17.0,9.18.0,attempts
+python-097,livekit-api,0.2.1,0.3.0,waiting limit
+python-098,livekit-api,0.8.2,1.0.2,waiting limit
+python-099,livekit-api,2.0.1,2.1.0,waiting limit
+python-100,meilisearch,0.14.2,0.19.0,request
+python-101,meilisearch,0.17.0,0.18.0,request
+python-102,meilisearch,0.26.0,0.27.0,request
+python-103,meilisearch,0.8.3,0.9.0,request
+python-104,microsoft-kiota-http,1.6.2,1.6.3,attempts
+python-105,minio,6.0.2,7.0.0,request
+python-106,minio,7.0.1,7.0.2,attempts
+python-107,mistralai,0.4.2,1.0.0,attempts
+python-108,mistralai,0.4.2,1.0.0,request
+python-109,mistralai,0.4.2,1.0.0,waiting limit
+python-110,mistralai,1.0.3,1.1.0,request
+python-111,mistralai,1.2.5,1.2.6,request
+python-112,mistralai,2.2.0,2.3.0,waiting limit
+python-113,mistralai,2.4.3,2.4.13,waiting limit
+python-114,mixpanel,4.6.0,4.7.0,attempts
+python-115,mixpanel,4.8.4,4.9.0,attempts
+python-116,mlflow-skinny,2.19.0,2.20.0,attempts
+python-117,mlflow-skinny,3.17.2,3.18.0,attempts
+python-118,msgraph-core,0.2.0,0.2.2,request
+python-119,msgraph-core,0.2.0,0.2.2,waiting limit
+python-120,msgraph-core,0.2.2,1.0.0,request
+python-121,office365-rest-python-client,2.4.2,2.4.3,request
+python-122,office365-rest-python-client,2.6.2,3.0.0,request
+python-123,office365-rest-python-client,3.3.0,3.3.1,waiting limit
+python-124,ollama,0.2.1,0.3.0,request
+python-125,ollama,0.3.3,0.6.2,request
+python-126,opentelemetry-exporter-otlp-proto-http,1.11.1,1.12.0,attempts
+python-127,opentelemetry-exporter-otlp-proto-http,1.13.0,1.14.0,attempts
+python-128,opentelemetry-exporter-otlp-proto-http,1.32.1,1.33.0,attempts
+python-129,opentelemetry-exporter-otlp-proto-http,1.34.1,1.35.0,attempts
+python-130,opentelemetry-exporter-otlp-proto-http,1.39.1,1.40.0,attempts
+python-131,opentelemetry-exporter-otlp-proto-http,1.44.0,1.45.0,attempts
+python-132,pinecone,4.1.2,5.0.0,request
+python-133,pinecone,5.4.2,6.0.0,request
+python-134,pinecone,6.0.2,7.0.0,attempts
+python-135,pinecone,8.1.2,9.0.0,attempts
+python-136,pinecone,8.1.2,9.0.0,request
+python-137,pinecone,9.0.1,9.1.0,attempts
+python-138,pinecone,9.1.0,10.0.0,request
+python-139,portkey-ai,1.10.1,1.10.2,attempts
+python-140,portkey-ai,1.10.5,1.11.0,attempts
+python-141,portkey-ai,1.14.4,1.15.0,request
+python-142,portkey-ai,1.7.0,1.7.1,attempts
+python-143,portkey-ai,1.7.0,1.7.1,request
+python-144,portkey-ai,1.7.0,1.7.1,waiting limit
+python-145,portkey-ai,1.8.6,1.8.7,request
+python-146,portkey-ai,1.9.4,1.9.10,request
+python-147,postgrest,0.16.3,0.16.4,waiting limit
+python-148,postgrest,0.19.1,0.19.3,request
+python-149,postgrest,2.21.1,2.22.0,waiting limit
+python-150,postgrest,2.28.3,2.29.0,attempts
+python-151,postgrest,2.33.0,2.34.0,attempts
+python-152,postgrest,2.33.0,2.34.0,waiting limit
+python-153,posthog,7.82.2,7.83.0,request
+python-154,posthog,7.91.4,8.0.0,attempts
+python-155,posthog,7.91.4,8.0.0,request
+python-156,pygithub,1.59.1,2.1.0.post0,attempts
+python-157,python-telegram-bot,13.15,20.0,request
+python-158,redis,5.3.0,6.0.0,attempts
+python-159,redis,7.4.1,8.0.1,attempts
+python-160,redis,7.4.1,8.0.1,request
+python-161,reductoai,0.12.0,0.13.0,request
+python-162,reductoai,0.5.0,0.6.0,attempts
+python-163,reductoai,0.8.0,0.9.0,request
+python-164,sentry-sdk,2.77.0,3.0.2,request
+python-165,slack-sdk,3.47.0,3.48.0,request
+python-166,storage3,0.5.0,0.5.1,waiting limit
+python-167,storage3,0.5.2,0.5.3,request
+python-168,stripe,10.12.0,11.0.0,attempts
+python-169,supabase-functions,0.4.7,0.5.0,waiting limit
+python-170,supabase-functions,2.32.0,2.33.0,waiting limit
+python-171,svix,2.8.0,2.9.0,attempts
+python-172,tavily-python,0.7.6,0.7.7,request
+python-173,trino,0.304.0,0.305.0,request
+python-174,trino,0.320.0,0.321.0,request
+python-175,trino,0.329.0,0.330.0,attempts
+python-176,trino,0.331.0,0.332.0,request
+python-177,trino,0.333.0,0.334.0,request
+python-178,trino,0.337.0,0.338.0,request
+python-179,trino,0.338.0,0.339.0,request
+python-180,turbopuffer,2.1.0,2.2.0,request
+python-181,twilio,9.3.8,9.4.1,request
+python-182,voyageai,0.2.1,0.2.2,request
+python-183,voyageai,0.3.1,0.3.2,request
+python-184,voyageai,0.6.0,0.6.1,request
+python-185,web3,6.20.2,7.0.0,attempts
+python-186,web3,6.20.2,7.0.0,waiting limit
+python-187,workos,5.46.0,6.0.0,attempts
+python-188,workos,5.46.0,6.0.0,request
+python-189,elasticsearch,8.19.3,9.0.0,request
+python-190,gcsfs,2026.10.1,2026.12.0,attempts
+python-191,gcsfs,2026.10.1,2026.12.0,request
+python-192,portkey-ai,1.1.7,1.10.0,request
+python-193,redis,7.4.1,8.0.0,attempts
+python-194,redis,7.4.1,8.0.0,request
+python-195,sentry-sdk,2.77.0,3.0.0,request
+python-196,google-cloud-storage,2.19.0,3.0.0,request
+python-197,mixpanel,4.6.0,4.7.0,request

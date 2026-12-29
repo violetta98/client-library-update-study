@@ -1,0 +1,419 @@
+language,library,selected,author,result,reason
+go,k8s.io/client-go,yes,yes,agree,
+go,cloud.google.com/go/certificatemanager,no,yes,stays out,"gRPC is the default, HTTP only by a separate constructor; the study measures defaults"
+node,@aws-sdk/client-sns,yes,yes,agree,
+python,browser-harness,no,no,agree,
+java,com.anthropic:anthropic-java,yes,yes,agree,
+python,kfp,no,no,agree,
+go,github.com/linode/linodego,yes,yes,agree,
+java,dev.langchain4j:langchain4j-open-ai,yes,yes,agree,
+python,weasel,no,no,agree,
+java,com.github.wechatpay-apiv3:wechatpay-apache-httpclient,no,yes,stays out,"fits the criteria, but answers must be signed with a key of the service"
+node,ollama,yes,yes,agree,
+python,notebook,no,no,agree,
+python,modal,no,no,agree,
+python,msgraph-core,yes,yes,agree,
+go,go.opentelemetry.io/otel/exporters/zipkin,yes,yes,agree,
+python,pywebpush,no,yes,missed,the address comes with each subscription and may be HTTP; the recorded reason was wrong
+go,cloud.google.com/go/artifactregistry,no,yes,stays out,"gRPC is the default, HTTP only by a separate constructor; the study measures defaults"
+java,io.minio:minio,yes,yes,agree,
+java,com.braintreepayments.gateway:braintree-java,yes,yes,agree,
+python,google-cloud-storage-control,no,no,agree,
+python,bokeh,no,no,agree,
+go,github.com/go-telegram/bot,yes,yes,agree,
+java,com.influxdb:influxdb-client-java,yes,yes,agree,
+python,poetry,no,no,agree,
+go,cloud.google.com/go/dataflow,no,yes,stays out,"gRPC is the default, HTTP only by a separate constructor; the study measures defaults"
+node,@octokit/rest,yes,yes,agree,
+python,azure-ai-projects,no,yes,stays out,"fits the criteria, but sends its token only over HTTPS"
+python,mistralai,yes,yes,agree,
+go,cloud.google.com/go/vpcaccess,no,yes,stays out,"gRPC is the default, HTTP only by a separate constructor; the study measures defaults"
+go,cloud.google.com/go/networkconnectivity,no,no,agree,
+python,ray,no,no,agree,
+go,github.com/aws/aws-sdk-go-v2/service/ssooidc,no,yes,missed,"left out as a helper for credentials, although the similar sso and sts are in the study"
+node,@azure/core-rest-pipeline,yes,no,general client,"sends any request, no service of its own"
+python,google-cloud-bigtable,no,no,agree,
+go,cloud.google.com/go/spanner,no,no,agree,
+python,tavily-python,yes,yes,agree,
+node,dockerode,yes,yes,agree,
+python,azure-storage-blob,yes,yes,agree,
+java,com.aliyun:aliyun-java-sdk-core,yes,yes,agree,
+java,org.eclipse.jetty:jetty-client,yes,no,general client,"sends any request, no service of its own"
+node,aws-sdk,yes,yes,agree,
+python,ipykernel,no,no,agree,
+go,github.com/google/certificate-transparency-go,no,no,agree,
+go,cloud.google.com/go/filestore,no,yes,stays out,"gRPC is the default, HTTP only by a separate constructor; the study measures defaults"
+python,pygithub,yes,yes,agree,
+node,minio,yes,yes,agree,
+python,python-telegram-bot,yes,yes,agree,
+go,github.com/elastic/go-elasticsearch,yes,yes,agree,
+go,cloud.google.com/go/clouddms,no,no,agree,
+python,distributed,no,no,agree,
+python,opentelemetry-exporter-otlp-proto-http,yes,yes,agree,
+python,reductoai,yes,yes,agree,
+python,docker,yes,yes,agree,
+python,databricks-connect,no,no,agree,
+python,supabase-functions,yes,yes,agree,
+python,google-cloud-workflows,no,no,agree,
+python,responses,no,no,agree,
+python,workos,yes,yes,agree,
+python,sendgrid,yes,yes,agree,
+python,google-cloud-dataform,no,no,agree,
+python,svix,yes,yes,agree,
+python,posthog,yes,yes,agree,
+python,python-gitlab,yes,yes,agree,
+python,google-ai-generativelanguage,no,no,agree,
+python,webdriver-manager,no,no,agree,
+python,launchdarkly-server-sdk,yes,yes,agree,
+python,meilisearch,yes,yes,agree,
+python,kubernetes-asyncio,yes,yes,agree,
+python,ollama,yes,yes,agree,
+python,aiohttp,yes,no,general client,"sends any request, no service of its own"
+python,datadog,yes,yes,agree,
+python,cachecontrol,no,no,agree,
+python,firecrawl-py,yes,yes,agree,
+python,hubspot-api-client,yes,yes,agree,
+python,postgrest,yes,yes,agree,
+python,google-genai,yes,yes,agree,
+python,sentry-sdk,yes,yes,agree,
+python,mixpanel,yes,yes,agree,
+python,datadog-api-client,yes,yes,agree,
+python,turbopuffer,yes,yes,agree,
+python,google-cloud-speech,no,no,agree,
+python,ultralytics,no,no,agree,
+python,e2b,yes,yes,agree,
+python,google-ads,no,no,agree,
+python,redis,yes,yes,agree,
+python,minio,yes,yes,agree,
+python,sphinx,no,no,agree,
+python,clickhouse-connect,no,yes,stays out,answers come in a format of its own
+python,gcsfs,yes,yes,agree,
+python,exa-py,yes,yes,agree,
+python,elevenlabs,yes,yes,agree,
+python,yfinance,no,no,agree,
+python,pydata-google-auth,no,no,agree,
+python,requests,yes,no,general client,"sends any request, no service of its own"
+python,azure-storage-file-datalake,yes,yes,agree,
+python,mcp,no,no,agree,
+python,web3,yes,yes,agree,
+python,huggingface-hub,yes,yes,agree,
+python,httpx,yes,no,general client,"sends any request, no service of its own"
+python,gcloud-aio-auth,yes,no,stays in,its session sends requests to any address
+python,portkey-ai,yes,yes,agree,
+python,groq,yes,yes,agree,
+python,mlflow-skinny,yes,yes,agree,
+python,jira,yes,yes,agree,
+python,terminado,no,no,agree,
+python,langgraph-sdk,yes,yes,agree,
+python,storage3,yes,yes,agree,
+python,discord-py,yes,no,left out,the address of the service is fixed in the library
+python,pinecone,yes,yes,agree,
+python,botocore,yes,yes,agree,
+python,google-cloud-kms,no,no,agree,
+python,geoip2,no,yes,stays out,sends requests only over HTTPS
+python,google-cloud-firestore,no,no,agree,
+python,azure-core,yes,no,general client,"sends any request, no service of its own"
+python,qdrant-client,yes,yes,agree,
+python,databricks-sdk,yes,yes,agree,
+python,azure-storage-queue,yes,yes,agree,
+python,google-cloud-redis,no,no,agree,
+python,cohere,yes,yes,agree,
+python,opensearch-py,yes,yes,agree,
+python,urllib3,yes,no,general client,"sends any request, no service of its own"
+python,supabase-auth,yes,yes,agree,
+python,aioresponses,no,no,agree,
+python,anthropic,yes,yes,agree,
+python,gradio-client,yes,yes,agree,
+python,azure-keyvault-secrets,no,yes,stays out,sends its token only over HTTPS
+python,livekit-api,yes,yes,agree,
+python,google-cloud-bigquery,yes,yes,agree,
+python,looker-sdk,yes,yes,agree,
+python,oci,yes,yes,agree,
+python,twilio,yes,unsure,left out,the address of the service is fixed in the library
+python,fastapi-sso,no,no,agree,
+python,pycurl,yes,no,general client,"sends any request, no service of its own"
+python,azure-appconfiguration,yes,yes,agree,
+python,azure-cosmos,yes,yes,agree,
+python,httplib2,yes,no,general client,"sends any request, no service of its own"
+python,google-cloud-container,no,no,agree,
+python,hvac,yes,yes,agree,
+python,azure-storage-file-share,yes,yes,agree,
+python,azure-data-tables,yes,yes,agree,
+python,gradio,no,no,agree,
+python,office365-rest-python-client,yes,yes,agree,
+python,trino,yes,yes,agree,
+python,google-cloud-storage,yes,yes,agree,
+python,tritonclient,yes,yes,agree,
+python,google-cloud-secret-manager,no,no,agree,
+python,google-adk,no,no,agree,
+python,voyageai,yes,yes,agree,
+python,chromadb,yes,no,stays in,"we measure its HTTP client, whose address can be set"
+python,influxdb-client,yes,yes,agree,
+python,microsoft-kiota-http,yes,no,general client,"sends any request, no service of its own"
+python,azure-servicebus,no,no,agree,
+python,simple-salesforce,yes,yes,agree,
+python,docling-slim,no,no,agree,
+python,elasticsearch,yes,yes,agree,
+python,cookiecutter,no,no,agree,
+python,openai,yes,yes,agree,
+python,langsmith,yes,yes,agree,
+python,atlassian-python-api,yes,yes,agree,
+python,kubernetes,yes,yes,agree,
+python,google-cloud-translate,yes,no,stays in,"we measure its client for version 2, which uses HTTP"
+python,slack-sdk,yes,yes,agree,
+python,logfire-sdk,no,yes,stays out,helper without its own service call
+python,snowplow-tracker,yes,yes,agree,
+python,respx,no,no,agree,
+python,notion-client,yes,yes,agree,
+python,google-api-python-client,yes,yes,agree,
+python,resend,yes,yes,agree,
+python,line-bot-sdk,yes,yes,agree,
+python,dulwich,no,no,agree,
+python,youtube-transcript-api,no,no,agree,
+python,stripe,yes,yes,agree,
+node,ethers,yes,yes,agree,
+node,@neondatabase/serverless,yes,yes,agree,
+node,typesense,yes,yes,agree,
+node,typed-rest-client,yes,no,general client,"sends any request, no service of its own"
+node,@deepgram/sdk,yes,yes,agree,
+node,twilio,yes,unsure,left out,the address of the service is fixed in the library
+node,node-fetch,yes,no,general client,"sends any request, no service of its own"
+node,@opentelemetry/exporter-trace-otlp-http,yes,yes,agree,
+node,@linear/sdk,yes,yes,agree,
+node,ofetch,yes,no,general client,"sends any request, no service of its own"
+node,mailgun.js,yes,yes,agree,
+node,@sendgrid/mail,yes,yes,agree,
+node,@sentry/node,yes,yes,agree,
+node,@aws-sdk/client-s3,yes,yes,agree,
+node,stripe,yes,yes,agree,
+node,@netlify/blobs,yes,yes,agree,
+node,@amplitude/analytics-node,yes,yes,agree,
+node,contentful-management,yes,yes,agree,
+node,@supabase/supabase-js,yes,yes,agree,
+node,superagent,yes,no,general client,"sends any request, no service of its own"
+node,@google/genai,yes,yes,agree,
+node,@apollo/client,yes,no,general client,"sends any request, no service of its own"
+node,inngest,yes,no,stays in,"the calls that we measure use plain HTTP, and the address can be set"
+node,@elevenlabs/elevenlabs-js,yes,yes,agree,
+node,@azure/cosmos,yes,yes,agree,
+node,@openfga/sdk,yes,yes,agree,
+node,svix,yes,yes,agree,
+node,@notionhq/client,yes,yes,agree,
+node,cross-fetch,yes,no,general client,"sends any request, no service of its own"
+node,algoliasearch,yes,yes,agree,
+node,@segment/analytics-node,yes,yes,agree,
+node,@pinecone-database/pinecone,yes,yes,agree,
+node,minipass-fetch,yes,no,general client,"sends any request, no service of its own"
+node,@libsql/client,yes,yes,agree,
+node,jsforce,yes,yes,agree,
+node,posthog-node,yes,yes,agree,
+node,@aws-sdk/client-dynamodb,yes,yes,agree,
+node,@openrouter/sdk,yes,yes,agree,
+node,openapi-fetch,yes,no,general client,"sends any request, no service of its own"
+node,cloudflare,yes,yes,agree,
+node,resend,yes,yes,agree,
+node,@datadog/datadog-api-client,yes,yes,agree,
+node,jayson,yes,no,general client,"sends any request, no service of its own"
+node,exa-js,yes,yes,agree,
+node,@mistralai/mistralai,yes,yes,agree,
+node,@bugsnag/node,yes,yes,agree,
+node,contentful,yes,yes,agree,
+node,e2b,yes,yes,agree,
+node,@browserbasehq/sdk,yes,yes,agree,
+node,notifications-node-client,yes,yes,agree,
+node,@discordjs/rest,yes,yes,agree,
+node,make-fetch-happen,yes,no,general client,"sends any request, no service of its own"
+node,@microsoft/microsoft-graph-client,yes,yes,agree,
+node,@google-cloud/storage,yes,yes,agree,
+node,@urql/core,yes,no,general client,"sends any request, no service of its own"
+node,got,yes,no,general client,"sends any request, no service of its own"
+node,@google-cloud/bigquery,yes,yes,agree,
+node,@upstash/redis,yes,yes,agree,
+node,ky,yes,no,general client,"sends any request, no service of its own"
+node,@gitbeaker/rest,yes,yes,agree,
+node,@hubspot/api-client,yes,yes,agree,
+node,graphql-request,yes,no,general client,"sends any request, no service of its own"
+node,@elastic/elasticsearch,yes,yes,agree,
+node,plaid,yes,yes,agree,
+node,@opentelemetry/exporter-metrics-otlp-http,yes,yes,agree,
+node,azure-devops-node-api,yes,yes,agree,
+node,@mendable/firecrawl-js,yes,yes,agree,
+node,openai,yes,yes,agree,
+node,gaxios,yes,no,general client,"sends any request, no service of its own"
+node,@anthropic-ai/sdk,yes,yes,agree,
+node,@azure/storage-blob,yes,yes,agree,
+node,viem,yes,yes,agree,
+node,ably,yes,no,stays in,we measure its REST client
+node,mixpanel,yes,yes,agree,
+node,langsmith,yes,yes,agree,
+node,@hapi/wreck,yes,no,general client,"sends any request, no service of its own"
+node,langfuse,yes,yes,agree,
+node,node-fetch-native,yes,no,general client,"sends any request, no service of its own"
+node,@slack/web-api,yes,yes,agree,
+node,@sanity/client,yes,yes,agree,
+node,livekit-server-sdk,yes,yes,agree,
+node,axios,yes,no,general client,"sends any request, no service of its own"
+node,teeny-request,yes,no,general client,"sends any request, no service of its own"
+node,@slack/webhook,yes,yes,agree,
+node,needle,yes,no,general client,"sends any request, no service of its own"
+node,@opensearch-project/opensearch,yes,yes,agree,
+node,redis,yes,yes,agree,
+node,ioredis,yes,yes,agree,
+node,@vercel/edge-config,yes,yes,agree,
+node,postmark,yes,yes,agree,
+node,@workos-inc/node,yes,yes,agree,
+node,@trpc/client,yes,no,general client,"sends any request, no service of its own"
+node,@aws-sdk/client-sqs,yes,yes,agree,
+node,meilisearch,yes,yes,agree,
+node,googleapis,yes,yes,agree,
+node,@kubernetes/client-node,yes,yes,agree,
+node,@vercel/blob,yes,yes,agree,
+node,groq-sdk,yes,yes,agree,
+node,@clickhouse/client,yes,yes,agree,
+node,undici,yes,no,general client,"sends any request, no service of its own"
+java,com.tencentcloudapi:tencentcloud-sdk-java,yes,yes,agree,
+java,co.elastic.clients:elasticsearch-java,yes,yes,agree,
+java,org.seleniumhq.selenium:selenium-java,no,no,agree,
+java,com.aliyun:dysmsapi20170525,yes,yes,agree,
+java,com.auth0:auth0,yes,yes,agree,
+java,io.lettuce:lettuce-core,yes,yes,agree,
+java,org.apache.httpcomponents.client5:httpclient5,yes,no,general client,"sends any request, no service of its own"
+java,com.stripe:stripe-java,yes,yes,agree,
+java,com.google.api-client:google-api-client,no,no,agree,
+java,org.springframework.cloud:spring-cloud-starter-openfeign,no,no,agree,
+java,com.qiniu:qiniu-java-sdk,yes,yes,agree,
+java,io.github.openfeign:feign-core,yes,no,general client,"sends any request, no service of its own"
+java,org.asynchttpclient:async-http-client,yes,no,general client,"sends any request, no service of its own"
+java,org.jboss.resteasy:resteasy-client,yes,no,general client,"sends any request, no service of its own"
+java,com.squareup.okhttp3:okhttp,yes,no,general client,"sends any request, no service of its own"
+java,com.slack.api:slack-api-client,yes,yes,agree,
+java,com.couchbase.client:java-client,no,no,agree,
+java,com.google.genai:google-genai,yes,yes,agree,
+java,se.michaelthelin.spotify:spotify-web-api-java,yes,yes,agree,
+java,com.aliyun.oss:aliyun-sdk-oss,yes,yes,agree,
+java,software.amazon.awssdk:dynamodb,yes,yes,agree,
+java,com.google.cloud:google-cloud-storage,yes,yes,agree,
+java,io.ktor:ktor-client-cio-jvm,yes,no,general client,"sends any request, no service of its own"
+java,io.vertx:vertx-web-client,yes,no,general client,"sends any request, no service of its own"
+java,org.kohsuke:github-api,yes,yes,agree,
+java,com.facebook.android:facebook-android-sdk,no,unsure,stays out,runs only on Android
+java,com.github.pengrad:java-telegram-bot-api,yes,yes,agree,
+java,io.kubernetes:client-java,yes,yes,agree,
+java,io.projectreactor.netty:reactor-netty,yes,no,general client,"sends any request, no service of its own"
+java,com.huaweicloud:esdk-obs-java,yes,yes,agree,
+java,org.springframework:spring-web,yes,no,general client,"sends any request, no service of its own"
+java,com.github.binarywang:weixin-java-mp,yes,yes,agree,
+java,software.amazon.awssdk:s3,yes,yes,agree,
+java,redis.clients:jedis,yes,yes,agree,
+java,com.google.cloud:google-cloud-bigquery,yes,yes,agree,
+java,com.alibaba:dashscope-sdk-java,yes,yes,agree,
+java,com.microsoft.graph:microsoft-graph,yes,yes,agree,
+java,com.maxmind.geoip2:geoip2,yes,yes,agree,
+java,org.keycloak:keycloak-admin-client,yes,yes,agree,
+java,org.telegram:telegrambots-client,yes,yes,agree,
+java,net.snowflake:snowflake-jdbc,yes,yes,agree,
+java,com.azure:azure-core-http-netty,yes,no,general client,"sends any request, no service of its own"
+java,io.ktor:ktor-client-okhttp,no,no,agree,
+java,org.elasticsearch.client:elasticsearch-rest-high-level-client,yes,yes,agree,
+java,org.redisson:redisson,yes,yes,agree,
+java,io.fabric8:kubernetes-client,yes,yes,agree,
+java,org.apache.pulsar:pulsar-client-admin,yes,yes,agree,
+java,com.openai:openai-java,yes,yes,agree,
+java,com.cloudinary:cloudinary-http5,yes,yes,agree,
+java,com.google.cloud:google-cloud-translate,yes,yes,agree,
+java,org.elasticsearch.client:elasticsearch-rest-client,yes,yes,agree,
+java,org.apache.cxf:cxf-rt-rs-client,yes,no,general client,"sends any request, no service of its own"
+java,com.konghq:unirest-java-core,yes,no,general client,"sends any request, no service of its own"
+java,dev.langchain4j:langchain4j-ollama,yes,yes,agree,
+java,com.nimbusds:oauth2-oidc-sdk,no,no,agree,
+java,com.ctrip.framework.apollo:apollo-client,yes,yes,agree,
+java,com.google.http-client:google-http-client,yes,no,general client,"sends any request, no service of its own"
+java,org.glassfish.jersey.core:jersey-client,yes,no,general client,"sends any request, no service of its own"
+java,org.springframework.vault:spring-vault-core,yes,yes,agree,
+java,org.web3j:core,yes,yes,agree,
+java,io.opentelemetry:opentelemetry-exporter-otlp,yes,no,stays in,we measure its HTTP exporter
+java,io.micronaut:micronaut-http-client,yes,no,general client,"sends any request, no service of its own"
+java,org.springframework.cloud:spring-cloud-config-client,no,yes,stays out,part of a server framework
+java,org.gitlab4j:gitlab4j-api,yes,yes,agree,
+java,io.zipkin.reporter2:zipkin-sender-okhttp3,yes,yes,agree,
+java,com.amazonaws:aws-java-sdk-s3,yes,yes,agree,
+java,com.restfb:restfb,yes,yes,agree,
+java,software.amazon.awssdk:ses,yes,yes,agree,
+java,com.dropbox.core:dropbox-core-sdk,no,yes,stays out,"the address is fixed, or HTTPS only"
+java,com.amazonaws:aws-java-sdk-sqs,yes,yes,agree,
+java,com.clickhouse:clickhouse-jdbc,yes,yes,agree,
+java,com.mailjet:mailjet-client,yes,yes,agree,
+java,ca.uhn.hapi.fhir:hapi-fhir-client,yes,yes,agree,
+java,com.azure:azure-storage-blob,yes,yes,agree,
+java,software.amazon.awssdk:sqs,yes,yes,agree,
+java,org.springframework:spring-webflux,no,no,agree,
+java,org.apache.solr:solr-solrj,yes,yes,agree,
+java,com.github.docker-java:docker-java,yes,yes,agree,
+java,io.sentry:sentry,yes,yes,agree,
+go,github.com/getsentry/sentry-go,yes,yes,agree,
+go,github.com/twilio/twilio-go,yes,unsure,left out,the address of the service is fixed in the library
+go,google.golang.org/genai,yes,yes,agree,
+go,github.com/cloudflare/cloudflare-go,yes,yes,agree,
+go,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,yes,yes,agree,
+go,github.com/larksuite/oapi-sdk-go,yes,yes,agree,
+go,github.com/aws/aws-sdk-go-v2/service/s3,yes,yes,agree,
+go,github.com/snowflakedb/gosnowflake,yes,yes,agree,
+go,github.com/hashicorp/go-retryablehttp,yes,no,general client,"sends any request, no service of its own"
+go,github.com/ktrysmt/go-bitbucket,yes,yes,agree,
+go,github.com/minio/minio-go/v7,yes,yes,agree,
+go,github.com/aws/aws-sdk-go-v2/service/sqs,yes,yes,agree,
+go,github.com/go-resty/resty/v2,yes,no,general client,"sends any request, no service of its own"
+go,github.com/sashabaranov/go-openai,yes,yes,agree,
+go,github.com/vultr/govultr,yes,yes,agree,
+go,github.com/oracle/oci-go-sdk,yes,yes,agree,
+go,github.com/svix/svix-webhooks,yes,yes,agree,
+go,github.com/qiniu/go-sdk,yes,yes,agree,
+go,github.com/bwmarrin/discordgo,yes,yes,agree,
+go,github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,yes,yes,agree,
+go,github.com/michaelklishin/rabbit-hole,yes,yes,agree,
+go,github.com/mymmrac/telego,yes,yes,agree,
+go,github.com/Azure/azure-sdk-for-go/sdk/azcore,yes,no,general client,"sends any request, no service of its own"
+go,github.com/sendgrid/sendgrid-go,yes,yes,agree,
+go,github.com/mailgun/mailgun-go,yes,yes,agree,
+go,github.com/digitalocean/godo,yes,yes,agree,
+go,github.com/go-ldap/ldap/v3,no,no,agree,
+go,github.com/tencentcloud/tencentcloud-sdk-go,yes,yes,agree,
+go,github.com/hashicorp/go-tfe,yes,yes,agree,
+go,github.com/anthropics/anthropic-sdk-go,yes,yes,agree,
+go,github.com/redis/go-redis/v9,yes,yes,agree,
+go,github.com/google/go-github,yes,yes,agree,
+go,github.com/meilisearch/meilisearch-go,yes,yes,agree,
+go,github.com/openai/openai-go,yes,yes,agree,
+go,github.com/rollbar/rollbar-go,yes,yes,agree,
+go,github.com/aws/aws-sdk-go-v2/service/sts,yes,yes,agree,
+go,github.com/hetznercloud/hcloud-go,yes,yes,agree,
+go,cloud.google.com/go/bigquery,yes,yes,agree,
+go,github.com/hashicorp/vault/api,yes,yes,agree,
+go,github.com/gophercloud/gophercloud,yes,yes,agree,
+go,github.com/googleapis/gax-go/v2,no,no,agree,
+go,code.gitea.io/sdk/gitea,yes,yes,agree,
+go,github.com/gomodule/redigo,yes,yes,agree,
+go,github.com/aws/aws-sdk-go-v2/feature/ec2/imds,no,yes,stays out,reads settings of the own machine
+go,cloud.google.com/go/translate,yes,yes,agree,
+go,github.com/bugsnag/bugsnag-go,yes,yes,agree,
+go,github.com/ovh/go-ovh,yes,yes,agree,
+go,github.com/andygrunwald/go-jira,yes,yes,agree,
+go,github.com/valyala/fasthttp,yes,no,general client,"sends any request, no service of its own"
+go,github.com/imroc/req,yes,no,general client,"sends any request, no service of its own"
+go,github.com/fsouza/go-dockerclient,yes,yes,agree,
+go,github.com/google/go-containerregistry,yes,yes,agree,
+go,github.com/go-sql-driver/mysql,no,no,agree,
+go,oras.land/oras-go,yes,yes,agree,
+go,github.com/vmware/govmomi,yes,yes,agree,
+go,github.com/docker/docker,yes,no,stays in,"we measure its client package, which uses HTTP"
+go,github.com/aws/aws-sdk-go-v2/service/sso,yes,yes,agree,
+go,google.golang.org/api,yes,yes,agree,
+go,github.com/hashicorp/consul/api,yes,yes,agree,
+go,github.com/slack-go/slack,yes,yes,agree,
+go,github.com/hasura/go-graphql-client,yes,no,general client,"sends any request, no service of its own"
+go,cloud.google.com/go/storage,yes,yes,agree,
+go,github.com/stripe/stripe-go,yes,yes,agree,
+go,github.com/distribution/distribution/v3,no,no,agree,
+go,github.com/rabbitmq/amqp091-go,no,no,agree,
+go,gitlab.com/gitlab-org/api/client-go,yes,yes,agree,
+go,github.com/ollama/ollama,yes,no,stays in,"we measure its client package, which uses HTTP"

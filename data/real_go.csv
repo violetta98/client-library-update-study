@@ -1,0 +1,61 @@
+library,version,operation,fault,status
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.10,read,once_reset,same
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.10,read,reset,same
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.10,read,stall,same
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.10,write,once_reset,same
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.10,write,reset,same
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.10,write,stall,same
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.9,read,once_reset,no run with our server
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.9,read,reset,no run with our server
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.9,read,stall,no run with our server
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.9,write,once_reset,no run with our server
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.9,write,reset,no run with our server
+github.com/aws/aws-sdk-go-v2/service/s3,v1.114.9,write,stall,no run with our server
+github.com/elastic/go-elasticsearch,v7.11.0,read,once_reset,same
+github.com/elastic/go-elasticsearch,v7.11.0,read,reset,same
+github.com/elastic/go-elasticsearch,v7.11.0,read,stall,same
+github.com/elastic/go-elasticsearch,v7.11.0,write,once_reset,same
+github.com/elastic/go-elasticsearch,v7.11.0,write,reset,same
+github.com/elastic/go-elasticsearch,v7.11.0,write,stall,same
+github.com/elastic/go-elasticsearch,v7.12.0,read,once_reset,same
+github.com/elastic/go-elasticsearch,v7.12.0,read,reset,same
+github.com/elastic/go-elasticsearch,v7.12.0,read,stall,same
+github.com/elastic/go-elasticsearch,v7.12.0,write,once_reset,same
+github.com/elastic/go-elasticsearch,v7.12.0,write,reset,same
+github.com/elastic/go-elasticsearch,v7.12.0,write,stall,same
+github.com/elastic/go-elasticsearch,v7.17.0,read,once_reset,no run with our server
+github.com/elastic/go-elasticsearch,v7.17.0,read,reset,same
+github.com/elastic/go-elasticsearch,v7.17.0,read,stall,no run with our server
+github.com/elastic/go-elasticsearch,v7.17.0,write,once_reset,no run with our server
+github.com/elastic/go-elasticsearch,v7.17.0,write,reset,no run with our server
+github.com/elastic/go-elasticsearch,v7.17.0,write,stall,no run with our server
+github.com/elastic/go-elasticsearch,v8.0.0,read,once_reset,same
+github.com/elastic/go-elasticsearch,v8.0.0,read,reset,same
+github.com/elastic/go-elasticsearch,v8.0.0,read,stall,same
+github.com/elastic/go-elasticsearch,v8.0.0,write,once_reset,same
+github.com/elastic/go-elasticsearch,v8.0.0,write,reset,same
+github.com/elastic/go-elasticsearch,v8.0.0,write,stall,same
+github.com/minio/minio-go/v7,v7.2.1,read,once_reset,same
+github.com/minio/minio-go/v7,v7.2.1,read,reset,same
+github.com/minio/minio-go/v7,v7.2.1,read,stall,same
+github.com/minio/minio-go/v7,v7.2.1,write,once_reset,same
+github.com/minio/minio-go/v7,v7.2.1,write,reset,same
+github.com/minio/minio-go/v7,v7.2.1,write,stall,same
+github.com/minio/minio-go/v7,v7.3.0,read,once_reset,same
+github.com/minio/minio-go/v7,v7.3.0,read,reset,same
+github.com/minio/minio-go/v7,v7.3.0,read,stall,same
+github.com/minio/minio-go/v7,v7.3.0,write,once_reset,same
+github.com/minio/minio-go/v7,v7.3.0,write,reset,same
+github.com/minio/minio-go/v7,v7.3.0,write,stall,same
+github.com/redis/go-redis/v9,v9.14.0,read,once_reset,no run with our server
+github.com/redis/go-redis/v9,v9.14.0,read,reset,no run with our server
+github.com/redis/go-redis/v9,v9.14.0,read,stall,no run with our server
+github.com/redis/go-redis/v9,v9.14.0,write,once_reset,no run with our server
+github.com/redis/go-redis/v9,v9.14.0,write,reset,no run with our server
+github.com/redis/go-redis/v9,v9.14.0,write,stall,no run with our server
+github.com/redis/go-redis/v9,v9.15.0,read,once_reset,no run with our server
+github.com/redis/go-redis/v9,v9.15.0,read,reset,no run with our server
+github.com/redis/go-redis/v9,v9.15.0,read,stall,no run with our server
+github.com/redis/go-redis/v9,v9.15.0,write,once_reset,no run with our server
+github.com/redis/go-redis/v9,v9.15.0,write,reset,no run with our server
+github.com/redis/go-redis/v9,v9.15.0,write,stall,no run with our server

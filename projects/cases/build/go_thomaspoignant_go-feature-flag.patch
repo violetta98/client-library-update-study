@@ -1,0 +1,27 @@
+--- a/exporter/sqsexporter/exporter.go
++++ b/exporter/sqsexporter/exporter.go
+@@ -5,12 +5,14 @@
+ 	"encoding/json"
+ 	"fmt"
+ 	"github.com/aws/aws-sdk-go-v2/aws"
++	awshttp "github.com/aws/aws-sdk-go-v2/aws/transport/http"
+ 	"github.com/aws/aws-sdk-go-v2/config"
+ 	"github.com/aws/aws-sdk-go-v2/service/sqs"
+ 	"github.com/aws/aws-sdk-go-v2/service/sqs/types"
+ 	"github.com/thomaspoignant/go-feature-flag/exporter"
+ 	"log"
+ 	"sync"
++	"time"
+ )
+ 
+ type Exporter struct {
+@@ -29,7 +31,8 @@
+ // Export is sending SQS event for each featureEvents received.
+ func (f *Exporter) Export(ctx context.Context, _ *log.Logger, featureEvents []exporter.FeatureEvent) error {
+ 	if f.AwsConfig == nil {
+-		cfg, err := config.LoadDefaultConfig(ctx)
++		cfg, err := config.LoadDefaultConfig(ctx, config.WithRetryMaxAttempts(1),
++			config.WithHTTPClient(awshttp.NewBuildableClient().WithTimeout(5*time.Second)))
+ 		if err != nil {
+ 			return fmt.Errorf("impossible to init SQS exporter: %v", err)
+ 		}

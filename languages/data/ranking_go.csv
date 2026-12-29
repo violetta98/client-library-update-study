@@ -1,0 +1,2001 @@
+rank,package,dependent_repos,versions,latest,summary
+1,golang.org/x/sys,844571,55,2026-12-02,
+2,golang.org/x/text,769457,56,2026-12-09,"text is a repository of text-related packages related to internationalization (i18n) and localization (l10n), such as character encodings, text transf"
+3,github.com/davecgh/go-spew,765621,3,2018-02-21,
+4,github.com/stretchr/testify,760371,37,2026-08-17,Module testify is a set of packages that provide many tools for testifying that your code will behave as you intend.
+5,github.com/pmezard/go-difflib,757033,1,2016-01-10,
+6,gopkg.in/check.v1,740852,9,2020-11-30,Package check is a rich testing extension for Go's testing package.
+7,golang.org/x/net,729182,68,2026-12-09,
+8,golang.org/x/crypto,714019,73,2026-12-15,
+9,github.com/stretchr/objx,663231,15,2026-12-15,"Package objx provides utilities for dealing with maps, slices, JSON and other data."
+10,gopkg.in/yaml.v3,653704,2,2022-05-27,Package yaml implements YAML support for the Go language.
+11,golang.org/x/tools,581335,127,2026-12-09,
+12,golang.org/x/sync,580947,25,2026-10-15,
+13,github.com/google/go-cmp,557809,19,2025-01-14,
+14,golang.org/x/xerrors,506445,15,2024-09-03,Package xerrors implements functions to manipulate errors.
+15,github.com/mattn/go-isatty,496290,24,2026-07-23,Package isatty implements interface to isatty
+16,gopkg.in/yaml.v2,490631,14,2020-11-17,Package yaml implements YAML support for the Go language.
+17,github.com/golang/protobuf,465789,36,2026-12-23,
+18,github.com/kr/text,462810,2,2020-02-14,Package text provides rudimentary functions for manipulating text in paragraphs.
+19,github.com/kr/pretty,453279,5,2022-08-29,Package pretty provides pretty-printing for Go values.
+20,google.golang.org/protobuf,452416,43,2026-08-10,
+21,github.com/google/uuid,433019,15,2024-01-23,Package uuid generates and inspects UUIDs.
+22,golang.org/x/mod,428454,48,2026-12-09,
+23,golang.org/x/term,416199,50,2026-12-09,"Package term provides support functions for dealing with terminals, as commonly found on UNIX systems."
+24,github.com/pkg/errors,409399,14,2020-01-14,Package errors provides simple error handling primitives.
+25,github.com/kr/pty,389919,11,2019-07-02,"Package pty is a wrapper for github.com/creack/pty, which provides functions for working with Unix terminals."
+26,github.com/rogpeppe/go-internal,365195,46,2026-07-01,
+27,github.com/json-iterator/go,360908,15,2021-09-11,Package jsoniter implements encoding and decoding of JSON as defined in RFC 4627 and provides interfaces with identical syntax of standard lib encodin
+28,github.com/modern-go/concurrent,359438,2,2018-03-06,
+29,github.com/modern-go/reflect2,359411,2,2021-09-11,
+30,github.com/BurntSushi/toml,358078,20,2025-12-18,Package toml implements decoding and encoding of TOML files.
+31,golang.org/x/exp,355381,247,2026-12-21,
+32,google.golang.org/grpc,349275,319,2026-12-11,Package grpc implements an RPC system called gRPC.
+33,github.com/google/gofuzz,343673,3,2020-08-04,Package fuzz is a library for populating go objects with random values.
+34,github.com/yuin/goldmark,341522,107,2026-12-16,Package goldmark implements functions to convert markdown text to a desired format.
+35,golang.org/x/oauth2,331009,38,2026-11-06,"Package oauth2 provides support for making OAuth2 authorized and authenticated HTTP requests, as specified in RFC 6749."
+36,github.com/spf13/pflag,321921,20,2026-10-29,"Package pflag is a drop-in replacement for Go's flag package, implementing POSIX/GNU-style --flags."
+37,github.com/mattn/go-colorable,320883,27,2026-10-06,
+38,google.golang.org/appengine,312769,19,2023-08-30,Package appengine provides basic functionality for Google App Engine.
+39,github.com/prometheus/client_model,312321,11,2026-08-31,
+40,github.com/fsnotify/fsnotify,312008,42,2026-05-04,Package fsnotify provides a cross-platform interface for file system notifications.
+41,golang.org/x/time,310468,16,2026-08-19,
+42,golang.org/x/lint,307824,21,2024-11-12,Package lint contains a linter for Go source code.
+43,github.com/sirupsen/logrus,303169,79,2026-08-25,"Package logrus is a structured logger for Go, completely API compatible with the standard library logger."
+44,google.golang.org/genproto,299530,316,2026-12-21,
+45,honnef.co/go/tools,297017,53,2026-10-12,
+46,cloud.google.com/go,292098,267,2025-09-22,Package cloud is the root of the packages used to access Google Cloud Services.
+47,github.com/golang/mock,289934,15,2021-06-11,
+48,github.com/golang/glog,287536,10,2025-04-29,Package glog implements logging analogous to the Google-internal C++ INFO/ERROR/V setup.
+49,github.com/kisielk/gotool,279114,1,2018-02-21,"Package gotool contains utility functions used to implement the standard ""cmd/go"" tool, provided as a convenience to developers who want to write tool"
+50,github.com/client9/misspell,272664,10,2018-03-09,Package misspell corrects commonly misspelled English words in source files.
+51,github.com/creack/pty,266383,25,2024-10-31,Package pty provides functions for working with Unix terminals.
+52,go.uber.org/multierr,265326,14,2023-03-29,Package multierr allows combining one or more errors together.
+53,gopkg.in/errgo.v2,259086,3,2018-08-23,
+54,github.com/google/pprof,258824,126,2026-12-26,"pprof is a tool for collection, manipulation and visualization of performance profiles."
+55,github.com/gogo/protobuf,252023,9,2021-01-10,
+56,go.uber.org/atomic,247491,16,2026-09-17,Package atomic provides simple wrappers around numerics to enforce atomic access.
+57,github.com/mitchellh/mapstructure,245982,20,2022-04-20,"Package mapstructure exposes functionality to convert one arbitrary Go type into another, typically to convert a map[string]interface{} into a native "
+58,github.com/golang/groupcache,244066,12,2024-11-29,Package groupcache provides a data loading mechanism with caching and de-duplication that works across a set of peer processes.
+59,github.com/cespare/xxhash/v2,241036,6,2024-04-04,Package xxhash implements the 64-bit variant of xxHash (XXH64) as described at http://cyan4973.github.io/xxHash/.
+60,github.com/envoyproxy/protoc-gen-validate,239972,235,2026-12-17,
+61,go.uber.org/zap,239507,42,2026-04-28,"Package zap provides fast, structured, leveled logging."
+62,github.com/envoyproxy/go-control-plane,239146,77,2025-11-04,
+63,github.com/census-instrumentation/opencensus-proto,238022,9,2022-09-23,
+64,github.com/russross/blackfriday/v2,237988,4,2020-10-27,Package blackfriday is a markdown processor.
+65,github.com/google/btree,235601,6,2024-08-21,Package btree implements in-memory B-Trees of arbitrary degree.
+66,github.com/spf13/cobra,235566,32,2025-12-03,Package cobra is a commander providing a simple interface to create powerful modern CLI interfaces.
+67,github.com/cpuguy83/go-md2man/v2,235448,9,2025-04-24,
+68,github.com/ugorji/go/codec,233225,32,2026-08-04,
+69,github.com/inconshreveable/mousetrap,233141,3,2022-11-27,
+70,golang.org/x/image,230884,57,2026-12-09,
+71,github.com/gorilla/websocket,229861,11,2024-06-14,Package websocket implements the WebSocket protocol defined in RFC 6455.
+72,github.com/hashicorp/golang-lru,229385,9,2023-08-08,Package lru provides three different LRU caches of varying sophistication.
+73,google.golang.org/api,227379,333,2026-12-14,Package api is the root of the packages used to access Google Cloud Services.
+74,github.com/konsorten/go-windows-terminal-sequences,226441,4,2020-04-28,
+75,go.opencensus.io,225072,44,2022-11-03,Package opencensus contains Go support for OpenCensus.
+76,github.com/prometheus/procfs,224527,58,2026-10-22,"Package procfs provides functions to retrieve system, kernel and process metrics from the pseudo-filesystem proc."
+77,github.com/klauspost/compress,224107,157,2026-12-13,
+78,github.com/spf13/afero,221857,41,2026-12-02,
+79,github.com/prometheus/client_golang,220775,79,2026-10-08,
+80,github.com/prometheus/common,220689,147,2024-09-05,
+81,github.com/go-sql-driver/mysql,220037,28,2026-11-27,Package mysql provides a MySQL driver for Go's database/sql package.
+82,github.com/beorn7/perks,219563,2,2019-07-31,
+83,github.com/spf13/cast,218273,21,2026-12-21,
+84,github.com/googleapis/gax-go/v2,216182,51,2026-12-02,Package gax contains a set of modules which aid the development of APIs for clients and servers based on gRPC and Google API conventions.
+85,github.com/onsi/gomega,215626,112,2026-12-27,Gomega is the Ginkgo BDD-style testing framework's preferred matcher library.
+86,github.com/go-playground/universal-translator,215339,15,2026-09-20,
+87,github.com/go-playground/locales,215310,15,2026-09-28,
+88,github.com/leodido/go-urn,214926,10,2026-07-22,
+89,github.com/google/renameio,214821,3,2021-04-06,Package renameio provides a way to atomically create or replace a file or symbolic link.
+90,github.com/go-stack/stack,211287,10,2021-08-18,"Package stack implements utilities to capture, manipulate, and format call stacks."
+91,github.com/kisielk/errcheck,209465,19,2026-10-10,
+92,github.com/ghodss/yaml,209251,1,2017-03-27,
+93,github.com/fatih/color,203844,22,2026-03-20,Package color is an ANSI color package to output colorized or SGR defined output to the standard output.
+94,github.com/go-playground/validator/v10,202793,72,2026-10-29,Package validator implements value validations for structs and individual fields based on tags.
+95,github.com/golang/snappy,200965,6,2023-12-25,Package snappy implements the Snappy compression format.
+96,github.com/lib/pq,200238,62,2026-04-03,Package pq is a Go PostgreSQL driver for database/sql.
+97,github.com/spf13/viper,199519,46,2025-09-08,
+98,github.com/google/martian,199007,3,2018-09-28,Package martian provides an HTTP/1.1 proxy with an API for configurable request and response modifiers.
+99,github.com/cncf/udpa/go,198275,8,2022-01-12,
+100,github.com/jstemmer/go-junit-report,198146,3,2022-02-24,
+101,github.com/go-logfmt/logfmt,196626,9,2025-10-05,Package logfmt implements utilities to marshal and unmarshal data in the logfmt format.
+102,golang.org/x/mobile,196105,69,2015-12-14,
+103,github.com/hashicorp/hcl,195024,11,2018-08-26,Package hcl decodes HCL into usable Go structures.
+104,github.com/magiconair/properties,194792,37,2026-12-07,Package properties provides functions for reading and writing ISO-8859-1 and UTF-8 encoded .properties files and has support for recursive property ex
+105,github.com/gorilla/mux,194036,15,2023-10-18,Package mux implements a request router and dispatcher.
+106,github.com/BurntSushi/xgb,193591,2,2021-01-21,"Package XGB provides the X Go Binding, which is a low-level API to communicate with the core X protocol and many of the X extensions."
+107,github.com/mattn/go-runewidth,193106,34,2026-12-22,
+108,github.com/matttproud/golang_protobuf_extensions,192751,5,2018-12-31,
+109,github.com/gin-gonic/gin,191023,53,2026-12-26,Package gin implements a HTTP web framework called gin.
+110,github.com/gin-contrib/sse,187557,7,2026-11-04,
+111,github.com/chzyer/readline,186412,2,2022-07-15,Readline is a pure go implementation for GNU-Readline kind library.
+112,github.com/chzyer/test,186375,1,2022-04-24,
+113,github.com/chzyer/logex,186370,12,2022-04-24,
+114,github.com/onsi/ginkgo,186220,45,2021-10-11,Ginkgo is a BDD-style testing framework for Golang
+115,cloud.google.com/go/storage,184770,115,2026-12-17,
+116,gopkg.in/tomb.v1,184097,3,2014-10-24,The tomb package offers a conventional API for clean goroutine termination.
+117,github.com/grpc-ecosystem/grpc-gateway,183701,59,2020-10-28,
+118,dmitri.shuralyov.com/gpu/mtl,183124,4,2022-12-08,Package mtl provides access to Apple's Metal API (https://developer.apple.com/documentation/metal).
+119,github.com/mitchellh/go-homedir,183009,2,2019-01-27,
+120,github.com/pelletier/go-toml/v2,182971,42,2026-07-05,Package toml is a library to read and write TOML documents.
+121,rsc.io/binaryregexp,181642,2,2019-05-24,Package regexp implements regular expression search.
+122,github.com/julienschmidt/httprouter,181440,5,2019-09-29,Package httprouter is a trie based high performance HTTP request router.
+123,cloud.google.com/go/bigquery,179840,123,2026-12-16,
+124,cloud.google.com/go/datastore,179817,41,2026-12-16,
+125,cloud.google.com/go/pubsub,179045,104,2026-12-24,"Package pubsub provides an easy way to publish and receive Google Cloud Pub/Sub messages, hiding the details of the underlying server RPCs."
+126,github.com/pelletier/go-toml,178457,30,2022-01-05,Package toml is a TOML parser and manipulation library.
+127,github.com/go-gl/glfw,177813,13,2024-01-18,
+128,github.com/joho/godotenv,176395,11,2023-02-05,Package godotenv is a go port of the ruby dotenv library (https://github.com/bkeepers/dotenv)
+129,github.com/rogpeppe/fastuuid,175777,3,2019-07-08,Package fastuuid provides fast UUID generation of 192 bit universally unique identifiers.
+130,github.com/ianlancetaylor/demangle,175281,24,2026-12-26,Package demangle defines functions that demangle GCC/LLVM C++ and Rust symbol names.
+131,github.com/alecthomas/template,175190,2,2019-07-18,Package template implements data-driven templates for generating textual output.
+132,github.com/alecthomas/units,174785,14,2026-05-04,Package units provides helpful unit multipliers and functions for Go.
+133,github.com/go-kit/kit,172940,16,2023-05-29,
+134,github.com/go-logr/logr,172936,22,2026-07-20,Package logr defines a general-purpose logging API and abstract interfaces to back that API.
+135,github.com/kr/logfmt,172834,2,2021-01-22,Package implements the decoding of logfmt key-value pairs.
+136,gopkg.in/alecthomas/kingpin.v2,171957,40,2023-09-30,Package kingpin provides command line interfaces like this: $ chat usage: chat [<flags>] <command> [<flags>] [<args> ...] Flags: --debug enable debug 
+137,gopkg.in/fsnotify.v1,170577,19,2018-01-10,Package fsnotify provides a platform-independent interface for file system notifications.
+138,github.com/go-gl/glfw/v3.3/glfw,170112,23,2026-04-06,
+139,github.com/hpcloud/tail,169257,2,2016-04-28,
+140,github.com/dustin/go-humanize,168768,5,2026-09-17,Package humanize converts boring ugly numbers to human-friendly strings and back.
+141,github.com/mwitkow/go-conntrack,168233,3,2019-07-16,
+142,github.com/dgrijalva/jwt-go,167722,15,2018-03-08,Package jwt is a Go implementation of JSON Web Tokens: http://self-issued.info/docs/draft-jones-json-web-token.html See README.md for more info.
+143,gopkg.in/ini.v1,166692,109,2026-11-11,Package ini provides INI file read and write functionality in Go.
+144,github.com/go-playground/assert/v2,165566,4,2022-09-06,Package assert provides some basic assertion functions for testing and also provides the building blocks for creating your own more complex validation
+145,github.com/spf13/jwalterweatherman,165369,2,2018-10-28,
+146,github.com/hashicorp/go-multierror,164037,3,2021-03-11,
+147,github.com/hashicorp/errwrap,163988,2,2020-07-14,Package errwrap implements methods to formalize error wrapping in Go.
+148,github.com/mattn/go-sqlite3,162536,80,2026-12-13,Package sqlite3 provides interface to SQLite3 databases.
+149,github.com/coreos/go-semver,161415,4,2023-01-16,
+150,rsc.io/sampler,159743,6,2018-02-13,Package sampler shows simple texts.
+151,github.com/mailru/easyjson,156863,12,2026-03-14,Package easyjson contains marshaler/unmarshaler interfaces and helper functions.
+152,rsc.io/quote/v3,156381,2,2019-03-12,Package quote collects pithy sayings.
+153,github.com/shurcooL/sanitized_anchor_name,154591,1,2018-12-26,Package sanitized_anchor_name provides a func to create sanitized anchor names.
+154,github.com/subosito/gotenv,154533,11,2023-08-15,Package gotenv provides functionality to dynamically load the environment variables
+155,github.com/spaolacci/murmur3,149317,2,2018-01-18,Package murmur3 implements Austin Appleby's non-cryptographic MurmurHash3.
+156,github.com/gopherjs/gopherjs,148718,16,2026-12-01,
+157,github.com/coreos/go-systemd,146532,3,2016-11-30,
+158,github.com/miekg/dns,144607,91,2026-12-02,Package dns implements a full featured interface to the Domain Name System.
+159,github.com/google/martian/v3,144527,6,2022-08-16,Package martian provides an HTTP/1.1 proxy with an API for configurable request and response modifiers.
+160,github.com/hashicorp/go-uuid,143986,5,2026-09-21,
+161,github.com/goccy/go-json,143827,83,2026-10-29,
+162,github.com/jtolds/gls,143217,3,2018-11-10,Package gls implements goroutine-local storage.
+163,github.com/klauspost/cpuid/v2,143141,34,2026-10-20,Package cpuid provides information about the CPU running the current program.
+164,github.com/smartystreets/goconvey,142771,21,2023-06-28,This executable provides an HTTP server that watches for file system changes to .go files within the working directory (and all nested go packages).
+165,github.com/smartystreets/assertions,142692,13,2024-05-08,Package assertions contains the implementations for all assertions which are referenced in goconvey's `convey` package (github.com/smartystreets/gocon
+166,github.com/cespare/xxhash,141650,2,2018-09-10,Package xxhash implements the 64-bit variant of xxHash (XXH64) as described at http://cyan4973.github.io/xxHash/.
+167,github.com/ugorji/go,141407,35,2025-05-27,
+168,github.com/OneOfOne/xxhash,141361,9,2020-05-24,
+169,github.com/hashicorp/go-cleanhttp,140497,3,2021-02-03,"Package cleanhttp offers convenience utilities for acquiring ""clean"" http.Transport and http.Client structs."
+170,go.uber.org/goleak,139371,9,2023-10-24,Package goleak is a Goroutine leak detector.
+171,github.com/go-openapi/jsonpointer,138692,36,2026-12-27,Package jsonpointer provides a golang implementation for json pointers.
+172,github.com/go-openapi/swag,137109,61,2026-12-18,Package swag contains a bunch of helper functions for go-openapi and go-swagger projects.
+173,github.com/jmespath/go-jmespath,135891,3,2020-09-18,
+174,github.com/bgentry/speakeasy,134184,2,2022-09-10,
+175,sigs.k8s.io/yaml,132993,7,2025-07-24,
+176,github.com/jinzhu/inflection,131688,1,2019-06-03,Package inflection pluralizes and singularizes English nouns.
+177,github.com/mitchellh/go-testing-interface,127218,7,2020-04-23,
+178,github.com/valyala/bytebufferpool,126717,1,2016-08-17,Package bytebufferpool implements a pool of byte buffers with anti-fragmentation protection.
+179,github.com/go-openapi/jsonreference,126189,30,2026-12-12,
+180,github.com/godbus/dbus/v5,124929,13,2026-10-13,Package dbus implements bindings to the D-Bus message bus system.
+181,github.com/grpc-ecosystem/go-grpc-prometheus,124921,2,2018-06-04,
+182,go.etcd.io/bbolt,124846,57,2026-12-07,package bbolt implements a low-level key/value store in pure Go.
+183,github.com/armon/go-radix,124666,1,2018-08-24,
+184,github.com/niemeyer/pretty,124569,1,2020-02-27,Package pretty provides pretty-printing for Go values.
+185,github.com/jinzhu/now,124375,8,2022-03-17,Package now is a time toolkit for golang.
+186,github.com/jonboulle/clockwork,124133,9,2024-11-29,Package clockwork contains a simple fake clock for Go.
+187,github.com/gabriel-vasile/mimetype,123396,77,2026-12-17,Package mimetype uses magic number signatures to detect the MIME type of a file.
+188,github.com/antihax/optional,123202,1,2019-10-10,
+189,github.com/grpc-ecosystem/go-grpc-middleware,122708,7,2023-03-15,"`grpc_middleware` is a collection of gRPC middleware packages: interceptors, helpers and tools."
+190,go.opentelemetry.io/otel,122594,122,2026-12-03,Package otel provides global access to the OpenTelemetry API.
+191,github.com/posener/complete,122374,6,2019-10-23,"Package complete provides a tool for bash writing bash completion in go, and bash completion for the go command line."
+192,github.com/hashicorp/go-immutable-radix,121883,5,2021-06-28,
+193,github.com/mitchellh/cli,121482,7,2022-09-30,
+194,github.com/frankban/quicktest,121476,40,2023-08-01,Package quicktest provides a collection of Go helpers for writing tests.
+195,github.com/aws/aws-sdk-go,121421,1871,2022-12-20,Package sdk is the official AWS SDK for the Go programming language.
+196,github.com/sergi/go-diff,121399,11,2026-11-17,
+197,go.opentelemetry.io/proto/otlp,121152,33,2026-12-09,
+198,github.com/coreos/etcd,120809,183,2021-10-15,"Package main is a simple wrapper of the real etcd entrypoint package (located at github.com/coreos/etcd/etcdmain) to ensure that etcd is still ""go get"
+199,github.com/ryanuber/columnize,120792,8,2020-08-19,
+200,github.com/armon/go-metrics,120720,21,2025-01-08,
+201,github.com/pascaldekloe/goe,119520,3,2026-11-29,
+202,github.com/hashicorp/go-sockaddr,119413,8,2024-09-19,Package sockaddr is a Go implementation of the UNIX socket family data types and related helper functions.
+203,github.com/hashicorp/logutils,119259,1,2018-08-28,Package logutils augments the standard log package with levels.
+204,github.com/hashicorp/go-rootcerts,119043,4,2026-10-23,Package rootcerts contains functions to aid in loading CA certificates for TLS connections.
+205,go.opentelemetry.io/otel/trace,116956,77,2026-12-03,
+206,github.com/nxadm/tail,116805,15,2023-10-10,nxadm/tail provides a Go library that emulates the features of the BSD `tail` program.
+207,github.com/hashicorp/go-msgpack,116084,11,2019-05-02,
+208,rsc.io/pdf,115452,2,2018-04-11,Package pdf implements reading of PDF files.
+209,github.com/jackc/pgpassfile,115255,1,2019-03-30,Package pgpassfile is a parser PostgreSQL .pgpass files.
+210,github.com/armon/circbuf,114641,2,2019-02-14,
+211,github.com/hashicorp/memberlist,114490,27,2026-09-16,memberlist is a library that manages cluster membership and member failure detection using a gossip based protocol.
+212,github.com/soheilhy/cmux,114403,6,2021-02-05,Package cmux is a library to multiplex network connections based on their payload.
+213,github.com/sean-/seed,114353,1,2017-03-13,
+214,github.com/xiang90/probing,114337,3,2022-11-25,
+215,github.com/hashicorp/serf,114248,41,2026-09-16,
+216,github.com/jackc/pgservicefile,113762,5,2024-06-06,Package pgservicefile is a parser for PostgreSQL service files (e.g.
+217,gopkg.in/inf.v0,113412,2,2018-03-26,"Package inf (type inf.Dec) implements ""infinite-precision"" decimal arithmetic."
+218,github.com/hashicorp/go-syslog,113341,2,2026-10-06,
+219,github.com/imdario/mergo,113229,18,2025-05-07,A helper to merge structs and maps in Golang.
+220,golang.org/x/arch,113073,35,2026-12-07,
+221,github.com/coreos/pkg,112978,9,2024-01-22,
+222,github.com/tmc/grpc-websocket-proxy,112864,6,2022-01-01,
+223,github.com/hashicorp/consul/api,112050,101,2026-11-26,
+224,github.com/hashicorp/mdns,111739,8,2026-06-11,
+225,gopkg.in/resty.v1,111434,10,2019-02-28,Package resty provides Simple HTTP and REST client library for Go.
+226,github.com/hashicorp/consul/sdk,110552,39,2026-11-16,
+227,github.com/coreos/go-systemd/v22,109846,11,2026-12-01,
+228,github.com/Microsoft/go-winio,107541,43,2026-10-13,This package provides utilities for efficiently performing Win32 IO operations in Go.
+229,github.com/munnerz/goautoneg,105947,2,2019-10-10,
+230,github.com/rivo/uniseg,105778,15,2024-02-08,"Package uniseg implements Unicode Text Segmentation, Unicode Line Breaking, and string width calculation for monospace fonts."
+231,github.com/twitchyliquid64/golang-asm,105399,2,2021-01-12,
+232,github.com/bytedance/sonic,104857,95,2026-12-04,
+233,go.opentelemetry.io/otel/metric,104785,69,2026-12-03,
+234,github.com/olekukonko/tablewriter,104640,37,2026-09-15,
+235,gorm.io/gorm,104534,119,2026-06-22,"Package gorm is a full-featured, developer-friendly ORM for Golang."
+236,github.com/kr/fs,103153,1,2018-05-06,Package fs provides filesystem-related functions.
+237,github.com/pkg/sftp,102722,25,2026-11-24,Package sftp implements the SSH File Transfer Protocol as described in https://datatracker.ietf.org/doc/html/draft-ietf-secsh-filexfer-02
+238,github.com/cncf/xds/go,102453,32,2026-12-18,
+239,github.com/oklog/ulid,102324,8,2018-10-02,
+240,github.com/opentracing/opentracing-go,100038,8,2020-07-01,
+241,github.com/urfave/cli,99308,57,2025-06-14,Package cli provides a minimal framework for creating and organizing command line Go applications.
+242,github.com/josharian/intern,98637,2,2019-12-14,Package intern interns strings.
+243,k8s.io/apimachinery,97307,680,2026-12-16,
+244,github.com/docker/go-units,97266,8,2022-05-17,Package units provides helper function to parse and print size and time units in human-readable format.
+245,cloud.google.com/go/firestore,96368,43,2026-12-16,
+246,github.com/go-kit/log,95883,4,2022-04-27,Package log provides a structured logger.
+247,github.com/go-logr/stdr,95226,9,2021-12-14,Package stdr implements github.com/go-logr/logr.Logger in terms of Go's standard log package.
+248,github.com/mitchellh/iochan,95069,1,2018-08-24,
+249,go.opentelemetry.io/otel/sdk,95015,97,2026-12-03,
+250,github.com/mitchellh/gox,94507,6,2019-04-10,
+251,k8s.io/api,93540,682,2026-12-16,
+252,github.com/dgryski/go-sip13,93522,5,2026-12-24,
+253,github.com/PuerkitoBio/purell,93487,8,2026-05-17,Package purell offers URL normalization as described on the wikipedia page: http://en.wikipedia.org/wiki/URL_normalization
+254,github.com/hashicorp/go.net,93429,1,2019-01-18,
+255,github.com/PuerkitoBio/urlesc,93333,2,2017-08-10,Package urlesc implements query escaping as per RFC 3986.
+256,github.com/prometheus/tsdb,93274,17,2019-07-24,Package tsdb implements a time series storage for float64 sample data.
+257,k8s.io/client-go,92875,705,2026-12-16,Package clientgo is the official Go client for the Kubernetes API.
+258,github.com/go-openapi/spec,92705,55,2026-12-15,Package spec exposes an object model for OpenAPIv2 specifications (swagger).
+259,github.com/coreos/bbolt,92278,41,2025-08-19,package bbolt implements a low-level key/value store in pure Go.
+260,k8s.io/kube-openapi,92053,215,2026-07-20,
+261,github.com/tidwall/pretty,91839,15,2026-12-24,
+262,github.com/satori/go.uuid,91791,4,2018-01-03,Package uuid provides implementation of Universally Unique Identifier (UUID).
+263,k8s.io/utils,91597,109,2026-07-22,
+264,github.com/armon/consul-api,91221,1,2018-02-02,
+265,github.com/xordataexchange/crypt,91144,2,2014-10-27,
+266,google.golang.org/genproto/googleapis/rpc,91012,108,2026-12-21,
+267,github.com/Azure/go-ansiterm,89807,5,2023-01-24,
+268,github.com/kylelemons/godebug,89522,2,2019-05-05,
+269,github.com/opencontainers/go-digest,89343,3,2020-05-14,Package digest provides a generalized type to opaquely represent message digests and their operations within the registry.
+270,github.com/jpillora/backoff,88298,2,2026-10-24,Package backoff provides an exponential-backoff implementation.
+271,github.com/rs/xid,87710,7,2024-08-23,Package xid is a globally unique id generator suited for web scale
+272,github.com/hashicorp/go-version,87193,11,2026-03-30,
+273,github.com/jessevdk/go-flags,87063,11,2024-06-15,Package flags provides an extensive command line option parser.
+274,go.uber.org/tools,85843,1,2019-06-18,
+275,github.com/felixge/httpsnoop,85757,6,2026-06-11,Package httpsnoop provides an easy way to capture http related metrics (i.e.
+276,github.com/docker/docker,85752,371,2025-11-05,
+277,github.com/google/go-querystring,83335,3,2025-11-10,
+278,github.com/opencontainers/image-spec,82943,26,2025-02-24,
+279,github.com/pierrec/lz4,82690,30,2021-06-03,"Package lz4 implements reading and writing lz4 compressed data (a frame), as specified in http://fastcompression.blogspot.fr/2013/04/lz4-streaming-for"
+280,go.mongodb.org/mongo-driver,82453,155,2026-01-21,
+281,k8s.io/klog/v2,82453,35,2026-03-03,Package klog contains the following functionality:
+282,github.com/pkg/diff,82264,3,2024-12-24,Package diff contains high level routines that generate a textual diff.
+283,github.com/jmespath/go-jmespath/internal/testify,82213,1,2020-09-18,Package testify is a set of packages that provide many tools for testifying that your code will behave as you intend.
+284,github.com/evanphx/json-patch,82016,18,2025-01-28,
+285,gopkg.in/natefinch/lumberjack.v2,81916,3,2023-02-06,Package lumberjack provides a rolling logger.
+286,github.com/russross/blackfriday,81335,6,2017-08-06,Package blackfriday is a Markdown processor.
+287,github.com/gregjones/httpcache,81313,9,2019-06-11,Package httpcache provides a http.RoundTripper implementation that works as a mostly RFC-compliant cache for http responses.
+288,github.com/asaskevich/govalidator,81239,20,2024-03-06,"Package govalidator is package of validators and sanitizers for strings, structs and collections."
+289,github.com/docker/go-connections,80368,15,2026-10-08,Package connections provides libraries to work with network connections.
+290,github.com/go-ole/go-ole,79753,15,2023-08-04,
+291,github.com/shopspring/decimal,79632,11,2026-10-18,Package decimal implements an arbitrary precision fixed-point decimal.
+292,github.com/jackc/pgx/v5,79302,96,2026-12-26,Package pgx is a PostgreSQL database driver.
+293,github.com/gorilla/context,78738,3,2023-10-18,Package context stores values shared during a request lifetime.
+294,github.com/hashicorp/go-hclog,78633,32,2024-04-01,
+295,github.com/gofrs/uuid,78587,19,2023-01-26,"Package uuid provides implementations of the Universally Unique Identifier (UUID), as specified in RFC-4122 and the Peabody RFC Draft (revision 03)."
+296,github.com/andybalholm/brotli,78549,23,2026-11-09,
+297,github.com/benbjohnson/clock,78488,11,2023-05-18,
+298,github.com/Azure/go-autorest/autorest/date,76748,4,2025-01-28,Package date provides time.Time derivatives that conform to the Swagger.io (https://swagger.io/) defined date formats: Date and DateTime.
+299,github.com/rs/zerolog,76593,55,2026-04-20,Package zerolog provides a lightweight logging library dedicated to JSON logging.
+300,github.com/Azure/go-autorest/autorest/adal,76586,36,2024-05-30,
+301,github.com/Azure/go-autorest/tracing,76460,8,2019-06-25,
+302,github.com/Azure/go-autorest/logger,76192,4,2025-01-28,
+303,gonum.org/v1/gonum,76051,24,2026-11-17,"Gonum is a set of packages designed to make writing numerical and scientific algorithms productive, performant, and scalable."
+304,github.com/Azure/go-autorest/autorest/mocks,75614,7,2025-01-28,Package mocks provides mocks and helpers used in testing.
+305,github.com/go-task/slim-sprig,75480,9,2019-06-18,Sprig: Template functions for Go.
+306,github.com/aws/aws-sdk-go-v2,75418,221,2026-12-22,Package sdk is the official AWS SDK v2 for the Go programming language.
+307,github.com/Azure/go-autorest/autorest,75085,51,2025-01-28,Package autorest implements an HTTP request pipeline suitable for use across multiple go-routines and provides the shared routines relied on by AutoRe
+308,github.com/remyoudompheng/bigfft,74277,8,2023-01-29,Package bigfft implements multiplication of big.Int using FFT.
+309,github.com/bketelsen/crypt,73778,5,2021-10-08,
+310,github.com/elazarl/goproxy,73563,67,2026-11-28,"Package goproxy provides a customizable HTTP proxy, supporting hijacking HTTPS connection."
+311,gopkg.in/warnings.v0,73458,3,2017-11-15,Package warnings implements error handling with non-fatal errors (warnings).  A recurring pattern in Go programming is the following:  This pattern al
+312,gopkg.in/cheggaaa/pb.v1,73456,28,2019-03-01,Simple console progress bars
+313,github.com/cockroachdb/datadriven,73085,4,2025-11-23,
+314,github.com/rcrowley/go-metrics,72220,17,2025-04-01,Go port of Coda Hale's Metrics library
+315,modernc.org/mathutil,71815,14,2024-12-26,Package mathutil provides utilities supplementing the standard 'math' and 'math/rand' packages.
+316,sigs.k8s.io/structured-merge-diff/v4,71351,20,2025-04-12,
+317,github.com/peterbourgon/diskv,70739,4,2017-08-14,
+318,github.com/docopt/docopt-go,70417,4,2018-01-11,Package docopt parses command-line arguments based on a help message.
+319,github.com/montanaflynn/stats,69634,33,2026-12-22,Package stats is a well tested and comprehensive statistics library package with no dependencies.
+320,go.etcd.io/etcd/api/v3,69568,88,2026-12-16,
+321,go.etcd.io/etcd/client/pkg/v3,69097,87,2026-12-16,
+322,github.com/valyala/fasttemplate,68938,7,2022-10-18,Package fasttemplate implements simple and fast template library.
+323,github.com/NYTimes/gziphandler,68635,4,2019-02-21,
+324,gotest.tools/v3,68376,11,2024-09-05,Package gotesttools is a collection of packages to augment `testing` and support common patterns.
+325,github.com/pborman/uuid,68309,4,2019-10-24,The uuid package generates and inspects UUIDs.
+326,github.com/moby/term,68004,20,2025-01-02,"Package term provides structures and helper functions to work with terminal (state, sizes)."
+327,github.com/Masterminds/semver/v3,67881,12,2026-04-30,Package semver provides the ability to work with Semantic Versions (http://semver.org) in Go.
+328,github.com/jackc/puddle/v2,67688,12,2026-11-16,Package puddle is a generic resource pool with type-parametrized api.
+329,github.com/cenkalti/backoff/v4,67625,10,2024-01-02,Package backoff implements backoff algorithms for retrying operations.
+330,github.com/hashicorp/go-retryablehttp,67453,23,2025-06-18,Package retryablehttp provides a familiar HTTP client interface with automatic retries and exponential backoff.
+331,go.opentelemetry.io/otel/sdk/metric,66936,77,2026-12-03,
+332,github.com/emicklei/go-restful,66357,35,2022-07-11,"Package restful , a lean package for creating REST-style WebServices without magic."
+333,github.com/valyala/fasthttp,66064,131,2026-12-20,Package fasthttp provides fast HTTP server and client API.
+334,github.com/eapache/queue,66057,4,2016-08-05,"Package queue provides a fast, ring-buffer queue based on the version suggested by Dariusz Górecki."
+335,github.com/onsi/ginkgo/v2,65999,132,2026-12-27,Ginkgo is a testing framework for Go designed to help you write expressive tests.
+336,gopkg.in/square/go-jose.v2,65960,22,2021-06-05,Package jose aims to provide an implementation of the Javascript Object Signing and Encryption set of standards.
+337,go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp,65863,76,2026-12-05,Package otelhttp provides tracing and metrics instrumentation for HTTP servers and clients.
+338,github.com/cloudwego/base64x,65599,10,2026-04-30,
+339,github.com/bytedance/sonic/loader,65517,16,2026-10-20,
+340,github.com/eapache/go-xerial-snappy,65188,4,2023-07-31,
+341,github.com/mxk/go-flowrate,65167,2,2014-04-19,
+342,k8s.io/gengo,65162,40,2026-11-24,
+343,github.com/Azure/go-autorest,65130,141,2020-06-23,Package go-autorest provides an HTTP request client for use with Autorest-generated API client packages.
+344,github.com/openzipkin/zipkin-go,65082,19,2024-04-29,Package zipkin implements a native Zipkin instrumentation library for Go.
+345,github.com/golang-jwt/jwt/v4,64763,11,2025-03-21,Package jwt is a Go implementation of JSON Web Tokens: http://self-issued.info/docs/draft-jones-json-web-token.html
+346,github.com/eapache/go-resiliency,64716,8,2024-07-19,
+347,github.com/googleapis/gnostic,64712,30,2025-08-13,Gnostic is a tool for building better REST APIs through knowledge.
+348,go.etcd.io/etcd,64405,182,2021-10-15,"Package main is a simple wrapper of the real etcd entrypoint package (located at github.com/coreos/etcd/etcdmain) to ensure that etcd is still ""go get"
+349,github.com/xdg-go/stringprep,63767,6,2026-11-19,"Package stringprep provides data tables and algorithms for RFC-3454, including errata (as of 2018-02)."
+350,github.com/xdg-go/scram,63513,10,2026-12-12,"Package scram provides client and server implementations of the Salted Challenge Response Authentication Mechanism (SCRAM) described in RFC-5802, RFC-"
+351,github.com/xdg-go/pbkdf2,63411,1,2021-03-28,Package pbkdf2 implements password-based key derivation using the PBKDF2 algorithm described in RFC 2898 and RFC 8018.
+352,google.golang.org/grpc/cmd/protoc-gen-go-grpc,63364,17,2026-05-07,protoc-gen-go-grpc is a plugin for the Google protocol buffer compiler to generate Go code.
+353,github.com/labstack/gommon,63235,15,2026-04-19,
+354,github.com/knz/go-libedit,63006,8,2019-06-21,
+355,github.com/cpuguy83/go-md2man,62999,10,2019-03-14,
+356,nullprogram.com/x/optparse,62842,2,2020-01-19,Package optparse parses command line arguments very similarly to GNU getopt_long().
+357,github.com/coreos/go-etcd,62534,4,2015-04-16,
+358,github.com/docker/distribution,62480,296,2023-10-02,Package distribution will define the interfaces for the components of docker distribution.
+359,github.com/mitchellh/go-wordwrap,62025,2,2020-09-25,
+360,github.com/morikuni/aec,61797,2,2025-12-11,
+361,github.com/urfave/cli/v2,61570,112,2025-06-14,Package cli provides a minimal framework for creating and organizing command line Go applications.
+362,github.com/xeipuuv/gojsonpointer,61440,4,2019-09-05,
+363,github.com/Shopify/sarama,61439,92,2026-06-05,Package sarama is a pure Go client library for dealing with Apache Kafka (versions 0.8 and later).
+364,github.com/oklog/run,61414,3,2025-06-27,Package run implements an actor-runner with deterministic teardown.
+365,go.etcd.io/etcd/client/v2,61393,45,2026-12-15,Package client provides bindings for the etcd APIs.
+366,gotest.tools,61219,8,2018-11-11,Package gotesttools is a collection of packages to augment `testing` and support common patterns.
+367,github.com/xeipuuv/gojsonreference,61199,1,2018-01-27,
+368,modernc.org/strutil,60961,7,2024-12-27,Package strutil collects utils supplemental to the standard strings package.
+369,github.com/valyala/tcplisten,60757,1,2021-03-09,Package tcplisten provides customizable TCP net.Listener with various performance-related options: - SO_REUSEPORT.
+370,github.com/xeipuuv/gojsonschema,59966,2,2019-10-15,
+371,github.com/golang-jwt/jwt/v5,59485,13,2026-11-30,Package jwt is a Go implementation of JSON Web Tokens: http://self-issued.info/docs/draft-jones-json-web-token.html
+372,github.com/youmark/pkcs8,59208,5,2024-07-26,"Package pkcs8 implements functions to parse and convert private keys in PKCS#8 format, as defined in RFC5208 and RFC5958"
+373,github.com/apache/thrift,59153,69,2026-09-24,
+374,github.com/jmoiron/sqlx,59058,12,2024-04-15,Package sqlx provides general purpose extensions to database/sql.
+375,github.com/blang/semver,57960,19,2017-07-27,
+376,github.com/rs/cors,57844,16,2024-08-29,Package cors is net/http handler to handle CORS related requests as defined by http://www.w3.org/TR/cors/
+377,github.com/dgryski/go-rendezvous,57095,2,2020-08-23,
+378,github.com/mitchellh/reflectwalk,56980,3,2021-05-03,"reflectwalk is a package that allows you to ""walk"" complex structures similar to how you may ""walk"" a filesystem: visiting every element one by one an"
+379,k8s.io/component-base,56940,679,2026-12-16,
+380,gorm.io/driver/postgres,56759,63,2026-09-14,
+381,github.com/Shopify/toxiproxy,56555,13,2019-01-10,
+382,github.com/edsrzf/mmap-go,56383,3,2024-10-09,Package mmap allows mapping files into memory.
+383,github.com/denisenkom/go-mssqldb,56151,9,2022-10-11,package mssql implements the TDS protocol used to connect to MS SQL Server (sqlserver) database servers.
+384,github.com/gogo/googleapis,55801,9,2021-03-10,
+385,github.com/mitchellh/copystructure,55684,5,2021-05-05,
+386,github.com/labstack/echo/v4,55554,63,2026-11-20,"Package echo implements high performance, minimalist Go web framework."
+387,github.com/nats-io/nuid,55550,2,2019-04-10,"A unique identifier generator that is high performance, very fast, and tries to be entropy pool friendly."
+388,github.com/gorilla/handlers,55482,8,2023-10-18,"Package handlers is a collection of handlers (aka ""HTTP middleware"") for use with Go's net/http package (or any framework supporting http.Handler)."
+389,github.com/golang-sql/civil,55067,2,2022-02-23,"Package civil implements types for civil time, a time-zone-independent representation of time that follows the rules of the proleptic Gregorian calend"
+390,github.com/nats-io/nkeys,54865,36,2026-12-10,"Package nkeys is a public-key signature system supporting post-quantum ML-DSA (FIPS 204) and Ed25519 keys, simplifying keys and seeds and performing s"
+391,google.golang.org/genproto/googleapis/api,54782,106,2026-12-21,
+392,github.com/nats-io/nats.go,54550,102,2026-11-17,A Go client for the NATS messaging system (https://nats.io).
+393,github.com/dnaeon/go-vcr,53149,4,2021-06-07,
+394,modernc.org/memory,53071,31,2026-12-09,Package memory implements a memory allocator.
+395,modernc.org/sqlite,52793,184,2026-12-01,Package sqlite is a sql/database driver using a CGo-free port of the C SQLite3 library.
+396,modernc.org/libc,52780,474,2026-12-26,Package libc is a partial reimplementation of C libc in pure Go.
+397,github.com/form3tech-oss/jwt-go,52129,19,2021-08-09,Package jwt is a Go implementation of JSON Web Tokens: http://self-issued.info/docs/draft-jones-json-web-token.html
+398,github.com/cloudwego/iasm,51950,4,2024-04-17,
+399,github.com/cenkalti/backoff,51803,7,2019-07-17,Package backoff implements backoff algorithms for retrying operations.
+400,github.com/go-chi/chi/v5,51746,30,2026-10-14,"Package chi is a small, idiomatic and composable router for building HTTP services."
+401,github.com/go-errors/errors,51612,13,2023-09-15,Package errors provides errors that have stack-traces.
+402,k8s.io/apiserver,51508,681,2026-12-16,Package apiserver provides the machinery for building Kubernetes-style API servers.
+403,github.com/aws/smithy-go,51380,108,2026-12-23,Package smithy provides the core components for a Smithy SDK.
+404,github.com/Azure/azure-sdk-for-go,51355,280,2023-01-19,Package sdk provides Go packages for managing and using Azure services.
+405,github.com/pkg/profile,51232,9,2022-10-20,Package profile provides a simple way to manage runtime/pprof profiling of your Go application.
+406,github.com/stoewer/go-strcase,51151,9,2026-11-20,"Package strcase converts between different kinds of naming formats such as camel case (CamelCase), snake case (snake_case) or kebab case (kebab-case)."
+407,github.com/anmitsu/go-shlex,51058,2,2020-05-14,Package shlex provides a simple lexical analysis like Unix shell.
+408,github.com/grpc-ecosystem/grpc-gateway/v2,50830,137,2026-12-17,
+409,github.com/go-test/deep,50674,19,2026-12-14,Package deep provides function deep.Equal which is like reflect.DeepEqual but returns a list of differences.
+410,filippo.io/edwards25519,50658,10,2026-02-17,Package edwards25519 implements group logic for the twisted Edwards curve
+411,github.com/tklauser/go-sysconf,50058,23,2026-05-12,Package sysconf implements the sysconf(3) function and provides the associated SC_* constants to query system configuration values.
+412,github.com/tklauser/numcpus,50034,17,2026-05-11,Package numcpus provides information about the number of CPUs in the system.
+413,github.com/armon/go-socks5,49799,1,2016-09-02,
+414,sigs.k8s.io/json,49386,6,2025-07-30,
+415,github.com/tv42/httpunix,49331,2,2019-12-20,Package httpunix provides a HTTP transport (net/http.RoundTripper) that uses Unix domain sockets instead of HTTP.
+416,github.com/gliderlabs/ssh,49263,17,2024-12-12,Package ssh wraps the crypto/ssh package with a higher-level API for building SSH servers.
+417,github.com/opencontainers/runc,48885,110,2026-12-18,runc is a command line client for running applications packaged according to the Open Container Initiative (OCI) format and is a compliant implementat
+418,github.com/streadway/amqp,48743,3,2014-12-01,Package amqp is an AMQP 0.9.1 client with RabbitMQ extensions
+419,github.com/pquerna/cachecontrol,48668,2,2023-04-15,Package cachecontrol implements the logic for HTTP Caching
+420,github.com/docker/spdystream,48471,6,2026-04-13,
+421,github.com/coreos/go-oidc,48144,7,2026-01-13,Package oidc implements OpenID Connect client logic for the golang.org/x/oauth2 package.
+422,gopkg.in/gcfg.v1,48092,6,2018-05-17,"Package gcfg reads ""INI-style"" text-based configuration files with ""name=value"" pairs grouped into sections (gcfg files)."
+423,github.com/aws/aws-lambda-go,48015,77,2026-09-18,
+424,github.com/googleapis/google-cloud-go-testing,47943,3,2021-07-19,These packages contain code that can help you test against the GCP Client Libraries for Go (https://github.com/GoogleCloudPlatform/google-cloud-go).
+425,github.com/cockroachdb/apd,47943,2,2018-07-27,Package apd implements arbitrary-precision decimals.
+426,github.com/aws/aws-sdk-go-v2/credentials,47701,303,2026-12-22,Package credentials provides types for retrieving credentials from credentials sources.
+427,github.com/aws/aws-sdk-go-v2/service/internal/presigned-url,47625,179,2026-12-22,Package presignedurl provides the customizations for API clients to fill in presigned URLs into input parameters.
+428,github.com/golang/freetype,47574,2,2017-06-09,The freetype package provides a convenient API to draw text onto an image.
+429,github.com/buger/jsonparser,47470,21,2026-12-27,"SYS-REQ-015, SYS-REQ-058, SYS-REQ-059, SYS-REQ-064: integer parsing internals"
+430,github.com/containerd/continuity,47408,12,2026-04-29,
+431,github.com/containerd/containerd,47084,234,2026-09-24,
+432,go.yaml.in/yaml/v3,46805,8,2026-10-13,Package yaml implements YAML support for the Go language.
+433,cloud.google.com/go/compute/metadata,46783,31,2026-09-24,
+434,gonum.org/v1/netlib,46645,8,2023-07-29,
+435,github.com/aws/aws-sdk-go-v2/service/sts,46398,251,2026-12-22,
+436,github.com/DataDog/datadog-go,46384,34,2021-10-27,
+437,github.com/andybalholm/cascadia,46376,11,2026-09-04,Package cascadia is an implementation of CSS selectors.
+438,github.com/cyphar/filepath-securejoin,46300,22,2026-06-18,Package securejoin implements a set of helpers to make it easier to write Go code that is safe against symlink-related escape attacks.
+439,github.com/aws/aws-sdk-go-v2/feature/ec2/imds,46277,185,2026-12-22,Package imds provides the API client for interacting with the Amazon EC2 Instance Metadata Service.
+440,github.com/aws/aws-sdk-go-v2/config,46228,325,2026-12-22,"Package config provides utilities for loading configuration from multiple sources that can be used to configure the SDK's API clients, and utilities."
+441,github.com/flynn/go-shlex,46214,1,2015-05-15,
+442,go.opentelemetry.io/auto/sdk,46028,6,2025-09-15,Package sdk provides an auto-instrumentable OpenTelemetry SDK.  An go.opentelemetry.io/auto.Instrumentation can be configured to target the process ru
+443,github.com/PuerkitoBio/goquery,45979,38,2026-11-15,"Package goquery implements features similar to jQuery, including the chainable syntax, to manipulate and query an HTML document."
+444,github.com/aws/aws-sdk-go-v2/service/sso,45925,238,2026-12-22,
+445,github.com/containerd/console,45901,7,2025-05-20,
+446,cloud.google.com/go/compute,45528,114,2026-12-16,
+447,github.com/gobwas/glob,44944,6,2026-10-26,
+448,github.com/Knetic/govaluate,44775,12,2017-05-01,
+449,github.com/opencontainers/runtime-spec,44390,25,2025-11-02,
+450,github.com/golang-jwt/jwt,44388,17,2021-07-30,Package jwt is a Go implementation of JSON Web Tokens: http://self-issued.info/docs/draft-jones-json-web-token.html
+451,github.com/googleapis/enterprise-certificate-proxy,44133,33,2026-11-24,
+452,github.com/go-ini/ini,44097,107,2026-06-08,Package ini provides INI file read and write functionality in Go.
+453,k8s.io/apiextensions-apiserver,44018,676,2026-12-16,
+454,go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc,43904,74,2026-12-05,Package otelgrpc is the instrumentation library for google.golang.org/grpc.
+455,github.com/nats-io/nats-server/v2,43784,424,2026-12-15,
+456,gorm.io/driver/mysql,43771,53,2025-06-04,
+457,github.com/circonus-labs/circonus-gometrics,43698,21,2019-04-16,"Package circonusgometrics provides instrumentation for your applications in the form of counters, gauges and histograms and allows you to publish them"
+458,github.com/klauspost/cpuid,43660,8,2020-07-06,Package cpuid provides information about the CPU running the current program.
+459,github.com/circonus-labs/circonusllhist,43659,11,2025-01-28,Package circllhist provides an implementation of Circonus' fixed log-linear histogram data structure.
+460,github.com/nats-io/jwt,43624,44,2026-06-02,
+461,k8s.io/code-generator,43540,671,2026-12-16,
+462,github.com/karrick/godirwalk,43400,77,2022-05-04,Package godirwalk provides functions to read and traverse directory trees.
+463,github.com/huandu/xstrings,43321,24,2026-12-26,Package xstrings is to provide string algorithms which are useful but not included in `strings` package.
+464,github.com/lucasb-eyer/go-colorful,43189,9,2026-12-22,The colorful package provides all kinds of functions for working with colors.
+465,go.opentelemetry.io/otel/exporters/otlp/otlptrace,43012,69,2026-12-03,Package otlptrace contains abstractions for OTLP span exporters.
+466,github.com/op/go-logging,43001,2,2016-03-15,Package logging implements a logging infrastructure for Go.
+467,github.com/StackExchange/wmi,42765,2,2021-07-23,Package wmi provides a WQL interface for WMI on Windows.
+468,github.com/DATA-DOG/go-sqlmock,42702,17,2024-01-06,Package sqlmock is a mock library implementing sql driver.
+469,modernc.org/token,42647,3,2022-11-13,Package token is variant of the stdlib package token with types FileSet and Token removed.
+470,sigs.k8s.io/apiserver-network-proxy/konnectivity-client,42176,80,2026-12-11,
+471,github.com/vishvananda/netns,42002,6,2024-08-13,Package netns allows ultra-simple network namespace handling.
+472,github.com/emirpasic/gods,41920,25,2022-04-18,
+473,github.com/fortytw2/leaktest,41763,4,2018-11-09,Package leaktest provides tools to detect leaked goroutines in tests.
+474,github.com/codahale/hdrhistogram,41727,7,2025-11-09,Package hdrhistogram provides an implementation of Gil Tene's HDR Histogram data structure.
+475,github.com/zenazn/goji,41359,5,2019-06-02,Package goji provides an out-of-box web server with reasonable defaults.
+476,go.etcd.io/etcd/client/v3,41288,91,2026-12-16,Package clientv3 implements the official Go etcd client for v3.
+477,github.com/chenzhuoyu/base64x,41181,2,2023-07-17,
+478,github.com/cilium/ebpf,41101,44,2026-06-26,Package ebpf is a toolkit for working with eBPF programs.
+479,github.com/pkg/browser,41033,10,2024-01-02,"Package browser provides helpers to open files, readers, and urls in a browser window."
+480,github.com/syndtr/goleveldb,40910,16,2019-02-22,
+481,github.com/gorilla/securecookie,40904,3,2023-10-18,Package securecookie encodes and decodes authenticated and optionally encrypted cookie values.
+482,github.com/vishvananda/netlink,40877,12,2025-05-09,Package netlink provides a simple library for netlink.
+483,github.com/bmizerany/assert,40765,2,2016-06-11,
+484,github.com/Microsoft/hcsshim,40430,168,2026-10-15,
+485,github.com/moby/spdystream,40420,6,2026-04-13,
+486,github.com/fatih/structs,40405,2,2018-09-14,Package structs contains various utilities functions to work with structs.
+487,github.com/jackc/pgio,40365,1,2019-03-30,Package pgio is a low-level toolkit building messages in the PostgreSQL wire protocol.
+488,modernc.org/opt,40349,6,2026-03-24,Package opt implements command-line flag parsing.
+489,github.com/shirou/gopsutil,40278,49,2021-11-30,
+490,github.com/gobuffalo/flect,40272,19,2024-09-21,Package flect is a new inflection engine to replace [https://github.com/markbates/inflect](https://github.com/markbates/inflect) designed to be more m
+491,github.com/godbus/dbus,40165,2,2017-09-18,Package dbus implements bindings to the D-Bus message bus system.
+492,github.com/jackc/pgproto3/v2,40131,19,2024-03-04,Package pgproto3 is a encoder and decoder of the PostgreSQL wire protocol version 3.
+493,github.com/jackc/chunkreader/v2,40121,2,2020-02-14,Package chunkreader provides an io.Reader wrapper that minimizes IO reads and memory allocations.
+494,github.com/jackc/pgconn,40094,32,2024-03-04,Package pgconn is a low-level PostgreSQL database driver.
+495,github.com/gobuffalo/packd,39931,7,2022-09-03,
+496,github.com/jackc/pgx/v4,39909,44,2024-03-09,Package pgx is a PostgreSQL database driver.
+497,github.com/gobuffalo/logger,39827,8,2022-09-03,
+498,github.com/jackc/pgtype,39781,30,2024-10-18,
+499,github.com/tidwall/match,39687,10,2026-12-25,Package match provides a simple pattern matcher with unicode support.
+500,github.com/gofrs/flock,39676,21,2026-11-08,Package flock implements a thread-safe interface for file locking.
+501,github.com/opentracing/basictracer-go,39507,2,2020-04-22,
+502,k8s.io/klog,39503,8,2019-09-19,Package klog implements logging analogous to the Google-internal C++ INFO/ERROR/V setup.
+503,github.com/tidwall/gjson,39447,86,2026-12-25,Package gjson provides searching for json strings.
+504,github.com/gobuffalo/packr/v2,39418,63,2021-11-23,
+505,github.com/pierrec/lz4/v4,38995,47,2026-12-19,Package lz4 implements reading and writing lz4 compressed data.
+506,github.com/andreyvit/diff,38884,1,2017-04-06,"diff provides quick and easy string diffing functions based on github.com/sergi/go-diff, mainly for diffing strings in tests"
+507,github.com/gobuffalo/envy,38869,31,2022-09-03,package envy makes working with ENV variables in Go trivial.
+508,github.com/influxdata/influxdb1-client,38788,10,2022-03-02,Package client implements a now-deprecated client for InfluxDB; use github.com/influxdata/influxdb1-client/v2 instead.
+509,github.com/jackc/puddle,38652,9,2022-08-27,Package puddle is a generic resource pool.
+510,gopkg.in/inconshreveable/log15.v2,38599,4,2022-11-22,"Package log15 provides an opinionated, simple toolkit for best-practice logging that is both human and machine readable."
+511,github.com/casbin/casbin/v2,38571,276,2025-12-09,rbac_api_context.go
+512,github.com/VividCortex/gohistogram,38557,1,2016-08-22,Package gohistogram contains implementations of weighted and exponential histograms.
+513,github.com/go-logr/zapr,38516,12,2023-11-03,Package zapr defines an implementation of the github.com/go-logr/logr interfaces built on top of Zap (go.uber.org/zap).
+514,github.com/xanzy/ssh-agent,38415,8,2022-09-20,
+515,github.com/Masterminds/goutils,38317,3,2021-02-04,Package goutils provides utility functions to manipulate strings in various ways.
+516,gopkg.in/go-playground/assert.v1,38308,3,2016-02-05,Package assert provides some basic assertion functions for testing and also provides the building blocks for creating your own more complex validation
+517,github.com/jackc/pgmock,38290,3,2021-07-24,Package pgmock provides the ability to mock a PostgreSQL server.
+518,github.com/fogleman/gg,38210,4,2019-02-20,Package gg provides a simple API for rendering 2D graphics in pure Go.
+519,github.com/jackc/pgproto3,38089,2,2019-04-17,Package pgproto3 is a encoder and decoder of the PostgreSQL wire protocol version 3.
+520,github.com/jackc/chunkreader,38087,1,2019-03-30,"Package chunkreader provides an opinionated, efficient buffered reader."
+521,cloud.google.com/go/iam,37923,61,2026-12-16,
+522,github.com/dlclark/regexp2,37830,29,2026-04-18,Package regexp2 is a regexp package that has an interface similar to Go's framework regexp engine but uses a more feature full regex engine behind the
+523,github.com/sony/gobreaker,37825,3,2024-04-30,Package gobreaker implements the Circuit Breaker pattern.
+524,github.com/kevinburke/ssh_config,37723,6,2026-02-16,Package ssh_config provides tools for manipulating SSH config files.
+525,github.com/iancoleman/strcase,37699,6,2023-07-13,Package strcase converts strings to various cases.
+526,github.com/jhump/protoreflect,37674,42,2026-10-05,
+527,github.com/samuel/go-zookeeper,37659,8,2020-12-11,
+528,github.com/gomodule/redigo,37641,22,2025-10-08,
+529,sourcegraph.com/sourcegraph/appdash,37611,5,2021-10-28,Package appdash provides a Go app performance tracing suite.
+530,github.com/Masterminds/semver,37501,11,2019-09-11,Package semver provides the ability to work with Semantic Versions (http://semver.org) in Go.
+531,github.com/containerd/cgroups,37300,6,2022-10-27,
+532,github.com/jung-kurt/gofpdf,37254,42,2019-11-19,"Package gofpdf implements a PDF document generator with high level support for text, drawing and images."
+533,github.com/gophercloud/gophercloud,37246,46,2024-09-18,Package gophercloud provides a multi-vendor interface to OpenStack-compatible clouds.
+534,github.com/ajstarks/svgo,36790,7,2021-10-24,Package svg generates SVG as defined by the Scalable Vector Graphics 1.1 Specification (<http://www.w3.org/TR/SVG11/>).
+535,github.com/jbenet/go-context,36756,1,2015-07-11,Package context contains some extenstions to go.net/context by @jbenet
+536,github.com/gorilla/sessions,36646,8,2024-08-20,Package sessions provides cookie and filesystem sessions and infrastructure for custom session backends.
+537,github.com/kballard/go-shellquote,36542,2,2018-04-28,Shellquote provides utilities for joining/splitting strings using sh's word-splitting rules.
+538,github.com/getkin/kin-openapi,36501,189,2026-12-08,
+539,github.com/afex/hystrix-go,36467,2,2018-05-02,
+540,github.com/shurcooL/go,36433,5,2023-07-06,
+541,github.com/sagikazarmark/locafero,36362,12,2025-09-19,Package locafero looks for files and directories in an {fs.Fs} filesystem.
+542,github.com/emicklei/go-restful/v3,36157,33,2026-10-08,"Package restful , a lean package for creating REST-style WebServices without magic."
+543,github.com/syndtr/gocapability,35944,5,2022-11-19,
+544,gonum.org/v1/plot,35925,15,2025-09-21,"Package plot provides an API for setting up plots, and primitives for drawing on plots."
+545,github.com/hashicorp/yamux,35738,3,2024-09-06,
+546,bazil.org/fuse,35677,35,2023-01-20,Package fuse enables writing FUSE file systems on Linux and FreeBSD.
+547,github.com/go-openapi/errors,35629,34,2026-12-25,Package errors provides an Error interface and several concrete types implementing this interface to manage API errors and JSON-schema validation erro
+548,github.com/franela/goblin,35603,5,2021-10-03,
+549,github.com/go-openapi/strfmt,35474,57,2026-12-27,Package strfmt contains custom string formats.
+550,github.com/franela/goreq,35468,1,2017-12-04,
+551,github.com/microcosm-cc/bluemonday,35250,30,2024-07-04,"Package bluemonday provides a way of describing an allowlist of HTML elements and attributes as a policy, and for that policy to be applied to untrust"
+552,github.com/hudl/fargo,35246,7,2021-07-14,
+553,github.com/ulikunitz/xz,35198,28,2026-11-29,Package xz supports the compression and decompression of xz files.
+554,github.com/mattn/go-shellwords,35190,19,2026-12-22,
+555,github.com/sourcegraph/conc,35126,4,2023-02-25,
+556,github.com/streadway/handy,35107,2,2020-01-28,Package handy organizes some useful http server handler filters or handlers for reuse.
+557,github.com/moby/sys/mountinfo,35104,22,2026-12-10,Package mountinfo provides a set of functions to retrieve information about OS mounts.
+558,github.com/Azure/go-autorest/autorest/to,34927,5,2025-01-28,Package to provides helpers to ease working with pointer values of marshalled structures.
+559,github.com/hashicorp/golang-lru/v2,34912,9,2023-09-21,Package lru provides three different LRU caches of varying sophistication.
+560,github.com/opentracing-contrib/go-observer,34754,2,2025-03-14,
+561,github.com/lightstep/lightstep-tracer-go,34619,31,2022-08-04,Package lightstep implements the LightStep OpenTracing client for Go.
+562,github.com/openzipkin-contrib/zipkin-go-opentracing,34367,19,2022-10-11,
+563,github.com/dgryski/go-farm,34315,13,2024-09-24,
+564,github.com/aryann/difflib,34315,2,2021-03-28,Package difflib provides functionality for computing the difference between two sequences of strings.
+565,github.com/lightstep/lightstep-tracer-common/golang/gogo,34169,0,2026-11-30,
+566,github.com/willf/bitset,34086,48,2026-06-06,"Package bitset implements bitsets, a mapping between non-negative integers and boolean values."
+567,github.com/google/shlex,34060,3,2019-12-02,Package shlex implements a simple lexer which splits input in to tokens using shell-style rules for quoting and commenting.
+568,github.com/clbanning/x2j,33978,1,2019-10-24,"Unmarshal arbitrary XML docs to map[string]interface{} or JSON and extract values (using wildcards, if necessary)."
+569,github.com/lyft/protoc-gen-validate,33932,227,2025-01-22,
+570,sigs.k8s.io/controller-runtime,33922,169,2026-11-15,Package controllerruntime provides tools to construct Kubernetes-style controllers that manipulate both Kubernetes CRDs and aggregated/built-in Kubern
+571,github.com/go-redis/redis/v8,33900,57,2022-03-17,Package redis implements a Redis client.
+572,github.com/docker/cli,33839,239,2026-12-10,
+573,github.com/containerd/typeurl,33731,3,2021-03-18,
+574,gopkg.in/airbrake/gobrake.v2,33679,9,2016-11-22,
+575,gopkg.in/gemnasium/logrus-airbrake-hook.v2,33666,4,2017-06-01,
+576,github.com/oklog/oklog,33645,10,2018-03-28,
+577,github.com/performancecopilot/speed,33603,4,2017-10-30,Package speed implements a golang client for the Performance Co-Pilot instrumentation API.
+578,github.com/containerd/ttrpc,33564,21,2026-09-24,package ttrpc defines and implements a low level simple transfer protocol optimized for low latency and reliable connections between processes on the 
+579,github.com/pact-foundation/pact-go,33476,55,2024-07-02,"Pact Go enables consumer driven contract testing, providing a mock service and DSL for the consumer project, and interaction playback and verification"
+580,github.com/philhofer/fwd,33372,6,2026-10-16,Package fwd provides a buffered reader and writer.
+581,github.com/bits-and-blooms/bitset,33337,61,2026-12-25,"Package bitset implements bitsets, a mapping between non-negative integers and boolean values."
+582,github.com/opencontainers/selinux,33286,35,2026-06-01,
+583,k8s.io/kubernetes,33254,1345,2026-12-16,
+584,github.com/aws/aws-sdk-go-v2/internal/configsources,33199,171,2026-12-22,
+585,github.com/tinylib/msgp,33164,29,2026-09-30,msgp is a code generation tool for creating methods to serialize and de-serialize Go data structures to and from MessagePack.
+586,github.com/go-openapi/loads,33126,43,2026-12-18,Package loads provides document loading methods for swagger (OAI v2) API specifications.
+587,github.com/aws/aws-sdk-go-v2/internal/endpoints/v2,33103,155,2026-12-22,
+588,github.com/go-openapi/analysis,33093,56,2026-12-26,Package analysis provides methods to work with a Swagger specification document from package go-openapi/spec.
+589,github.com/containerd/fifo,32940,3,2023-02-17,
+590,github.com/markbates/oncer,32812,1,2019-06-29,
+591,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc,32785,69,2026-12-03,Package otlptracegrpc provides an OTLP span exporter using gRPC.
+592,github.com/google/flatbuffers,32752,52,2026-12-12,
+593,github.com/markbates/safe,32744,3,2024-02-29,
+594,github.com/xlab/treeprint,32726,3,2023-03-09,Package treeprint provides a simple ASCII tree composing tool.
+595,github.com/gobwas/httphead,32697,2,2020-12-08,Package httphead contains utils for parsing HTTP and HTTP-grammar compatible text protocols headers.
+596,github.com/gobwas/pool,32676,4,2019-04-10,Package pool contains helpers for pooling structures distinguishable by size.
+597,github.com/aws/aws-sdk-go-v2/internal/ini,32663,72,2026-03-13,
+598,github.com/hashicorp/go-plugin,32590,29,2026-04-29,The plugin package exposes functions and helpers for communicating to plugins which are implemented as standalone binary applications.
+599,github.com/go-openapi/validate,32531,57,2026-12-27,"Package validate provides methods to validate a swagger specification, as well as tools to validate data against their schema."
+600,github.com/bitly/go-simplejson,32407,5,2023-06-06,
+601,github.com/ncruces/go-strftime,32372,16,2026-12-18,Package strftime provides strftime/strptime compatible time formatting and parsing.
+602,github.com/gobwas/ws,32337,28,2026-12-14,Package ws implements a client and server for the WebSocket protocol as specified in RFC 6455.
+603,github.com/cockroachdb/logtags,32237,4,2023-01-18,
+604,github.com/cockroachdb/errors,32236,45,2026-06-18,
+605,github.com/go-redis/redis,32069,159,2020-08-07,Package redis implements a Redis client.
+606,github.com/agnivade/levenshtein,32026,10,2026-10-17,Package levenshtein is a Go implementation to calculate Levenshtein Distance.
+607,github.com/Azure/go-autorest/autorest/validation,32010,5,2025-01-28,Package validation provides methods for validating parameter value using reflection.
+608,github.com/gofiber/fiber/v2,31973,106,2024-08-30,"Package fiber is an Express inspired web framework built on top of Fasthttp, the fastest HTTP engine for Go."
+609,gomodules.xyz/jsonpatch/v2,31946,7,2025-03-09,
+610,github.com/google/go-github,31914,20,2018-08-10,
+611,github.com/redis/go-redis/v9,31903,102,2026-11-27,Package redis implements a Redis client.
+612,github.com/matryer/is,31807,6,2022-05-16,Package is provides a lightweight extension to the standard library's testing capabilities.
+613,github.com/go-openapi/runtime,31760,84,2026-12-22,Package runtime exposes runtime client and server components for go-openapi toolkit.
+614,github.com/seccomp/libseccomp-golang,31683,6,2026-08-28,"Package seccomp provides bindings for libseccomp, a library wrapping the Linux seccomp syscall."
+615,github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding,31582,86,2026-12-22,Package acceptencoding provides customizations associated with Accept Encoding Header.
+616,github.com/shurcooL/go-goon,31460,1,2022-06-05,Package goon is a deep pretty printer with Go-like notation.
+617,github.com/containerd/go-runc,31082,5,2026-08-25,Package runc provides Go bindings for invoking and interacting with the runc command-line interface.
+618,modernc.org/fileutil,30973,47,2026-02-18,Package fileutil collects some file utility functions.
+619,github.com/shurcooL/httpfs,30926,5,2023-07-04,
+620,github.com/mrunalp/fileutils,30893,2,2023-10-04,
+621,github.com/docker/docker-credential-helpers,30742,35,2026-12-08,
+622,github.com/xo/terminfo,30723,11,2026-12-27,Package terminfo implements reading terminfo files in pure go.
+623,github.com/yusufpapurcu/wmi,30430,5,2024-01-28,Package wmi provides a WQL interface for WMI on Windows.
+624,github.com/mgutz/ansi,30424,3,2020-07-06,"Package ansi is a small, fast library to create ANSI colored strings and codes."
+625,github.com/garyburd/redigo,30263,12,2014-05-27,
+626,modernc.org/sortutil,30259,5,2024-12-28,Package sortutil provides utilities supplementing the standard 'sort' package.  2019-10-24: v1.1.0: Added topological sort.  2015-06-17: Added utils f
+627,github.com/docker/go-metrics,29714,4,2026-08-26,
+628,github.com/globalsign/mgo,29514,4,2019-05-17,"Package mgo (pronounced as ""mango"") offers a rich MongoDB driver for Go."
+629,github.com/boltdb/bolt,29383,6,2017-07-17,Package bolt implements a low-level key/value store in pure Go.
+630,github.com/xdg/stringprep,29239,4,2021-03-30,"Package stringprep provides data tables and algorithms for RFC-3454, including errata (as of 2018-02)."
+631,github.com/docker/libtrust,29181,3,2016-07-08,Package libtrust provides an interface for managing authentication and authorization using public key cryptography.
+632,github.com/robfig/cron/v3,29173,3,2020-01-04,Package cron implements a cron spec parser and job runner.
+633,github.com/xdg/scram,29172,7,2022-01-16,Package scram is deprecated in favor of xdg-go/scram.
+634,github.com/gobuffalo/genny,29070,10,2019-12-24,"Package genny is a _framework_ for writing modular generators, it however, doesn't actually generate anything."
+635,github.com/miekg/pkcs11,28879,6,2026-01-22,Package pkcs11 is a wrapper around the PKCS#11 cryptographic library.
+636,github.com/boombuler/barcode,28818,8,2026-12-16,
+637,github.com/go-git/go-billy/v5,28790,16,2026-07-22,
+638,github.com/mohae/deepcopy,28768,3,2017-09-29,deepcopy makes deep copies of things.
+639,github.com/gobuffalo/attrs,28666,5,2022-09-04,
+640,github.com/jinzhu/gorm,28620,21,2020-08-13,
+641,gopkg.in/mgo.v2,28529,14,2019-08-16,Package mgo offers a rich MongoDB driver for Go.
+642,github.com/gobuffalo/syncx,28484,1,2019-09-06,
+643,github.com/gobuffalo/mapi,28483,6,2020-01-31,
+644,github.com/go-git/gcfg,28455,6,2020-03-10,"Package gcfg reads ""INI-style"" text-based configuration files with ""name=value"" pairs grouped into sections (gcfg files)."
+645,github.com/swaggo/swag,28435,55,2025-07-28,Package swag converts Go annotations to Swagger Documentation 2.0.
+646,github.com/go-git/go-git/v5,28369,44,2026-12-16,A highly extensible git implementation in pure Go.
+647,github.com/gobuffalo/gogen,28187,3,2019-06-14,
+648,github.com/otiai10/mint,28172,16,2023-07-01,
+649,github.com/gobuffalo/gitgen,28107,1,2019-03-15,
+650,github.com/dimchansky/utfbom,28066,4,2026-10-21,Package utfbom implements the detection of the BOM (Unicode Byte Order Mark) and removing as necessary.
+651,github.com/gobuffalo/depgen,28046,3,2019-06-14,
+652,go.opentelemetry.io/otel/oteltest,28014,9,2021-08-12,Package oteltest provides testing utilities for the otel package.
+653,github.com/certifi/gocertifi,27778,8,2021-05-07,
+654,github.com/bugsnag/panicwrap,27766,8,2021-08-10,The panicwrap package provides functions for capturing and handling panics in your application.
+655,github.com/gin-contrib/cors,27733,20,2026-12-26,
+656,github.com/getsentry/raven-go,27704,4,2018-11-28,Package raven implements a client for the Sentry error logging service.
+657,github.com/bugsnag/bugsnag-go,27652,41,2026-04-14,Package bugsnag captures errors in real-time and reports them to BugSnag (http://bugsnag.com).
+658,github.com/KyleBanks/depth,27581,6,2018-02-14,Package depth provides the ability to traverse and retrieve Go source code dependencies in the form of internal and external packages.
+659,github.com/otiai10/copy,27553,21,2025-01-05,
+660,gorm.io/driver/sqlite,27489,45,2025-06-04,
+661,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,27322,69,2026-12-03,Package otlptracehttp provides an OTLP span exporter using HTTP with protobuf or JSON payloads.
+662,github.com/google/s2a-go,27166,20,2026-09-30,Package s2a provides the S2A transport credentials used by a gRPC application.
+663,github.com/Azure/azure-pipeline-go,26933,6,2020-07-06,
+664,github.com/DataDog/zstd,26924,16,2025-03-28,
+665,github.com/golangci/lint-1,26899,2,2019-10-13,Package lint contains a linter for Go source code.
+666,github.com/ProtonMail/go-crypto,26718,158,2026-09-25,
+667,github.com/Azure/azure-storage-blob-go,26673,12,2022-04-28,
+668,github.com/muesli/termenv,26608,25,2025-02-21,
+669,github.com/decred/dcrd/dcrec/secp256k1/v4,26337,7,2026-02-24,Package secp256k1 implements optimized secp256k1 elliptic curve operations in pure Go.
+670,github.com/jcmturner/gofork,26226,3,2022-07-26,
+671,github.com/otiai10/curr,26031,1,2020-03-07,
+672,github.com/lufia/plan9stats,25964,6,2023-10-16,Package stats provides statistic utilities for Plan 9.
+673,github.com/erikstmartin/go-testdb,25960,1,2016-02-19,
+674,github.com/googleapis/gax-go,25956,11,2018-11-13,Package gax contains a set of modules which aid the development of APIs for clients and servers based on gRPC and Google API conventions.
+675,github.com/containernetworking/cni,25782,46,2026-08-13,
+676,github.com/bshuster-repo/logrus-logstash-hook,25711,5,2022-10-30,
+677,github.com/lyft/protoc-gen-star,25706,31,2022-12-13,Package pgs provides a library for building protoc plugins
+678,github.com/mattn/go-ieproxy,25697,12,2024-05-22,Package ieproxy is a utility to retrieve the proxy parameters (especially of Internet Explorer on windows)
+679,github.com/MakeNowJust/heredoc,25632,1,2019-08-23,Package heredoc provides creation of here-documents from raw strings.
+680,github.com/Shopify/logrus-bugsnag,25585,6,2025-06-05,
+681,github.com/mistifyio/go-zfs,25569,5,2015-05-29,Package zfs provides wrappers around the ZFS command line tools.
+682,go.uber.org/mock,25569,8,2025-08-18,
+683,github.com/yvasiyarov/newrelic_platform_go,25537,2,2016-06-01,Package newrelic_platform_go is New Relic Platform Agent SDK for Go language.
+684,github.com/yvasiyarov/go-metrics,25537,2,2015-01-12,Go port of Coda Hale's Metrics library <https://github.com/rcrowley/go-metrics> Coda Hale's original work: <https://github.com/codahale/metrics>
+685,github.com/yvasiyarov/gorelic,25527,6,2019-06-25,Package gorelic is an New Relic agent implementation for Go runtime.
+686,github.com/klauspost/pgzip,25473,12,2026-12-14,"Package pgzip implements reading and writing of gzip format compressed files, as specified in RFC 1952."
+687,github.com/bugsnag/osext,25465,1,2013-06-17,"Extensions to the standard ""os"" package."
+688,github.com/goccy/go-yaml,25431,140,2026-01-08,
+689,github.com/aws/aws-sdk-go-v2/service/ssooidc,25339,237,2026-12-22,
+690,github.com/ncw/swift,25190,54,2021-01-21,Package swift provides an easy to use interface to Swift / Openstack Object Storage / Rackspace Cloud Files Standard Usage Most of the work is done th
+691,github.com/go-git/go-git-fixtures/v4,25072,10,2022-01-05,
+692,go.etcd.io/etcd/pkg/v3,25019,87,2026-12-16,
+693,github.com/go-chi/chi,24952,33,2020-06-02,"Package chi is a small, idiomatic and composable router for building HTTP services."
+694,github.com/dgraph-io/ristretto,24897,8,2023-09-04,"Ristretto is a fast, fixed size, in-memory cache with a dual focus on throughput and hit ratio performance."
+695,github.com/bsm/gomega,24827,10,2023-08-31,Gomega is the Ginkgo BDD-style testing framework's preferred matcher library.
+696,k8s.io/cri-api,24781,673,2026-12-09,
+697,go.etcd.io/etcd/server/v3,24759,95,2026-12-16,"Package main is a simple wrapper of the real etcd entrypoint package (located at go.etcd.io/etcd/etcdmain) to ensure that etcd is still ""go getable""; "
+698,github.com/zclconf/go-cty,24740,52,2026-12-15,
+699,github.com/bsm/ginkgo/v2,24739,7,2023-08-31,Ginkgo is a testing framework for Go designed to help you write expressive tests.
+700,github.com/Masterminds/sprig/v3,24646,9,2024-08-29,Package sprig provides template functions for Go.
+701,github.com/sagikazarmark/crypt,24502,36,2026-12-20,
+702,go.etcd.io/etcd/raft/v3,24486,48,2026-12-15,Package raft sends and receives messages in the Protocol Buffer format defined in the raftpb package.
+703,github.com/marstr/guid,24405,9,2017-04-27,
+704,github.com/decred/dcrd/crypto/blake256,24313,4,2024-07-22,"Package blake256 implements BLAKE-256 and BLAKE-224 with SSE2, SSE4.1, and AVX acceleration and zero allocations."
+705,github.com/go-viper/mapstructure/v2,24288,9,2026-12-20,"Package mapstructure exposes functionality to convert one arbitrary Go type into another, typically to convert a map[string]any into a native Go struc"
+706,github.com/denverdino/aliyungo,24220,33,2024-01-02,
+707,github.com/blang/semver/v4,24161,1,2020-05-24,
+708,github.com/agext/levenshtein,24121,3,2020-03-12,"Package levenshtein implements distance and similarity metrics for strings, based on the Levenshtein measure."
+709,github.com/opencontainers/runtime-tools,24053,9,2019-03-06,
+710,github.com/checkpoint-restore/go-criu/v5,24023,4,2021-12-19,
+711,github.com/peterh/liner,24022,6,2026-10-08,"Package liner implements a simple command line editor, inspired by linenoise (https://github.com/antirez/linenoise/)."
+712,cloud.google.com/go/longrunning,24020,51,2026-12-16,
+713,modernc.org/cc/v4,23991,132,2026-11-26,Package cc is a C99 compiler front end.
+714,modernc.org/gc/v2,23972,18,2025-03-12,
+715,modernc.org/ccgo/v4,23972,183,2026-12-13,Command ccgo is a C compiler producing Go code.
+716,github.com/docker/go-events,23964,7,2026-08-28,
+717,github.com/Azure/go-autorest/autorest/azure/cli,23937,12,2025-01-28,
+718,github.com/Azure/azure-sdk-for-go/sdk/azcore,23911,130,2026-12-07,Package azcore implements an HTTP request/response middleware pipeline used by Azure SDK clients.
+719,github.com/power-devops/perfstat,23901,4,2024-02-21,
+720,github.com/Azure/azure-sdk-for-go/sdk/internal,23889,113,2026-12-07,internal contains content for Azure SDK developers.
+721,github.com/minio/sha256-simd,23792,5,2023-02-22,
+722,github.com/shirou/gopsutil/v3,23720,44,2024-05-28,
+723,github.com/evanphx/json-patch/v5,23680,12,2025-01-28,
+724,github.com/xrash/smetrics,23598,6,2025-07-05,Package smetrics provides a bunch of algorithms for calculating the distance between strings.
+725,github.com/coreos/go-iptables,23542,14,2024-08-27,
+726,github.com/uber/jaeger-client-go,23490,52,2021-12-07,Package jaeger implements an OpenTracing (http://opentracing.io) Tracer.
+727,github.com/google/go-containerregistry,23436,60,2026-09-04,
+728,github.com/google/gnostic,23397,29,2025-08-13,Gnostic is a tool for building better REST APIs through knowledge.
+729,github.com/patrickmn/go-cache,23296,5,2017-07-22,
+730,github.com/k0kubun/colorstring,23276,1,2015-02-14,colorstring provides functions for colorizing strings for terminal output.
+731,github.com/x448/float16,23248,8,2020-01-17,
+732,google.golang.org/cloud,23247,181,2025-09-22,Package cloud is the root of the packages used to access Google Cloud Services.
+733,github.com/mattn/goveralls,23072,12,2023-04-26,goveralls is a Go client for Coveralls.io.
+734,github.com/charmbracelet/lipgloss,23062,25,2026-11-30,
+735,github.com/muesli/cancelreader,22997,4,2022-06-22,
+736,go.opentelemetry.io/contrib,22888,84,2026-12-05,Package contrib is a collection of extensions for the opentelemetry-go project.
+737,modernc.org/golex,22857,7,2023-08-16,Golex is a lex/flex like (not fully POSIX lex compatible) utility.
+738,github.com/vmihailenco/msgpack/v5,22774,36,2023-10-26,
+739,github.com/moby/locker,22766,2,2020-09-10,Package locker provides a mechanism for creating finer-grained locking to help free up more global locks to handle other tasks.
+740,dario.cat/mergo,22720,19,2026-12-26,A helper to merge structs and maps in Golang.
+741,github.com/mitchellh/osext,22676,1,2015-10-18,"Extensions to the standard ""os"" package."
+742,github.com/Azure/go-autorest/autorest/azure/auth,22632,20,2024-05-30,
+743,github.com/fxamacker/cbor/v2,22542,31,2026-10-28,"Package cbor is a modern CBOR codec (RFC 8949 & RFC 8742) with CBOR tags, Go struct tag options (toarray/keyasint/omitempty/omitzero), Core Determinis"
+744,github.com/mitchellh/go-ps,22509,1,2020-02-03,ps provides an API for finding and listing processes in a platform-agnostic way.
+745,github.com/golang/lint,22480,5,2019-03-01,Package lint contains a linter for Go source code.
+746,github.com/swaggo/files,22471,6,2023-03-20,
+747,github.com/aws/aws-sdk-go-v2/service/s3,22436,323,2026-12-22,
+748,github.com/aws/aws-sdk-go-v2/service/internal/s3shared,22363,183,2026-12-22,
+749,github.com/hashicorp/hcl/v2,22305,46,2026-11-02,Package hcl contains the main modelling types and general utility functions for HCL.
+750,github.com/safchain/ethtool,22295,11,2025-11-12,The ethtool package aims to provide a library that provides easy access to the Linux SIOCETHTOOL ioctl operations.
+751,github.com/ryanuber/go-glob,22183,1,2019-01-24,
+752,github.com/sagikazarmark/slog-shim,22108,1,2023-09-10,
+753,github.com/logrusorgru/aurora,22047,3,2020-07-03,Package aurora implements ANSI-colors
+754,go.starlark.net,21941,96,2026-12-21,
+755,github.com/aymanbagabas/go-osc52/v2,21858,2,2023-03-06,OSC52 is a terminal escape sequence that allows copying text to the clipboard.
+756,github.com/huin/goupnp,21837,8,2026-11-05,goupnp is an implementation of a client for various UPnP services.
+757,go.opentelemetry.io/otel/sdk/export/metric,21767,12,2022-03-23,
+758,github.com/google/subcommands,21697,2,2019-09-04,"Package subcommands implements a simple way for a single command to have many subcommands, each of which takes arguments and so forth."
+759,github.com/Masterminds/sprig,21675,12,2019-10-02,Sprig: Template functions for Go.
+760,github.com/uber/jaeger-lib,21630,15,2021-03-29,Package jaegerlib is a set of utilities shared by Jaeger backend and Jaeger Go Client.
+761,github.com/google/cel-go,21497,107,2026-08-07,
+762,github.com/jackpal/go-nat-pmp,21482,4,2026-12-20,"Package natpmp implements the NAT-PMP protocol, typically supported by Apple routers and open source routers such as DD-WRT and Tomato."
+763,github.com/yudai/golcs,21361,1,2017-03-16,package lcs provides functions to calculate Longest Common Subsequence (LCS) values from two arbitrary arrays.
+764,gopkg.in/go-playground/validator.v9,21248,55,2019-12-25,Package validator implements value validations for structs and individual fields based on tags.
+765,github.com/yudai/gojsondiff,21236,1,2017-01-20,"Package gojsondiff implements ""Diff"" that compares two JSON objects and generates Deltas that describes differences between them."
+766,github.com/charmbracelet/x/ansi,21139,50,2026-12-22,Package ansi defines common ANSI escape sequences based on the ECMA-48 specs.
+767,go.opentelemetry.io/otel/exporters/otlp,21083,22,2023-03-09,
+768,go.uber.org/automaxprocs,21044,10,2024-09-23,"Package automaxprocs automatically sets GOMAXPROCS to match the Linux container CPU quota, if any."
+769,github.com/containernetworking/plugins,20943,55,2026-11-09,
+770,modernc.org/gc/v3,20896,9,2026-10-24,
+771,github.com/quic-go/quic-go,20892,172,2026-12-20,
+772,github.com/vmihailenco/msgpack,20847,68,2019-03-27,
+773,go4.org,20823,14,2026-01-12,
+774,github.com/btcsuite/btcd,20773,60,2026-12-17,btcd is a full-node bitcoin implementation written in Go.
+775,github.com/vmihailenco/tagparser,20733,3,2020-10-01,
+776,gopkg.in/go-playground/validator.v8,20707,9,2017-07-30,Package validator implements value validations for structs and individual fields based on tags.
+777,github.com/d2g/dhcp4,20619,1,2017-09-04,
+778,github.com/d2g/dhcp4client,20619,1,2018-06-22,
+779,go.mozilla.org/pkcs7,20607,4,2026-07-21,Package pkcs7 implements parsing and generation of some PKCS#7 structures.
+780,cloud.google.com/go/spanner,20511,120,2026-11-22,
+781,github.com/vektah/gqlparser,20500,8,2020-02-08,
+782,k8s.io/cli-runtime,20484,671,2026-12-16,
+783,github.com/charmbracelet/x/term,20475,11,2025-10-31,Package term provides a platform-independent interfaces for interacting with Terminal and TTY devices.
+784,github.com/liggitt/tabwriter,20346,1,2018-12-28,Package tabwriter implements a write filter (tabwriter.Writer) that translates tabbed columns in input into properly aligned text.
+785,github.com/fullsailor/pkcs7,20325,2,2019-04-04,Package pkcs7 implements parsing and generation of some PKCS#7 structures.
+786,github.com/kardianos/osext,20325,5,2019-02-22,"Extensions to the standard ""os"" package."
+787,github.com/moby/sys/symlink,20154,9,2026-12-10,"Package symlink implements FollowSymlinkInScope which is an extension of path/filepath.EvalSymlinks, as well as a Windows long-path aware version of p"
+788,github.com/alexflint/go-filemutex,20127,4,2024-01-11,
+789,github.com/distribution/reference,20101,4,2024-03-20,Package reference provides a general type to represent any way of referencing images within the registry.
+790,github.com/checkpoint-restore/go-criu/v4,20079,4,2020-07-30,
+791,github.com/containers/ocicrypt,19994,21,2026-07-18,
+792,github.com/Azure/azure-sdk-for-go/sdk/azidentity,19971,107,2026-10-14,
+793,github.com/danieljoos/wincred,19968,11,2025-10-02,Package wincred provides primitives for accessing the Windows Credentials Management API.
+794,github.com/tchap/go-patricia,19923,13,2019-01-17,
+795,github.com/go-resty/resty/v2,19846,40,2026-02-14,Package resty provides Simple HTTP and REST client library for Go.
+796,github.com/d2g/dhcp4server,19840,1,2018-10-31,
+797,github.com/quic-go/qpack,19834,8,2025-11-17,
+798,github.com/fatih/structtag,19807,6,2019-12-06,
+799,github.com/j-keck/arping,19800,4,2021-07-05,"Package arping is a native go library to ping a host per arp datagram, or query a host mac address"
+800,github.com/fatih/camelcase,19739,1,2017-10-27,Package camelcase is a micro package to split the words of a camelcase type string into a slice of words.
+801,github.com/containerd/go-cni,19725,19,2026-11-13,
+802,github.com/d2g/hardwareaddr,19500,1,2019-02-21,
+803,github.com/urfave/negroni,19485,4,2018-09-02,Package negroni is an idiomatic approach to web middleware in Go.
+804,sourcegraph.com/sqs/pbtypes,19472,1,2018-10-10,"Package pbtypes contains protocol buffer types (Timestamp, Void, etc.) and related helpers."
+805,github.com/cloudflare/circl,19465,24,2026-08-05,Package circl provides a collection of cryptographic primitives.
+806,github.com/sclevine/spec,19421,5,2019-12-13,
+807,mvdan.cc/unparam,19419,29,2026-12-24,unparam reports unused function parameters and results in your code.
+808,github.com/btcsuite/btcutil,19379,3,2020-04-11,Package btcutil provides bitcoin-specific convenience functions and types.
+809,github.com/googleapis/go-type-adapters,19279,2,2024-03-14,
+810,github.com/stefanberger/go-pkcs11uri,19245,5,2023-08-03,
+811,github.com/jcmturner/rpc/v2,19212,3,2020-11-12,
+812,github.com/jcmturner/gokrb5/v8,19101,11,2023-02-25,Package gokrb5 provides a Kerberos 5 implementation for Go.
+813,github.com/nbutton23/zxcvbn-go,19078,5,2021-02-17,
+814,github.com/go-toolsmith/astequal,19061,6,2024-01-02,Package astequal provides AST (deep) equallity check operations.
+815,github.com/vmihailenco/tagparser/v2,19035,1,2021-02-03,
+816,github.com/gookit/color,19020,59,2026-10-15,Package color is command line color library.
+817,github.com/go-toolsmith/astcopy,19019,5,2023-02-05,Package astcopy implements Go AST reflection-free deep copy operations.
+818,github.com/go-toolsmith/strparse,19009,2,2023-02-04,"Package strparse provides convenience wrappers around `go/parser` for simple expression, statement and declaration parsing from string.  Can be used t"
+819,github.com/golangci/misspell,19006,19,2026-02-10,Package misspell corrects commonly misspelled English words in source files.
+820,github.com/containerd/imgcrypt,18998,16,2024-04-19,
+821,github.com/golang-migrate/migrate/v4,18972,53,2026-09-09,Package migrate reads migrations from sources and runs them against databases.
+822,github.com/containerd/nri,18967,21,2026-10-23,
+823,github.com/containerd/btrfs,18939,2,2025-07-16,Package btrfs provides bindings for working with btrfs partitions from Go.
+824,github.com/btcsuite/go-socks,18934,1,2017-01-05,
+825,github.com/btcsuite/btclog,18931,2,2024-10-03,Package btclog defines an interface and default implementation for subsystem logging.
+826,github.com/containerd/aufs,18921,1,2021-04-16,
+827,github.com/containerd/zfs,18910,3,2023-09-12,
+828,github.com/jcmturner/aescts/v2,18910,1,2020-02-04,Package aescts provides AES CBC CipherText Stealing encryption and decryption methods
+829,github.com/jcmturner/dnsutils/v2,18909,1,2020-02-04,
+830,github.com/jrick/logrotate,18889,4,2024-08-17,Command logrotate writes and rotates logs read from stdin.
+831,github.com/gostaticanalysis/analysisutil,18874,18,2021-03-18,
+832,github.com/golangci/gofmt,18872,11,2025-12-15,
+833,github.com/influxdata/influxdb,18862,269,2026-10-29,"Package influxdb is the root package of InfluxDB, the scalable datastore for metrics, events, and real-time analytics."
+834,github.com/go-toolsmith/typep,18856,4,2023-02-04,Package typep provides type predicates.
+835,github.com/btcsuite/websocket,18855,1,2015-01-19,Package websocket implements the WebSocket protocol defined in RFC 6455.
+836,github.com/go-toolsmith/astfmt,18855,2,2023-02-05,Package astfmt implements `ast.Node` formatting with fmt-like API.
+837,github.com/gordonklaus/ineffassign,18854,11,2025-08-24,
+838,github.com/go-toolsmith/astcast,18854,2,2023-02-05,Package astcast wraps type assertion operations in such way that you don't have to worry about nil pointer results anymore.
+839,github.com/sourcegraph/go-diff,18852,15,2026-12-23,
+840,github.com/dave/jennifer,18845,31,2024-09-08,Package jennifer is a code generator for Go
+841,github.com/go-toolsmith/astp,18841,2,2023-02-05,
+842,github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream,18838,71,2026-12-22,Package eventstream implements the AWS event stream message encoding.
+843,github.com/charmbracelet/bubbletea,18836,103,2020-05-22,Package tea provides a framework for building rich terminal user interfaces based on the paradigms of The Elm Architecture.
+844,github.com/go-critic/go-critic,18830,41,2026-09-03,nolint // it's not a Go code file
+845,github.com/jcmturner/goidentity/v6,18827,1,2020-01-19,
+846,github.com/golangci/revgrep,18813,11,2025-01-31,Package revgrep filter static analysis tools to only lines changed based on a commit reference.
+847,github.com/btcsuite/winsvc,18801,1,2015-01-17,
+848,github.com/google/gnostic-models,18782,7,2026-12-09,
+849,github.com/timakin/bodyclose,18776,14,2026-01-29,
+850,github.com/golangci/unconvert,18774,1,2018-05-07,Package unconvert Unconvert removes redundant type conversions from Go packages.
+851,github.com/eclipse/paho.mqtt.golang,18770,20,2026-11-24,Package mqtt provides an MQTT v3.1.1 client library.
+852,github.com/golangci/dupl,18762,2,2026-04-01,
+853,github.com/yudai/pp,18720,7,2015-03-01,
+854,github.com/aead/siphash,18709,2,2018-08-14,Package siphash implements the SipHash-64 and SipHash-128 pseudo-random-functions - with the recommended parameters: c = 2 and d = 4. SipHash computes
+855,github.com/Microsoft/hcsshim/test,18708,1,2026-12-17,
+856,github.com/Nvveen/Gotty,18697,1,2012-06-04,Gotty is a Go-package for reading and parsing the terminfo database
+857,github.com/kkdai/bstream,18670,1,2019-05-26,
+858,github.com/maxbrunsfeld/counterfeiter/v6,18630,34,2026-09-26,
+859,modernc.org/goabi0,18622,7,2025-07-02,Package goabi0 provides helpers for generating Go assembler ABI0 code.
+860,github.com/btcsuite/goleveldb,18607,1,2018-07-22,
+861,github.com/exponent-io/jsonpath,18603,2,2021-04-07,Extends the Go runtime's json.Decoder enabling navigation of a stream of json tokens.
+862,github.com/tarm/serial,18595,1,2018-08-30,Goserial is a simple go package to allow you to read and write from the serial port as a stream of bytes.
+863,github.com/btcsuite/snappy-go,18591,1,2018-07-22,Package snappy implements the snappy block-based compression format.
+864,git.apache.org/thrift.git,18552,15,2026-04-15,
+865,github.com/ethereum/go-ethereum,18550,292,2026-12-23,Package ethereum defines interfaces for interacting with Ethereum.
+866,github.com/go-toolsmith/pkgload,18542,6,2023-03-08,Package pkgload is a set of utilities for `go/packages` load-related operations.
+867,github.com/neelance/astrewrite,18467,1,2016-05-11,
+868,github.com/ajg/form,18465,8,2026-07-22,Package form implements encoding and decoding of application/x-www-form-urlencoded data.
+869,github.com/neelance/sourcemap,18453,2,2020-02-13,
+870,github.com/ultraware/funlen,18385,5,2024-12-16,
+871,github.com/containerd/stargz-snapshotter/estargz,18381,39,2026-10-27,
+872,sigs.k8s.io/structured-merge-diff,18372,3,2019-12-24,
+873,k8s.io/kubectl,18370,674,2026-12-16,
+874,contrib.go.opencensus.io/exporter/stackdriver,18295,41,2022-09-14,Package stackdriver contains the OpenCensus exporters for Stackdriver Monitoring and Stackdriver Tracing.
+875,github.com/AdaLogics/go-fuzz-headers,18283,10,2023-08-11,
+876,golang.org/x/perf,18268,29,2026-06-15,
+877,github.com/chai2010/gettext-go,18258,6,2024-04-10,Package gettext implements a basic GNU's gettext library.
+878,github.com/muesli/ansi,18256,8,2023-09-05,
+879,github.com/alecthomas/repr,18131,10,2026-07-15,Package repr attempts to represent Go values in a form that can be copy-and-pasted into source code directly.
+880,github.com/segmentio/kafka-go,18117,74,2026-04-23,
+881,github.com/aws/aws-sdk-go-v2/internal/v4a,18081,148,2026-12-22,
+882,github.com/kelseyhightower/envconfig,18066,6,2019-05-24,Package envconfig implements decoding of environment variables based on a user defined specification.
+883,github.com/apache/arrow/go/arrow,18044,0,2026-12-27,
+884,github.com/zeebo/xxh3,17925,17,2026-12-15,
+885,github.com/holiman/uint256,17809,13,2024-12-06,
+886,github.com/tidwall/sjson,17800,28,2026-12-04,Package sjson provides setting json values.
+887,github.com/hexops/gotextdiff,17785,4,2020-12-13,package gotextdiff supports a pluggable diff algorithm.
+888,github.com/yuin/gopher-lua,17746,15,2026-04-01,GopherLua: VM and compiler for Lua in Go
+889,github.com/cheggaaa/pb,17719,40,2019-07-02,Simple console progress bars
+890,golang.org/x/build,17715,458,2026-12-23,Package build contains constants for the Go continuous build system.
+891,github.com/alcortesm/tgz,17680,1,2016-12-20,
+892,github.com/xanzy/go-gitlab,17618,260,2021-12-01,
+893,github.com/charmbracelet/colorprofile,17618,23,2026-03-09,"Package colorprofile provides a way to downsample ANSI escape sequence colors and styles automatically based on output, environment variables, and Ter"
+894,github.com/VictoriaMetrics/fastcache,17594,44,2026-02-18,Package fastcache implements fast in-memory cache.
+895,github.com/pingcap/errors,17538,19,2019-05-15,Package errors provides simple error handling primitives.
+896,github.com/deckarep/golang-set,17511,2,2021-12-16,Package mapset implements a simple and generic set collection.
+897,github.com/nishanths/predeclared,17475,8,2026-11-29,Command predeclared applies the predeclared static analysis to the specified Go packages.
+898,github.com/shurcooL/vfsgen,17454,10,2023-07-04,Package vfsgen takes an http.FileSystem (likely at `go generate` time) and generates Go code that statically implements the provided http.FileSystem.
+899,github.com/swaggo/gin-swagger,17414,18,2025-09-02,
+900,grpc.go4.org,17369,1,2017-06-09,Package grpc implements an RPC system called gRPC.
+901,github.com/bradfitz/go-smtpd,17340,1,2017-04-04,
+902,github.com/atotto/clipboard,17328,5,2021-02-24,Package clipboard read/write on clipboard
+903,github.com/jellevandenhooff/dkim,17287,1,2015-03-30,Package dkim is a pure Go DKIM verification library.
+904,github.com/mattn/go-localereader,17280,1,2022-06-17,
+905,github.com/golangci/golangci-lint,17165,156,2025-03-17,
+906,github.com/google/wire,17139,9,2025-08-22,Package wire contains directives for Wire code generation.
+907,github.com/ziutek/mymysql,17065,43,2015-01-09,
+908,github.com/moby/docker-image-spec,17058,5,2024-02-09,
+909,github.com/bradfitz/gomemcache,17052,19,2026-04-22,
+910,github.com/minio/highwayhash,17042,5,2025-10-30,Package highwayhash implements the pseudo-random-function (PRF) HighwayHash.
+911,modernc.org/cc/v3,16977,116,2023-06-05,Package cc is a C99 compiler front end (Work in progress).
+912,go.opentelemetry.io/otel/exporters/otlp/internal/retry,16967,25,2023-08-28,Package retry provides request retry functionality that can perform configurable exponential backoff for transient errors and honor any explicit throt
+913,modernc.org/ccgo/v3,16955,198,2024-02-12,Package ccgo translates C to Go source code.  This v3 package is obsolete. Please use current ccgo/v4:  Invocation  2021-12-23: v3.13.0 add clang supp
+914,github.com/hailocab/go-hostpool,16943,1,2016-01-25,A Go package to intelligently and flexibly pool among multiple hosts from your Go application.
+915,github.com/mschoch/smat,16943,2,2020-04-04,
+916,github.com/gin-contrib/gzip,16925,22,2026-12-26,
+917,k8s.io/metrics,16894,671,2026-12-16,
+918,nhooyr.io/websocket,16893,44,2024-08-10,Package websocket implements the RFC 6455 WebSocket protocol.
+919,github.com/modocache/gover,16874,1,2017-10-22,Usage: gover [root] [out] Collects all .coverprofile files rooted in [root] and concatenantes them into a single file at [out].
+920,github.com/dgraph-io/badger,16864,31,2020-09-10,"Package badger implements an embeddable, simple and fast key-value database, written in pure Go."
+921,go.yaml.in/yaml/v2,16858,18,2026-03-06,Package yaml implements YAML support for the Go language.  Source code and other details for the project are available at GitHub:
+922,modernc.org/xc,16805,8,2023-08-21,Package xc provides cross language compiler support/utility stuff.
+923,modernc.org/cc,16798,2,2021-02-23,Package cc is a C99 compiler front end.
+924,mvdan.cc/gofumpt,16747,20,2026-09-07,"gofumpt enforces a stricter format than gofmt, while being backwards compatible."
+925,github.com/go-sourcemap/sourcemap,16740,13,2024-03-13,
+926,github.com/AndreasBriese/bbloom,16734,3,2019-08-25,
+927,github.com/uudashr/gocognit,16721,18,2026-10-06,"Package gocognit defines Analyzer other utilities to checks and calculate the complexity of function based on ""cognitive complexity"" methods."
+928,github.com/joefitzgerald/rainbow-reporter,16689,1,2019-01-11,
+929,github.com/matoous/godox,16655,14,2024-12-27,"Package godox is a linter that scans Go code for comments containing certain keywords (like TODO, BUG, FIXME) which typically indicate areas that requ"
+930,github.com/ultraware/whitespace,16652,8,2024-12-17,
+931,github.com/cloudflare/cloudflare-go,16614,162,2026-09-25,Package cloudflare implements the Cloudflare v4 API.
+932,cloud.google.com/go/kms,16607,78,2026-12-16,
+933,github.com/bgentry/go-netrc,16584,2,2014-04-22,
+934,github.com/matryer/moq,16549,29,2026-10-14,
+935,github.com/mattn/go-tty,16546,8,2026-04-13,
+936,github.com/naoina/go-stringutil,16521,1,2015-11-18,
+937,mvdan.cc/lint,16476,1,2017-09-08,Package lint defines common interfaces for Go code checkers.
+938,mvdan.cc/interfacer,16470,3,2018-09-01,
+939,github.com/vmihailenco/msgpack/v4,16468,24,2023-10-01,
+940,github.com/daviddengcn/go-colortext,16436,1,2020-03-29,ct package provides functions to change the color of console text.
+941,github.com/bitly/go-hostpool,16418,2,2025-08-13,A Go package to intelligently and flexibly pool among multiple hosts from your Go application.
+942,github.com/lithammer/dedent,16397,2,2019-01-06,
+943,github.com/hashicorp/vault/api,16348,40,2026-03-23,
+944,cloud.google.com/go/monitoring,16346,65,2026-12-16,
+945,github.com/ebitengine/purego,16320,97,2026-11-01,
+946,github.com/golangci/go-misc,16279,2,2022-03-29,
+947,github.com/golangci/check,16276,1,2018-05-06,
+948,github.com/golangci/maligned,16275,1,2018-05-06,
+949,github.com/tyler-smith/go-bip39,16243,9,2020-10-27,Package bip39 is the Golang implementation of the BIP39 spec.
+950,github.com/lunixbochs/vtclean,16207,1,2019-02-01,
+951,github.com/sourcegraph/annotate,16187,1,2016-01-23,
+952,github.com/sourcegraph/syntaxhighlight,16180,2,2017-05-31,Package syntaxhighlight provides syntax highlighting for code.
+953,sigs.k8s.io/kustomize/kyaml,16155,104,2026-10-07,Package kyaml contains libraries for reading and writing Kubernetes Resource configuration as yaml.
+954,cloud.google.com/go/auth,16003,91,2026-12-16,"Package auth provides utilities for managing Google Cloud credentials, including functionality for creating, caching, and refreshing OAuth2 tokens."
+955,github.com/vmware/govmomi,15988,139,2026-10-26,This package is the root package of the govmomi library.
+956,modernc.org/httpfs,15982,7,2021-02-24,Package httpfs implements http.FileSystem on top of a map[string]string.
+957,github.com/aws/aws-sdk-go-v2/service/internal/checksum,15912,163,2026-12-22,
+958,contrib.go.opencensus.io/exporter/ocagent,15877,20,2020-05-28,
+959,github.com/dop251/goja,15833,106,2026-12-27,
+960,github.com/go-xmlfmt/xmlfmt,15824,2,2024-11-28,
+961,modernc.org/tcl,15791,60,2023-05-10,Package tcl is a CGo-free port of the Tool Command Language (Tcl).
+962,github.com/naoina/toml,15616,2,2017-04-28,Package toml encodes and decodes the TOML configuration format using reflection.
+963,github.com/go-task/slim-sprig/v3,15614,1,2023-09-14,Package sprig provides template functions for Go.
+964,github.com/dhui/dktest,15586,30,2025-08-19,Package dktest provides an easy way to write integration tests using Docker
+965,github.com/securego/gosec/v2,15539,82,2026-12-21,Package gosec holds the central scanning logic used by gosec security scanner
+966,github.com/juju/ratelimit,15533,3,2019-10-02,Package ratelimit provides an efficient token bucket implementation that can be used to limit the rate of arbitrary things.
+967,github.com/OpenPeeDeeP/depguard,15526,4,2022-08-30,
+968,github.com/pkg/term,15510,4,2020-09-14,Package term manages POSIX terminals.
+969,github.com/tetafro/godot,15482,62,2026-03-27,Package godot checks if comments contain a period at the end of the last sentence if needed.
+970,github.com/leanovate/gopter,15481,12,2024-04-03,Package gopter contain the main interfaces of the GOlang Property TestER.
+971,github.com/nakabonne/nestif,15478,5,2021-10-31,Package nestif provides an API to detect complex nested if statements.
+972,github.com/maratori/testpackage,15477,5,2025-11-07,testpackage is golang linter that makes you use a separate `_test` package.
+973,github.com/phpdave11/gofpdi,15474,17,2026-04-15,
+974,github.com/ryancurrah/gomodguard,15474,19,2025-03-04,
+975,github.com/monochromegane/go-gitignore,15431,1,2020-06-26,
+976,github.com/google/certificate-transparency-go,15405,40,2026-12-08,Package ct holds core types and utilities for Certificate Transparency.
+977,cloud.google.com/go/secretmanager,15361,58,2026-12-16,
+978,github.com/Djarvur/go-err113,15309,2,2025-09-16,Package err113 is a Golang linter to check the errors handling expressions
+979,github.com/quasilyte/go-ruleguard,15301,35,2025-09-25,
+980,modernc.org/z,15293,40,2023-05-10,Package z implements the native Go API for zlib.
+981,github.com/getsentry/sentry-go,15281,83,2026-12-10,Package repository: https://github.com/getsentry/sentry-go/
+982,github.com/segmentio/asm,15275,20,2023-11-07,
+983,github.com/jinzhu/copier,15227,17,2023-08-09,
+984,gopkg.in/natefinch/npipe.v2,15227,1,2016-06-21,Package npipe provides a pure Go wrapper around Windows named pipes.
+985,github.com/HdrHistogram/hdrhistogram-go,15211,9,2026-10-08,Package hdrhistogram provides an implementation of Gil Tene's HDR Histogram data structure.
+986,github.com/nfnt/resize,15161,3,2018-02-21,Package resize implements various image resizing methods.
+987,github.com/apparentlymart/go-textseg/v13,15159,1,2021-02-22,
+988,github.com/cheekybits/genny,15155,1,2018-08-30,Package main is the command line tool for Genny.
+989,github.com/samber/lo,15124,64,2026-03-02,
+990,github.com/gorilla/css,15115,2,2023-10-18,
+991,github.com/ruudk/golang-pdf417,15041,2,2020-12-30,
+992,github.com/hashicorp/go-safetemp,15020,1,2018-08-28,
+993,cloud.google.com/go/trace,14988,47,2026-12-16,
+994,github.com/phayes/freeport,14948,3,2022-02-01,
+995,github.com/gballet/go-libpcsclite,14938,3,2025-09-18,
+996,github.com/golang-sql/sqlexp,14936,1,2022-05-18,Package sqlexp provides interfaces and functions that may be adopted into the database/sql package in the future.
+997,github.com/gocql/gocql,14911,19,2024-09-25,Package gocql implements a fast and robust Cassandra driver for the Go programming language.
+998,github.com/acomagu/bufpipe,14911,5,2021-06-05,"Package bufpipe provides a IO pipe, has variable-sized buffer."
+999,github.com/golangplus/testing,14888,1,2020-03-29,"Package testingp is a plus to standard ""testing"" package."
+1000,github.com/sclevine/agouti,14875,1,2018-03-04,Package agouti is a universal WebDriver client for Go.
+1001,github.com/cespare/cp,14863,4,2018-12-20,Package cp offers simple file and directory copying for Go.
+1002,github.com/apparentlymart/go-textseg,14857,1,2018-08-15,
+1003,gopkg.in/alexcesaro/quotedprintable.v3,14793,1,2015-07-16,Package quotedprintable implements quoted-printable encoding as specified by RFC 2045.
+1004,github.com/mozilla/tls-observatory,14784,8,2025-09-23,
+1005,github.com/allegro/bigcache,14763,4,2019-06-18,
+1006,sigs.k8s.io/kustomize/api,14749,72,2026-10-08,A dummy main to help with releasing the kustomize API module.
+1007,github.com/jingyugao/rowserrcheck,14747,2,2021-10-18,
+1008,github.com/charmbracelet/bubbles,14722,41,2026-11-30,Package bubbles provides some components for Bubble Tea applications.
+1009,github.com/AzureAD/microsoft-authentication-library-for-go,14681,50,2026-09-29,
+1010,github.com/influxdata/line-protocol,14673,1,2018-11-18,
+1011,github.com/zeebo/assert,14535,5,2022-07-21,
+1012,github.com/hashicorp/go-getter,14520,47,2026-10-06,getter is a package for downloading files or directories from a variety of protocols.
+1013,github.com/robfig/cron,14500,4,2018-05-05,Package cron implements a cron spec parser and job runner.
+1014,cloud.google.com/go/auth/oauth2adapt,14488,21,2026-10-28,Package oauth2adapt helps converts types used in cloud.google.com/go/auth and golang.org/x/oauth2.
+1015,github.com/jarcoal/httpmock,14481,16,2026-07-28,Package httpmock provides tools for mocking HTTP responses.
+1016,github.com/shurcooL/highlight_go,14430,3,2023-07-08,"Package highlight_go provides a syntax highlighter for Go, using go/scanner."
+1017,github.com/shurcooL/highlight_diff,14428,4,2023-07-08,Package highlight_diff provides syntaxhighlight.Printer and syntaxhighlight.Annotator implementations for diff format.
+1018,github.com/shurcooL/octicon,14382,3,2023-07-05,Package octicon provides GitHub Octicons.
+1019,github.com/lann/builder,14381,3,2018-08-02,Package builder provides a method for writing fluent immutable builders.
+1020,github.com/status-im/keycard-go,14352,6,2024-11-29,
+1021,github.com/apparentlymart/go-dump,14296,2,2019-02-14,
+1022,github.com/lann/ps,14260,1,2015-08-10,Fully persistent data structures.
+1023,github.com/btcsuite/btcd/btcec/v2,14239,19,2026-10-21,Package btcec implements support for the elliptic curves needed for bitcoin.
+1024,github.com/Masterminds/squirrel,14209,9,2023-03-17,Package squirrel provides a fluent SQL generator.
+1025,github.com/graph-gophers/graphql-go,14162,28,2026-12-26,
+1026,github.com/cloudflare/golz4,14158,3,2026-04-24,Package lz4 implements compression using lz4.c and lz4hc.c
+1027,github.com/clipperhouse/uax29/v2,14141,11,2026-02-16,"Package uax29 provides Unicode text segmentation (UAX #29) for words, sentences and graphemes."
+1028,github.com/shurcooL/httpgzip,14116,3,2023-07-04,Package httpgzip provides net/http-like primitives that use gzip compression when serving HTTP requests.
+1029,github.com/elazarl/go-bindata-assetfs,14112,2,2020-05-09,assetfs allows packages to serve static content embedded with the go-bindata tool with the standard net/http package.
+1030,github.com/rjeczalik/notify,14099,4,2023-01-12,Package notify implements access to filesystem events.
+1031,github.com/tdakkota/asciicheck,14088,6,2025-02-15,
+1032,gopkg.in/src-d/go-billy.v4,14070,10,2019-07-29,
+1033,github.com/aymerick/douceur,14065,2,2015-08-27,
+1034,github.com/nishanths/exhaustive,14052,54,2026-11-29,Deprecated: This package moved to github.com/nishanths/exhaustive/passes/exhaustive.
+1035,github.com/go-check/check,14031,5,2020-11-28,Package check is a rich testing extension for Go's testing package.
+1036,github.com/fjl/memsize,14026,2,2023-08-30,Package memsize computes the size of your object graph.
+1037,github.com/glycerine/go-unsnap-stream,14010,5,2021-01-30,
+1038,github.com/glycerine/goconvey,13868,3,2019-04-10,This executable provides an HTTP server that watches for file system changes to .go files within the working directory (and all nested go packages).
+1039,github.com/lucas-clemente/quic-go,13842,144,2026-06-04,
+1040,gopkg.in/asn1-ber.v1,13772,2,2018-10-15,
+1041,github.com/hashicorp/vault/sdk,13759,53,2026-09-24,
+1042,github.com/yalp/jsonpath,13740,1,2018-08-02,Package jsonpath implements Stefan Goener's JSONPath http://goessner.net/articles/JsonPath/ A jsonpath applies to any JSON decoded data using interfac
+1043,github.com/quasilyte/regex/syntax,13738,2,2021-08-19,
+1044,github.com/valyala/quicktemplate,13729,19,2024-07-04,Package quicktemplate provides fast and powerful template engine.
+1045,github.com/mgechev/revive,13718,58,2026-12-22,Package main is the build entry point of revive.
+1046,lukechampine.com/uint128,13717,5,2023-03-13,
+1047,github.com/klauspost/crc32,13714,2,2025-07-22,"Package crc32 implements the 32-bit cyclic redundancy check, or CRC-32, checksum."
+1048,github.com/shurcooL/github_flavored_markdown,13691,3,2021-02-28,"Package github_flavored_markdown provides a GitHub Flavored Markdown renderer with fenced code block highlighting, clickable heading anchor links."
+1049,cloud.google.com/go/logging,13672,43,2026-12-16,
+1050,github.com/zclconf/go-cty-debug,13663,1,2019-12-15,
+1051,github.com/shurcooL/gofontwoff,13655,4,2023-09-09,Package gofontwoff provides the Go font family in Web Open Font Format.
+1052,github.com/sonatard/noctx,13647,15,2026-03-11,
+1053,github.com/ryanrolds/sqlclosecheck,13642,11,2026-03-18,
+1054,github.com/chenzhuoyu/iasm,13632,7,2023-06-27,
+1055,github.com/libp2p/go-buffer-pool,13629,3,2022-07-01,"Package pool provides a sync.Pool equivalent that buckets incoming requests to one of 32 sub-pools, one for each power of 2, 0-32."
+1056,sourcegraph.com/sourcegraph/go-diff,13551,8,2026-04-02,
+1057,github.com/huin/goutil,13541,1,2017-08-03,
+1058,github.com/eknkc/amber,13527,1,2017-10-10,Package amber is an elegant templating engine for Go Programming Language.
+1059,dmitri.shuralyov.com/service/change,13514,4,2025-05-14,Package change provides a change service definition.
+1060,dmitri.shuralyov.com/app/changes,13514,2,2019-12-23,Package changes is a web frontend for a change tracking service.
+1061,github.com/jirfag/go-printf-func-name,13514,4,2025-09-02,
+1062,dmitri.shuralyov.com/html/belt,13512,3,2024-04-07,Package belt is an opinionated collection of HTML components for shared use by multiple web apps.
+1063,dmitri.shuralyov.com/state,13512,2,2019-11-23,Package state defines states for domain types.
+1064,github.com/shurcooL/htmlg,13508,4,2023-07-05,Package htmlg contains helper funcs for generating HTML nodes and rendering them.
+1065,github.com/shurcooL/component,13505,3,2023-07-05,Package component is a collection of basic HTML components.
+1066,github.com/shurcooL/webdavfs,13499,3,2023-07-05,
+1067,github.com/shurcooL/issues,13495,6,2023-08-10,Package issues provides an issues service definition.
+1068,github.com/shurcooL/notifications,13495,3,2023-07-09,Package notifications provides a notifications service definition.
+1069,github.com/shurcooL/issuesapp,13495,4,2023-08-10,
+1070,github.com/shurcooL/reactions,13495,3,2023-07-09,Package reactions provides a reactions service definition.
+1071,github.com/shurcooL/gopherjslib,13493,3,2023-07-15,Package gopherjslib provides helpers for in-process GopherJS compilation.  All of them take the optional *Options argument. It can be used to set a di
+1072,github.com/shurcooL/home,13493,4,2024-02-24,home is Dmitri Shuralyov's personal website.
+1073,github.com/shurcooL/httperror,13492,2,2021-09-06,Package httperror provides common basic building blocks for custom HTTP frameworks.
+1074,github.com/shurcooL/users,13492,4,2023-07-15,Package users provides a users service definition.
+1075,github.com/shurcooL/events,13492,3,2023-07-09,Package events provides an events service definition.
+1076,github.com/deepmap/oapi-codegen,13465,76,2024-06-04,
+1077,github.com/go-latex/latex,13464,7,2023-11-08,Package latex provides types and functions to work with LaTeX.
+1078,github.com/daixiang0/gci,13439,52,2026-02-28,
+1079,github.com/btcsuite/btcd/chaincfg/chainhash,13423,6,2026-05-14,
+1080,github.com/influxdata/tdigest,13403,1,2019-10-30,
+1081,github.com/imkira/go-interpol,13392,2,2016-09-18,Package interpol provides utility functions for doing format-string like string interpolation using named parameters.
+1082,github.com/go-fonts/liberation,13349,7,2024-07-09,Package liberation holds TTF data of the Liberation fonts.
+1083,gioui.org,13338,82,2026-09-28,
+1084,github.com/pquerna/otp,13330,7,2024-12-31,Package otp implements both HOTP and TOTP based one time passcodes in a Google Authenticator compatible manner.
+1085,github.com/minio/md5-simd,13288,5,2021-01-07,
+1086,github.com/erikgeiser/coninput,13247,1,2021-10-04,
+1087,github.com/containerd/log,13226,2,2026-08-28,"Package log provides types and functions related to logging, passing loggers through a context, and attaching context to the logger."
+1088,github.com/golang/geo,13169,35,2026-12-23,
+1089,github.com/ssgreg/nlreturn/v2,13169,6,2021-09-17,
+1090,github.com/go-asn1-ber/asn1-ber,13154,11,2026-07-16,
+1091,github.com/antlr/antlr4/runtime/Go/antlr,13145,1,2022-08-26,
+1092,github.com/c-bata/go-prompt,13144,9,2021-03-03,
+1093,github.com/phpdave11/gofpdf,13122,14,2025-05-01,"Package gofpdf implements a PDF document generator with high level support for text, drawing and images."
+1094,github.com/go-fonts/dejavu,13107,6,2024-07-09,Package dejavu holds TTF data of the DejaVu fonts.
+1095,golang.org/x/telemetry,13103,29,2026-12-21,
+1096,github.com/go-fonts/latin-modern,13071,6,2024-07-09,Package lm holds TTF data of the Latin Modern fonts.
+1097,github.com/hashicorp/terraform-json,13066,35,2026-10-06,
+1098,github.com/manifoldco/promptui,13051,12,2021-10-30,Package promptui is a library providing a simple interface to create command-line prompts for go.
+1099,sigs.k8s.io/structured-merge-diff/v3,13037,2,2021-03-29,
+1100,github.com/shirou/w32,13028,1,2016-09-30,
+1101,github.com/jackc/pgx,13026,25,2020-01-24,Package pgx is a PostgreSQL database driver.
+1102,github.com/gostaticanalysis/comment,13025,8,2024-11-15,
+1103,github.com/fzipp/gocyclo,13017,8,2022-06-15,Package gocyclo calculates the cyclomatic complexities of functions and methods in Go source code.
+1104,github.com/cznic/mathutil,12959,2,2018-11-22,Package mathutil provides utilities supplementing the standard 'math' and 'math/rand' packages.
+1105,github.com/bombsimon/wsl/v3,12940,5,2023-02-05,
+1106,github.com/minio/minio-go/v7,12922,113,2026-10-12,
+1107,github.com/charmbracelet/x/cellbuf,12919,19,2026-02-03,Package cellbuf provides terminal cell buffer functionality.
+1108,pgregory.net/rapid,12917,42,2026-03-30,Package rapid implements utilities for property-based testing.
+1109,github.com/fvbommel/sortorder,12899,6,2026-10-10,Package sortorder implements sort orders and comparison functions.
+1110,github.com/moby/sys/sequential,12841,10,2026-12-10,Package sequential provides a set of functions for managing sequential files on Windows.
+1111,howett.net/plist,12830,2,2023-10-24,"Package plist implements encoding and decoding of Apple's ""property list"" format."
+1112,github.com/xi2/xz,12816,1,2017-12-30,
+1113,github.com/prashantv/gostub,12812,2,2021-12-11,"Package gostub is used for stubbing variables in tests, and resetting the original value once the test has been run."
+1114,github.com/aws/aws-sdk-go-v2/feature/s3/manager,12811,410,2026-12-22,Package manager provides utilities to upload and download objects from S3 concurrently.
+1115,github.com/bmatcuk/doublestar,12809,27,2020-11-19,
+1116,github.com/cenkalti/backoff/v5,12784,5,2025-07-23,Package backoff implements backoff algorithms for retrying operations.
+1117,github.com/mr-tron/base58,12773,8,2026-11-26,Package base58 provides fast implementation of base58 encoding.
+1118,github.com/google/gopacket,12746,36,2020-10-19,Package gopacket provides packet decoding for the Go language.
+1119,github.com/mitchellh/hashstructure,12744,2,2020-11-22,
+1120,github.com/consensys/gnark-crypto,12698,51,2026-12-27,
+1121,4d63.com/gochecknoglobals,12693,4,2025-02-08,
+1122,github.com/jgautheron/goconst,12692,14,2026-07-25,Package goconst finds repeated strings that could be replaced by a constant.
+1123,github.com/holiman/bloomfilter/v2,12671,3,2020-12-20,
+1124,github.com/mattn/go-zglob,12663,10,2026-12-11,
+1125,github.com/mitchellh/pointerstructure,12656,5,2021-11-02,Package pointerstructure provides functions for identifying a specific value within any Go structure using a string syntax.
+1126,cloud.google.com/go/datacatalog,12651,72,2026-12-16,
+1127,gopkg.in/urfave/cli.v1,12617,31,2017-08-11,Package cli provides a minimal framework for creating and organizing command line Go applications.
+1128,github.com/moricho/tparallel,12612,6,2024-06-26,
+1129,cloud.google.com/go/security,12595,65,2026-12-16,
+1130,github.com/go-fonts/stix,12521,4,2023-11-03,Package stix holds TTF data of the STIX2 fonts.
+1131,github.com/h2non/parth,12481,1,2019-01-31,"Package parth provides path parsing for segment unmarshaling and slicing. In other words, parth provides simple and flexible access to (URL) path para"
+1132,github.com/aliyun/aliyun-oss-go-sdk,12444,39,2023-12-28,
+1133,gopkg.in/h2non/gock.v1,12428,20,2021-08-03,
+1134,github.com/kunwardeep/paralleltest,12421,18,2026-12-16,
+1135,github.com/muesli/reflow,12365,3,2021-05-17,
+1136,github.com/pelletier/go-buffruneio,12357,3,2019-01-03,Package buffruneio provides rune-based buffered input.
+1137,k8s.io/cloud-provider,12264,671,2026-12-16,Package cloudprovider supplies interfaces and implementations for cloud service providers.
+1138,github.com/kulti/thelper,12252,14,2025-09-17,
+1139,github.com/moul/http2curl,12230,1,2017-09-19,
+1140,github.com/go-toolsmith/astinfo,12223,2,2023-02-04,Package astinfo records useful AST information like node parents and such.
+1141,github.com/aliyun/alibaba-cloud-sdk-go,12202,2850,2025-04-25,This file is created for depping ensure.
+1142,github.com/codegangsta/inject,12199,2,2015-01-14,Package inject provides utilities for mapping and injecting dependencies in various ways.
+1143,github.com/francoispqt/gojay,12199,4,2019-06-11,Package gojay implements encoding and decoding of JSON as defined in RFC 7159.
+1144,github.com/tommy-muehle/go-mnd/v2,12110,11,2022-10-07,
+1145,github.com/charithe/durationcheck,12105,11,2025-10-24,
+1146,github.com/quasilyte/go-consistent,12077,6,2025-02-12,
+1147,github.com/hashicorp/go-bexpr,12067,18,2026-10-13,Package bexpr is an implementation of a generic boolean expression evaluator.
+1148,github.com/bmizerany/pat,12060,2,2021-04-06,Package pat implements a simple URL pattern muxer
+1149,github.com/bytedance/gopkg,12057,24,2026-12-22,
+1150,github.com/go-jose/go-jose/v4,12046,18,2026-11-05,Package jose aims to provide an implementation of the Javascript Object Signing and Encryption set of standards.
+1151,github.com/CloudyKit/fastprinter,12037,2,2020-01-09,
+1152,github.com/petermattis/goid,12035,37,2026-12-27,
+1153,github.com/alexkohler/prealloc,11989,5,2026-02-24,
+1154,github.com/bkielbasa/cyclop,11987,5,2024-10-16,Cyclop calculates cyclomatic complexities of functions in Go source code.
+1155,github.com/gostaticanalysis/forcetypeassert,11984,2,2025-02-13,
+1156,github.com/ettle/strcase,11976,3,2023-01-14,Package strcase is a package for converting strings into various word cases (e.g.
+1157,cloud.google.com/go/functions,11961,59,2026-12-16,
+1158,cloud.google.com/go/aiplatform,11910,147,2026-12-16,
+1159,github.com/testcontainers/testcontainers-go,11879,76,2026-11-05,
+1160,github.com/gostaticanalysis/nilerr,11862,4,2025-09-28,
+1161,github.com/julz/importas,11859,2,2024-10-16,
+1162,github.com/go-chi/cors,11832,7,2025-07-01,cors package is net/http handler to handle CORS related requests as defined by http://www.w3.org/TR/cors/
+1163,github.com/antchfx/xpath,11805,34,2026-12-15,
+1164,github.com/go-ldap/ldap/v3,11795,44,2026-10-07,Package ldap provides basic LDAP v3 functionality.
+1165,cloud.google.com/go/cloudtasks,11740,55,2026-12-16,
+1166,github.com/pjbgf/sha1cd,11724,13,2026-11-30,Package sha1cd implements collision detection based on the whitepaper Counter-cryptanalysis from Marc Stevens.
+1167,github.com/viant/toolbox,11706,89,2026-01-07,"Package toolbox - useful set of utilities/abstractions developed as part of datastore connectivity and testing (viant/dsc, viant/dsunit)."
+1168,github.com/alecthomas/assert/v2,11684,27,2024-09-17,Package assert provides type-safe assertions with clean error messages.
+1169,github.com/viant/assertly,11682,24,2024-08-01,
+1170,github.com/Joker/hpp,11670,1,2019-03-27,
+1171,cloud.google.com/go/asset,11669,69,2026-12-16,
+1172,github.com/Netflix/go-expect,11660,7,2022-01-04,Package expect provides an expect-like interface to automate control of applications.
+1173,github.com/kyoh86/exportloopref,11633,11,2022-11-16,
+1174,github.com/phayes/checkstyle,11628,1,2017-09-04,Package checkstyle allows the parsing of generation of checkstyle XML files.
+1175,cloud.google.com/go/speech,11612,69,2026-12-16,
+1176,sigs.k8s.io/controller-tools,11607,85,2026-10-14,
+1177,github.com/smartystreets/go-aws-auth,11593,1,2018-05-15,"Package awsauth implements AWS request signing using Signed Signature Version 2, Signed Signature Version 3, and Signed Signature Version 4."
+1178,cloud.google.com/go/automl,11585,54,2026-12-16,
+1179,github.com/facebookgo/stack,11584,1,2016-02-09,"Package stack provides utilities to capture and pass around stack traces.  This is useful for building errors that know where they originated from, to"
+1180,github.com/consensys/bavard,11584,32,2025-07-23,Package bavard contains helper functions to generate consistent code from text/template templates.
+1181,cloud.google.com/go/vision/v2,11565,49,2026-12-16,
+1182,cloud.google.com/go/redis,11549,62,2026-12-16,
+1183,cloud.google.com/go/artifactregistry,11545,66,2026-12-16,
+1184,modernc.org/ccorpus,11542,23,2022-02-03,Package ccorpus provides a test corpus of C code.
+1185,github.com/hinshun/vt10x,11538,3,2022-03-01,"Package terminal is a vt10x terminal emulation backend, influenced largely by st, rxvt, xterm, and iTerm as reference."
+1186,cloud.google.com/go/scheduler,11535,51,2026-12-16,
+1187,cloud.google.com/go/securitycenter,11534,74,2026-12-16,
+1188,cloud.google.com/go/language,11533,50,2026-12-16,
+1189,cloud.google.com/go/osconfig,11533,56,2026-12-16,
+1190,cloud.google.com/go/billing,11530,58,2026-12-16,
+1191,github.com/nbio/st,11528,1,2014-06-26,"Package st, pronounced ""ghost"", is a tiny test framework for making short, useful assertions in your Go tests."
+1192,github.com/ldez/gomoddirectives,11528,18,2026-09-16,Package gomoddirectives a linter that handle directives into `go.mod`.
+1193,cloud.google.com/go/dialogflow,11527,117,2026-12-16,
+1194,k8s.io/kube-aggregator,11526,670,2026-12-16,
+1195,cloud.google.com/go/containeranalysis,11523,51,2026-12-16,
+1196,cloud.google.com/go/domains,11518,46,2026-12-16,
+1197,cloud.google.com/go/workflows,11518,56,2026-12-16,
+1198,cloud.google.com/go/videointelligence,11509,49,2026-12-16,
+1199,cloud.google.com/go/servicedirectory,11508,51,2026-12-16,
+1200,cloud.google.com/go/documentai,11504,86,2026-12-16,
+1201,cloud.google.com/go/binaryauthorization,11498,53,2026-12-16,
+1202,cloud.google.com/go/recommender,11498,51,2026-12-16,
+1203,cloud.google.com/go/dataflow,11497,48,2026-12-16,
+1204,cloud.google.com/go/talent,11494,61,2026-12-16,
+1205,github.com/cyberdelia/templates,11487,1,2021-08-07,
+1206,cloud.google.com/go/datastream,11485,62,2026-12-16,
+1207,cloud.google.com/go/oslogin,11484,51,2026-12-16,
+1208,cloud.google.com/go/recaptchaenterprise/v2,11483,65,2026-12-16,
+1209,cloud.google.com/go/memcache,11480,52,2026-12-16,
+1210,cloud.google.com/go/gkehub,11480,54,2026-12-16,
+1211,cloud.google.com/go/networkconnectivity,11479,63,2026-12-16,
+1212,github.com/aymerick/raymond,11478,5,2018-03-22,Package raymond provides handlebars evaluation
+1213,cloud.google.com/go/retail,11478,68,2026-12-16,
+1214,cloud.google.com/go/notebooks,11478,56,2026-12-16,
+1215,cloud.google.com/go/networksecurity,11478,53,2026-12-16,
+1216,cloud.google.com/go/metastore,11477,58,2026-12-16,
+1217,cloud.google.com/go/datalabeling,11476,49,2026-12-16,
+1218,cloud.google.com/go/recommendationengine,11476,49,2026-12-16,
+1219,cloud.google.com/go/webrisk,11476,52,2026-12-16,
+1220,cloud.google.com/go/phishingprotection,11476,44,2026-12-16,
+1221,cloud.google.com/go/gkeconnect,11476,48,2026-12-16,
+1222,cloud.google.com/go/mediatranslation,11476,43,2026-10-28,
+1223,cloud.google.com/go/lifesciences,11476,49,2026-12-16,
+1224,cloud.google.com/go/privatecatalog,11476,50,2026-12-16,
+1225,cloud.google.com/go/assuredworkloads,11475,58,2026-12-16,
+1226,cloud.google.com/go/dataqna,11475,45,2026-12-16,
+1227,cloud.google.com/go/analytics,11474,68,2026-12-16,
+1228,cloud.google.com/go/area120,11474,47,2026-10-28,
+1229,gopkg.in/src-d/go-git.v4,11472,40,2019-08-01,A highly extensible git implementation in pure Go.
+1230,cloud.google.com/go/dataform,11470,59,2026-12-16,
+1231,cloud.google.com/go/edgecontainer,11467,47,2026-12-16,
+1232,github.com/decred/dcrd/lru,11435,5,2024-06-13,Package lru implements generic least-recently-used caches with near O(1) perf.
+1233,github.com/alicebob/gopher-json,11373,3,2023-02-18,Package json is a simple JSON encoder/decoder for gopher-lua.
+1234,cloud.google.com/go/gaming,11369,16,2023-06-20,
+1235,github.com/polyfloyd/go-errorlint,11363,26,2025-04-02,
+1236,github.com/yeya24/promlinter,11333,3,2024-04-22,
+1237,github.com/skeema/knownhosts,11328,10,2026-08-27,"Package knownhosts is a thin wrapper around golang.org/x/crypto/ssh/knownhosts, adding the ability to obtain the list of host key algorithms for a kno"
+1238,github.com/quasilyte/go-ruleguard/dsl,11325,24,2025-09-25,
+1239,cloud.google.com/go/vision,11324,4,2022-02-23,
+1240,github.com/ldez/tagliatelle,11309,11,2026-09-16,Package tagliatelle a linter that handle struct tags.
+1241,github.com/tomarrell/wrapcheck/v2,11306,21,2026-10-14,
+1242,k8s.io/component-helpers,11287,554,2026-12-16,
+1243,github.com/src-d/gcfg,11279,6,2018-10-04,"Package gcfg reads ""INI-style"" text-based configuration files with ""name=value"" pairs grouped into sections (gcfg files)."
+1244,github.com/xyproto/randomstring,11269,5,2026-12-06,Package randomstring can be used for generating different types of random strings
+1245,github.com/vektah/gqlparser/v2,11268,65,2026-12-18,
+1246,cloud.google.com/go/grafeas,11243,29,2026-10-28,
+1247,github.com/aokoli/goutils,11230,3,2021-02-04,Package goutils provides utility functions to manipulate strings in various ways.
+1248,github.com/shazow/go-diff,11228,1,2016-01-12,
+1249,k8s.io/csi-translation-lib,11215,670,2026-12-16,
+1250,cloud.google.com/go/recaptchaenterprise,11192,7,2022-05-03,
+1251,cloud.google.com/go/bigtable,11158,75,2026-12-15,
+1252,github.com/skratchdot/open-golang,11139,4,2020-01-16,
+1253,github.com/jedisct1/go-minisign,11129,13,2026-12-07,
+1254,github.com/kataras/golog,11125,28,2026-11-13,Package golog provides an easy to use foundation for your logging operations.
+1255,github.com/cockroachdb/redact,11110,19,2026-03-13,Package redact provides facilities for separating “safe” and “unsafe” pieces of data when logging and constructing error object.
+1256,github.com/containerd/errdefs,11109,4,2024-10-08,Package errdefs defines the common errors used throughout containerd packages.
+1257,github.com/kataras/pio,11091,14,2025-03-29,
+1258,github.com/GoogleCloudPlatform/k8s-cloud-provider,11089,26,2026-12-15,
+1259,github.com/rubiojr/go-vhd,11054,3,2020-07-06,
+1260,github.com/moby/patternmatcher,11007,3,2026-03-24,
+1261,github.com/gobuffalo/here,10975,22,2022-09-03,
+1262,github.com/fsouza/fake-gcs-server,10946,151,2026-08-24,
+1263,github.com/clipperhouse/displaywidth,10944,15,2026-02-17,
+1264,github.com/mitchellh/colorstring,10934,3,2019-02-13,colorstring provides functions for colorizing strings for terminal output.
+1265,github.com/dsnet/compress,10934,1,2019-03-06,Package compress is a collection of compression libraries.
+1266,cel.dev/expr,10927,43,2026-12-10,
+1267,github.com/nats-io/jwt/v2,10926,36,2026-12-10,"* Copyright 2020 The NATS Authors * Licensed under the Apache License, Version 2.0 (the ""License""); * you may not use this file except in compliance w"
+1268,github.com/rabbitmq/amqp091-go,10885,31,2026-11-17,Package amqp091 is an AMQP 0.9.1 client with RabbitMQ extensions
+1269,github.com/ashanbrown/makezero,10872,3,2024-11-29,
+1270,github.com/labstack/echo,10855,63,2019-01-28,"Package echo implements high performance, minimalist Go web framework."
+1271,github.com/gdamore/encoding,10853,2,2024-03-14,Package encoding provides a few of the encoding structures that are missing from the Go x/text/encoding tree.
+1272,github.com/AlecAivazis/survey/v2,10848,36,2022-12-08,
+1273,github.com/bwesterb/go-ristretto,10841,8,2026-07-15,Pure Go implementation of the Ristretto prime-order group built from the Edwards curve Edwards25519.
+1274,github.com/prometheus/prometheus,10837,318,2026-12-11,
+1275,golang.org/x/exp/typeparams,10837,129,2026-12-21,"Package typeparams contains common utilities for writing tools that interact with generic Go code, as introduced with Go 1.18."
+1276,gopkg.in/src-d/go-git-fixtures.v3,10825,8,2019-04-22,
+1277,github.com/influxdata/influxdb-client-go/v2,10804,28,2024-08-12,Package influxdb2 provides API for using InfluxDB client in Go.
+1278,github.com/coder/websocket,10786,46,2026-12-18,Package websocket implements the RFC 6455 WebSocket protocol.
+1279,github.com/ashanbrown/forbidigo,10776,11,2023-07-04,
+1280,github.com/yosida95/uritemplate/v3,10759,3,2022-04-19,
+1281,github.com/go-martini/martini,10745,3,2017-01-21,Package martini is a powerful package for quickly writing modular web applications/services in Golang.
+1282,github.com/sanposhiho/wastedassign/v2,10739,9,2024-12-02,
+1283,github.com/jsternberg/zap-logfmt,10737,4,2022-08-23,
+1284,github.com/karalabe/usb,10730,2,2022-02-08,Package usb provide interfaces for generic USB devices.
+1285,github.com/hashicorp/go-checkpoint,10715,1,2019-01-24,
+1286,github.com/Shopify/goreferrer,10714,4,2023-10-11,
+1287,gopkg.in/evanphx/json-patch.v4,10673,13,2025-01-28,
+1288,k8s.io/legacy-cloud-providers,10672,526,2025-06-19,
+1289,github.com/arbovm/levenshtein,10653,1,2016-06-28,
+1290,github.com/goji/httpauth,10648,1,2016-06-01,
+1291,collectd.org,10565,7,2024-01-04,
+1292,github.com/dgryski/trifles,10560,6,2024-09-22,
+1293,github.com/influxdata/influxql,10555,7,2025-03-18,Package influxql implements a parser for the InfluxDB query language.
+1294,github.com/paulbellamy/ratecounter,10530,2,2017-07-19,"Package ratecounter provides a thread-safe rate-counter, for tracking counts in an interval Useful for implementing counters and stats of 'requests-pe"
+1295,gocloud.dev,10473,63,2026-12-19,Package cloud contains a library and tools for open cloud development in Go.
+1296,github.com/dgryski/go-bitstream,10421,1,2018-04-13,Package bitstream is a simple wrapper around a io.Reader and io.Writer to provide bit-level access to the stream.
+1297,github.com/influxdata/flux,10419,309,2026-10-14,
+1298,github.com/jwilder/encoding,10406,1,2017-08-11,
+1299,github.com/influxdata/usage-client,10375,1,2016-08-29,
+1300,github.com/magefile/mage,10367,25,2026-04-22,Package main is the entry point for the mage binary.
+1301,github.com/rubenv/sql-migrate,10356,18,2025-11-20,SQL Schema migration tool for Go.
+1302,github.com/dsnet/golib,10356,3,2021-01-20,Package golib is a collection of unrelated libraries.
+1303,github.com/smartystreets/gunit,10355,27,2025-10-13,"Package gunit provides ""testing"" package hooks and convenience functions for writing tests in an xUnit style."
+1304,github.com/mdlayher/netlink,10352,29,2026-05-16,Package netlink provides low-level access to Linux netlink sockets (AF_NETLINK).
+1305,github.com/linuxkit/virtsock,10349,3,2022-05-23,
+1306,github.com/devigned/tab,10349,4,2019-05-29,
+1307,github.com/etcd-io/bbolt,10291,41,2025-08-19,package bbolt implements a low-level key/value store in pure Go.
+1308,github.com/vbatts/tar-split,10290,34,2026-12-07,
+1309,github.com/facebookgo/subset,10281,2,2020-02-03,Package subset implements logic to check if a value is a subset of another using reflect.
+1310,github.com/Azure/go-ntlmssp,10273,13,2026-04-23,"Protocol details from https://msdn.microsoft.com/en-us/library/cc236621.aspx, implementation hints from http://davenport.sourceforge.net/ntlm.html ."
+1311,github.com/facebookgo/ensure,10268,2,2020-02-02,Package ensure provides utilities for testing to ensure the given conditions are met and Fatal if they aren't satisified.
+1312,github.com/Antonboom/errname,10241,46,2026-05-21,
+1313,github.com/kataras/iris/v12,10203,38,2026-11-12,"Package iris implements the highest realistic performance, easy to learn Go web framework."
+1314,github.com/chavacava/garif,10200,9,2023-06-08,Package garif defines all the GO structures required to model a SARIF log file.
+1315,github.com/go-ldap/ldap,10181,43,2026-03-01,Package ldap provides basic LDAP v3 functionality.
+1316,github.com/iris-contrib/schema,10172,6,2020-09-01,
+1317,github.com/retailnext/hllpp,10165,1,2017-03-17,hllpp implements the HyperLogLog++ cardinality estimator as specified in the HyperLogLog++ paper http://goo.gl/Z5Sqgu.
+1318,github.com/influxdata/promql/v2,10128,2,2019-09-12,
+1319,github.com/influxdata/roaring,10123,41,2018-06-30,Package roaring is an implementation of Roaring Bitmaps in Go.
+1320,github.com/mbilski/exhaustivestruct,10121,4,2021-01-31,
+1321,github.com/juju/errors,10116,1,2022-06-22,Package errors provides an easy way to annotate errors without losing the original error context.
+1322,github.com/gavv/httpexpect,10052,6,2019-05-23,Package httpexpect helps with end-to-end HTTP and REST API testing.
+1323,github.com/apparentlymart/go-textseg/v12,10036,1,2020-03-06,
+1324,github.com/GoogleCloudPlatform/cloudsql-proxy,10025,85,2026-12-22,
+1325,github.com/sasha-s/go-deadlock,10020,12,2026-03-18,
+1326,github.com/coreos/go-oidc/v3,10019,25,2026-12-03,
+1327,github.com/markbates/pkger,9978,36,2020-08-12,
+1328,github.com/dgraph-io/badger/v2,9972,24,2021-08-25,"Package badger implements an embeddable, simple and fast key-value database, written in pure Go."
+1329,github.com/iris-contrib/go.uuid,9961,1,2018-01-03,Package uuid provides implementation of Universally Unique Identifier (UUID).
+1330,github.com/apparentlymart/go-cidr,9958,4,2026-04-27,
+1331,github.com/disintegration/imaging,9937,16,2019-11-16,"Package imaging provides basic image processing functions (resize, rotate, crop, brightness/contrast adjustments, etc.)."
+1332,github.com/bufbuild/protocompile,9913,31,2024-08-21,Package protocompile provides the entry point for a high performance native Go protobuf compiler.
+1333,github.com/VividCortex/ewma,9908,2,2021-04-26,Package ewma implements exponentially weighted moving averages.
+1334,github.com/moby/sys/user,9865,14,2026-11-24,
+1335,gopkg.in/jcmturner/aescts.v1,9854,2,2017-09-29,Package aescts provides AES CBC CipherText Stealing encryption and decryption methods
+1336,gopkg.in/jcmturner/dnsutils.v1,9852,2,2017-12-07,
+1337,gopkg.in/gomail.v2,9850,3,2016-04-11,Package gomail provides a simple interface to compose emails and to mail them efficiently.
+1338,github.com/gostaticanalysis/testutil,9843,10,2025-03-19,
+1339,github.com/tenntenn/text/transform,9840,3,2025-04-02,
+1340,github.com/tenntenn/modver,9839,2,2020-09-10,
+1341,github.com/containerd/errdefs/pkg,9839,1,2024-10-08,
+1342,github.com/digitalocean/godo,9837,329,2026-12-18,Package godo is the DigitalOcean API v2 client for Go.
+1343,github.com/juju/loggo,9836,2,2021-07-28,[godoc-link-here]
+1344,github.com/gorilla/schema,9825,9,2024-06-29,Package gorilla/schema fills a struct with form values.
+1345,github.com/dvsekhvalnov/jose2go,9786,11,2026-12-14,"Package jose provides high level functions for producing (signing, encrypting and compressing) or consuming (decoding) Json Web Tokens using Java Obje"
+1346,github.com/baiyubin/aliyun-sts-go-sdk,9732,1,2018-03-26,
+1347,github.com/mediocregopher/radix/v3,9711,21,2022-08-14,"Package radix implements all functionality needed to work with redis and all things related to it, including redis cluster, pubsub, sentinel, scanning"
+1348,github.com/cenkalti/backoff/v3,9690,7,2020-01-14,Package backoff implements backoff algorithms for retrying operations.
+1349,github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,9686,97,2026-12-01,
+1350,github.com/gosuri/uitable,9683,4,2019-11-13,Package uitable provides a decorator for formating data as a table
+1351,github.com/tomasen/realip,9680,1,2018-05-22,
+1352,github.com/google/go-replayers/httpreplay,9671,7,2023-03-07,Package httpreplay provides an API for recording and replaying traffic from HTTP-based clients.
+1353,go.uber.org/dig,9659,30,2025-05-13,Package dig provides an opinionated way of resolving object dependencies.
+1354,github.com/esimonov/ifshort,9653,5,2021-12-26,
+1355,github.com/multiformats/go-multihash,9615,23,2026-11-23,"Package multihash is the Go implementation of https://github.com/multiformats/multihash, or self-describing hashes."
+1356,github.com/ory/dockertest,9600,30,2019-08-11,
+1357,github.com/moby/sys/signal,9534,9,2024-07-16,Package signal provides helper functions for dealing with signals across various operating systems.
+1358,github.com/linode/linodego,9523,163,2026-05-12,
+1359,github.com/segmentio/encoding,9516,57,2026-03-10,
+1360,github.com/jackc/fake,9513,1,2015-09-26,"Package fake is the fake data generatror for go (Golang), heavily inspired by forgery and ffaker Ruby gems Most data and methods are ported from forge"
+1361,github.com/alicebob/miniredis/v2,9495,59,2026-11-25,"Package miniredis is a pure Go Redis test server, for use in Go unittests."
+1362,gopkg.in/jcmturner/rpc.v1,9461,2,2018-08-26,
+1363,github.com/bkaradzic/go-lz4,9453,1,2015-08-21,
+1364,github.com/dop251/goja_nodejs,9417,27,2026-02-12,
+1365,github.com/google/cel-spec,9393,40,2026-03-12,
+1366,github.com/akavel/rsrc,9383,6,2021-03-12,
+1367,github.com/google/go-replayers/grpcreplay,9376,8,2026-09-10,Package grpcreplay supports the capture and replay of gRPC calls.
+1368,github.com/breml/bidichk,9372,15,2026-10-07,
+1369,github.com/butuzov/ireturn,9368,10,2026-03-27,
+1370,github.com/Antonboom/nilnil,9368,26,2026-05-21,
+1371,github.com/blizzy78/varnamelen,9363,10,2022-03-29,Package varnamelen implements an analyzer checking that the length of a variable's name matches its usage scope.
+1372,github.com/marten-seemann/qpack,9350,8,2025-11-17,
+1373,github.com/kataras/neffos,9349,27,2026-10-06,"Package neffos is a cross-platform real-time framework with an expressive, elegant API, written in Go."
+1374,gopkg.in/olebedev/go-duktape.v3,9311,5,2021-03-26,
+1375,github.com/99designs/gqlgen,9307,194,2026-10-22,
+1376,github.com/fullstorydev/grpcurl,9296,31,2026-08-31,"Package grpcurl provides the core functionality exposed by the grpcurl command, for dynamically connecting to a server, using the reflection service t"
+1377,github.com/ClickHouse/clickhouse-go,9294,33,2022-02-08,
+1378,gopkg.in/jcmturner/gokrb5.v7,9260,12,2020-01-31,Package gokrb5 provides a Kerberos 5 implementation for Go
+1379,github.com/hashicorp/terraform-svchost,9246,11,2026-03-04,"Package svchost deals with the representations of the so-called ""friendly hostnames"" that we use to represent systems that provide Terraform-native re"
+1380,github.com/cockroachdb/pebble,9206,616,2025-04-01,Package pebble provides an ordered key/value store.
+1381,github.com/iris-contrib/blackfriday,9193,1,2018-11-10,
+1382,github.com/marten-seemann/qtls,9141,25,2020-06-27,
+1383,github.com/jmhodges/levigo,9136,1,2019-02-28,Package levigo provides the ability to create and access LevelDB databases.
+1384,github.com/go-zookeeper/zk,9131,5,2024-07-24,Package zk is a native Go client library for the ZooKeeper orchestration service.
+1385,helm.sh/helm/v3,9122,149,2026-12-06,
+1386,github.com/multiformats/go-varint,9122,8,2025-08-19,
+1387,github.com/fsouza/go-dockerclient,9115,75,2026-08-24,Package docker provides a client for the Docker remote API.
+1388,github.com/google/trillian,9113,45,2026-12-02,Package trillian contains the generated protobuf code for the Trillian API.
+1389,github.com/multiformats/go-multibase,9108,7,2026-04-07,
+1390,github.com/elazarl/goproxy/ext,9104,20,2026-05-02,
+1391,go.mongodb.org/mongo-driver/v2,9099,50,2026-12-10,
+1392,github.com/multiformats/go-base32,9096,3,2022-08-25,Package base32 implements base32 encoding as specified by RFC 4648.
+1393,github.com/aymanbagabas/go-udiff,9096,10,2026-11-15,Package diff computes differences between text files or strings.
+1394,github.com/gotestyourself/gotestyourself,9094,8,2018-11-11,Package gotesttools is a collection of packages to augment `testing` and support common patterns.
+1395,github.com/antlr4-go/antlr/v4,9065,3,2024-05-15,Package antlr implements the Go version of the ANTLR 4 runtime.
+1396,github.com/pion/logging,9000,6,2025-06-22,Package logging provides the logging library used by Pion
+1397,github.com/fasthttp-contrib/websocket,8975,1,2016-05-11,
+1398,github.com/rogpeppe/go-charset,8963,1,2019-06-17,
+1399,github.com/mwitkow/go-proto-validators,8947,5,2020-08-14,
+1400,github.com/ipfs/go-cid,8945,19,2026-07-07,Package cid implements the Content-IDentifiers specification (https://github.com/ipld/cid) in Go.
+1401,github.com/Masterminds/vcs,8928,12,2022-03-31,"Package vcs provides the ability to work with varying version control systems (VCS), also known as source control systems (SCM) though the same interf"
+1402,contrib.go.opencensus.io/integrations/ocsql,8911,8,2020-12-01,
+1403,github.com/pborman/getopt,8895,3,2020-08-26,Package getopt (v1) provides traditional getopt processing for implementing commands that use traditional command lines.
+1404,contrib.go.opencensus.io/exporter/aws,8863,3,2023-05-02,Package aws provides Exporter support for AWS XRay for traces.
+1405,github.com/grpc-ecosystem/grpc-opentracing,8852,3,2018-05-07,
+1406,lukechampine.com/blake3,8821,22,2026-11-23,Package blake3 implements the BLAKE3 cryptographic hash function.
+1407,github.com/cpuguy83/dockercfg,8769,5,2024-09-25,
+1408,gitlab.com/nyarla/go-crypt,8766,1,2016-01-06,Package crypt is a implementation of crypt(3) by golang.
+1409,github.com/nakagami/firebirdsql,8753,31,2026-12-24,****************************************************************************** The MIT License (MIT)
+1410,github.com/deckarep/golang-set/v2,8727,11,2026-04-21,Package mapset implements a simple and set collection.
+1411,gopkg.in/jcmturner/goidentity.v3,8720,1,2018-08-27,
+1412,github.com/gsterjov/go-libsecret,8711,1,2016-10-01,
+1413,github.com/shoenig/test,8711,49,2026-04-21,Package test provides a modern generic testing assertions library.
+1414,github.com/chromedp/cdproto,8710,132,2026-12-24,"Package cdproto holds the types of the Chrome DevTools Protocol that no domain owns: the message that a connection sends and reads, the error that the"
+1415,github.com/mgechev/dots,8661,2,2025-05-19,
+1416,github.com/juju/testing,8641,11,2024-02-08,
+1417,contrib.go.opencensus.io/exporter/prometheus,8641,6,2022-08-25,Package prometheus contains a Prometheus exporter that supports exporting OpenCensus views as Prometheus metrics.
+1418,github.com/pseudomuto/protokit,8634,7,2026-07-20,Package protokit is a library that makes it easy to create your own protoc plugins.
+1419,github.com/rakyll/statik,8630,9,2026-01-10,Package contains a program that generates code to register a directory and its contents as zip data for statik file system.
+1420,github.com/santhosh-tekuri/jsonschema/v6,8620,7,2026-06-28,Package jsonschema provides json-schema compilation and validation.
+1421,github.com/go-gl/gl,8618,6,2026-03-31,
+1422,github.com/pseudomuto/protoc-gen-doc,8610,13,2022-02-18,Package gendoc is a protoc plugin for generating documentation from your proto files.
+1423,github.com/bwmarrin/discordgo,8571,43,2025-05-24,Package discordgo provides Discord binding for Go
+1424,sigs.k8s.io/kustomize/cmd/config,8568,86,2026-10-08,
+1425,github.com/moby/sys/mount,8554,14,2026-06-05,Package mount provides a set of functions to mount and unmount mounts.
+1426,github.com/aws/aws-sdk-go-v2/service/route53,8531,254,2026-12-22,
+1427,go.opentelemetry.io/otel/exporters/stdout/stdouttrace,8523,69,2026-12-03,Package stdouttrace contains an OpenTelemetry exporter for tracing telemetry to be written to an output destination as JSON.
+1428,github.com/charmbracelet/x/exp/golden,8516,4,2026-09-24,Package golden provides a helper function to assert the output of tests.
+1429,github.com/shirou/gopsutil/v4,8512,35,2026-11-29,SPDX-License-Identifier: BSD-3-Clause
+1430,github.com/lestrrat-go/httpcc,8503,2,2022-03-29,
+1431,github.com/hashicorp/terraform-plugin-go,8445,44,2026-03-10,
+1432,github.com/google/jsonschema-go,8444,13,2026-12-08,
+1433,github.com/savsgio/gotils,8439,7,2025-09-24,
+1434,github.com/mtibben/percent,8424,3,2020-04-23,Package percent escapes strings using percent-encoding
+1435,github.com/Azure/azure-service-bus-go,8417,38,2018-12-03,
+1436,github.com/multiformats/go-base36,8414,2,2022-11-14,Package base36 provides a reasonably fast implementation of a binary base36 codec.
+1437,github.com/golangplus/fmt,8407,1,2020-03-29,
+1438,github.com/golangplus/bytes,8407,1,2020-03-29,"Package bytesp is a plus to the standard ""bytes"" package."
+1439,github.com/shoenig/go-m1cpu,8395,13,2026-10-08,
+1440,github.com/saintfish/chardet,8392,2,2023-01-01,Package chardet ports character set detection from ICU.
+1441,github.com/minio/blake2b-simd,8379,1,2016-07-23,Package blake2b implements BLAKE2b cryptographic hash function.
+1442,github.com/bep/debounce,8358,4,2022-05-15,Package debounce provides a debouncer func.
+1443,github.com/quasilyte/go-ruleguard/rules,8339,23,2025-09-25,
+1444,k8s.io/kubelet,8333,671,2026-12-16,
+1445,github.com/99designs/keyring,8322,11,2022-12-19,Package keyring provides a uniform API over a range of desktop credential storage engines.
+1446,sigs.k8s.io/kustomize/kustomize/v4,8316,23,2022-08-02,The kustomize CLI.
+1447,github.com/gorhill/cronexpr,8306,3,2018-04-27,
+1448,bitbucket.org/creachadair/shell,8265,9,2026-02-18,Package shell supports splitting and joining of shell command strings.
+1449,github.com/opentracing-contrib/go-stdlib,8189,4,2026-01-08,
+1450,go.uber.org/fx,8186,46,2025-05-13,"Package fx is a framework that makes it easy to build applications out of reusable, composable modules."
+1451,github.com/tj/assert,8185,3,2020-06-08,Package assert implements the same assertions as the `assert` package but stops test execution when a test fails.
+1452,github.com/antchfx/htmlquery,8181,18,2026-12-15,Package htmlquery provides extract data from HTML documents using XPath expression.
+1453,github.com/nwaples/rardecode,8164,5,2022-03-06,
+1454,github.com/multiformats/go-multiaddr,8157,34,2025-08-07,Package multiaddr provides an implementation of the Multiaddr network address format.
+1455,go.opentelemetry.io/otel/exporters/jaeger,8152,32,2023-08-28,Package jaeger contains an OpenTelemetry tracing exporter for Jaeger.
+1456,github.com/invopop/jsonschema,8135,14,2026-04-23,Package jsonschema uses reflection to generate JSON Schemas from Go types [1].
+1457,github.com/snowflakedb/gosnowflake,8134,96,2026-04-08,Package gosnowflake is a pure Go Snowflake driver for the database/sql package.
+1458,github.com/microsoft/go-mssqldb,8130,45,2026-11-17,Package mssql is Microsoft's official Go driver for SQL Server and Azure SQL Database.
+1459,github.com/alecthomas/kong,8119,86,2026-10-30,Package kong aims to support arbitrarily complex command-line structures with as little developer effort as possible.
+1460,github.com/go-ozzo/ozzo-validation,8114,5,2019-08-07,Package validation provides configurable and extensible rules for validating data of various types.
+1461,github.com/gogo/status,8103,6,2022-04-23,Package status implements errors returned by gRPC.
+1462,github.com/hashicorp/terraform-exec,8081,41,2026-10-30,
+1463,cloud.google.com/go/container,8077,85,2026-12-16,
+1464,github.com/planetscale/vtprotobuf,8073,5,2024-01-29,
+1465,github.com/lestrrat-go/iter,8068,3,2022-03-29,
+1466,sigs.k8s.io/kustomize,8064,18,2019-03-05,
+1467,github.com/lestrrat-go/option,8051,2,2022-12-15,
+1468,sigs.k8s.io/randfill,8049,1,2025-03-04,Package randfill is a library for populating go objects with random values.
+1469,github.com/beevik/etree,8032,18,2026-09-23,Package etree provides XML services through an Element Tree abstraction.
+1470,github.com/letsencrypt/pkcs11key/v4,8026,2,2026-03-27,Package pkcs11key implements crypto.Signer for PKCS #11 private keys.
+1471,github.com/antchfx/xmlquery,8011,36,2026-12-15,Package xmlquery provides extract data from XML documents using XPath expression.
+1472,github.com/aws/aws-sdk-go-v2/service/signin,8010,62,2026-12-22,"Package signin provides the API client, operations, and parameter types for AWS Sign-In Service."
+1473,github.com/containerd/platforms,8008,10,2024-06-10,"Package platforms provides a toolkit for normalizing, matching and specifying container platforms."
+1474,github.com/howeyc/gopass,7997,4,2022-11-19,
+1475,github.com/Sirupsen/logrus,7952,65,2025-10-23,"Package logrus is a structured logger for Go, completely API compatible with the standard library logger."
+1476,github.com/go-pdf/fpdf,7935,13,2020-05-17,"Package fpdf implements a PDF document generator with high level support for text, drawing and images."
+1477,github.com/improbable-eng/grpc-web,7924,14,2021-11-04,
+1478,github.com/lestrrat-go/blackmagic,7916,5,2025-06-09,
+1479,github.com/golangci/prealloc,7902,1,2018-06-30,
+1480,github.com/golangci/ineffassign,7894,2,2019-06-09,
+1481,k8s.io/cluster-bootstrap,7893,668,2026-12-16,
+1482,github.com/golangci/errcheck,7889,1,2018-12-23,
+1483,github.com/container-storage-interface/spec,7883,49,2026-11-05,
+1484,github.com/mdlayher/socket,7875,17,2026-10-12,Package socket provides a low-level network connection type which integrates with Go's runtime network poller to provide asynchronous I/O and deadline
+1485,github.com/bmatcuk/doublestar/v4,7863,31,2026-12-26,
+1486,github.com/dvyukov/go-fuzz,7835,10,2024-09-24,
+1487,github.com/oracle/oci-go-sdk,7822,98,2020-09-08,This is the official Go SDK for Oracle Cloud Infrastructure
+1488,github.com/chromedp/chromedp,7807,101,2026-12-25,Package chromedp is a high level Chrome DevTools Protocol client.
+1489,github.com/golangci/gocyclo,7789,2,2018-05-28,
+1490,github.com/jsimonetti/rtnetlink,7761,18,2024-05-06,Package rtnetlink allows the kernel's routing tables to be read and altered.
+1491,github.com/codegangsta/negroni,7760,4,2018-09-02,Package negroni is an idiomatic approach to web middleware in Go.
+1492,go.opentelemetry.io/otel/log,7739,30,2026-12-03,Package log provides the OpenTelemetry Logs API.
+1493,cloud.google.com/go/cloudbuild,7733,71,2026-12-16,
+1494,github.com/hashicorp/go-secure-stdlib/strutil,7712,4,2021-11-22,
+1495,cloud.google.com/go/translate,7709,53,2026-12-16,
+1496,github.com/natefinch/lumberjack,7689,1,2018-08-17,Package lumberjack provides a rolling logger.
+1497,github.com/schollz/closestmatch,7686,3,2017-04-24,
+1498,github.com/k0kubun/pp,7685,14,2019-04-02,
+1499,github.com/pressly/goose/v3,7685,61,2026-11-25,
+1500,cloud.google.com/go/texttospeech,7665,57,2026-12-16,
+1501,vbom.ml/util,7653,2,2020-09-25,Package util includes various small pieces of code.
+1502,github.com/quasilyte/gogrep,7639,4,2022-10-02,
+1503,github.com/sivchari/tenv,7633,23,2024-10-28,
+1504,github.com/pires/go-proxyproto,7621,27,2026-10-19,"Package proxyproto implements Proxy Protocol (v1 and v2) parser and writer, as per specification: https://www.haproxy.org/download/3.4/doc/proxy-proto"
+1505,cloud.google.com/go/run,7617,67,2026-12-16,
+1506,cloud.google.com/go/resourcemanager,7605,53,2026-12-16,
+1507,github.com/supranational/blst,7579,24,2026-07-24,
+1508,github.com/hashicorp/go-cty,7575,10,2025-03-17,
+1509,go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc,7562,64,2026-12-03,Package otlpmetricgrpc provides an OTLP metrics exporter using gRPC.
+1510,go.uber.org/ratelimit,7553,8,2024-03-04,
+1511,cloud.google.com/go/video,7546,66,2026-12-16,
+1512,cloud.google.com/go/accesscontextmanager,7544,51,2026-12-16,
+1513,github.com/cosmos/go-bip39,7543,1,2020-12-09,
+1514,cloud.google.com/go/orgpolicy,7539,50,2026-12-16,
+1515,gorm.io/driver/sqlserver,7538,42,2026-07-31,
+1516,github.com/aybabtme/rgbterm,7534,1,2017-09-06,"Package rgbterm colorizes bytes and strings using RGB colors, for a full range of pretty terminal strings."
+1517,cloud.google.com/go/appengine,7534,49,2026-12-16,
+1518,cloud.google.com/go/certificatemanager,7531,51,2026-12-16,
+1519,gopkg.in/yaml.v1,7525,1,2014-11-05,Package yaml implements YAML support for the Go language.
+1520,cloud.google.com/go/apigateway,7523,51,2026-12-16,
+1521,cloud.google.com/go/batch,7523,72,2026-12-16,
+1522,cloud.google.com/go/deploy,7521,73,2026-12-16,
+1523,cloud.google.com/go/dlp,7520,67,2026-12-16,
+1524,cloud.google.com/go/websecurityscanner,7517,46,2026-12-16,
+1525,cloud.google.com/go/vpcaccess,7517,49,2026-12-16,
+1526,cloud.google.com/go/iot,7516,46,2026-12-16,
+1527,cloud.google.com/go/vmmigration,7516,53,2026-12-16,
+1528,github.com/xlab/handysort,7510,1,2015-04-21,Package handysort implements an alphanumeric string comparison function in order to sort alphanumeric strings correctly.
+1529,cloud.google.com/go/policytroubleshooter,7509,50,2026-12-16,
+1530,cloud.google.com/go/storagetransfer,7507,54,2026-12-16,
+1531,github.com/hashicorp/go-secure-stdlib/parseutil,7506,12,2025-03-06,
+1532,cloud.google.com/go/baremetalsolution,7506,47,2026-12-16,
+1533,cloud.google.com/go/beyondcorp,7506,40,2026-10-28,
+1534,github.com/tj/go-spin,7505,1,2017-08-03,
+1535,github.com/kolo/xmlrpc,7504,5,2022-09-21,
+1536,cloud.google.com/go/eventarc,7502,61,2026-12-16,
+1537,cloud.google.com/go/accessapproval,7497,49,2026-12-16,
+1538,cloud.google.com/go/iap,7497,54,2026-12-16,
+1539,cloud.google.com/go/networkmanagement,7497,64,2026-12-16,
+1540,cloud.google.com/go/filestore,7497,50,2026-12-16,
+1541,cloud.google.com/go/clouddms,7495,48,2026-10-28,
+1542,cloud.google.com/go/essentialcontacts,7495,46,2026-12-16,
+1543,cloud.google.com/go/tpu,7495,49,2026-10-28,
+1544,cloud.google.com/go/ids,7495,48,2026-12-16,
+1545,cloud.google.com/go/channel,7494,62,2026-12-16,
+1546,cloud.google.com/go/gsuiteaddons,7494,47,2026-12-16,
+1547,cloud.google.com/go/managedidentities,7494,48,2026-10-28,
+1548,cloud.google.com/go/shell,7494,48,2026-12-16,
+1549,cloud.google.com/go/apigeeconnect,7493,44,2026-10-28,
+1550,cloud.google.com/go/datafusion,7493,49,2026-12-16,
+1551,cloud.google.com/go/resourcesettings,7493,26,2025-01-02,
+1552,cloud.google.com/go/orchestration,7493,56,2026-12-16,
+1553,cloud.google.com/go/contactcenterinsights,7492,64,2026-12-16,
+1554,cloud.google.com/go/dataplex,7492,78,2026-12-16,
+1555,cloud.google.com/go/optimization,7490,49,2026-12-16,
+1556,cloud.google.com/go/gkemulticloud,7489,51,2026-10-28,
+1557,cloud.google.com/go/gkebackup,7488,51,2026-12-16,
+1558,github.com/hashicorp/terraform-plugin-sdk/v2,7484,65,2026-11-18,
+1559,github.com/cockroachdb/cockroach-go,7468,2,2020-06-23,
+1560,github.com/felixge/fgprof,7440,6,2024-08-30,fgprof is a sampling Go profiler that allows you to analyze On-CPU as well as [Off-CPU](http://www.brendangregg.com/offcpuanalysis.html) (e.g.
+1561,github.com/desertbit/timer,7427,3,2024-06-14,Package timer is a Go timer implementation with a fixed Reset behavior.
+1562,code.gitea.io/sdk/gitea,7420,31,2026-05-12,Package gitea implements a client for the Gitea API.
+1563,github.com/Workiva/go-datastructures,7415,64,2026-10-01,Package datastructures exists solely to aid consumers of the go-datastructures library when using dependency managers.
+1564,github.com/kataras/sitemap,7415,6,2022-09-19,Package sitemap implements the Sitemap Protocol.
+1565,cloud.google.com/go/dataproc,7400,13,2023-01-26,
+1566,github.com/breml/errchkjson,7399,17,2026-12-01,"Package errchkjson defines an Analyzer that finds places, where it is safe to omit checking the error returned from json.Marshal."
+1567,github.com/sivchari/containedctx,7396,4,2023-03-24,
+1568,github.com/leonklingele/grouper,7395,4,2024-04-01,
+1569,github.com/sethvargo/go-retry,7394,11,2026-11-23,"Package retry retries Go functions that fail temporarily, waiting between attempts according to a Backoff."
+1570,gitlab.com/bosi/decorder,7394,9,2024-04-21,
+1571,github.com/yagipy/maintidx,7394,1,2021-12-25,
+1572,github.com/apex/log,7337,15,2020-08-18,Package log implements a simple structured logging API designed with few assumptions.
+1573,github.com/iancoleman/orderedmap,7321,5,2023-07-13,
+1574,github.com/libp2p/go-libp2p,7316,253,2018-10-24,
+1575,github.com/aristanetworks/goarista,7293,54,2026-12-22,
+1576,github.com/tendermint/go-amino,7287,18,2020-09-11,"Amino is an encoding library that can handle interfaces (like protobuf ""oneof"") well."
+1577,github.com/libp2p/go-flow-metrics,7283,6,2025-05-22,
+1578,cloud.google.com/go/serviceusage,7283,44,2026-12-16,
+1579,github.com/sebdah/goldie,7273,1,2019-05-31,Package goldie provides test assertions based on golden files.
+1580,github.com/golangci/goconst,7261,1,2018-06-10,Package goconst finds repeated strings that could be replaced by a constant.
+1581,github.com/ajstarks/deck,7260,1,2026-08-13,
+1582,cloud.google.com/go/servicemanagement,7224,48,2026-12-16,
+1583,cloud.google.com/go/servicecontrol,7224,46,2026-12-16,
+1584,github.com/denis-tingaikin/go-header,7198,20,2024-02-25,
+1585,github.com/moby/sys/userns,7198,8,2026-09-08,Package userns provides utilities to detect whether we are currently running in a Linux user namespace.
+1586,github.com/tjfoc/gmsm,7195,16,2021-07-09,
+1587,github.com/jackc/pgerrcode,7195,3,2025-09-07,Package pgerrcode contains constants for PostgreSQL error codes.
+1588,github.com/intel/goresctrl,7193,15,2026-12-22,
+1589,git.sr.ht/~sbinet/gg,7169,11,2026-05-18,Package gg provides a simple API for rendering 2D graphics in pure Go.
+1590,github.com/alecthomas/chroma/v2,7162,42,2026-06-17,"Package chroma takes source code and other structured text and converts it into syntax highlighted HTML, ANSI- coloured text, etc."
+1591,github.com/kennygrant/sanitize,7160,4,2018-08-06,Package sanitize provides functions for sanitizing text.
+1592,github.com/ajstarks/deck/generate,7160,0,2022-11-01,
+1593,github.com/prometheus/alertmanager,7150,114,2026-11-24,
+1594,bitbucket.org/bertimus9/systemstat,7143,1,2022-02-08,
+1595,github.com/clbanning/mxj,7136,6,2019-01-21,"Marshal/Unmarshal XML to/from map[string]interface{} values (and JSON); extract/modify values from maps by key or key-path, including wildcards."
+1596,github.com/nu7hatch/gouuid,7119,1,2013-12-21,"This package provides immutable UUID structs and the functions NewV3, NewV4, NewV5 and Parse() for generating versions 3, 4 and 5 UUIDs as specified i"
+1597,github.com/go-bindata/go-bindata,7110,6,2019-06-11,bindata converts any file into managable Go source code.
+1598,github.com/richardlehane/msoleps,7110,7,2026-01-12,Example:
+1599,github.com/bahlo/generic-list-go,7106,2,2022-02-08,Package list implements a doubly linked list.
+1600,github.com/hashicorp/terraform-plugin-log,7098,13,2026-07-31,
+1601,github.com/skip2/go-qrcode,7081,4,2020-06-17,Package qrcode implements a QR Code encoder.
+1602,github.com/openshift/api,7078,6,2026-12-22,
+1603,github.com/hashicorp/raft,7075,38,2026-09-16,
+1604,github.com/denis-tingajkin/go-header,7064,20,2025-07-11,
+1605,golang.org/x/net/context,7061,59,2026-12-09,Package context has been superseded by the standard library context package.
+1606,github.com/lestrrat-go/jwx,7048,58,2022-02-25,"Package jwx contains tools that deal with the various JWx (JOSE) technologies such as JWT, JWS, JWE, etc in Go."
+1607,github.com/google/cadvisor,7025,136,2026-12-24,
+1608,github.com/richardlehane/mscfb,7019,11,2026-11-21,Package mscfb implements a reader for Microsoft's Compound File Binary File Format (http://msdn.microsoft.com/en-us/library/dd942138.aspx).
+1609,github.com/hdevalence/ed25519consensus,7008,2,2024-01-18,Package ed25519consensus implements Ed25519 verification according to ZIP215.
+1610,cloud.google.com/go/errorreporting,7005,21,2026-12-16,
+1611,github.com/godror/godror,6998,153,2026-11-28,Package godror is a database/sql/driver for Oracle DB.
+1612,github.com/modelcontextprotocol/go-sdk,6992,44,2026-12-07,
+1613,github.com/zondax/hid,6977,3,2023-10-16,Package hid provides an interface for USB HID devices.
+1614,github.com/quasilyte/stdinfo,6974,1,2022-01-14,
+1615,github.com/Azure/go-amqp,6962,87,2026-06-08,Package amqp provides an AMQP 1.0 client implementation.
+1616,github.com/multiformats/go-multistream,6953,20,2025-06-03,Package multistream implements a simple stream router for the multistream-select protocoli.
+1617,github.com/Shopify/toxiproxy/v2,6937,23,2026-10-14,
+1618,github.com/charmbracelet/x/termios,6921,6,2025-01-31,
+1619,github.com/libp2p/go-msgio,6913,9,2023-01-12,
+1620,github.com/euank/go-kmsg-parser,6905,2,2016-11-20,
+1621,github.com/ipfs/go-log/v2,6894,27,2026-05-11,Package log is the logging library used by IPFS & libp2p (https://github.com/ipfs/go-ipfs).
+1622,github.com/hashicorp/terraform-registry-address,6876,11,2026-11-02,
+1623,github.com/libp2p/go-reuseport,6872,6,2023-08-17,Package reuseport provides Listen and Dial functions that set socket options in order to be able to reuse ports.
+1624,github.com/coredns/corefile-migration,6866,36,2026-10-27,
+1625,github.com/klauspost/asmfmt,6852,8,2022-03-30,
+1626,github.com/jchv/go-winloader,6850,3,2025-04-06,
+1627,olympos.io/encoding/edn,6815,2,2020-10-19,Package edn implements encoding and decoding of EDN values as defined in https://github.com/edn-format/edn.
+1628,github.com/koron/go-ssdp,6811,11,2026-11-04,Package ssdp provides SSDP advertiser or so.
+1629,github.com/kisielk/sqlstruct,6808,3,2021-06-30,Package sqlstruct provides some convenience functions for using structs with the Go standard library's database/sql package.
+1630,github.com/Joker/jade,6808,5,2022-02-06,Jade.go - template engine.
+1631,github.com/RoaringBitmap/roaring,6804,87,2024-06-03,Package roaring is an implementation of Roaring Bitmaps in Go.
+1632,gopkg.in/gorp.v1,6801,4,2018-08-14,Package gorp provides a simple way to marshal Go structs to and from SQL databases.
+1633,github.com/temoto/robotstxt,6769,3,2021-03-31,Package robotstxt implements the robots.txt Exclusion Protocol as specified in http://www.robotstxt.org/wc/robots.html with various extensions.
+1634,github.com/aws/aws-sdk-go-v2/service/kms,6754,270,2026-12-22,
+1635,github.com/srwiley/rasterx,6744,2,2022-07-30,Package rasterx implements a rasterizer in go.
+1636,github.com/uber-go/atomic,6738,17,2023-05-03,Package atomic provides simple wrappers around numerics to enforce atomic access.
+1637,github.com/stbenjam/no-sprintf-host-port,6737,6,2025-10-29,
+1638,github.com/go-lintpack/lintpack,6736,3,2019-01-03,Package lintpack provides shared API between the linter and its checkers.
+1639,github.com/firefart/nonamedreturns,6735,9,2026-07-02,
+1640,github.com/ilyakaznacheev/cleanenv,6723,21,2023-07-20,Package cleanenv gives you a single tool to read application configuration from several sources with ease.
+1641,github.com/minio/c2goasm,6714,1,2019-08-12,
+1642,github.com/distribution/distribution/v3,6710,51,2026-12-21,Package distribution will define the interfaces for the components of docker distribution.
+1643,github.com/apparentlymart/go-textseg/v15,6710,1,2023-08-29,
+1644,github.com/minio/asm2plan9s,6707,1,2020-05-09,
+1645,github.com/aphistic/sweet,6678,5,2019-08-17,
+1646,github.com/aphistic/golf,6676,1,2018-07-12,Provides logging capabilities using the GELF (https://www.graylog.org/resources/gelf-2/) log format
+1647,github.com/ipfs/go-detect-race,6672,1,2019-02-28,
+1648,cloud.google.com/go/pubsublite,6666,38,2026-07-15,
+1649,github.com/tj/go-elastic,6659,1,2017-12-21,Package elastic provides an Elasticsearch client with AWS sigv4 support.
+1650,github.com/HugoBlox/hugo-blox-builder/modules/blox-plugin-netlify,6658,3,2025-12-01,
+1651,github.com/tj/go-kinesis,6645,1,2017-11-28,Package kinesis implements a batch producer built on top of the official AWS SDK.
+1652,github.com/keybase/go-keychain,6643,11,2025-02-27,
+1653,github.com/cznic/strutil,6627,2,2018-11-22,Package strutil collects utils supplemental to the standard strings package.
+1654,github.com/tidwall/btree,6624,34,2026-09-29,
+1655,github.com/viki-org/dnscache,6609,1,2013-07-20,
+1656,github.com/x-cray/logrus-prefixed-formatter,6599,9,2017-07-31,
+1657,github.com/paulmach/orb,6594,27,2026-12-21,
+1658,github.com/go-redis/redis/v7,6592,13,2021-07-16,Package redis implements a Redis client.
+1659,github.com/ishidawataru/sctp,6587,8,2025-11-14,
+1660,github.com/glebarez/go-sqlite,6578,32,2026-08-06,
+1661,github.com/srwiley/oksvg,6576,5,2026-12-13,
+1662,github.com/chromedp/sysutil,6569,3,2024-10-18,
+1663,github.com/flynn/noise,6562,4,2024-02-02,Package noise implements the Noise Protocol Framework.
+1664,github.com/ory/dockertest/v3,6562,46,2025-03-12,
+1665,github.com/agiledragon/gomonkey/v2,6535,23,2026-11-27,
+1666,github.com/multiformats/go-multiaddr-dns,6533,12,2026-07-17,
+1667,github.com/jbenet/goprocess,6524,5,2020-03-24,"Package goprocess introduces a Process abstraction that allows simple organization, and orchestration of work."
+1668,gopkg.in/fsnotify/fsnotify.v1,6523,19,2018-01-10,Package fsnotify provides a platform-independent interface for file system notifications.
+1669,github.com/acarl005/stripansi,6510,1,2018-01-16,
+1670,cloud.google.com/go/maps,6504,87,2026-12-16,
+1671,github.com/JeffAshton/win_pdh,6502,1,2016-11-09,
+1672,go.mozilla.org/mozlog,6500,1,2017-02-22,
+1673,github.com/mozilla/scribe,6491,2,2022-01-10,Package scribe implements the Mozilla scribe host policy evaluator.
+1674,cloud.google.com/go/vmwareengine,6490,47,2026-12-16,
+1675,github.com/jbenet/go-temp-err-catcher,6485,1,2020-03-07,"Package temperrcatcher provides a TempErrCatcher object, which implements simple error-retrying functionality."
+1676,rsc.io/tmplfunc,6476,3,2021-05-17,Package tmplfunc provides an extension of Go templates in which templates can be invoked as if they were functions.
+1677,github.com/dgraph-io/badger/v3,6473,8,2022-12-15,"Package badger implements an embeddable, simple and fast key-value database, written in pure Go."
+1678,github.com/sanity-io/litter,6472,14,2025-02-15,
+1679,github.com/iris-contrib/jade,6467,6,2020-05-08,Jade.go - template engine.
+1680,github.com/mfridman/interpolate,6465,4,2026-11-10,"Package interpolate expands shell-style parameters, such as $NAME and ${NAME:-default}, in strings."
+1681,github.com/go-text/typesetting,6453,82,2026-09-04,
+1682,github.com/apex/logs,6419,31,2020-10-15,
+1683,github.com/cosmos/ledger-cosmos-go,6409,26,2026-07-30,
+1684,github.com/xuri/efp,6402,14,2026-09-21,Package efp (Excel Formula Parser) tokenize an Excel formula using an implementation of E. W. Bachtal's algorithm.
+1685,github.com/libopenstorage/openstorage,6401,63,2023-01-05,
+1686,github.com/oxtoacart/bpool,6399,2,2019-05-30,Package bpool implements leaky pools of byte arrays and Buffers as bounded channels.
+1687,github.com/auth0/go-jwt-middleware,6398,3,2021-06-22,
+1688,github.com/charmbracelet/x/windows,6394,10,2025-08-06,Package windows provides Windows-specific system utilities.
+1689,github.com/rwcarlsen/goexif,6390,1,2019-04-01,
+1690,github.com/mattn/go-oci8,6390,12,2026-12-17,
+1691,github.com/blakesmith/ar,6386,1,2019-05-02,
+1692,github.com/sahilm/fuzzy,6382,9,2026-06-11,"Package fuzzy provides fuzzy string matching optimized for filenames and code symbols in the style of Sublime Text, VSCode, IntelliJ IDEA et al."
+1693,github.com/multiformats/go-multiaddr-fmt,6377,2,2019-09-19,
+1694,github.com/libp2p/go-netroute,6363,12,2025-10-29,Originally found in https://github.com/google/gopacket/blob/master/routing/routing.go
+1695,github.com/mindprince/gonvml,6334,2,2021-10-02,
+1696,github.com/prometheus/statsd_exporter,6334,65,2026-09-02,
+1697,gotest.tools/gotestsum,6328,33,2025-09-11,
+1698,github.com/go-openapi/inflect,6326,16,2026-12-27,
+1699,github.com/alecthomas/kingpin,6311,56,2017-12-17,Package kingpin provides command line interfaces like this:
+1700,github.com/flowstack/go-jsonschema,6311,3,2022-07-26,
+1701,github.com/mitchellh/hashstructure/v2,6303,3,2021-05-27,
+1702,github.com/juju/gnuflag,6287,1,2017-11-13,Package flag implements command-line flag parsing in the GNU style.
+1703,github.com/go-chi/render,6256,4,2023-03-13,
+1704,github.com/ipfs/go-datastore,6251,30,2026-06-23,
+1705,k8s.io/kube-scheduler,6239,668,2026-12-16,
+1706,github.com/elastic/gosigar,6237,24,2026-03-18,
+1707,github.com/gruntwork-io/terratest,6236,430,2026-06-27,
+1708,github.com/scaleway/scaleway-sdk-go,6233,53,2026-12-18,Package scalewaysdkgo is the Scaleway API SDK for Go.
+1709,github.com/mdlayher/genetlink,6222,7,2026-03-31,Package genetlink implements generic netlink interactions and data types.
+1710,github.com/briandowns/spinner,6207,24,2025-01-20,Package spinner is a simple package to add a spinner / progress indicator to any terminal application.
+1711,github.com/rivo/tview,6204,109,2025-08-27,Package tview implements rich widgets for terminal based user interfaces.
+1712,github.com/oklog/ulid/v2,6183,8,2026-07-23,
+1713,github.com/docker/libnetwork,6173,40,2016-01-15,Package libnetwork provides the basic functionality and extension points to create network namespaces and allocate interfaces for containers to use.
+1714,github.com/ipfs/go-log,6165,9,2021-03-18,Package log is the logging library used by IPFS (https://github.com/ipfs/go-ipfs).
+1715,github.com/jbenet/go-cienv,6156,1,2019-05-01,"Package ci implements some helper functions to use during tests. Many times certain facilities are not available, or tests must run differently."
+1716,contrib.go.opencensus.io/resource,6152,3,2019-07-15,
+1717,github.com/siddontang/go,6139,3,2018-06-04,
+1718,github.com/google/orderedcode,6139,1,2019-02-13,Package orderedcode provides a byte encoding of a sequence of typed items.
+1719,github.com/codegangsta/cli,6131,56,2025-06-14,Package cli provides a minimal framework for creating and organizing command line Go applications.
+1720,github.com/libp2p/go-libp2p-testing,6131,22,2022-08-20,
+1721,github.com/santhosh-tekuri/jsonschema/v5,6127,9,2023-07-22,Package jsonschema provides json-schema compilation and validation.
+1722,github.com/couchbase/gomemcached,6119,12,2026-01-22,Package gomemcached is binary protocol packet formats and constants.
+1723,github.com/couchbase/goutils,6119,6,2026-02-06,
+1724,github.com/ipfs/go-ipfs-util,6118,3,2023-05-25,Package util implements various utility functions used within ipfs that do not currently have a better place to live.
+1725,github.com/mvdan/xurls,6117,12,2017-01-25,Package xurls extracts urls from plain text using regular expressions.
+1726,github.com/go-openapi/testify/v2,6117,26,2026-12-21,Package testify provides comprehensive assertion packages for Go testing.
+1727,github.com/alingse/asasalint,6113,15,2022-07-22,
+1728,github.com/ovh/go-ovh,6111,15,2026-11-03,
+1729,github.com/99designs/go-keychain,6106,2,2019-10-08,
+1730,github.com/gobuffalo/packr,6104,67,2019-06-24,
+1731,github.com/mwitkow/grpc-proxy,6104,6,2025-08-13,
+1732,github.com/go-jose/go-jose/v3,6098,7,2026-03-31,Package jose aims to provide an implementation of the Javascript Object Signing and Encryption set of standards.
+1733,github.com/davidlazar/go-crypto,6089,1,2020-06-04,
+1734,github.com/pion/randutil,6074,3,2020-07-13,
+1735,github.com/cosmos/cosmos-sdk,6070,390,2026-11-20,
+1736,google.golang.org/grpc/examples,6066,23,2026-12-24,
+1737,github.com/foxcpp/go-mockdns,6060,4,2026-03-26,
+1738,github.com/nicksnyder/go-i18n/v2,6054,27,2026-10-27,
+1739,github.com/hashicorp/hc-install,6054,25,2026-11-30,
+1740,github.com/mimoo/StrobeGo,6052,1,2022-01-03,
+1741,github.com/Azure/azure-amqp-common-go/v3,6042,9,2021-12-07,
+1742,github.com/gtank/merlin,6036,2,2019-11-05,
+1743,github.com/tkrajina/go-reflector,6034,9,2024-09-09,
+1744,github.com/JohnCGriffin/overflow,6032,1,2021-10-19,
+1745,github.com/agl/ed25519,6022,2,2017-01-16,Package ed25519 implements the Ed25519 signature algorithm.
+1746,github.com/libp2p/go-nat,6022,8,2018-05-25,Package nat implements NAT handling facilities
+1747,k8s.io/kube-proxy,6015,669,2026-12-16,
+1748,modernc.org/internal,6010,22,2026-07-28,
+1749,github.com/gtank/ristretto255,6010,4,2025-08-06,Package ristretto255 implements the group of prime order
+1750,modernc.org/b,6009,6,2023-08-13,Package b implements the B+tree flavor of a BTree.  available at https://modern-c.appspot.com/-/builder/?importpath=modernc.org%2fb  2016-07-16: Updat
+1751,github.com/CloudyKit/jet/v3,6006,2,2020-09-08,
+1752,github.com/iris-contrib/pongo2,5999,1,2019-12-12,A Django-syntax like template-engine Blog posts about pongo2 (including introduction and migration): https://www.iris-go.com/?tag=pongo2 Complete docu
+1753,github.com/keybase/go-crypto,5993,4,2020-01-23,
+1754,github.com/xuri/excelize/v2,5984,34,2026-11-02,Package excelize providing a set of functions that allow you to write to and read from XLAM / XLSM / XLSX / XLTM / XLTX files.
+1755,github.com/pbnjay/memory,5982,2,2021-07-28,Package memory provides a single method reporting total system memory accessible to the kernel.
+1756,github.com/spkg/bom,5982,2,2024-09-19,Package bom is used to clean up UTF-8 Byte Order Marks.
+1757,github.com/markbates/errx,5972,2,2019-07-06,
+1758,github.com/alicebob/miniredis,5962,4,2019-02-20,"Package miniredis is a pure Go Redis test server, for use in Go unittests."
+1759,github.com/elastic/go-windows,5962,3,2024-03-25,Package windows contains various Windows system calls.
+1760,sigs.k8s.io/structured-merge-diff/v6,5953,10,2026-07-07,
+1761,github.com/elastic/go-sysinfo,5939,35,2026-11-24,
+1762,github.com/gdamore/tcell/v2,5938,48,2026-05-06,"Package tcell provides a lower-level, portable API for building programs that interact with terminals or consoles."
+1763,github.com/cosmos/iavl,5914,102,2026-04-06,"Package iavl implements a versioned, snapshottable (immutable) AVL+ tree for persisting key-value pairs."
+1764,github.com/cloudflare/cfssl,5913,15,2026-11-18,
+1765,github.com/envoyproxy/go-control-plane/envoy,5911,85,2026-10-13,
+1766,github.com/aws/aws-sdk-go-v2/service/cloudwatch,5908,267,2026-12-22,
+1767,github.com/leaanthony/slicer,5896,12,2021-08-08,Package slicer contains utility classes for handling slices Package slicer contains utility classes for handling slices Package slicer contains utilit
+1768,github.com/flosch/pongo2,5895,0,2026-12-27,A Django-syntax like template-engine Blog posts about pongo2 (including introduction and migration): https://www.florian-schlachter.de/?tag=pongo2 Com
+1769,github.com/tecbot/gorocksdb,5889,10,2019-12-17,Package gorocksdb provides the ability to create and access RocksDB databases.
+1770,github.com/joeshaw/multierror,5888,1,2014-01-24,multierror is a simple Go package for combining multiple errors together.
+1771,github.com/leaanthony/go-ansi-parser,5883,9,2023-06-09,
+1772,pack.ag/amqp,5874,36,2019-11-27,Package amqp provides an AMQP 1.0 client implementation.
+1773,github.com/gocolly/colly,5868,3,2019-02-13,Package colly implements a HTTP scraping framework
+1774,modernc.org/zappy,5865,11,2023-08-21,Package zappy implements the zappy block-based compression format.
+1775,modernc.org/lldb,5864,9,2023-06-10,Package lldb implements a low level database engine. The database model used could be considered a specific implementation of some small(est) intersec
+1776,github.com/ChainSafe/go-schnorrkel,5858,3,2026-12-17,
+1777,github.com/lpabon/godbc,5854,2,2025-03-13,Design-by-Contract for Go
+1778,github.com/pion/dtls/v2,5852,43,2024-07-20,Package dtls implements Datagram Transport Layer Security (DTLS) 1.2
+1779,github.com/segmentio/ksuid,5851,5,2021-07-14,
+1780,github.com/tetratelabs/wazero,5841,46,2026-05-28,
+1781,gopkg.in/mail.v2,5832,3,2018-11-12,Package gomail provides a simple interface to compose emails and to mail them efficiently.
+1782,go.opentelemetry.io/otel/exporters/stdout/stdoutmetric,5828,64,2026-12-03,Package stdoutmetric provides an exporter for OpenTelemetry metric telemetry.
+1783,github.com/ledongthuc/pdf,5827,8,2026-12-09,Package pdf implements reading of PDF files.
+1784,github.com/alessio/shellescape,5826,13,2025-02-25,Package shellescape provides the shellescape.Quote to escape arbitrary strings for a safe use as command line arguments in the most common POSIX shell
+1785,github.com/adrg/xdg,5824,15,2024-10-31,Package xdg provides an implementation of the XDG Base Directory Specification.
+1786,modernc.org/file,5820,27,2026-07-30,Package file handles write-ahead logs and space management of os.File-like entities.
+1787,modernc.org/db,5818,37,2026-07-24,Package db implements selected data structures found in database implementations.
+1788,github.com/sashamelentyev/usestdlibvars,5817,34,2025-05-24,
+1789,modernc.org/ql,5816,41,2026-05-04,Package ql implements a pure Go embedded SQL database engine.  Builder results available at  QL is a member of the SQL family of languages. It is less
+1790,github.com/google/go-tpm,5815,17,2025-12-29,
+1791,k8s.io/kube-controller-manager,5808,670,2026-12-16,
+1792,github.com/cheggaaa/pb/v3,5803,20,2026-11-05,
+1793,github.com/facebookgo/clock,5801,1,2015-04-10,
+1794,github.com/aws/aws-sdk-go-v2/service/ssm,5790,277,2026-12-22,
+1795,github.com/tdewolff/test,5783,13,2026-04-24,
+1796,github.com/pion/rtp,5783,84,2026-10-20,Package rtp provides RTP packetizer and depacketizer
+1797,software.sslmate.com/src/go-pkcs12,5777,14,2026-12-04,Package pkcs12 implements some of PKCS#12 (also known as P12 or PFX).
+1798,github.com/couchbase/go-couchbase,5773,6,2021-10-27,Package couchbase provides a smart client for go.
+1799,github.com/lestrrat-go/backoff/v2,5772,9,2021-02-28,Package backoff implments backoff algorithms for retrying operations.
+1800,github.com/slack-go/slack,5771,88,2026-11-14,
+1801,github.com/pion/sctp,5769,89,2026-12-27,Package sctp implements the SCTP spec
+1802,github.com/klauspost/reedsolomon,5764,47,2026-12-22,Package reedsolomon enables Erasure Coding in Go
+1803,github.com/daaku/go.zipexe,5756,3,2022-11-09,Package zipexe attempts to open an executable binary file as a zip file.
+1804,github.com/oschwald/maxminddb-golang,5752,19,2024-06-28,Package maxminddb provides a reader for the MaxMind DB file format.
+1805,github.com/josharian/native,5748,3,2023-02-02,Package native provides easy access to native byte order.
+1806,github.com/spiffe/go-spiffe/v2,5745,41,2026-12-15,
+1807,github.com/GeertJohan/go.rice,5732,5,2022-11-16,
+1808,github.com/go-telegram-bot-api/telegram-bot-api/v5,5727,6,2021-12-13,Package tgbotapi has functions and types used for interacting with the Telegram Bot API.
+1809,github.com/go-yaml/yaml,5701,3,2018-02-23,Package yaml implements YAML support for the Go language.
+1810,github.com/hashicorp/go-kms-wrapping/entropy,5690,1,2020-02-14,
+1811,k8s.io/sample-apiserver,5682,670,2026-12-16,
+1812,github.com/quobyte/api,5669,19,2021-07-26,
+1813,github.com/clusterhq/flocker-go,5667,1,2016-09-20,flocker package allows you to easily interact with a Flocker Control Service.
+1814,github.com/segmentio/fasthash,5652,4,2020-05-27,
+1815,go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp,5644,63,2026-12-03,Package otlpmetrichttp provides an OTLP metrics exporter using HTTP with protobuf payloads.
+1816,github.com/prometheus/exporter-toolkit,5642,36,2026-11-21,
+1817,github.com/alecthomas/chroma,5638,31,2022-01-12,"Package chroma takes source code and other structured text and converts it into syntax highlighted HTML, ANSI- coloured text, etc."
+1818,github.com/pion/rtcp,5636,35,2026-12-10,Package rtcp implements encoding and decoding of RTCP packets according to RFCs 3550 and 5506.
+1819,github.com/heketi/heketi,5632,24,2021-04-07,
+1820,github.com/cockroachdb/cockroach-go/v2,5629,44,2025-12-04,
+1821,github.com/dgryski/go-metro,5627,5,2026-12-21,
+1822,github.com/curioswitch/go-reassign,5626,5,2024-11-29,
+1823,github.com/zclconf/go-cty-yaml,5625,6,2025-12-18,Package yaml can marshal and unmarshal cty values in YAML format.
+1824,github.com/leaanthony/gosod,5623,9,2024-05-19,
+1825,github.com/mozillazg/go-httpheader,5621,6,2023-06-29,Package httpheader implements encoding of structs into http.Header fields.  As a simple example:  The exact mapping between Go values and http.Header 
+1826,fyne.io/fyne/v2,5621,140,2026-12-13,Package fyne describes the objects and components available to any Fyne app.
+1827,github.com/storageos/go-api,5617,14,2022-01-17,
+1828,github.com/casbin/casbin,5614,31,2019-07-04,
+1829,github.com/apapsch/go-jsonmerge/v2,5609,1,2021-11-19,"Package jsonmerge helps mergeing JSON objects For example you have this documents: original.json { ""number"": 1, ""string"": ""value"", ""object"": { ""number"
+1830,github.com/multiformats/go-multicodec,5600,20,2025-10-13,Package multicodec exposes the multicodec table as Go constants.
+1831,github.com/sashamelentyev/interfacebloat,5584,2,2022-08-20,
+1832,github.com/neo4j/neo4j-go-driver,5581,24,2020-09-16,
+1833,github.com/wailsapp/wails/v2,5579,176,2026-12-27,Package wails is the main package of the Wails project.
+1834,github.com/securego/gosec,5565,0,2026-12-26,Package gosec holds the central scanning logic used by gosec security scanner
+1835,github.com/hashicorp/go-memdb,5556,19,2024-12-23,Package memdb provides an in-memory database that supports transactions and MVCC.
+1836,github.com/mattbaird/jsonpatch,5531,5,2024-01-18,
+1837,github.com/leaanthony/debme,5526,7,2021-06-06,
+1838,github.com/tendermint/tendermint,5525,245,2022-07-20,
+1839,github.com/cockroachdb/tokenbucket,5512,2,2023-08-07,
+1840,github.com/btcsuite/btcd/btcutil,5508,9,2026-05-14,Package btcutil provides bitcoin-specific convenience functions and types.
+1841,github.com/heketi/tests,5497,1,2015-10-05,Unit test functions
+1842,github.com/gin-contrib/sessions,5496,19,2026-12-26,
+1843,github.com/RaveNoX/go-jsoncommentstrip,5492,1,2019-03-30,Package jsoncommentstrip contains functions which strips comments from JSON input.
+1844,github.com/lestrrat-go/strftime,5490,17,2026-12-08,
+1845,github.com/cznic/sortutil,5488,2,2018-11-22,"Package sortutil provides utilities supplementing the standard 'sort' package.  2015-06-17: Added utils for math/big.{Int,Rat}."
+1846,github.com/beevik/ntp,5457,20,2026-09-24,Package ntp provides an implementation of a Simple NTP (SNTP) client capable of querying the current time from a remote NTP server.
+1847,fyne.io/systray,5455,13,2026-03-19,Package systray is a cross-platform Go library to place an icon and menu in the notification area.
+1848,github.com/steakknife/hamming,5442,1,2018-09-06,"Package hamming distance calculations in Go https://github.com/steakknife/hamming Copyright © 2014, 2015, 2016, 2018 Barry Allard MIT license Usage Fo"
+1849,github.com/pion/datachannel,5440,45,2026-11-05,Package datachannel implements WebRTC Data Channels
+1850,github.com/zalando/go-keyring,5439,13,2026-12-12,
+1851,go.opentelemetry.io/otel/exporters/prometheus,5438,63,2026-12-03,Package prometheus provides a Prometheus Exporter that converts OTLP metrics into the Prometheus exposition format and implements prometheus.Collector
+1852,github.com/wailsapp/mimetype,5428,45,2022-03-31,Package mimetype uses magic number signatures to detect the MIME type of a file.
+1853,github.com/mholt/archiver/v3,5422,11,2021-10-30,"Package archiver facilitates convenient, cross-platform, high-level archival and compression operations for a variety of formats and compression algor"
+1854,github.com/go-quicktest/qt,5415,17,2024-03-01,Package qt implements assertions and other helpers wrapped around the standard library's testing types.
+1855,github.com/nsf/termbox-go,5409,5,2026-06-23,termbox is a library for creating cross-platform text-based interfaces
+1856,github.com/glebarez/sqlite,5405,52,2024-03-14,
+1857,github.com/nsf/jsondiff,5394,4,2026-02-07,
+1858,github.com/tdewolff/parse/v2,5385,114,2026-11-16,Package parse contains a collection of parsers for various formats in its subpackages.
+1859,github.com/charmbracelet/ultraviolet,5378,1,2026-07-03,Package uv (Ultraviolet) provides primitives for building terminal user interfaces in Go.
+1860,github.com/ktrysmt/go-bitbucket,5371,128,2026-11-23,
+1861,github.com/tendermint/tm-db,5349,16,2022-02-21,
+1862,github.com/steakknife/bloomfilter,5341,1,2018-09-22,"Package bloomfilter is face-meltingly fast, thread-safe, marshalable, unionable, probability- and optimal-size-calculating Bloom filter in go https://"
+1863,github.com/go-openapi/swag/typeutils,5332,23,2026-12-18,Package typeutils exposes utilities to inspect generic types.
+1864,github.com/go-openapi/swag/conv,5332,24,2026-12-18,Package conv exposes utilities to convert types.
+1865,github.com/go-openapi/swag/jsonutils,5330,23,2026-12-18,Package jsonutils provides helpers to work with JSON.
+1866,github.com/ttacon/chalk,5326,1,2016-06-26,Package chalk is a package for styling terminal/console output.
+1867,sigs.k8s.io/testing_frameworks,5318,3,2019-09-26,
+1868,github.com/xuri/nfp,5318,11,2025-02-26,
+1869,github.com/golang/protobuf/proto,5318,22,2024-03-06,Package proto provides functionality for handling protocol buffer messages.
+1870,github.com/mmcloughlin/addchain,5317,4,2021-10-30,Package addchain provides addition chain types and operations on them.
+1871,github.com/go-openapi/swag/yamlutils,5313,24,2026-12-18,Package yamlutils provides utilities to work with YAML documents.
+1872,github.com/go-openapi/swag/loading,5312,24,2026-12-18,Package loading provides tools to load a file from http or from a local file system.
+1873,github.com/go-openapi/swag/stringutils,5312,24,2026-12-18,Package stringutils exposes helpers to search and process strings.
+1874,github.com/gonum/blas,5293,2,2018-12-08,
+1875,github.com/go-text/typesetting-utils,5280,11,2026-03-05,
+1876,github.com/go-playground/validator,5278,83,2019-12-25,Package validator implements value validations for structs and individual fields based on tags.
+1877,github.com/GeertJohan/go.incremental,5263,1,2019-03-16,package incremental provides concurency-safe incremental numbers.
+1878,github.com/fredbi/uri,5254,4,2025-08-09,Package uri is meant to be an RFC 3986 compliant URI builder and parser.
+1879,github.com/k0kubun/go-ansi,5253,1,2018-05-17,
+1880,github.com/spacemonkeygo/spacelog,5250,2,2018-04-20,Package spacelog is a collection of interface lego bricks designed to help you build a flexible logging system.
+1881,github.com/cupcake/rdb,5245,1,2016-11-07,Package rdb implements parsing and encoding of the Redis RDB file format.
+1882,github.com/shiena/ansicolor,5234,3,2023-05-09,Package ansicolor provides color console in Windows as ANSICON.
+1883,github.com/shurcooL/graphql,5230,11,2024-09-15,Package graphql provides a GraphQL client implementation.
+1884,github.com/aws/aws-sdk-go-v2/service/secretsmanager,5230,267,2026-12-22,
+1885,github.com/kkHAIKE/contextcheck,5228,16,2025-02-28,
+1886,github.com/maratori/testableexamples,5226,2,2025-11-07,
+1887,github.com/cockroachdb/apd/v2,5225,3,2019-04-08,Package apd implements arbitrary-precision decimals.
+1888,github.com/Abirdcfly/dupword,5223,24,2026-05-07,Package dupword defines an Analyzer that checks those duplicate words in the source code.
+1889,github.com/timonwong/loggercheck,5222,22,2026-10-19,
+1890,github.com/sassoftware/go-rpmutils,5214,6,2026-12-04,
+1891,github.com/pion/sdp/v3,5214,21,2026-09-15,Package sdp implements Session Description Protocol (SDP)
+1892,github.com/marten-seemann/qtls-go1-16,5210,9,2022-03-21,"package qtls partially implements TLS 1.2, as specified in RFC 5246, and TLS 1.3, as specified in RFC 8446."
+1893,github.com/nkovacs/streamquote,5206,2,2023-08-07,Package streamquote implements a streaming version of strconv.Quote.
+1894,github.com/hashicorp/raft-boltdb,5200,1,2016-10-11,
+1895,golang.zx2c4.com/wireguard,5193,20,2023-02-21,
+1896,github.com/rs/xhandler,5186,1,2017-07-07,Package xhandler provides a bridge between http.Handler and net/context.
+1897,github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp,5166,53,2026-11-17,Package gcp provides functions for detecting the GCP platform and resources.
+1898,github.com/libp2p/go-libp2p-asn-util,5155,5,2023-12-19,Package asnutil provides a mapping lookup for IPv6 ASNs.
+1899,github.com/emicklei/proto,5142,52,2026-02-04,
+1900,github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping,5134,57,2026-11-17,
+1901,github.com/stretchr/testify/assert,5131,29,2026-08-17,Package assert provides a set of comprehensive testing tools for use with the normal Go testing system.
+1902,github.com/wsddn/go-ecdh,5127,1,2016-12-11,
+1903,github.com/valyala/fastjson,5127,29,2026-02-21,Package fastjson provides fast JSON parsing.
+1904,github.com/moby/moby/api,5123,46,2026-12-09,
+1905,github.com/moby/moby/client,5122,34,2026-12-10,
+1906,github.com/siddontang/rdb,5117,1,2015-03-07,
+1907,github.com/yuin/goldmark-emoji,5112,7,2025-04-19,package emoji is a extension for the goldmark(http://github.com/yuin/goldmark).
+1908,github.com/vdemeester/k8s-pkg-credentialprovider,5107,12,2021-11-19,Package credentialprovider supplies interfaces and implementations for docker registry providers to expose their authentication scheme.
+1909,github.com/google/rpmpack,5104,13,2025-07-28,Package rpmpack packs files to rpm files.
+1910,github.com/jhump/gopoet,5103,1,2019-07-15,Package gopoet is a library to assist with generating Go code.
+1911,github.com/wailsapp/go-webview2,5101,24,2025-11-13,
+1912,github.com/jhump/goprotoc,5100,6,2022-02-15,
+1913,k8s.io/controller-manager,5095,589,2026-12-16,Package controllermanager contains the common library code for building a controller-manager.
+1914,github.com/bwmarrin/snowflake,5090,4,2019-04-12,Package snowflake provides a very simple Twitter snowflake generator and parser.
+1915,github.com/technoweenie/multipartstreamer,5084,2,2013-10-20,Package multipartstreamer helps you encode large files in MIME multipart format without reading the entire content into memory.  It uses io.MultiReade
+1916,oras.land/oras-go,5084,20,2025-10-10,
+1917,github.com/lestrrat-go/envload,5078,1,2018-02-20,
+1918,github.com/cosmos/btcutil,5078,5,2022-12-06,Package btcutil provides bitcoin-specific convenience functions and types.
+1919,github.com/markbates/inflect,5062,5,2018-10-24,
+1920,github.com/google/go-github/v28,5061,5,2019-09-07,
+1921,github.com/gonum/lapack,5059,22,2018-11-23,
+1922,k8s.io/system-validators,5057,25,2025-10-23,
+1923,github.com/moby/go-archive,5056,8,2026-08-05,Package archive provides helper functions for dealing with archive files.
+1924,github.com/secure-systems-lab/go-securesystemslib,5055,16,2026-08-19,
+1925,github.com/caarlos0/ctrlc,5045,3,2022-08-16,Package ctrlc provides an easy way of having a task that is context-aware and that also deals with interrupt and term signals.
+1926,go.opentelemetry.io/contrib/detectors/gcp,5036,74,2026-12-05,Package gcp provides resource detection for Google Cloud Platform environments.
+1927,github.com/mmcloughlin/profile,5027,2,2021-05-11,Package profile provides simple profiling for Go applications.
+1928,github.com/hydrogen18/memlistener,5018,1,2020-01-20,
+1929,github.com/marten-seemann/qtls-go1-15,5017,6,2021-07-13,"package qtls partially implements TLS 1.2, as specified in RFC 5246, and TLS 1.3, as specified in RFC 8446."
+1930,github.com/pion/interceptor,5015,80,2026-12-03,"Package interceptor contains the Interceptor interface, with some useful interceptors that should be safe to use in most cases."
+1931,github.com/Azure/azure-amqp-common-go/v2,5010,3,2019-12-12,
+1932,github.com/linkedin/goavro/v2,5001,40,2026-01-14,Package goavro is a library that encodes and decodes Avro data.
+1933,github.com/schollz/progressbar/v3,4996,61,2026-06-30,
+1934,github.com/mutecomm/go-sqlcipher/v4,4996,2,2020-12-07,Package sqlite3 provides interface to SQLite3 databases.
+1935,github.com/cznic/b,4989,2,2018-11-22,Package b implements the B+tree flavor of a BTree.
+1936,cloud.google.com/go/apigeeregistry,4985,48,2026-10-28,
+1937,github.com/goreleaser/goreleaser,4979,539,2024-05-23,
+1938,github.com/ipfs/go-ipfs-delay,4979,1,2019-02-28,
+1939,github.com/gdamore/tcell,4979,10,2025-11-30,"Package tcell provides a lower-level, portable API for building programs that interact with terminals or consoles."
+1940,github.com/dave/dst,4977,63,2026-09-10,Package dst declares the types used to represent decorated syntax trees for Go packages.
+1941,github.com/refraction-networking/utls,4956,57,2026-01-12,"Package tls partially implements TLS 1.2, as specified in RFC 5246, and TLS 1.3, as specified in RFC 8446."
+1942,github.com/jedib0t/go-pretty/v6,4956,86,2026-12-24,
+1943,github.com/deislabs/oras,4944,48,2026-04-18,
+1944,github.com/adlio/schema,4944,34,2026-10-17,"Package schema provides tools to manage database schema changes (""migrations"") as embedded functionality inside another application which is using a d"
+1945,github.com/aws/aws-sdk-go-v2/service/sqs,4942,252,2026-12-22,
+1946,charm.land/lipgloss/v2,4918,15,2026-11-15,Package lipgloss provides style definitions for nice terminal layouts.
+1947,go.opentelemetry.io/contrib/propagators/b3,4914,59,2026-12-05,
+1948,github.com/hanwen/go-fuse/v2,4904,29,2026-10-21,This is a repository containing Go bindings for writing FUSE file systems.
+1949,github.com/juju/ansiterm,4894,1,2021-09-29,Package ansiterm provides a Writer that writes out the ANSI escape codes for color and styles.
+1950,github.com/gonum/matrix,4876,51,2018-12-09,
+1951,github.com/hetznercloud/hcloud-go,4871,94,2024-11-22,
+1952,github.com/leaanthony/u,4863,4,2023-10-09,
+1953,github.com/gonum/internal,4839,14,2018-11-24,
+1954,github.com/jezek/xgb,4836,7,2026-04-18,"Package XGB provides the X Go Binding, which is a low-level API to communicate with the core X protocol and many of the X extensions."
+1955,github.com/gonum/floats,4823,3,2018-12-09,
+1956,github.com/astaxie/beego,4808,31,2020-11-03,"Package beego provide a MVC framework beego: an open-source, high-performance, modular, full-stack web framework It is used for rapid development of R"
+1957,github.com/hashicorp/consul,4774,320,2026-04-22,
+1958,github.com/libp2p/go-libp2p-core,4766,54,2022-09-06,Deprecated: This package has moved into go-libp2p as a sub-package: github.com/libp2p/go-libp2p/core.
+1959,github.com/poy/onpar,4761,11,2025-05-09,
+1960,github.com/alexbrainman/sspi,4759,3,2023-10-16,
+1961,github.com/thoas/go-funk,4757,12,2022-12-26,
+1962,github.com/cznic/golex,4755,2,2018-11-22,Golex is a lex/flex like (not fully POSIX lex compatible) utility.
+1963,github.com/apache/arrow/go/v10,4755,2,2022-11-15,
+1964,github.com/cavaliercoder/go-cpio,4746,2,2021-10-28,"Package cpio implements access to CPIO archives. Currently, only the SVR4 (New ASCII) format is supported, both with and without checksums.  Reference"
+1965,gopkg.in/validator.v2,4738,1,2022-04-05,Package validator implements value validations based on struct tags.
+1966,github.com/caddyserver/certmagic,4736,93,2026-09-30,"Package certmagic automates the obtaining and renewal of TLS certificates, including TLS & HTTPS best practices such as robust OCSP stapling, caching,"
+1967,cloud.google.com/go/apikeys,4736,43,2026-12-16,
+1968,github.com/gosimple/slug,4734,24,2024-12-23,"Package slug generate slug from unicode string, URL-friendly slugify with multiple languages support."
+1969,github.com/weppos/publicsuffix-go,4714,27,2026-11-24,
+1970,github.com/c2h5oh/datasize,4706,6,2023-12-15,
+1971,github.com/tommy-muehle/go-mnd,4700,5,2020-02-24,
+1972,github.com/whyrusleeping/go-keyspace,4694,1,2016-03-22,
+1973,mellium.im/sasl,4692,8,2024-09-11,Package sasl implements the Simple Authentication and Security Layer (SASL) as defined by RFC 4422.
+1974,github.com/shurcooL/githubv4,4681,25,2026-02-09,Package githubv4 is a client library for accessing GitHub GraphQL API v4 (https://docs.github.com/en/graphql).
+1975,github.com/mholt/certmagic,4677,81,2026-04-24,"Package certmagic automates the obtaining and renewal of TLS certificates, including TLS & HTTPS best practices such as robust OCSP stapling, caching,"
+1976,github.com/jmhodges/clock,4674,1,2021-12-18,Package clock provides an abstraction for system time that enables testing of time-sensitive code.
+1977,github.com/go-json-experiment/json,4672,51,2026-11-07,Package json implements semantic processing of JSON as specified in RFC 8259.
+1978,k8s.io/mount-utils,4671,544,2026-12-09,Package mount defines an interface to mounting filesystems.
+1979,github.com/a-h/templ,4671,97,2026-11-12,
+1980,github.com/confio/ics23/go,4666,10,2024-08-29,* This implements the client side functions as specified in https://github.com/cosmos/ics/tree/master/spec/ics-023-vector-commitments In particular:
+1981,go.opentelemetry.io/otel/exporters/zipkin,4665,67,2026-12-03,Package zipkin contains an OpenTelemetry tracing exporter for Zipkin.
+1982,github.com/unrolled/secure,4660,19,2026-11-10,Package secure is an HTTP middleware for Go that facilitates some quick security wins.
+1983,github.com/libp2p/go-openssl,4652,8,2022-08-18,Package openssl is a light wrapper around OpenSSL for Go.
+1984,github.com/swaggo/http-swagger,4647,14,2023-03-17,
+1985,github.com/mikioh/tcpinfo,4647,1,2019-03-14,Package tcpinfo implements encoding and decoding of TCP-level socket options regarding connection information.
+1986,github.com/mikioh/tcpopt,4647,1,2019-03-14,Package tcpopt implements encoding and decoding of TCP-level socket options.
+1987,github.com/jawher/mow.cli,4639,8,2020-08-08,Package cli provides a framework to build command line applications in Go with most of the burden of arguments parsing and validation placed on the fr
+1988,github.com/marten-seemann/tcp,4639,1,2021-04-06,Package tcp implements TCP-level socket options.
+1989,github.com/jsummers/gobmp,4638,2,2023-06-14,Package gobmp implements a BMP image decoder and encoder.
+1990,github.com/tmthrgd/go-hex,4626,2,2019-09-04,Package hex is an efficient hexadecimal implementation for Golang.
+1991,github.com/moby/ipvs,4624,4,2023-01-14,
+1992,github.com/bmizerany/perks,4623,3,2023-03-07,
+1993,github.com/fyne-io/gl-js,4617,4,2025-07-07,"Package gl is a Go cross-platform binding for OpenGL, with an OpenGL ES 2-like API."
+1994,github.com/campoy/unique,4614,1,2018-01-21,Package unique provides primitives for sorting slices removing repeated elements.
+1995,github.com/clbanning/mxj/v2,4608,12,2023-02-10,"Marshal/Unmarshal XML to/from map[string]interface{} values (and JSON); extract/modify values from maps by key or key-path, including wildcards."
+1996,go.opentelemetry.io/otel/sdk/log,4600,35,2026-12-03,Package log provides the OpenTelemetry Logs SDK.
+1997,github.com/orisano/pixelmatch,4590,2,2023-09-14,
+1998,github.com/go-faster/errors,4582,13,2026-07-24,Package errors implements functions to manipulate errors.
+1999,rsc.io/letsencrypt,4581,3,2019-05-31,Package letsencrypt is superseded by golang.org/x/crypto/acme/autocert.
+2000,github.com/petar/GoLLRB,4580,3,2021-05-22,

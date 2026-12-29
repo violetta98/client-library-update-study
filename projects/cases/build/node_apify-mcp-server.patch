@@ -1,0 +1,15 @@
+diff --git a/src/utils/apify_docs.ts b/src/utils/apify_docs.ts
+index 3853c10..765999f 100644
+--- a/src/utils/apify_docs.ts
++++ b/src/utils/apify_docs.ts
+@@ -20,7 +20,9 @@ const clientPool: Record<string, ReturnType<typeof algoliasearch>> = {};
+ 
+ function getAlgoliaClient(appId: string, apiKey: string) {
+     if (!clientPool[appId]) {
+-        clientPool[appId] = algoliasearch(appId, apiKey);
++        clientPool[appId] = algoliasearch(appId, apiKey, {
++            timeouts: { connect: 2_000, read: 5_000, write: 5_000 },
++        });
+     }
+     return clientPool[appId];
+ }

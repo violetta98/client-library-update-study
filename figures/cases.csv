@@ -1,0 +1,4 @@
+title,library,language,old,new,operation,fault,seconds
+"More attempts: mixpanel, the service answers 503",mixpanel,python,4.6.0,4.7.0,write,503,4
+"Longer wait: PyGithub, the service is silent",pygithub,python,1.59.1,2.1.1,read,stall,180
+"Shorter limit: mailjet-client, the service is silent",com.mailjet:mailjet-client,java,4.4.0,4.5.0,write,stall,9

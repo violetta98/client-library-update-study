@@ -1,0 +1,17 @@
+id,notes,commits,real,reason
+java-055,,none,,titles name neither resets nor more attempts
+java-091,,none,,"titles concern other texts, not the new fields"
+java-095,,none,,titles do not name the new policy fields
+java-048,,,yes,the role in the message changes from USER to user; a strict service can tell them apart
+java-071,hint,,yes,corrected after the check of the author: Implemented asynchronous querying in JDBC driver
+java-073,,,yes,full body read: the field queryContextDTO is new
+java-123,,hint,,regenerated code
+java-009,none,hint,yes,corrected after the check of the author: add support for new API version 2026-10-21
+java-022,,none,,the titles fix single queries
+java-023,,hint,,"failover and retries, not the new default"
+java-032,clear,hint,,corrected after the check of the author: The default setting is null which indicates a infinite timeout.
+java-059,no notes,none,yes,corrected after the check of the author: Release text is only the automatic tag message of the build tool; CHANGELOG.md stops at 14.0.0
+java-081,hint,,,new headers without their names
+java-087,hint,none,yes,corrected after the check of the author: Verify that main info response returns correct product headers
+java-134,none,none,,a general framework update
+java-082,hint,,,"The change log announces support to identify internal request types, not the headers"

@@ -1,0 +1,86 @@
+{
+ "github-archive": {
+  "program": "python_github_archive.py",
+  "kind": "read",
+  "limits_set": "all",
+  "missing": "",
+  "quiet": [
+   "",
+   ""
+  ],
+  "outcome": "harmless with limits",
+  "notes": "Second run with the corrected contract.py (limit counts from the first request, three programs at once); same patch, program, reply and options; tests and lines from the first run. As in the first run. (a) passes because the old defaults (15 s, no retry) are inside the rules; without limits the update makes 11 requests and (d) fails. No pair for step 5: the project needs PyGithub >= 1.59.0"
+ },
+ "flexrag": {
+  "program": "python_flexrag.py",
+  "kind": "write",
+  "limits_set": "all",
+  "missing": "",
+  "quiet": [
+   "0.4.1",
+   "0.5.0"
+  ],
+  "outcome": "caught",
+  "notes": "Second run with the corrected contract.py (limit counts from the first request, three programs at once); same patch, program, reply and options; tests and lines from the first run. Differs from the first run, where no run was usable. Caught by the headers only: x-voyage-model is new, and four headers about the client (language, system, package, its version) are gone, which our own comparison in RQ1 would partly treat as such, too. (a) passes: the project itself already sets 3 s and three attempts, so the limits are not needed to see this change; (d) shows it as well"
+ },
+ "OpenSandbox": {
+  "program": "python_opensandbox.py",
+  "kind": "write",
+  "limits_set": "all",
+  "missing": "",
+  "quiet": [
+   "35.0.0",
+   "36.0.3"
+  ],
+  "outcome": "caught",
+  "notes": "Second run with the corrected contract.py (limit counts from the first request, three programs at once); same patch, program, reply and options; tests and lines from the first run. As in the first run, but step 5 no longer fails: the one failure was the slow start. Caught by the request (content-type gone). One test of the project fails after the patch, because it asserts the exact arguments of the call. The corrected tool warns that the normal call failed: our answer had the status 200, and the Kubernetes client reads the answer to this POST only with 201, so the program ended with an error after the request, in both tables. Repeated with 201 (python_save.py, ANSWER_STATUS; results in build2/OpenSandbox-201): the normal call succeeds and every count is the same: 0/5, 5/5, 0/5, 0/5, step 5 5/5"
+ },
+ "schedula": {
+  "program": "python_schedula.py",
+  "kind": "read",
+  "limits_set": "all",
+  "missing": "",
+  "quiet": [
+   "10.10.0",
+   "10.11.0"
+  ],
+  "outcome": "caught",
+  "notes": "Second run with the corrected contract.py (limit counts from the first request, three programs at once); same patch, program, reply and options; tests and lines from the first run. Differs from the first run. Caught by the header stripe-version only; the new retries of the library do not show, because the limits already set two retries. Silence takes 3 x 5 s and pauses, about 16.5 s of the 20 s. (d) also fails by the header"
+ },
+ "npcpy": {
+  "program": "python_npcpy.py",
+  "kind": "write",
+  "limits_set": "none",
+  "missing": "time limit; retries: no such option, the library itself does not retry",
+  "quiet": [
+   "1.14.20",
+   "1.15.6"
+  ],
+  "outcome": "limits cannot be set; not green before; false alarm",
+  "notes": "Second run with the corrected contract.py (limit counts from the first request, three programs at once); same patch, program, reply and options; tests and lines from the first run. As in the first run, now with the real reason: Exa() has no time limit, so a silent service blocks without end in every run, also in step 5. There is no patch; (b), (c) repeat (a), (d). The update changed nothing in this call"
+ },
+ "create-context-graph": {
+  "program": "python_create_context_graph.py",
+  "kind": "read",
+  "limits_set": "all",
+  "missing": "",
+  "quiet": [
+   "3.46.0",
+   "3.47.0"
+  ],
+  "outcome": "nothing changed, stays green",
+  "notes": "Second run with the corrected contract.py (limit counts from the first request, three programs at once); same patch, program, reply and options; tests and lines from the first run. As in the first run"
+ },
+ "inspect_ai": {
+  "program": "python_inspect_ai.py",
+  "kind": "write",
+  "limits_set": "all",
+  "missing": "",
+  "quiet": [
+   "0.29.0",
+   "0.30.0"
+  ],
+  "outcome": "not green before; false alarm",
+  "notes": "Second run with the corrected contract.py (limit counts from the first request, three programs at once); same patch, program, reply and options; tests and lines from the first run. As in the first run, now with the real reason: only silence breaks the rules. The project's own retry around the client repeats a timeout without end; it is not an option of the library, so the patch leaves it. The update changed nothing in this call"
+ }
+}

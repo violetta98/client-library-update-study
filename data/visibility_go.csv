@@ -1,0 +1,89 @@
+id,library,old,new,date,kind,change
+go-001,code.gitea.io/sdk/gitea,v0.20.0,v0.21.0,2025-03-30,request,"body meaning $.object_format_name: None => """""
+go-002,github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.2.0,v0.3.0,2022-02-09,attempts,more: 1 => 4 (read 429_ra) | more: 1 => 4 (write 429_ra)
+go-003,github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.8.0,v1.8.1,2026-09-09,request,header accept: application/xml => None
+go-006,github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,2026-10-21,request,header authorization: None => Bearer x | header x-api-key: x => None
+go-007,github.com/aws/aws-sdk-go-v2/service/s3,v1.114.9,v1.114.10,2026-11-10,attempts,more: 1 => 3 (read 429_ra) | more: 1 => 3 (write 429_ra)
+go-008,github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,2023-05-04,request,"body meaning $.MessageBody: None => ""a"" | body meaning $.QueueUrl: None => ""http://HOST/q"" | body meaning $: None => {} | body meaning Action: ListQueues => None | body meaning Action: SendMessage => None | body meaning MessageBody: a => None | body meaning QueueUrl: http://HOST/q => None | body meaning Version: 2012-11-05 => None | header content-type: application/x-www-form-urlencoded => application/x-amz-json-1.0 | header x-amz-target: None => AmazonSQS.ListQueues | header x-amz-target: None => AmazonSQS.SendMessage"
+go-009,github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,2023-05-05,request,"body meaning $.MessageBody: ""a"" => None | body meaning $.QueueUrl: ""http://HOST/q"" => None | body meaning $: {} => None | body meaning Action: None => ListQueues | body meaning Action: None => SendMessage | body meaning MessageBody: None => a | body meaning QueueUrl: None => http://HOST/q | body meaning Version: None => 2012-11-05 | header content-type: application/x-amz-json-1.0 => application/x-www-form-urlencoded | header x-amz-target: AmazonSQS.ListQueues => None | header x-amz-target: AmazonSQS.SendMessage => None"
+go-010,github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,2023-11-08,request,"body meaning $.MessageBody: None => ""a"" | body meaning $.QueueUrl: None => ""http://HOST/q"" | body meaning $: None => {} | body meaning Action: ListQueues => None | body meaning Action: SendMessage => None | body meaning MessageBody: a => None | body meaning QueueUrl: http://HOST/q => None | body meaning Version: 2012-11-05 => None | header content-type: application/x-www-form-urlencoded => application/x-amz-json-1.0 | header x-amz-target: None => AmazonSQS.ListQueues | header x-amz-target: None => AmazonSQS.SendMessage"
+go-011,github.com/aws/aws-sdk-go-v2/service/sqs,v1.36.4,v1.37.0,2024-11-07,request,header x-amzn-query-mode: None => true
+go-012,github.com/aws/aws-sdk-go-v2/service/sqs,v1.52.11,v1.53.0,2026-11-10,attempts,more: 1 => 3 (read 429_ra) | more: 1 => 3 (write 429_ra)
+go-013,github.com/aws/aws-sdk-go-v2/service/sso,v1.39.4,v1.39.5,2026-11-10,attempts,more: 1 => 3 (read 429_ra) | more: 1 => 3 (write 429_ra)
+go-014,github.com/aws/aws-sdk-go-v2/service/sts,v1.51.9,v1.52.0,2026-11-10,attempts,more: 1 => 3 (read 429_ra) | more: 1 => 3 (write 429_ra)
+go-015,github.com/bwmarrin/discordgo,v0.23.2,v0.24.0,2022-03-02,request,body meaning $.components: None => null
+go-016,github.com/bwmarrin/discordgo,v0.23.2,v0.25.0,2022-04-17,request,body meaning $.components: None => null | body meaning $.embeds: None => null
+go-084,github.com/bwmarrin/discordgo,v0.24.2,v0.25.0,2022-04-17,request,body meaning $.embeds: None => null
+go-018,github.com/bwmarrin/discordgo,v0.27.1,v0.28.0,2024-04-01,request,body meaning $.sticker_ids: None => null
+go-019,github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,2026-01-16,attempts,more: 3 => 11 (read 429_ra) | more: 3 => 11 (read 503) | more: 3 => 11 (read reset) | more: 3 => 11 (write 429_ra) | more: 3 => 11 (write 503) | more: 3 => 11 (write reset)
+go-020,github.com/cloudflare/cloudflare-go,v7.3.0,v7.4.0,2026-05-29,waiting limit,added: None s => 600.09 s (write stall) | added: None s => 600.1 s (read stall)
+go-021,github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,2026-07-27,attempts,fewer: 11 => 3 (read 429_ra) | fewer: 11 => 3 (read 503) | fewer: 11 => 3 (read reset) | fewer: 11 => 3 (write 429_ra) | fewer: 11 => 3 (write 503) | fewer: 11 => 3 (write reset) | more: 1 => 2 (read stall) | more: 1 => 2 (write stall)
+go-085,github.com/docker/docker,v24.0.9+incompatible,v25.0.0+incompatible,2024-01-18,request,header content-type: text/plain => None
+go-023,github.com/docker/docker,v28.0.4+incompatible,v28.1.0+incompatible,2025-04-16,request,query meaning repo: b => docker.io/library/b
+go-024,github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,2021-03-23,attempts,more: 3 => 4 (read 503) | more: 3 => 4 (read reset) | more: 3 => 4 (write 503) | more: 3 => 4 (write reset)
+go-025,github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,2021-08-03,attempts,more: 4 => 5 (read reset)
+go-026,github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,2021-08-03,request,method: None => GET | method: None => POST | method: POST => GET | number of requests: 1 => 2 | path: /a/_doc => / | path: /a/_doc/1 => / | path: None => /a/_doc | path: None => /a/_doc/1 | body meaning $.a: 1 => None | body meaning $.a: None => 1 | header content-type: None => application/json | header content-type: application/json => None
+go-027,github.com/elastic/go-elasticsearch,v7.17.0,v8.0.0,2022-02-10,attempts,fewer: 5 => 4 (read reset)
+go-028,github.com/elastic/go-elasticsearch,v7.17.0,v8.0.0,2022-02-10,request,method: GET => None | method: GET => POST | method: POST => None | number of requests: 2 => 1 | path: / => /a/_doc | path: / => /a/_doc/1 | path: /a/_doc => None | path: /a/_doc/1 => None | body meaning $.a: 1 => None | body meaning $.a: None => 1 | header content-type: None => application/json | header content-type: application/json => None
+go-029,github.com/getsentry/sentry-go,v0.20.0,v0.21.0,2023-05-08,request,"path: /api/1/store/ => /api/1/envelope/ | body meaning $.event_id: ""UUID"" => None | body meaning $.level: ""info"" => None | body meaning $.message: ""a"" => None | body meaning $.platform: ""go"" => None | body meaning $.server_name: ""CONTAINER"" => None | body meaning $.timestamp: ""TIME"" => None | body meaning $.user: {} => None | body meaning $[0].dsn: None => ""http://key@HOST/1"" | body meaning $[0].event_id: None => ""UUID"" | body meaning $[0].sent_at: None => ""TIME"" | body meaning $[1].length: None => (varies)"
+go-030,github.com/getsentry/sentry-go,v0.23.0,v0.24.0,2023-09-05,request,"header content-type: application/json => application/x-sentry-envelope | header x-sentry-auth: Sentry sentry_version=7, sentry_timestamp=TIME, sentry_client=sentry.go/VERSION, => Sentry sentry_version=7, sentry_client=sentry.go/VERSION, sentry_key=key"
+go-031,github.com/getsentry/sentry-go,v0.28.1,v0.29.0,2024-09-09,request,"body meaning $[0].trace.public_key: None => ""key"" | body meaning $[0].trace.trace_id: None => ""UUID"" | body meaning $[1].length: 688 => 773"
+go-032,github.com/getsentry/sentry-go,v0.45.1,v0.46.0,2026-04-21,request,body meaning $[2].user: {} => None
+go-033,github.com/go-telegram/bot,v0.5.0,v0.5.1,2023-02-10,request,header content-type: application/json => None
+go-034,github.com/go-telegram/bot,v1.16.0,v1.17.0,2025-08-18,request,header content-type: None => multipart/form-data; boundary=B
+go-035,github.com/go-telegram/bot,v1.26.0,v1.27.0,2026-09-11,request,header content-type: multipart/form-data; boundary=B => None
+go-036,github.com/google/go-containerregistry,v0.11.0,v0.12.0,2022-10-19,attempts,more: 1 => 2 (write once_reset) | more: 1 => 3 (write reset)
+go-037,github.com/google/go-containerregistry,v0.12.1,v0.13.0,2023-01-20,attempts,more: 1 => 3 (read 503) | more: 2 => 4 (read reset)
+go-038,github.com/google/go-containerregistry,v0.14.0,v0.15.0,2023-05-04,request,"method: None => HEAD | method: None => PUT | method: PUT => HEAD | number of requests: 2 => 4 | path: None => /v2/abc/blobs/sha256:UUIDUUID | path: None => /v2/abc/manifests/latest | body meaning $.config.digest: ""sha256:UUIDUUID"" => None | body meaning $.config.digest: None => ""sha256:UUIDUUID"" | body meaning $.config.mediaType: ""application/vnd.docker.container.image.v1+json"" => None | body meaning $.config.mediaType: None => ""application/vnd.docker.container.image.v1+json"" | body meaning $.config.size: 115 => None | body meaning $.config.size: None => 115"
+go-039,github.com/google/go-containerregistry,v0.19.2,v0.20.0,2024-07-08,request,"method: HEAD => None | method: HEAD => PUT | method: PUT => None | number of requests: 4 => 2 | path: /v2/abc/blobs/sha256:UUIDUUID => None | path: /v2/abc/manifests/latest => None | body meaning $.config.digest: ""sha256:UUIDUUID"" => None | body meaning $.config.digest: None => ""sha256:UUIDUUID"" | body meaning $.config.mediaType: ""application/vnd.docker.container.image.v1+json"" => None | body meaning $.config.mediaType: None => ""application/vnd.docker.container.image.v1+json"" | body meaning $.config.size: 115 => None | body meaning $.config.size: None => 115"
+go-040,github.com/google/go-containerregistry,v0.21.5,v0.21.6,2026-05-18,attempts,more: 1 => 3 (read 429_ra) | more: 1 => 3 (write 429_ra)
+go-041,github.com/google/go-containerregistry,v0.5.1,v0.6.0,2021-07-30,attempts,more: 1 => 3 (write 503)
+go-042,github.com/hashicorp/consul/api,v1.30.0,v1.31.0,2024-12-23,request,header content-type: None => application/json
+go-043,github.com/hashicorp/consul/api,v1.32.1,v1.32.2,2025-09-16,request,header content-type: application/json => application/json; charset=utf-8
+go-044,github.com/hashicorp/consul/api,v1.8.1,v1.9.0,2021-06-22,request,header content-type: None => application/octet-stream
+go-045,github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,2026-06-22,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (read reset) | fewer: 31 => 1 (read 429_ra) | fewer: 31 => 1 (write 429_ra)
+go-046,github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,2026-06-22,request,method: GET => None | method: GET => POST | method: POST => None | number of requests: 2 => 1 | path: /api/v2/organizations => None | path: /api/v2/organizations/a => None | path: /api/v2/ping => /api/v2/organizations | path: /api/v2/ping => /api/v2/organizations/a | header accept: application/vnd.api+json => None | header content-type: None => application/vnd.api+json | header content-type: application/vnd.api+json => None
+go-047,github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,2026-06-22,waiting limit,added: None s => 100.07 s (read stall) | added: None s => 100.1 s (write stall)
+go-048,github.com/hashicorp/vault/api,v1.13.0,v1.14.0,2024-05-22,attempts,more: 1 => 3 (read 429_ra) | more: 1 => 3 (write 429_ra)
+go-049,github.com/hetznercloud/hcloud-go,v2.21.1,v2.22.0,2025-07-11,request,header accept: None => application/json
+go-050,github.com/ktrysmt/go-bitbucket,v0.9.11,v0.9.12,2021-04-15,request,"body meaning $.name: None => ""b"" | body meaning $: {} => None"
+go-051,github.com/linode/linodego,v1.69.0,v2.0.0,2026-06-02,attempts,fewer: 220 => 1 (read 429_ra) | fewer: 220 => 1 (write 429_ra) | fewer: 32 => 1 (read 503) | fewer: 32 => 1 (write 503)
+go-052,github.com/meilisearch/meilisearch-go,v0.16.2,v0.17.0,2021-11-23,request,header content-type: application/json => None
+go-053,github.com/meilisearch/meilisearch-go,v0.17.0,v0.18.0,2022-02-08,request,header authorization: None => Bearer x | header x-meili-api-key: x => None
+go-054,github.com/michaelklishin/rabbit-hole,v2.8.0,v2.9.0,2021-06-02,request,"body meaning $.description: None => """" | body meaning $.tags: None => """""
+go-055,github.com/minio/minio-go/v7,v7.2.1,v7.3.0,2026-08-15,request,header content-encoding: None => aws-chunked
+go-056,github.com/mymmrac/telego,v0.31.3,v0.31.4,2024-10-30,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (write once_reset) | fewer: 5 => 1 (read reset) | fewer: 5 => 1 (write reset)
+go-057,github.com/ollama/ollama,v0.4.7,v0.5.0,2024-12-05,request,"body meaning $.format: """" => None"
+go-058,github.com/qiniu/go-sdk,v7.12.1,v7.13.0,2022-06-08,request,header x-qiniu-date: None => TIME
+go-059,github.com/qiniu/go-sdk,v7.19.1,v7.20.0,2024-04-16,request,method: POST => GET
+go-060,github.com/qiniu/go-sdk,v7.21.1,v7.22.0,2024-09-03,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 4 (read 429_ra) | more: 1 => 4 (read 503) | more: 1 => 4 (read reset) | more: 1 => 4 (write 429_ra) | more: 1 => 4 (write 503) | more: 1 => 4 (write reset)
+go-061,github.com/qiniu/go-sdk,v7.22.0,v7.23.0,2024-09-24,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (write once_reset) | fewer: 4 => 1 (read reset) | fewer: 4 => 1 (write reset)
+go-062,github.com/redis/go-redis/v9,v9.14.0,v9.15.0,2025-09-26,request,method: GET => CLIENT | method: INCR => CLIENT | method: None => GET | method: None => INCR | number of requests: 2 => 3 | body meaning: None => a | body meaning: a => maint_notifications on moving-endpoint-type internal-ip
+go-063,github.com/rollbar/rollbar-go,v1.4.1,v1.4.2,2021-09-29,request,"body meaning $.access_token: ""x"" => None | body meaning $.data.body.telemetry: None => [] | header x-rollbar-access-token: None => x"
+go-064,github.com/sashabaranov/go-openai,v1.19.3,v1.19.4,2024-02-16,request,header accept: application/json; charset=utf-8 => application/json | header content-type: application/json; charset=utf-8 => application/json
+go-065,github.com/sashabaranov/go-openai,v1.41.2,v1.42.0,2026-08-02,request,body meaning $.stream: None => false
+go-067,github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,2025-08-14,attempts,fewer: 57 => 8 (read 429_ra) | fewer: 59 => 8 (read 503) | fewer: 60 => 8 (write reset) | fewer: 62 => 8 (read reset) | fewer: 65 => 8 (write 503) | fewer: 69 => 8 (write 429_ra)
+go-068,github.com/snowflakedb/gosnowflake,v1.4.0,v1.4.1,2021-03-02,attempts,fewer: 24 => 1 (read 429_ra) | fewer: 28 => 1 (write 429_ra)
+go-069,github.com/snowflakedb/gosnowflake,v1.6.18,v1.6.19,2023-03-21,attempts,more: 1 => 12 (write 429_ra) | more: 1 => 17 (read 429_ra)
+go-070,github.com/snowflakedb/gosnowflake,v1.6.24,v1.6.25,2023-09-26,request,body meaning $.queryContextDTO: None => {} | query meaning clientStartTime: TIME => None
+go-071,github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,2024-03-28,attempts,more: 12 => 54 (write 429_ra) | more: 12 => 71 (read 503) | more: 13 => 83 (write 503) | more: 14 => 64 (read reset) | more: 18 => 67 (write reset) | more: 29 => 72 (read 429_ra)
+go-072,github.com/svix/svix-webhooks,v1.67.0,v1.68.0,2025-06-25,request,header idempotency-key: None => auto_UUID
+go-073,github.com/svix/svix-webhooks,v1.69.0,v1.70.0,2025-08-01,attempts,more: 1 => 2 (write once_reset) | more: 1 => 4 (write 503) | more: 1 => 4 (write reset) | more: 1 => 4 (write stall)
+go-074,github.com/svix/svix-webhooks,v2.8.0,v2.9.0,2026-10-23,waiting limit,shorter: 240.17 s => 60.4 s (read stall) | shorter: 240.17 s => 60.41 s (write stall)
+go-076,github.com/valyala/fasthttp,v1.55.0,v1.56.0,2024-09-22,attempts,fewer: 2 => 1 (write once_reset) | fewer: 5 => 1 (write reset)
+go-077,github.com/vultr/govultr,v2.17.2,v3.0.1,2023-03-20,attempts,more: 1 => 4 (read stall) | more: 1 => 4 (write stall)
+go-078,github.com/vultr/govultr,v3.17.0,v3.18.0,2025-03-28,waiting limit,longer: 21.35 s => 241.55 s (write stall) | longer: 21.35 s => 241.57 s (read stall)
+go-079,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.19.0,v1.20.0,2023-11-10,attempts,more: 1 => 4 (write stall)
+go-080,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.25.0,v1.26.0,2024-04-24,request,"body meaning: 
+753
+                        *a9  =ë²¡A  =ë²¡z  => 
+=;9
+                        *a9  =ë²¡A  =ë²¡z    "
+go-081,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,2026-12-03,attempts,fewer: 4 => 1 (write stall) | fewer: 6 => 2 (write 429_ra) | fewer: 6 => 2 (write 503) | more: 1 => 2 (write once_reset) | more: 1 => 2 (write reset)
+go-086,k8s.io/client-go,v0.31.14,v0.32.0,2024-12-11,request,"body meaning $.apiVersion: ""v1"" => None | body meaning $.kind: ""Namespace"" => None | body meaning $.metadata.creationTimestamp: null => None | body meaning $.metadata.name: ""a"" => None | body meaning $.spec: {} => None | body meaning $.status: {} => None | body meaning: None => k8s 
+
+v1	Namespace
+
+a  "" * 2 8 B  
+  ""  | header accept: application/json, */* => application/vnd.kubernetes.protobuf,application/json | header content-type: application/json => application/vnd.kubernetes.protobuf"
+go-083,oras.land/oras-go,v2.6.3,v2.6.4,2026-10-16,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 6 (read reset) | more: 1 => 6 (write reset)

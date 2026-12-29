@@ -1,0 +1,135 @@
+id,library,old,new,date,kind,change
+java-001,co.elastic.clients:elasticsearch-java,7.15.2,7.16.0,2021-12-06,request,header accept: None => application/vnd.elasticsearch+json; compatible-with=7 | header content-type: application/json; charset=UTF-8 => application/vnd.elasticsearch+json; compatible-with=7
+java-002,co.elastic.clients:elasticsearch-java,7.17.1,8.0.0,2022-02-09,request,header accept: application/vnd.elasticsearch+json; compatible-with=7 => application/vnd.elasticsearch+json; compatible-with=8 | header content-type: application/vnd.elasticsearch+json; compatible-with=7 => application/vnd.elasticsearch+json; compatible-with=8
+java-122,co.elastic.clients:elasticsearch-java,8.19.12,9.0.1,2025-05-06,attempts,more: 1 => 2 (read reset)
+java-123,co.elastic.clients:elasticsearch-java,8.19.12,9.0.1,2025-05-06,request,header accept: application/vnd.elasticsearch+json; compatible-with=8 => application/vnd.elasticsearch+json; compatible-with=9 | header content-type: application/vnd.elasticsearch+json; compatible-with=8 => application/vnd.elasticsearch+json; compatible-with=9
+java-124,co.elastic.clients:elasticsearch-java,8.19.12,9.0.1,2025-05-06,waiting limit,removed: 30.04 s => None s (write stall) | removed: 30.05 s => None s (read stall)
+java-125,co.elastic.clients:elasticsearch-java,8.19.12,9.0.7,2025-08-25,request,header accept: application/vnd.elasticsearch+json; compatible-with=8 => application/vnd.elasticsearch+json; compatible-with=9 | header content-type: None => application/vnd.elasticsearch+json; compatible-with=9
+java-126,co.elastic.clients:elasticsearch-java,9.0.0,9.0.1,2025-05-06,attempts,more: 1 => 2 (read once_reset)
+java-006,com.alibaba:dashscope-sdk-java,2.6.3,2.6.10,2024-12-09,waiting limit,longer: 60.02 s => 300.02 s (write stall)
+java-007,com.alibaba:dashscope-sdk-java,2.9.2,2.10.0,2024-01-12,waiting limit,longer: 60.02 s => 300.01 s (write stall)
+java-008,com.amazonaws:aws-java-sdk-sqs,1.12.583,1.12.584,2023-11-08,request,"body meaning $.QueueName: None => ""a"" | body meaning $: None => {} | body meaning Action: CreateQueue => None | body meaning Action: ListQueues => None | body meaning QueueName: a => None | body meaning Version: 2012-11-05 => None | header content-type: application/x-www-form-urlencoded; charset=utf-8 => application/x-amz-json-1.0 | header x-amz-target: None => AmazonSQS.CreateQueue | header x-amz-target: None => AmazonSQS.ListQueues | header x-amzn-query-mode: None => true"
+java-009,com.anthropic:anthropic-java,2.75.0,3.0.0,2026-10-21,request,header authorization: None => Bearer a | header x-api-key: a => None
+java-010,com.auth0:auth0,2.27.0,3.0.0,2026-01-09,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (write once_reset) | fewer: 4 => 1 (read reset) | fewer: 4 => 1 (read stall) | fewer: 4 => 1 (write reset) | fewer: 4 => 1 (write stall) | fewer: 4 => 3 (read 429_ra) | fewer: 4 => 3 (write 429_ra) | more: 1 => 3 (read 503) | more: 1 => 3 (write 503)
+java-011,com.auth0:auth0,2.27.0,3.0.0,2026-01-09,request,header accept: None => application/json | header content-type: application/json => None
+java-012,com.azure:azure-core-http-netty,1.5.4,1.6.0,2020-09-04,waiting limit,added: None s => 60.0 s (write stall) | added: None s => 60.01 s (read stall)
+java-013,com.azure:azure-core-http-netty,1.9.2,1.10.0,2021-06-07,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (read reset) | fewer: 2 => 1 (write once_reset) | fewer: 2 => 1 (write reset)
+java-014,com.azure:azure-storage-blob,12.10.2,12.11.1,2021-05-14,request,header accept: */* => application/xml
+java-015,com.azure:azure-storage-blob,12.11.1,12.12.0,2021-06-09,attempts,fewer: 8 => 4 (read reset) | fewer: 8 => 4 (write reset)
+java-016,com.azure:azure-storage-blob,12.20.1,12.20.2,2023-01-12,attempts,more: 1 => 4 (read 429_ra) | more: 1 => 4 (write 429_ra)
+java-017,com.azure:azure-storage-blob,12.8.0,12.9.0,2020-11-11,attempts,more: 1 => 4 (read stall) | more: 1 => 4 (write stall)
+java-018,com.clickhouse:clickhouse-jdbc,0.6.5,0.7.1,2024-10-31,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (read reset) | fewer: 2 => 1 (write once_reset) | fewer: 2 => 1 (write reset)
+java-019,com.clickhouse:clickhouse-jdbc,0.6.5,0.7.1,2024-10-31,request,header authorization: None => Basic ZGVmYXVsdDph | header x-clickhouse-key: a => None | header x-clickhouse-user: default => None
+java-020,com.clickhouse:clickhouse-jdbc,0.7.2,0.8.0,2025-01-24,attempts,more: 1 => 2 (read 429_ra) | more: 1 => 2 (read 503) | more: 1 => 2 (write 429_ra) | more: 1 => 2 (write 503)
+java-021,com.clickhouse:clickhouse-jdbc,0.7.2,0.8.0,2025-01-24,waiting limit,removed: 30.02 s => None s (write stall) | removed: 30.03 s => None s (read stall)
+java-022,com.clickhouse:clickhouse-jdbc,0.7.2,0.8.5,2025-04-26,request,header content-type: text/plain; charset=UTF-8 => text/plain | query meaning async_insert: None => 0 | query meaning extremes: 0 => None | query meaning wait_end_of_query: None => 0
+java-023,com.clickhouse:clickhouse-jdbc,0.9.1,0.10.0,2026-08-17,attempts,more: 2 => 4 (read 503) | more: 2 => 4 (write 503)
+java-024,com.clickhouse:clickhouse-jdbc,0.9.1,0.9.2,2025-09-05,attempts,fewer: 2 => 1 (read 429_ra) | fewer: 2 => 1 (read 503) | fewer: 2 => 1 (write 429_ra) | fewer: 2 => 1 (write 503)
+java-025,com.clickhouse:clickhouse-jdbc,0.9.8,0.10.0,2026-08-17,request,query meaning async_insert: 0 => None | query meaning wait_end_of_query: 0 => None
+java-026,com.cloudinary:cloudinary-http5,2.4.0,2.5.0,2026-09-28,request,header content-type: multipart/form-data; boundary=B charset=UTF-8 => multipart/form-data; charset=ISO-8859-1; boundary=B
+java-027,com.ctrip.framework.apollo:apollo-client,2.2.0,2.3.0,2024-08-10,attempts,fewer: 12 => 4 (read reset) | fewer: 6 => 2 (read 429_ra) | fewer: 6 => 2 (read 503) | fewer: 6 => 2 (read stall)
+java-028,com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,2020-11-29,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 6 (read 429_ra) | more: 1 => 6 (read 503) | more: 1 => 6 (read reset) | more: 1 => 6 (read stall) | more: 1 => 6 (write 429_ra) | more: 1 => 6 (write 503) | more: 1 => 6 (write reset) | more: 1 => 6 (write stall)
+java-029,com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,2021-06-02,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (write once_reset) | fewer: 6 => 1 (read 429_ra) | fewer: 6 => 1 (read 503) | fewer: 6 => 1 (read reset) | fewer: 6 => 1 (read stall) | fewer: 6 => 1 (write 429_ra) | fewer: 6 => 1 (write 503) | fewer: 6 => 1 (write reset) | fewer: 6 => 1 (write stall)
+java-030,com.google.cloud:google-cloud-bigquery,2.67.0,2.68.0,2026-07-07,attempts,more: 1 => 6 (read 503)
+java-031,com.influxdb:influxdb-client-java,6.7.0,6.8.0,2023-03-29,request,header content-encoding: identity => None
+java-032,com.konghq:unirest-java-core,4.3.2,4.4.0,2024-05-08,waiting limit,removed: 9.96 s => None s (write stall) | removed: 9.98 s => None s (read stall)
+java-033,com.mailjet:mailjet-client,4.4.0,4.5.0,2020-05-01,waiting limit,shorter: 8.02 s => 0.02 s (write stall) | shorter: 8.02 s => 0.03 s (read stall)
+java-034,com.mailjet:mailjet-client,4.5.0,4.6.0,2020-11-02,waiting limit,longer: 0.02 s => 8.02 s (write stall) | longer: 0.03 s => 8.02 s (read stall)
+java-035,com.mailjet:mailjet-client,4.6.0,5.0.0,2020-12-07,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (read reset) | fewer: 2 => 1 (write once_reset) | fewer: 2 => 1 (write reset)
+java-036,com.maxmind.geoip2:geoip2,2.16.1,3.0.0,2022-01-24,attempts,fewer: 4 => 2 (read reset)
+java-037,com.maxmind.geoip2:geoip2,5.0.2,5.1.0,2026-05-12,attempts,more: 2 => 4 (read reset)
+java-038,com.qiniu:qiniu-java-sdk,7.10.4,7.11.0,2022-06-10,request,header x-qiniu-date: None => TIME
+java-039,com.qiniu:qiniu-java-sdk,7.11.0,7.12.0,2022-10-28,attempts,more: 1 => 5 (write 503)
+java-040,com.qiniu:qiniu-java-sdk,7.12.0,7.12.1,2022-12-08,attempts,more: 1 => 2 (write once_reset) | more: 1 => 5 (write reset) | more: 1 => 5 (write stall)
+java-041,com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,2023-08-02,attempts,fewer: 2 => 1 (write once_reset) | fewer: 5 => 1 (write 503) | fewer: 5 => 1 (write reset) | fewer: 5 => 1 (write stall)
+java-042,com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,2023-08-02,request,header x-qiniu-date: None => TIME
+java-043,com.qiniu:qiniu-java-sdk,7.15.1,7.16.0,2024-09-13,attempts,more: 1 => 2 (write 503) | more: 1 => 2 (write once_reset) | more: 1 => 2 (write reset) | more: 1 => 2 (write stall)
+java-044,com.qiniu:qiniu-java-sdk,7.16.0,7.17.0,2024-10-31,attempts,more: 2 => 4 (write 503) | more: 2 => 4 (write reset) | more: 2 => 4 (write stall)
+java-045,com.qiniu:qiniu-java-sdk,7.9.3,7.9.4,2022-03-17,request,method: GET => POST | header authorization: QBox => Qiniu | header content-type: None => application/x-www-form-urlencoded
+java-046,com.restfb:restfb,2025.15.0,2026.1.0,2026-02-19,attempts,fewer: 2 => 1 (write once_reset) | fewer: 2 => 1 (write reset)
+java-047,com.stripe:stripe-java,26.12.0,27.0.0,2024-10-01,attempts,more: 1 => 3 (read 503) | more: 1 => 3 (read stall) | more: 1 => 3 (write 503) | more: 1 => 3 (write stall)
+java-048,dev.langchain4j:langchain4j-ollama,0.32.0,0.33.0,2024-07-24,request,"body meaning $.messages[0].role: ""USER"" => ""user"""
+java-049,dev.langchain4j:langchain4j-ollama,0.36.2,1.2.0,2025-07-29,request,body meaning $.options.stop: None => [] | body meaning $.options: {} => None | body meaning $.tools: None => []
+java-050,dev.langchain4j:langchain4j-open-ai,0.23.0,0.24.0,2023-11-12,waiting limit,longer: 31.98 s => 181.99 s (write stall)
+java-051,dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.0,2025-05-14,request,body meaning $.stream: None => false | body meaning $.temperature: 0.7 => None
+java-052,io.fabric8:kubernetes-client,6.13.4,7.0.0,2024-12-03,attempts,fewer: 11 => 1 (read stall) | fewer: 11 => 1 (write stall)
+java-053,io.fabric8:kubernetes-client,6.13.4,7.0.0,2024-12-03,request,header content-type: application/json; charset=utf-8 => application/json
+java-054,io.fabric8:kubernetes-client,6.4.1,6.5.0,2023-03-10,attempts,more: 1 => 9 (read 503) | more: 1 => 9 (write 503)
+java-055,io.fabric8:kubernetes-client,6.5.1,6.6.0,2023-05-03,attempts,more: 1 => 11 (read reset) | more: 1 => 11 (write reset) | more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset)
+java-056,io.fabric8:kubernetes-client,6.5.1,6.6.1,2023-05-11,attempts,more: 1 => 11 (read stall) | more: 1 => 11 (write stall)
+java-057,io.fabric8:kubernetes-client,6.6.2,6.7.0,2023-06-01,attempts,more: 1 => 11 (read 429_ra) | more: 1 => 11 (write 429_ra)
+java-058,io.kubernetes:client-java,19.0.0,20.0.0,2024-02-07,request,body meaning $.metadata.annotations: None => {} | body meaning $.metadata.labels: None => {} | header content-type: application/json => None
+java-059,io.kubernetes:client-java,21.0.2,22.0.0,2024-11-08,request,body meaning $.metadata.finalizers: None => [] | body meaning $.metadata.ownerReferences: None => []
+java-127,io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.0.RELEASE,2020-10-02,request,method: GET => HELLO | method: INCR => HELLO | method: None => GET | method: None => INCR | number of requests: 1 => 2 | body meaning $: None => 3 | body meaning: None => a | body meaning: a => None
+java-128,io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.0.RELEASE,2025-10-23,request,method: GET => CLIENT | method: INCR => CLIENT | method: None => GET | method: None => INCR | number of requests: 2 => 3 | body meaning: None => a | body meaning: a => MAINT_NOTIFICATIONS on moving-endpoint-type internal-ip
+java-062,io.minio:minio,6.0.13,7.0.0,2020-03-25,request,"method: None => POST | method: None => PUT | method: PUT => POST | number of requests: 1 => 3 | path: None => /bucket/k | body meaning: 1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+
+ =>  | body meaning: None => <CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part>< | body meaning: None => a | header authorization: None => AWS4-HMAC-SHA256 | header content-encoding: aws-chunked => None | header content-md5: None => 1B2M2Y8AsgTpgAmY7PhCfg== | header content-md5: None => DMF1ucDxtqgxw5niaXcmYQ=="
+java-063,io.minio:minio,7.0.2,7.1.0,2020-07-01,request,"method: POST => None | method: POST => PUT | method: PUT => None | number of requests: 3 => 1 | path: /bucket/k => None | body meaning:  => a | body meaning: <CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part>< => None | body meaning: a => None | header authorization: AWS4-HMAC-SHA256 => None | header content-md5: 1B2M2Y8AsgTpgAmY7PhCfg== => DMF1ucDxtqgxw5niaXcmYQ== | header content-md5: DMF1ucDxtqgxw5niaXcmYQ== => None | header content-md5: SRwj0AteatVDuLbOe/rJ7w== => None"
+java-064,io.minio:minio,7.0.2,7.1.0,2020-07-01,waiting limit,added: None s => 300.01 s (read stall) | added: None s => 300.01 s (write stall)
+java-065,io.minio:minio,8.4.1,8.4.2,2022-06-12,request,header content-md5: DMF1ucDxtqgxw5niaXcmYQ== => None
+java-066,io.minio:minio,8.6.0,9.0.0,2026-03-20,request,header x-amz-checksum-crc32c: None => wdBDMA== | header x-amz-sdk-checksum-algorithm: None => crc32c
+java-067,io.minio:minio,9.0.0,9.0.1,2026-05-19,attempts,more: 1 => 5 (read 429_ra) | more: 1 => 5 (read 503) | more: 1 => 5 (write 429_ra) | more: 1 => 5 (write 503)
+java-068,io.opentelemetry:opentelemetry-exporter-otlp,1.40.0,1.41.0,2024-08-09,attempts,more: 1 => 5 (write 429_ra) | more: 1 => 5 (write 503)
+java-069,io.opentelemetry:opentelemetry-exporter-otlp,1.46.0,1.47.0,2025-02-07,attempts,more: 1 => 2 (write once_reset) | more: 1 => 5 (write reset)
+java-070,io.projectreactor.netty:reactor-netty,0.9.19.RELEASE,0.9.20.RELEASE,2021-05-11,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (read reset) | fewer: 2 => 1 (write once_reset) | fewer: 2 => 1 (write reset)
+java-071,net.snowflake:snowflake-jdbc,3.12.3,3.12.4,2020-04-21,request,body meaning $.asyncExec: None => false
+java-072,net.snowflake:snowflake-jdbc,3.13.26,3.13.27,2023-01-30,attempts,more: 1 => 47 (write 429_ra) | more: 1 => 67 (read 429_ra)
+java-073,net.snowflake:snowflake-jdbc,3.13.30,3.13.31,2023-05-25,request,body meaning $.queryContextDTO: None => null
+java-129,net.snowflake:snowflake-jdbc,3.13.34,3.14.0,2023-07-28,attempts,fewer: 47 => 9 (write 429_ra) | fewer: 56 => 9 (write 503) | fewer: 58 => 9 (write reset) | fewer: 67 => 9 (read 429_ra) | fewer: 70 => 9 (read 503) | fewer: 72 => 9 (read reset)
+java-075,net.snowflake:snowflake-jdbc,3.24.2,3.25.0,2025-07-09,attempts,fewer: 9 => 8 (read 429_ra) | fewer: 9 => 8 (read 503) | fewer: 9 => 8 (read reset) | fewer: 9 => 8 (write 429_ra) | fewer: 9 => 8 (write 503) | fewer: 9 => 8 (write reset)
+java-076,net.snowflake:snowflake-jdbc,4.2.0,4.3.0,2026-06-08,request,body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountOrgProvided: None => false | body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountProvided: None => true | body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountWithRegion: None => false | body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.hostProvided: None => true | body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.regionProvided: None => false | body meaning $.data.SESSION_PARAMETERS: {} => None
+java-130,org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.0,2023-05-02,attempts,fewer: 2 => 1 (write once_reset) | fewer: 2 => 1 (write reset)
+java-131,org.apache.cxf:cxf-rt-rs-client,3.6.6,3.6.7,2025-05-23,attempts,more: 2 => 4 (read reset)
+java-078,org.apache.cxf:cxf-rt-rs-client,4.1.8,4.1.9,2026-10-01,attempts,fewer: 4 => 2 (read reset)
+java-079,org.apache.pulsar:pulsar-client-admin,2.5.2,2.6.0,2020-06-10,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 6 (read reset) | more: 1 => 6 (write reset)
+java-132,org.apache.pulsar:pulsar-client-admin,4.2.6,5.0.0,2026-10-01,attempts,more: 6 => 36 (read reset) | more: 6 => 36 (write reset)
+java-081,org.apache.solr:solr-solrj,10.0.0,10.1.0,2026-10-27,request,header solr-request-context: None => CLIENT | header solr-request-type: None => QUERY | header solr-request-type: None => UPDATE
+java-082,org.apache.solr:solr-solrj,8.11.1,9.0.0,2022-05-11,request,header solr-request-context: None => CLIENT | header solr-request-type: None => QUERY | header solr-request-type: None => UPDATE
+java-083,org.apache.solr:solr-solrj,9.10.1,10.0.0,2026-03-03,attempts,fewer: 4 => 2 (read reset)
+java-084,org.apache.solr:solr-solrj,9.10.1,10.0.0,2026-03-03,request,"method: None => POST | method: POST => HEAD | number of requests: 1 => 2 | path: None => /solr/a/update | body meaning: Ãà&paramsÀà&delByQ à'docsMap?  à""id!1  =>  | body meaning: None => Ãà&params à&delByQ à'docsMap?  à""id!1  | header content-type: None => application/javabin | header content-type: application/javabin => application/json; charset=UTF-8 | header solr-request-context: CLIENT => None | header solr-request-type: QUERY => None | header solr-request-type: UPDATE => None | query meaning wt: None => xml"
+java-085,org.apache.solr:solr-solrj,9.10.1,10.0.0,2026-03-03,waiting limit,longer: 120.1 s => 599.98 s (read stall) | longer: 120.1 s => 599.99 s (write stall)
+java-133,org.asynchttpclient:async-http-client,3.0.11,3.0.12,2026-08-09,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 6 (read reset) | more: 1 => 6 (write reset)
+java-087,org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.0,2021-08-03,request,method: None => GET | method: None => POST | method: POST => GET | number of requests: 1 => 2 | path: /a/_doc => / | path: /a/_doc/1 => / | path: None => /a/_doc | path: None => /a/_doc/1 | body meaning $.a: 1 => None | body meaning $.a: None => 1 | header content-type: None => application/json | header content-type: application/json => None
+java-088,org.keycloak:keycloak-admin-client,10.0.2,11.0.0,2020-07-22,request,body meaning $.clientOfflineSessionIdleTimeout: None => null | body meaning $.clientOfflineSessionMaxLifespan: None => null
+java-089,org.keycloak:keycloak-admin-client,12.0.4,13.0.0,2021-05-06,request,body meaning $.clientPolicies: None => null | body meaning $.clientProfiles: None => null | body meaning $.defaultRole: None => null | body meaning $.oauth2DeviceCodeLifespan: None => null | body meaning $.oauth2DevicePollingInterval: None => null
+java-090,org.keycloak:keycloak-admin-client,19.0.3,20.0.0,2022-11-01,request,body meaning $.otpPolicyCodeReusable: None => null
+java-091,org.keycloak:keycloak-admin-client,22.0.5,23.0.0,2023-11-23,request,body meaning $.localizationTexts: None => null | body meaning $.webAuthnPolicyExtraOrigins: None => null | body meaning $.webAuthnPolicyPasswordlessExtraOrigins: None => null
+java-092,org.keycloak:keycloak-admin-client,23.0.7,24.0.0,2024-03-04,request,body meaning $.firstBrokerLoginFlow: None => null | body meaning $.maxTemporaryLockouts: None => null
+java-093,org.keycloak:keycloak-admin-client,24.0.5,25.0.0,2024-06-10,request,body meaning $.organizations: None => null | body meaning $.organizationsEnabled: None => null
+java-094,org.keycloak:keycloak-admin-client,25.0.6,26.0.0,2024-10-04,request,body meaning $.accessCodeLifespan: null => None | body meaning $.accessCodeLifespanLogin: null => None | body meaning $.accessCodeLifespanUserAction: null => None | body meaning $.accessTokenLifespan: null => None | body meaning $.accessTokenLifespanForImplicitFlow: null => None | body meaning $.accountTheme: null => None | body meaning $.actionTokenGeneratedByAdminLifespan: null => None | body meaning $.actionTokenGeneratedByUserLifespan: null => None | body meaning $.adminEventsDetailsEnabled: null => None | body meaning $.adminEventsEnabled: null => None | body meaning $.adminTheme: null => None | body meaning $.applicationScopeMappings: null => None
+java-095,org.keycloak:keycloak-admin-client,8.0.2,9.0.0,2020-02-17,request,body meaning $.webAuthnPolicyPasswordlessAcceptableAaguids: None => null | body meaning $.webAuthnPolicyPasswordlessAttestationConveyancePreference: None => null | body meaning $.webAuthnPolicyPasswordlessAuthenticatorAttachment: None => null | body meaning $.webAuthnPolicyPasswordlessAvoidSameAuthenticatorRegister: None => null | body meaning $.webAuthnPolicyPasswordlessCreateTimeout: None => null | body meaning $.webAuthnPolicyPasswordlessRequireResidentKey: None => null | body meaning $.webAuthnPolicyPasswordlessRpEntityName: None => null | body meaning $.webAuthnPolicyPasswordlessRpId: None => null | body meaning $.webAuthnPolicyPasswordlessSignatureAlgorithms: None => null | body meaning $.webAuthnPolicyPasswordlessUserVerificationRequirement: None => null
+java-096,org.keycloak:keycloak-admin-client,9.0.3,10.0.0,2020-04-29,request,body meaning $.clientSessionIdleTimeout: None => null | body meaning $.clientSessionMaxLifespan: None => null
+java-097,org.kohsuke:github-api,1.135,1.300,2021-11-22,attempts,fewer: 2 => 1 (write once_reset) | fewer: 3 => 1 (read stall) | fewer: 3 => 1 (write stall) | fewer: 6 => 1 (write reset) | fewer: 6 => 2 (read reset)
+java-098,org.kohsuke:github-api,1.135,1.300,2021-11-22,request,header accept: */* => application/vnd.github.v3+json
+java-099,org.kohsuke:github-api,1.322,1.323,2024-07-01,request,header accept: application/vnd.github.v3+json => application/vnd.github+json
+java-100,org.kohsuke:github-api,1.323,1.324,2024-08-19,attempts,more: 1 => 3 (read 429_ra) | more: 1 => 3 (write 429_ra)
+java-101,org.redisson:redisson,3.47.0,3.48.0,2025-05-27,attempts,more: 4 => 5 (read reset) | more: 4 => 5 (read stall)
+java-102,org.redisson:redisson,3.51.0,3.52.0,2025-09-25,attempts,fewer: 5 => 1 (read stall)
+java-103,org.redisson:redisson,3.52.0,4.0.0,2025-12-16,request,method: GET => MGET | method: INCR => MGET | method: None => GET | method: None => INCR | number of requests: 51 => 52 | body meaning: None => a | body meaning: a => test1 test2
+java-104,org.redisson:redisson,4.3.0,4.3.1,2026-04-06,request,"method: MGET => EVAL | body meaning: test1 test2 => redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 "
+java-105,org.redisson:redisson,4.3.1,4.4.0,2026-05-12,request,"body meaning: ('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 valu => ('get', KEYS[1]) redis.call('get', KEYS[2]) 2 test1 test2"
+java-134,org.springframework.vault:spring-vault-core,2.1.5.RELEASE,2.2.0.RELEASE,2019-11-06,request,header content-type: application/json;charset=UTF-8 => application/json
+java-135,org.springframework.vault:spring-vault-core,3.2.1,4.0.0,2025-11-18,request,"header accept: application/json, application/*+json => */*"
+java-108,se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,2026-11-19,request,"body meaning $.ids[0]: None => ""1"" | header content-type: None => application/json | query meaning ids: 1 => None"
+java-109,se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.0,2020-04-15,attempts,fewer: 4 => 2 (read reset) | more: 1 => 2 (read 429_ra) | more: 1 => 2 (read 503) | more: 1 => 2 (write 429_ra) | more: 1 => 2 (write 503) | more: 1 => 2 (write once_reset) | more: 1 => 2 (write reset)
+java-110,se.michaelthelin.spotify:spotify-web-api-java,6.4.0,6.4.1,2020-10-31,waiting limit,added: None s => 180.1 s (read stall) | added: None s => 180.11 s (write stall)
+java-111,se.michaelthelin.spotify:spotify-web-api-java,8.2.1,8.3.0,2023-10-05,attempts,fewer: 2 => 1 (read 429_ra) | fewer: 2 => 1 (write 429_ra)
+java-112,se.michaelthelin.spotify:spotify-web-api-java,9.4.0,10.0.0,2026-09-07,request,body meaning $: {} => None | header content-type: application/json => None
+java-113,software.amazon.awssdk:dynamodb,2.25.36,2.25.37,2024-04-23,request,header x-amz-content-sha256: None => UUIDUUID
+java-114,software.amazon.awssdk:dynamodb,2.57.13,2.58.0,2026-11-11,attempts,fewer: 9 => 4 (read 429_ra) | fewer: 9 => 4 (read 503) | fewer: 9 => 4 (read reset) | fewer: 9 => 4 (read stall) | fewer: 9 => 4 (write 429_ra) | fewer: 9 => 4 (write 503) | fewer: 9 => 4 (write reset) | fewer: 9 => 4 (write stall)
+java-115,software.amazon.awssdk:s3,2.29.52,2.30.0,2025-01-15,request,"body meaning: ture=SIGNATURE
+
+ => ture=SIGNATURE
+x-amz-checksum-crc32:6Le+Qw==
+x-amz-trailer-signature:UUIDUUID
+
+ | header x-amz-checksum-crc32: None => AAAAAA== | header x-amz-content-sha256: STREAMING-AWS4-HMAC-SHA256-PAYLOAD => STREAMING-AWS4-HMAC-SHA256-PAYLOAD-TRAILER | header x-amz-sdk-checksum-algorithm: None => CRC32 | header x-amz-trailer: None => x-amz-checksum-crc32"
+java-116,software.amazon.awssdk:s3,2.57.13,2.58.0,2026-11-11,attempts,fewer: 4 => 3 (read 429_ra) | fewer: 4 => 3 (read 503) | fewer: 4 => 3 (read reset) | fewer: 4 => 3 (read stall) | fewer: 4 => 3 (write 429_ra) | fewer: 4 => 3 (write 503) | fewer: 4 => 3 (write reset) | fewer: 4 => 3 (write stall)
+java-117,software.amazon.awssdk:ses,2.24.12,2.24.13,2024-02-28,request,header x-amz-content-sha256: None => UUIDUUID
+java-118,software.amazon.awssdk:ses,2.57.13,2.58.0,2026-11-11,attempts,fewer: 4 => 3 (read 429_ra) | fewer: 4 => 3 (read 503) | fewer: 4 => 3 (read reset) | fewer: 4 => 3 (read stall) | fewer: 4 => 3 (write 429_ra) | fewer: 4 => 3 (write 503) | fewer: 4 => 3 (write reset) | fewer: 4 => 3 (write stall)
+java-119,software.amazon.awssdk:sqs,2.24.12,2.24.13,2024-02-28,request,header x-amz-content-sha256: None => UUIDUUID
+java-120,software.amazon.awssdk:sqs,2.29.12,2.29.13,2024-11-14,request,header x-amzn-query-mode: None => true
+java-121,software.amazon.awssdk:sqs,2.57.13,2.58.0,2026-11-11,attempts,fewer: 4 => 3 (read 429_ra) | fewer: 4 => 3 (read 503) | fewer: 4 => 3 (read reset) | fewer: 4 => 3 (read stall) | fewer: 4 => 3 (write 429_ra) | fewer: 4 => 3 (write 503) | fewer: 4 => 3 (write reset) | fewer: 4 => 3 (write stall)

@@ -1,0 +1,120 @@
+% Written by analysis/paper_file.py
+\newcommand{\nAuthorClearKappa}{0.95}
+\newcommand{\nAuthorClearOf}{177}
+\newcommand{\nAuthorClearPct}{98}
+\newcommand{\nAuthorNotesKappa}{0.71}
+\newcommand{\nAuthorNotesPct}{80}
+\newcommand{\nBlindAlarmOf}{232}
+\newcommand{\nBlindAlarmPct}{7}
+\newcommand{\nBlindCI}{83--94}
+\newcommand{\nBlindOf}{117}
+\newcommand{\nBlindPct}{90}
+\newcommand{\nBuild}{22}
+\newcommand{\nBuildFailure}{7}
+\newcommand{\nBuildFailureGreen}{5}
+\newcommand{\nBuildFailurePasses}{4}
+\newcommand{\nBuildGreen}{16}
+\newcommand{\nBuildHeaderOnly}{6}
+\newcommand{\nBuildNot}{6}
+\newcommand{\nBuildQuiet}{14}
+\newcommand{\nBuildRequest}{11}
+\newcommand{\nBuildRequestCaught}{9}
+\newcommand{\nBuildSame}{4}
+\newcommand{\nBuildSamePasses}{2}
+\newcommand{\nCallTypical}{28}
+\newcommand{\nCallTypicalOf}{30}
+\newcommand{\nCaseClearOf}{552}
+\newcommand{\nCauseSame}{8}
+\newcommand{\nCauseSameOf}{11}
+\newcommand{\nChangeRight}{39}
+\newcommand{\nChangeRightOf}{40}
+\newcommand{\nChanged}{486}
+\newcommand{\nChangedByLibrary}{4.9--6.4}
+\newcommand{\nChangedPct}{5.6}
+\newcommand{\nConnectingOf}{167}
+\newcommand{\nDescribedAllOf}{38}
+\newcommand{\nDescribedShort}{12}
+\newcommand{\nFaceChangedOf}{85}
+\newcommand{\nFaceChangedPct}{69}
+\newcommand{\nFaceOtherOf}{172}
+\newcommand{\nFaceOtherPct}{47}
+\newcommand{\nFresh}{17}
+\newcommand{\nFreshOf}{18}
+\newcommand{\nHandNeither}{24}
+\newcommand{\nHandNeitherOf}{50}
+\newcommand{\nHeard}{4}
+\newcommand{\nHeardCI}{1--4}
+\newcommand{\nHeardInterface}{7}
+\newcommand{\nHeardPct}{1}
+\newcommand{\nHintedPct}{19}
+\newcommand{\nHttpsCompared}{103}
+\newcommand{\nLibraries}{338}
+\newcommand{\nLockPct}{90}
+\newcommand{\nNamedCI}{28--45}
+\newcommand{\nNamedFirstPct}{35}
+\newcommand{\nNamedOf}{165}
+\newcommand{\nNamedPct}{36}
+\newcommand{\nNoticed}{11}
+\newcommand{\nOddsCompany}{4.3}
+\newcommand{\nOddsCompanyCI}{3.0--6.1}
+\newcommand{\nOriginOtherPct}{6}
+\newcommand{\nOwnChanged}{18}
+\newcommand{\nOwnDrawn}{18}
+\newcommand{\nOwnDrawnCI}{39--72}
+\newcommand{\nOwnDrawnOf}{32}
+\newcommand{\nOwnFailure}{7}
+\newcommand{\nOwnRequest}{11}
+\newcommand{\nOwnTested}{11}
+\newcommand{\nPickOf}{418}
+\newcommand{\nPickServicePct}{92}
+\newcommand{\nProjects}{269}
+\newcommand{\nReadPct}{30}
+\newcommand{\nReadProjects}{1,685}
+\newcommand{\nReal}{211}
+\newcommand{\nRealOf}{217}
+\newcommand{\nRepeats}{35}
+\newcommand{\nRepeatsKey}{6}
+\newcommand{\nReportYes}{23}
+\newcommand{\nReportYesOf}{26}
+\newcommand{\nRuleAllPct}{9.9}
+\newcommand{\nRuleNoHeadersPct}{4.5}
+\newcommand{\nRuleNoOtherPct}{5.5}
+\newcommand{\nRuleNoPilotPct}{5.8}
+\newcommand{\nRuntimeOf}{411}
+\newcommand{\nSetDefaultBoundedPct}{26}
+\newcommand{\nSetNoneBoundedPct}{83}
+\newcommand{\nSetNoneGoneCI}{69--83}
+\newcommand{\nSetNoneGonePct}{77}
+\newcommand{\nSetNoneSurvivesPct}{20}
+\newcommand{\nSetOffersRetriesPct}{59}
+\newcommand{\nSetTwoBoundedPct}{75}
+\newcommand{\nSetTwoGoneCI}{28--45}
+\newcommand{\nSetTwoGoneOf}{277}
+\newcommand{\nSetTwoGonePct}{36}
+\newcommand{\nSetTwoSurvivesOf}{148}
+\newcommand{\nSetTwoSurvivesPct}{66}
+\newcommand{\nShowMajorPct}{22}
+\newcommand{\nShowRequestsPct}{57}
+\newcommand{\nUndonePct}{12}
+\newcommand{\nUpdates}{8,609}
+\newcommand{\nUsing}{176}
+\newcommand{\nUsingRequest}{2}
+\newcommand{\nUsingRequestOf}{90}
+\newcommand{\nWordsAgreePct}{68}
+\newcommand{\tableKinds}{Another address, method, or number of requests & 43 & A server that lacks the new address or operation refuses the call\\
+Other fields in the body or the query & 121 & A strict or older server may reject or ignore a field\\
+Headers only & 115 & Often harmless; login, checksum, and content type matter\\\midrule
+More attempts & 132 & Calls survive short faults; load grows, errors come later\\
+\quad of these, repeats a write & 35 & Data may be written twice\\
+Fewer attempts & 69 & Less load; short faults now reach the caller\\
+Waits longer or without a limit & 38 & A silent service blocks the caller for longer\\
+Waits less or gets a limit & 43 & Protects the caller; slow answers can be cut off\\}
+\newcommand{\tableTests}{Python & 68 & 32 & 4\\
+Node.js & 66 & 39 & 5\\
+Java & 66 & 36 & 21\\
+Go & 69 & 69* & 33\\}
+\newcommand{\tableUpdates}{Python & 92 & 2,343 & 159 & 6.8 (5.1--8.7) & 91 & 88 & 62\\
+Node.js & 105 & 2,817 & 143 & 5.1 (4.0--6.4) & 83 & 77 & 63\\
+Java & 76 & 1,715 & 108 & 6.3 (4.5--8.4) & 59 & 61 & 42\\
+Go & 65 & 1,734 & 76 & 4.4 (3.1--5.9) & 46 & 34 & 36\\
+\midrule All & 338 & 8,609 & 486 & 5.6 & 279 & 260 & 203\\}

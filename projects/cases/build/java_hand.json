@@ -1,0 +1,26 @@
+{
+ "data-prepper": {
+  "kind": "write", "limits_set": "all", "missing": "",
+  "extra_files": "java_contract.py (TLS, two different answers); java_run.py (server and replies, already there)",
+  "quiet": ["2.23.21", "2.24.13"],
+  "notes": "apiCallAttemptTimeout 5 s and numRetries 0 in the project's own RetryPolicy. The client is shared, so its reads and the STS client lose their retries too (before: without end for throttling). The address is not an option of the project: host name mapped to our server, HTTPS with an own certificate. The enhanced client and STS stay at 2.21.23 on all sides. Quiet pair: a minor step from the main comparison (request and five faults measured for writes); the nearer patch pair 2.25.35 -> 2.25.36 was measured for the request only"
+ },
+ "ontop": {
+  "kind": "read", "limits_set": "part", "missing": "time limit of one attempt; number of retries",
+  "extra_files": "java_contract.py (login and query answers); java_run.py (already there); mapping.obda, metadata.json",
+  "quiet": ["3.13.25", "3.13.26"],
+  "notes": "networkTimeout=5000 (ms) and queryTimeout=5 (s) are the only documented limits of 3.13.26 and 3.13.27; no maxHttpRetries and no socket timeout property in these jars. networkTimeout is a budget that is checked between attempts, so 4-5 requests are sent and a silent service still blocks beyond 90 s. The patch is in the connection pool that sends the query, not in LocalJDBCConnectionUtils (first login only). In c, d and the quiet pair the rules also report 'body bytes' of the login request; the only differing value is CLIENT_APP_VERSION, the driver's own version, which contract.py does not hide. This alone would fail every update of this driver. Quiet pair: no unchanged minor step exists before 3.13.26, so the nearest pair of the search for the exact release; in it only 429 was measured on both sides, the request change lies later (3.13.31)"
+ },
+ "evomaster": {
+  "kind": "read", "limits_set": "all", "missing": "",
+  "extra_files": "java_contract.py (answers to KEYS and TYPE); java_run.py (already there)",
+  "quiet": ["6.7.1.RELEASE", "6.8.2.RELEASE"],
+  "notes": "timeout=5s in the Redis address (command timeout of Lettuce). No number of retries is set: Lettuce has no such option and sends a lost command once. Redis: 503 and 429 do not exist in the protocol, those two runs are normal calls. The program always ends with 0 because the project swallows the errors; the rules do not look at success. Lettuce is a test dependency, created by reflection. Quiet pair: the minor step before the old release"
+ },
+ "keycloak-config-cli": {
+  "kind": "write", "limits_set": "all", "missing": "",
+  "extra_files": "java_contract.py (realm exists only after creation); java_run.py and java_keycloak_realm.json (already there)",
+  "quiet": ["9.0.2", "9.0.3"],
+  "notes": "The program is the project's own command, so 0 own lines. The library has no time limit option of its own: the patch passes an own RESTEasy client (connect and read timeout 5 s) and repeats the other defaults of getInstance(). Retries: no option in the builder; the POST is never sent again by default, only idempotent calls could be. Quiet pair: the minor step 8.0.2 -> 9.0.3 changed, so the nearest pair of the search for the exact release; there only the request was measured (unchanged), the failures were unchanged over the whole step"
+ }
+}

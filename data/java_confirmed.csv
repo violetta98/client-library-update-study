@@ -1,0 +1,1115 @@
+library,old,new,operation,level,date,kind,what,before,after,status,group,counted
+ca.uhn.hapi.fhir:hapi-fhir-client,7.2.3,7.4.5,read,minor,2024-10-22,request,0: header accept-charset,utf-8,None,confirmed,HTTP library,no
+ca.uhn.hapi.fhir:hapi-fhir-client,7.2.3,7.4.5,read,minor,2024-10-22,request,1: header accept-charset,utf-8,None,confirmed,HTTP library,no
+ca.uhn.hapi.fhir:hapi-fhir-client,7.2.3,7.4.5,write,minor,2024-10-22,request,0: header accept-charset,utf-8,None,confirmed,HTTP library,no
+ca.uhn.hapi.fhir:hapi-fhir-client,7.2.3,7.4.5,write,minor,2024-10-22,request,1: header accept-charset,utf-8,None,confirmed,HTTP library,no
+co.elastic.clients:elasticsearch-java,7.15.2,7.16.3,read,minor,2022-01-13,request,0: header accept,None,application/vnd.elasticsearch+json; compatible-with=7,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,7.16.3,8.0.1,read,major,2022-02-28,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=7,application/vnd.elasticsearch+json; compatible-with=8,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,read,major,2026-02-26,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,read,major,2026-02-26,request,0: header accept-encoding,None,"deflate, gzip, x-gzip",confirmed,HTTP library,no
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,read,major,2026-02-26,request,0: header content-type,None,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,read,major,2026-02-26,failure,reset: attempts,1 1 1 1 1 attempts; 0.02 s,2 2 2 2 2 attempts; 0.02 s,confirmed,failure,yes
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,read,major,2026-02-26,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 30.05 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,read,major,2026-02-26,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.02 s,2 2 2 2 2 attempts; 0.06 s,confirmed,failure,yes
+co.elastic.clients:elasticsearch-java,9.3.9,9.4.10,read,minor,2026-11-17,request,0: header accept-encoding,"deflate, gzip, x-gzip",None,confirmed,HTTP library,no
+co.elastic.clients:elasticsearch-java,7.15.2,7.16.3,write,minor,2022-01-13,request,0: header accept,None,application/vnd.elasticsearch+json; compatible-with=7,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,7.15.2,7.16.3,write,minor,2022-01-13,request,0: header content-type,application/json; charset=UTF-8,application/vnd.elasticsearch+json; compatible-with=7,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,7.16.3,7.17.29,write,minor,2025-05-27,request,0: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+co.elastic.clients:elasticsearch-java,7.16.3,8.0.1,write,major,2022-02-28,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=7,application/vnd.elasticsearch+json; compatible-with=8,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,7.16.3,8.0.1,write,major,2022-02-28,request,0: header content-type,application/vnd.elasticsearch+json; compatible-with=7,application/vnd.elasticsearch+json; compatible-with=8,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,8.8.2,8.9.2,write,minor,2023-09-06,request,0: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,write,major,2026-02-26,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,write,major,2026-02-26,request,0: header accept-encoding,None,"deflate, gzip, x-gzip",confirmed,HTTP library,no
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,write,major,2026-02-26,request,0: header content-type,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+co.elastic.clients:elasticsearch-java,8.18.8,9.0.11,write,major,2026-02-26,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 30.04 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+co.elastic.clients:elasticsearch-java,9.3.9,9.4.10,write,minor,2026-11-17,request,0: header accept-encoding,"deflate, gzip, x-gzip",None,confirmed,HTTP library,no
+com.alibaba:dashscope-sdk-java,2.5.1,2.6.10,write,minor,2024-12-09,failure,stall: waiting limit,1 1 1 1 1 attempts; 60.02 s,1 1 1 1 1 attempts; 300.02 s,confirmed,failure,yes
+com.alibaba:dashscope-sdk-java,2.9.2,2.10.1,write,minor,2024-01-17,failure,stall: waiting limit,1 1 1 1 1 attempts; 60.02 s,1 1 1 1 1 attempts; 300.01 s,confirmed,failure,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,read,minor,2025-12-29,request,0: body bytes,Action=ListQueues&Version=2012-11-05,{},confirmed,bytes only,no
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,read,minor,2025-12-29,request,0: body meaning $,None,{},confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,read,minor,2025-12-29,request,0: body meaning Action,ListQueues,None,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,read,minor,2025-12-29,request,0: body meaning Version,2012-11-05,None,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,read,minor,2025-12-29,request,0: header content-type,application/x-www-form-urlencoded; charset=utf-8,application/x-amz-json-1.0,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,read,minor,2025-12-29,request,0: header x-amz-target,None,AmazonSQS.ListQueues,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,read,minor,2025-12-29,request,0: header x-amzn-query-mode,None,true,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,write,minor,2025-12-29,request,0: body bytes,Action=CreateQueue&Version=2012-11-05&QueueName=a,"{""QueueName"":""a""}",confirmed,bytes only,no
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,write,minor,2025-12-29,request,0: body meaning $.QueueName,None,"""a""",confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,write,minor,2025-12-29,request,0: body meaning Action,CreateQueue,None,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,write,minor,2025-12-29,request,0: body meaning QueueName,a,None,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,write,minor,2025-12-29,request,0: body meaning Version,2012-11-05,None,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,write,minor,2025-12-29,request,0: header content-type,application/x-www-form-urlencoded; charset=utf-8,application/x-amz-json-1.0,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,write,minor,2025-12-29,request,0: header x-amz-target,None,AmazonSQS.CreateQueue,confirmed,substantive,yes
+com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,write,minor,2025-12-29,request,0: header x-amzn-query-mode,None,true,confirmed,substantive,yes
+com.anthropic:anthropic-java,2.75.0,3.0.0,read,major,2026-10-21,request,0: header anthropic-version,2023-06-01,2026-10-21,confirmed,API version,no
+com.anthropic:anthropic-java,2.75.0,3.0.0,read,major,2026-10-21,request,0: header authorization,None,Bearer a,confirmed,substantive,yes
+com.anthropic:anthropic-java,2.75.0,3.0.0,read,major,2026-10-21,request,0: header x-api-key,a,None,confirmed,substantive,yes
+com.anthropic:anthropic-java,2.75.0,3.0.0,write,major,2026-10-21,request,0: header anthropic-version,2023-06-01,2026-10-21,confirmed,API version,no
+com.anthropic:anthropic-java,2.75.0,3.0.0,write,major,2026-10-21,request,0: header authorization,None,Bearer a,confirmed,substantive,yes
+com.anthropic:anthropic-java,2.75.0,3.0.0,write,major,2026-10-21,request,0: header x-api-key,a,None,confirmed,substantive,yes
+com.auth0:auth0,2.27.0,3.0.0,read,major,2026-01-09,request,0: header accept,None,application/json,confirmed,substantive,yes
+com.auth0:auth0,2.27.0,3.0.0,read,major,2026-01-09,request,0: header content-type,application/json,None,confirmed,substantive,yes
+com.auth0:auth0,2.27.0,3.0.0,read,major,2026-01-09,request,0: path,/api/v2/roles/a,/roles/a,confirmed,our program,no
+com.auth0:auth0,2.27.0,3.0.0,read,major,2026-01-09,failure,503: attempts,1 1 1 1 1 attempts; 0.04 s,3 3 3 3 3 attempts; 3.27 s,confirmed,failure,yes
+com.auth0:auth0,2.27.0,3.0.0,read,major,2026-01-09,failure,429_ra: attempts,4 4 4 4 4 attempts; 0.76 s,3 3 3 3 3 attempts; 4.27 s,confirmed,failure,yes
+com.auth0:auth0,2.27.0,3.0.0,read,major,2026-01-09,failure,reset: attempts,4 4 4 4 4 attempts; 0.7 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.auth0:auth0,2.27.0,3.0.0,read,major,2026-01-09,failure,stall: attempts,4 4 4 4 4 attempts; 40.75 s,1 1 1 1 1 attempts; 59.97 s,confirmed,failure,yes
+com.auth0:auth0,2.27.0,3.0.0,read,major,2026-01-09,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.17 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.auth0:auth0,2.27.0,3.0.0,write,major,2026-01-09,request,0: header accept,None,application/json,confirmed,substantive,yes
+com.auth0:auth0,2.27.0,3.0.0,write,major,2026-01-09,request,0: path,/api/v2/roles,/roles,confirmed,our program,no
+com.auth0:auth0,2.27.0,3.0.0,write,major,2026-01-09,failure,503: attempts,1 1 1 1 1 attempts; 0.03 s,3 3 3 3 3 attempts; 3.31 s,confirmed,failure,yes
+com.auth0:auth0,2.27.0,3.0.0,write,major,2026-01-09,failure,429_ra: attempts,4 4 4 4 4 attempts; 0.67 s,3 3 3 3 3 attempts; 4.03 s,confirmed,failure,yes
+com.auth0:auth0,2.27.0,3.0.0,write,major,2026-01-09,failure,reset: attempts,4 4 4 4 4 attempts; 0.76 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+com.auth0:auth0,2.27.0,3.0.0,write,major,2026-01-09,failure,stall: attempts,4 4 4 4 4 attempts; 40.68 s,1 1 1 1 1 attempts; 59.97 s,confirmed,failure,yes
+com.auth0:auth0,2.27.0,3.0.0,write,major,2026-01-09,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.15 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+com.azure:azure-core-http-netty,1.5.4,1.6.3,read,minor,2020-10-30,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 60.01 s,confirmed,failure,yes
+com.azure:azure-core-http-netty,1.9.2,1.10.2,read,minor,2021-08-06,failure,reset: attempts,2 2 2 2 2 attempts; 0.02 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.azure:azure-core-http-netty,1.9.2,1.10.2,read,minor,2021-08-06,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.03 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.azure:azure-core-http-netty,1.5.4,1.6.3,write,minor,2020-10-30,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 60.0 s,confirmed,failure,yes
+com.azure:azure-core-http-netty,1.9.2,1.10.2,write,minor,2021-08-06,failure,reset: attempts,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.azure:azure-core-http-netty,1.9.2,1.10.2,write,minor,2021-08-06,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.02 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.azure:azure-storage-blob,12.7.0,12.8.0,read,minor,2020-08-13,request,0: header x-ms-version,2019-07-07,2019-12-12,confirmed,API version,no
+com.azure:azure-storage-blob,12.8.0,12.9.0,read,minor,2020-11-11,request,0: header x-ms-version,2019-12-12,2020-02-10,confirmed,API version,no
+com.azure:azure-storage-blob,12.8.0,12.9.0,read,minor,2020-11-11,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 284.02 s,confirmed,failure,yes
+com.azure:azure-storage-blob,12.9.0,12.10.2,read,minor,2021-03-26,request,0: header x-ms-version,2020-02-10,2020-04-08,confirmed,API version,no
+com.azure:azure-storage-blob,12.10.2,12.11.1,read,minor,2021-05-14,request,0: header accept,*/*,application/xml,confirmed,substantive,yes
+com.azure:azure-storage-blob,12.10.2,12.11.1,read,minor,2021-05-14,request,0: header x-ms-version,2020-04-08,2020-06-12,confirmed,API version,no
+com.azure:azure-storage-blob,12.11.1,12.12.0,read,minor,2021-06-09,request,0: header x-ms-version,2020-06-12,2020-08-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.11.1,12.12.0,read,minor,2021-06-09,failure,reset: attempts,8 8 8 8 8 attempts; 44.06 s,4 4 4 4 4 attempts; 44.03 s,confirmed,failure,yes
+com.azure:azure-storage-blob,12.13.0,12.14.4,read,minor,2022-02-11,request,0: header x-ms-version,2020-08-04,2020-10-02,confirmed,API version,no
+com.azure:azure-storage-blob,12.14.4,12.15.0,read,minor,2022-03-09,request,0: header x-ms-version,2020-10-02,2021-04-10,confirmed,API version,no
+com.azure:azure-storage-blob,12.16.1,12.17.1,read,minor,2022-06-09,request,0: header x-ms-version,2021-04-10,2021-06-08,confirmed,API version,no
+com.azure:azure-storage-blob,12.17.1,12.18.0,read,minor,2022-07-07,request,0: header x-ms-version,2021-06-08,2021-08-06,confirmed,API version,no
+com.azure:azure-storage-blob,12.19.1,12.20.3,read,minor,2023-02-09,request,0: header x-ms-version,2021-08-06,2021-10-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.19.1,12.20.3,read,minor,2023-02-09,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.07 s,4 4 4 4 4 attempts; 44.1 s,confirmed,failure,yes
+com.azure:azure-storage-blob,12.20.3,12.21.1,read,minor,2023-03-18,request,0: header x-ms-version,2021-10-04,2021-12-02,confirmed,API version,no
+com.azure:azure-storage-blob,12.21.1,12.22.3,read,minor,2023-06-15,request,0: header x-ms-version,2021-12-02,2022-11-02,confirmed,API version,no
+com.azure:azure-storage-blob,12.22.3,12.23.1,read,minor,2023-08-22,request,0: header x-ms-version,2022-11-02,2023-01-03,confirmed,API version,no
+com.azure:azure-storage-blob,12.23.1,12.24.1,read,minor,2023-10-25,request,0: header x-ms-version,2023-01-03,2023-08-03,confirmed,API version,no
+com.azure:azure-storage-blob,12.24.1,12.25.4,read,minor,2024-04-24,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+com.azure:azure-storage-blob,12.25.4,12.26.1,read,minor,2024-06-07,request,0: header x-ms-version,2023-11-03,2024-05-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.26.1,12.27.1,read,minor,2024-08-25,request,0: header x-ms-version,2024-05-04,2024-08-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.27.1,12.28.1,read,minor,2024-10-09,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.28.1,12.29.1,read,minor,2025-03-04,request,0: header x-ms-version,2024-11-04,2025-01-05,confirmed,API version,no
+com.azure:azure-storage-blob,12.29.1,12.30.1,read,minor,2025-06-21,request,0: header x-ms-version,2025-01-05,2025-05-05,confirmed,API version,no
+com.azure:azure-storage-blob,12.30.1,12.31.3,read,minor,2025-09-26,request,0: header x-ms-version,2025-05-05,2025-07-05,confirmed,API version,no
+com.azure:azure-storage-blob,12.31.3,12.32.0,read,minor,2025-10-21,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+com.azure:azure-storage-blob,12.32.0,12.33.4,read,minor,2026-05-06,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+com.azure:azure-storage-blob,12.33.4,12.34.0,read,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+com.azure:azure-storage-blob,12.34.0,12.35.2,read,minor,2026-10-06,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+com.azure:azure-storage-blob,12.35.2,12.36.1,read,minor,2026-11-02,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+com.azure:azure-storage-blob,12.7.0,12.8.0,write,minor,2020-08-13,request,0: header x-ms-version,2019-07-07,2019-12-12,confirmed,API version,no
+com.azure:azure-storage-blob,12.8.0,12.9.0,write,minor,2020-11-11,request,0: header x-ms-version,2019-12-12,2020-02-10,confirmed,API version,no
+com.azure:azure-storage-blob,12.8.0,12.9.0,write,minor,2020-11-11,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 284.02 s,confirmed,failure,yes
+com.azure:azure-storage-blob,12.9.0,12.10.2,write,minor,2021-03-26,request,0: header x-ms-version,2020-02-10,2020-04-08,confirmed,API version,no
+com.azure:azure-storage-blob,12.10.2,12.11.1,write,minor,2021-05-14,request,0: header accept,*/*,application/xml,confirmed,substantive,yes
+com.azure:azure-storage-blob,12.10.2,12.11.1,write,minor,2021-05-14,request,0: header x-ms-version,2020-04-08,2020-06-12,confirmed,API version,no
+com.azure:azure-storage-blob,12.11.1,12.12.0,write,minor,2021-06-09,request,0: header x-ms-version,2020-06-12,2020-08-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.11.1,12.12.0,write,minor,2021-06-09,failure,reset: attempts,8 8 8 8 8 attempts; 44.06 s,4 4 4 4 4 attempts; 44.04 s,confirmed,failure,yes
+com.azure:azure-storage-blob,12.13.0,12.14.4,write,minor,2022-02-11,request,0: header x-ms-version,2020-08-04,2020-10-02,confirmed,API version,no
+com.azure:azure-storage-blob,12.14.4,12.15.0,write,minor,2022-03-09,request,0: header x-ms-version,2020-10-02,2021-04-10,confirmed,API version,no
+com.azure:azure-storage-blob,12.16.1,12.17.1,write,minor,2022-06-09,request,0: header x-ms-version,2021-04-10,2021-06-08,confirmed,API version,no
+com.azure:azure-storage-blob,12.17.1,12.18.0,write,minor,2022-07-07,request,0: header x-ms-version,2021-06-08,2021-08-06,confirmed,API version,no
+com.azure:azure-storage-blob,12.19.1,12.20.3,write,minor,2023-02-09,request,0: header x-ms-version,2021-08-06,2021-10-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.19.1,12.20.3,write,minor,2023-02-09,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.04 s,4 4 4 4 4 attempts; 44.12 s,confirmed,failure,yes
+com.azure:azure-storage-blob,12.20.3,12.21.1,write,minor,2023-03-18,request,0: header x-ms-version,2021-10-04,2021-12-02,confirmed,API version,no
+com.azure:azure-storage-blob,12.21.1,12.22.3,write,minor,2023-06-15,request,0: header x-ms-version,2021-12-02,2022-11-02,confirmed,API version,no
+com.azure:azure-storage-blob,12.22.3,12.23.1,write,minor,2023-08-22,request,0: header x-ms-version,2022-11-02,2023-01-03,confirmed,API version,no
+com.azure:azure-storage-blob,12.23.1,12.24.1,write,minor,2023-10-25,request,0: header x-ms-version,2023-01-03,2023-08-03,confirmed,API version,no
+com.azure:azure-storage-blob,12.24.1,12.25.4,write,minor,2024-04-24,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+com.azure:azure-storage-blob,12.25.4,12.26.1,write,minor,2024-06-07,request,0: header x-ms-version,2023-11-03,2024-05-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.26.1,12.27.1,write,minor,2024-08-25,request,0: header x-ms-version,2024-05-04,2024-08-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.27.1,12.28.1,write,minor,2024-10-09,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+com.azure:azure-storage-blob,12.28.1,12.29.1,write,minor,2025-03-04,request,0: header x-ms-version,2024-11-04,2025-01-05,confirmed,API version,no
+com.azure:azure-storage-blob,12.29.1,12.30.1,write,minor,2025-06-21,request,0: header x-ms-version,2025-01-05,2025-05-05,confirmed,API version,no
+com.azure:azure-storage-blob,12.30.1,12.31.3,write,minor,2025-09-26,request,0: header x-ms-version,2025-05-05,2025-07-05,confirmed,API version,no
+com.azure:azure-storage-blob,12.31.3,12.32.0,write,minor,2025-10-21,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+com.azure:azure-storage-blob,12.32.0,12.33.4,write,minor,2026-05-06,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+com.azure:azure-storage-blob,12.33.4,12.34.0,write,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+com.azure:azure-storage-blob,12.34.0,12.35.2,write,minor,2026-10-06,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+com.azure:azure-storage-blob,12.35.2,12.36.1,write,minor,2026-11-02,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,read,minor,2024-12-31,request,0: header authorization,None,Basic ZGVmYXVsdDph,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,read,minor,2024-12-31,request,0: header cache-control,no-cache,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,read,minor,2024-12-31,request,0: header pragma,no-cache,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,read,minor,2024-12-31,request,0: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,read,minor,2024-12-31,request,0: header x-clickhouse-key,a,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,read,minor,2024-12-31,request,0: header x-clickhouse-user,default,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,read,minor,2024-12-31,failure,reset: attempts,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,read,minor,2024-12-31,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.03 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,request,0: header accept,*/*,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,request,0: header accept-encoding,None,"deflate, gzip, x-gzip",confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,request,0: header content-type,text/plain; charset=UTF-8,text/plain,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,request,0: query bytes,extremes=0&query_id=UUID,query_id=UUID&wait_end_of_query=0&async_insert=0,confirmed,bytes only,no
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,request,0: query meaning async_insert,None,0,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,request,0: query meaning extremes,0,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,request,0: query meaning wait_end_of_query,None,0,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,failure,503: attempts,1 1 1 1 1 attempts; 0.01 s,2 2 2 2 2 attempts; 1.01 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.02 s,2 2 2 2 2 attempts; 2.02 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,read,minor,2025-05-16,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 30.03 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,read,minor,2026-08-25,request,0: header accept-encoding,"deflate, gzip, x-gzip",None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,read,minor,2026-08-25,request,0: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,read,minor,2026-08-25,request,0: query bytes,query_id=UUID&wait_end_of_query=0&async_insert=0,query_id=UUID&async_insert=0&wait_end_of_query=0,confirmed,bytes only,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,read,minor,2026-08-25,failure,503: attempts,2 2 2 2 2 attempts; 1.01 s,1 1 1 1 1 attempts; 0.02 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,read,minor,2026-08-25,failure,429_ra: attempts,2 2 2 2 2 attempts; 2.02 s,1 1 1 1 1 attempts; 0.02 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,read,minor,2026-08-17,request,0: header accept-encoding,"deflate, gzip, x-gzip",None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,read,minor,2026-08-17,request,0: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,read,minor,2026-08-17,request,0: query bytes,query_id=UUID&wait_end_of_query=0&async_insert=0,query_id=UUID,confirmed,bytes only,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,read,minor,2026-08-17,request,0: query meaning async_insert,0,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,read,minor,2026-08-17,request,0: query meaning wait_end_of_query,0,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,read,minor,2026-08-17,failure,503: attempts,2 2 2 2 2 attempts; 1.01 s,4 4 4 4 4 attempts; 0.02 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,read,minor,2026-08-17,failure,429_ra: attempts,2 2 2 2 2 attempts; 2.02 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,write,minor,2024-12-31,request,0: header authorization,None,Basic ZGVmYXVsdDph,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,write,minor,2024-12-31,request,0: header cache-control,no-cache,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,write,minor,2024-12-31,request,0: header pragma,no-cache,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,write,minor,2024-12-31,request,0: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,write,minor,2024-12-31,request,0: header x-clickhouse-key,a,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,write,minor,2024-12-31,request,0: header x-clickhouse-user,default,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,write,minor,2024-12-31,failure,reset: attempts,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.6.5,0.7.2,write,minor,2024-12-31,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.02 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,request,0: header accept,*/*,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,request,0: header accept-encoding,None,"deflate, gzip, x-gzip",confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,request,0: header content-type,text/plain; charset=UTF-8,text/plain,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,request,0: query bytes,extremes=0&query_id=UUID,query_id=UUID&wait_end_of_query=0&async_insert=0,confirmed,bytes only,no
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,request,0: query meaning async_insert,None,0,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,request,0: query meaning extremes,0,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,request,0: query meaning wait_end_of_query,None,0,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,failure,503: attempts,1 1 1 1 1 attempts; 0.01 s,2 2 2 2 2 attempts; 1.02 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.02 s,2 2 2 2 2 attempts; 2.03 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,write,minor,2025-05-16,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 30.02 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,write,minor,2026-08-25,request,0: header accept-encoding,"deflate, gzip, x-gzip",None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,write,minor,2026-08-25,request,0: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,write,minor,2026-08-25,request,0: query bytes,query_id=UUID&wait_end_of_query=0&async_insert=0,query_id=UUID&async_insert=0&wait_end_of_query=0,confirmed,bytes only,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,write,minor,2026-08-25,failure,503: attempts,2 2 2 2 2 attempts; 1.02 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.9.9,write,minor,2026-08-25,failure,429_ra: attempts,2 2 2 2 2 attempts; 2.03 s,1 1 1 1 1 attempts; 0.02 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,write,minor,2026-08-17,request,0: header accept-encoding,"deflate, gzip, x-gzip",None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,write,minor,2026-08-17,request,0: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,write,minor,2026-08-17,request,0: query bytes,query_id=UUID&wait_end_of_query=0&async_insert=0,query_id=UUID,confirmed,bytes only,no
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,write,minor,2026-08-17,request,0: query meaning async_insert,0,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,write,minor,2026-08-17,request,0: query meaning wait_end_of_query,0,None,confirmed,substantive,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,write,minor,2026-08-17,failure,503: attempts,2 2 2 2 2 attempts; 1.02 s,4 4 4 4 4 attempts; 0.02 s,confirmed,failure,yes
+com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,write,minor,2026-08-17,failure,429_ra: attempts,2 2 2 2 2 attempts; 2.03 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.cloudinary:cloudinary-http5,2.4.0,2.5.0,write,minor,2026-09-28,request,0: header content-type,multipart/form-data; boundary=B charset=UTF-8,multipart/form-data; charset=ISO-8859-1; boundary=B,confirmed,substantive,yes
+com.ctrip.framework.apollo:apollo-client,2.2.0,2.3.0,read,minor,2024-08-10,failure,503: attempts,6 6 6 6 6 attempts; 3.01 s,2 2 2 2 2 attempts; 1.01 s,confirmed,failure,yes
+com.ctrip.framework.apollo:apollo-client,2.2.0,2.3.0,read,minor,2024-08-10,failure,429_ra: attempts,6 6 6 6 6 attempts; 3.01 s,2 2 2 2 2 attempts; 1.01 s,confirmed,failure,yes
+com.ctrip.framework.apollo:apollo-client,2.2.0,2.3.0,read,minor,2024-08-10,failure,reset: attempts,12 12 12 12 12 attempts; 3.02 s,4 4 4 4 4 attempts; 1.01 s,confirmed,failure,yes
+com.ctrip.framework.apollo:apollo-client,2.2.0,2.3.0,read,minor,2024-08-10,failure,stall: attempts,6 6 6 6 6 attempts; 33.04 s,2 2 2 2 2 attempts; 11.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,read,major,2020-11-29,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 31.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,read,major,2020-11-29,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.01 s,6 6 6 6 6 attempts; 31.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,read,major,2020-11-29,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 31.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,read,major,2020-11-29,failure,stall: attempts,1 1 1 1 1 attempts; 5.01 s,6 6 6 6 6 attempts; 61.04 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,read,major,2020-11-29,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.01 s,2 2 2 2 2 attempts; 1.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,read,minor,2021-06-02,failure,503: attempts,6 6 6 6 6 attempts; 31.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,read,minor,2021-06-02,failure,429_ra: attempts,6 6 6 6 6 attempts; 31.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,read,minor,2021-06-02,failure,reset: attempts,6 6 6 6 6 attempts; 31.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,read,minor,2021-06-02,failure,stall: attempts,6 6 6 6 6 attempts; 61.04 s,1 1 1 1 1 attempts; 5.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,read,minor,2021-06-02,failure,once_reset: outcome,2 2 2 2 2 attempts; 1.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,write,major,2020-11-29,failure,503: attempts,1 1 1 1 1 attempts; 0.01 s,6 6 6 6 6 attempts; 31.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,write,major,2020-11-29,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.01 s,6 6 6 6 6 attempts; 31.02 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,write,major,2020-11-29,failure,reset: attempts,1 1 1 1 1 attempts; 0.01 s,6 6 6 6 6 attempts; 31.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,write,major,2020-11-29,failure,stall: attempts,1 1 1 1 1 attempts; 5.01 s,6 6 6 6 6 attempts; 61.04 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,write,major,2020-11-29,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 1.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,write,minor,2021-06-02,failure,503: attempts,6 6 6 6 6 attempts; 31.01 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,write,minor,2021-06-02,failure,429_ra: attempts,6 6 6 6 6 attempts; 31.02 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,write,minor,2021-06-02,failure,reset: attempts,6 6 6 6 6 attempts; 31.01 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,write,minor,2021-06-02,failure,stall: attempts,6 6 6 6 6 attempts; 61.04 s,1 1 1 1 1 attempts; 5.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.0.0,4.1.0,write,minor,2021-06-02,failure,once_reset: outcome,2 2 2 2 2 attempts; 1.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.github.binarywang:weixin-java-mp,4.7.0,4.8.0,write,minor,2026-01-03,request,1: header content-type,application/json; charset=utf-8,application/json; charset=UTF-8,confirmed,bytes only,no
+com.github.pengrad:java-telegram-bot-api,4.9.0,5.0.1,write,major,2020-11-29,request,0: body bytes,text=a&chat_id=1,chat_id=1&text=a,confirmed,bytes only,no
+com.google.cloud:google-cloud-bigquery,2.67.0,2.68.0,read,minor,2026-07-07,failure,503: attempts,1 1 1 1 1 attempts; 0.03 s,6 6 6 6 6 attempts; 6.1 s,confirmed,failure,yes
+com.google.cloud:google-cloud-storage,2.52.3,2.53.3,write,minor,2025-07-11,failure,reset: attempts,6 6 5 5 5 attempts; 49.92 s,5 5 5 5 5 attempts; 49.97 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.55.0,2.56.0,write,minor,2025-08-25,failure,reset: attempts,6 5 6 6 6 attempts; 49.97 s,6 6 5 5 5 attempts; 49.96 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.57.0,2.58.1,write,minor,2025-10-06,failure,reset: attempts,5 5 6 5 5 attempts; 49.95 s,6 6 6 6 5 attempts; 49.94 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.62.1,2.63.0,write,minor,2026-02-13,failure,reset: attempts,6 5 5 6 6 attempts; 49.95 s,5 6 6 6 5 attempts; 49.94 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.64.1,2.66.0,write,minor,2026-04-13,failure,reset: attempts,6 5 6 6 6 attempts; 49.96 s,5 6 6 6 5 attempts; 49.96 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.67.0,2.68.0,write,minor,2026-05-06,failure,reset: attempts,5 6 5 5 6 attempts; 49.96 s,5 6 5 5 5 attempts; 49.96 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.69.0,2.70.0,write,minor,2026-07-07,failure,reset: attempts,6 6 5 6 6 attempts; 49.96 s,6 6 6 6 5 attempts; 49.95 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.71.0,2.72.0,write,minor,2026-08-24,failure,reset: attempts,6 6 6 6 5 attempts; 49.95 s,6 5 5 5 5 attempts; 49.96 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.76.0,2.77.0,write,minor,2026-11-05,failure,reset: attempts,5 5 5 6 6 attempts; 49.92 s,6 6 5 5 5 attempts; 49.96 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.78.0,2.79.0,write,minor,2026-11-17,failure,reset: attempts,5 5 6 5 5 attempts; 49.93 s,5 5 6 6 5 attempts; 49.91 s,not confirmed,failure,no
+com.google.cloud:google-cloud-storage,2.80.0,2.81.0,write,minor,2026-12-12,failure,reset: attempts,5 6 5 5 5 attempts; 49.94 s,5 5 5 5 5 attempts; 49.94 s,not confirmed,failure,no
+com.google.genai:google-genai,1.80.0,2.0.0,read,major,2026-11-06,request,0: path,/v1beta/models/m,/v1/models/m,confirmed,API version,no
+com.google.genai:google-genai,1.80.0,2.0.0,write,major,2026-11-06,request,0: path,/v1beta/models/m:generateContent,/v1/models/m:generateContent,confirmed,API version,no
+com.influxdb:influxdb-client-java,6.7.0,6.8.0,write,minor,2023-03-29,request,0: header content-encoding,identity,None,confirmed,substantive,yes
+com.konghq:unirest-java-core,4.3.2,4.4.12,read,minor,2025-07-09,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 9.98 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+com.konghq:unirest-java-core,4.3.2,4.4.12,write,minor,2025-07-09,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 9.96 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+com.mailjet:mailjet-client,4.4.0,4.5.0,read,minor,2020-05-01,failure,stall: waiting limit,1 1 1 1 1 attempts; 8.02 s,1 1 1 1 1 attempts; 0.03 s,confirmed,failure,yes
+com.mailjet:mailjet-client,4.5.0,4.6.0,read,minor,2020-11-02,failure,stall: waiting limit,1 1 1 1 1 attempts; 0.03 s,1 1 1 1 1 attempts; 8.02 s,confirmed,failure,yes
+com.mailjet:mailjet-client,4.6.0,5.0.0,read,major,2020-12-07,request,0: header accept-charset,UTF-8,None,confirmed,HTTP library,no
+com.mailjet:mailjet-client,4.6.0,5.0.0,read,major,2020-12-07,request,0: header accept-encoding,None,gzip,confirmed,HTTP library,no
+com.mailjet:mailjet-client,4.6.0,5.0.0,read,major,2020-12-07,failure,reset: attempts,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.mailjet:mailjet-client,4.6.0,5.0.0,read,major,2020-12-07,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.mailjet:mailjet-client,4.4.0,4.5.0,write,minor,2020-05-01,failure,stall: waiting limit,1 1 1 1 1 attempts; 8.02 s,1 1 1 1 1 attempts; 0.02 s,confirmed,failure,yes
+com.mailjet:mailjet-client,4.5.0,4.6.0,write,minor,2020-11-02,failure,stall: waiting limit,1 1 1 1 1 attempts; 0.02 s,1 1 1 1 1 attempts; 8.02 s,confirmed,failure,yes
+com.mailjet:mailjet-client,4.6.0,5.0.0,write,major,2020-12-07,request,0: header accept-charset,UTF-8,None,confirmed,HTTP library,no
+com.mailjet:mailjet-client,4.6.0,5.0.0,write,major,2020-12-07,request,0: header accept-encoding,None,gzip,confirmed,HTTP library,no
+com.mailjet:mailjet-client,4.6.0,5.0.0,write,major,2020-12-07,failure,reset: attempts,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.mailjet:mailjet-client,4.6.0,5.0.0,write,major,2020-12-07,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+com.maxmind.geoip2:geoip2,2.16.1,3.0.2,read,major,2022-10-31,request,0: header accept-encoding,"deflate, gzip",None,confirmed,HTTP library,no
+com.maxmind.geoip2:geoip2,2.16.1,3.0.2,read,major,2022-10-31,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+com.maxmind.geoip2:geoip2,2.16.1,3.0.2,read,major,2022-10-31,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+com.maxmind.geoip2:geoip2,2.16.1,3.0.2,read,major,2022-10-31,failure,reset: attempts,4 4 4 4 4 attempts; 0.01 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+com.maxmind.geoip2:geoip2,5.0.2,5.1.0,read,minor,2026-05-12,failure,reset: attempts,2 2 2 2 2 attempts; 0.0 s,4 4 4 4 4 attempts; 0.01 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.8.0,7.9.5,read,minor,2022-03-28,request,0: header authorization,QBox,Qiniu,confirmed,substantive,yes
+com.qiniu:qiniu-java-sdk,7.8.0,7.9.5,read,minor,2022-03-28,request,0: header content-type,None,application/x-www-form-urlencoded,confirmed,substantive,yes
+com.qiniu:qiniu-java-sdk,7.8.0,7.9.5,read,minor,2022-03-28,request,0: method,GET,POST,confirmed,substantive,yes
+com.qiniu:qiniu-java-sdk,7.10.4,7.11.0,read,minor,2022-06-10,request,0: header x-qiniu-date,None,TIME,confirmed,substantive,yes
+com.qiniu:qiniu-java-sdk,7.11.0,7.12.1,write,minor,2022-12-08,failure,503: attempts,1 1 1 1 1 attempts; 0.01 s,5 5 5 5 5 attempts; 0.02 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.11.0,7.12.1,write,minor,2022-12-08,failure,reset: attempts,1 1 1 1 1 attempts; 0.01 s,5 5 5 5 5 attempts; 0.01 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.11.0,7.12.1,write,minor,2022-12-08,failure,stall: attempts,1 1 1 1 1 attempts; 30.01 s,5 5 5 5 5 attempts; 150.01 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.11.0,7.12.1,write,minor,2022-12-08,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.01 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,write,minor,2023-08-02,request,0: header x-qiniu-date,None,TIME,confirmed,substantive,yes
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,write,minor,2023-08-02,failure,503: attempts,5 5 5 5 5 attempts; 0.02 s,1 1 1 1 1 attempts; 0.31 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,write,minor,2023-08-02,failure,reset: attempts,5 5 5 5 5 attempts; 0.01 s,1 1 1 1 1 attempts; 0.31 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,write,minor,2023-08-02,failure,stall: attempts,5 5 5 5 5 attempts; 150.01 s,1 1 1 1 1 attempts; 30.31 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.13.1,7.14.0,write,minor,2023-08-02,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,1 1 1 1 1 attempts; 0.31 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.15.1,7.16.0,write,minor,2024-09-13,failure,503: attempts,1 1 1 1 1 attempts; 0.31 s,2 2 2 2 2 attempts; 0.31 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.15.1,7.16.0,write,minor,2024-09-13,failure,reset: attempts,1 1 1 1 1 attempts; 0.31 s,2 2 2 2 2 attempts; 0.31 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.15.1,7.16.0,write,minor,2024-09-13,failure,stall: attempts,1 1 1 1 1 attempts; 30.31 s,2 2 2 2 2 attempts; 60.31 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.15.1,7.16.0,write,minor,2024-09-13,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.31 s,2 2 2 2 2 attempts; 0.3 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.16.0,7.17.0,write,minor,2024-10-31,failure,503: attempts,2 2 2 2 2 attempts; 0.31 s,4 4 4 4 4 attempts; 0.92 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.16.0,7.17.0,write,minor,2024-10-31,failure,reset: attempts,2 2 2 2 2 attempts; 0.31 s,4 4 4 4 4 attempts; 0.91 s,confirmed,failure,yes
+com.qiniu:qiniu-java-sdk,7.16.0,7.17.0,write,minor,2024-10-31,failure,stall: attempts,2 2 2 2 2 attempts; 60.31 s,4 4 4 4 4 attempts; 120.91 s,confirmed,failure,yes
+com.restfb:restfb,2024.3.0,2024.4.0,read,minor,2024-05-28,request,0: path,/v19.0/me,/v20.0/me,confirmed,API version,no
+com.restfb:restfb,2024.13.0,2024.14.0,read,minor,2024-10-04,request,0: path,/v20.0/me,/v21.0/me,confirmed,API version,no
+com.restfb:restfb,2024.16.0,2025.1.0,read,major,2025-01-29,request,0: path,/v21.0/me,/v22.0/me,confirmed,API version,no
+com.restfb:restfb,2025.11.0,2025.12.0,read,minor,2025-06-03,request,0: path,/v22.0/me,/v23.0/me,confirmed,API version,no
+com.restfb:restfb,2025.14.0,2025.15.0,read,minor,2025-10-20,request,0: path,/v23.0/me,/v24.0/me,confirmed,API version,no
+com.restfb:restfb,2025.15.0,2026.1.0,read,major,2026-02-19,request,0: header accept,*/*,None,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,read,major,2026-02-19,request,0: header cache-control,no-cache,None,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,read,major,2026-02-19,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,read,major,2026-02-19,request,0: header pragma,no-cache,None,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,read,major,2026-02-19,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,read,major,2026-02-19,request,0: path,/v24.0/me,/v25.0/me,confirmed,API version,no
+com.restfb:restfb,2026.8.0,2026.9.0,read,minor,2026-08-13,request,0: path,/v25.0/me,/v26.0/me,confirmed,API version,no
+com.restfb:restfb,2026.9.0,2026.10.0,read,minor,2026-11-23,request,0: path,/v26.0/me,/v27.0/me,confirmed,API version,no
+com.restfb:restfb,2024.3.0,2024.4.0,write,minor,2024-05-28,request,0: path,/v19.0/me/feed,/v20.0/me/feed,confirmed,API version,no
+com.restfb:restfb,2024.13.0,2024.14.0,write,minor,2024-10-04,request,0: path,/v20.0/me/feed,/v21.0/me/feed,confirmed,API version,no
+com.restfb:restfb,2024.16.0,2025.1.0,write,major,2025-01-29,request,0: path,/v21.0/me/feed,/v22.0/me/feed,confirmed,API version,no
+com.restfb:restfb,2025.11.0,2025.12.0,write,minor,2025-06-03,request,0: path,/v22.0/me/feed,/v23.0/me/feed,confirmed,API version,no
+com.restfb:restfb,2025.14.0,2025.15.0,write,minor,2025-10-20,request,0: path,/v23.0/me/feed,/v24.0/me/feed,confirmed,API version,no
+com.restfb:restfb,2025.15.0,2026.1.0,write,major,2026-02-19,request,0: header accept,*/*,None,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,write,major,2026-02-19,request,0: header cache-control,no-cache,None,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,write,major,2026-02-19,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,write,major,2026-02-19,request,0: header pragma,no-cache,None,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,write,major,2026-02-19,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+com.restfb:restfb,2025.15.0,2026.1.0,write,major,2026-02-19,request,0: path,/v24.0/me/feed,/v25.0/me/feed,confirmed,API version,no
+com.restfb:restfb,2025.15.0,2026.1.0,write,major,2026-02-19,failure,reset: attempts,2 2 2 2 2 attempts; 0.03 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+com.restfb:restfb,2025.15.0,2026.1.0,write,major,2026-02-19,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.03 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+com.restfb:restfb,2026.8.0,2026.9.0,write,minor,2026-08-13,request,0: path,/v25.0/me/feed,/v26.0/me/feed,confirmed,API version,no
+com.restfb:restfb,2026.9.0,2026.10.0,write,minor,2026-11-23,request,0: path,/v26.0/me/feed,/v27.0/me/feed,confirmed,API version,no
+com.stripe:stripe-java,26.12.0,27.0.0,read,major,2024-10-01,request,0: header stripe-version,2024-06-20,2024-09-30.acacia,confirmed,API version,no
+com.stripe:stripe-java,26.12.0,27.0.0,read,major,2024-10-01,failure,503: attempts,1 1 1 1 1 attempts; 0.12 s,3 3 3 3 3 attempts; 1.45 s,confirmed,failure,yes
+com.stripe:stripe-java,26.12.0,27.0.0,read,major,2024-10-01,failure,stall: attempts,1 1 1 1 1 attempts; 80.09 s,3 3 3 3 3 attempts; 241.59 s,confirmed,failure,yes
+com.stripe:stripe-java,27.1.2,28.0.1,read,major,2024-11-07,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.0.1,28.1.0,read,minor,2024-11-22,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.1.0,28.2.0,read,minor,2024-12-18,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.2.0,28.3.1,read,minor,2025-02-07,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.3.1,28.4.0,read,minor,2025-02-24,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.4.0,29.0.0,read,major,2025-04-01,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil,confirmed,API version,no
+com.stripe:stripe-java,29.0.0,29.1.0,read,minor,2025-04-30,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil,confirmed,API version,no
+com.stripe:stripe-java,29.1.0,29.2.0,read,minor,2025-05-28,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil,confirmed,API version,no
+com.stripe:stripe-java,29.2.0,29.3.0,read,minor,2025-07-01,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil,confirmed,API version,no
+com.stripe:stripe-java,29.3.0,29.4.0,read,minor,2025-07-30,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil,confirmed,API version,no
+com.stripe:stripe-java,29.4.0,29.5.0,read,minor,2025-08-27,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil,confirmed,API version,no
+com.stripe:stripe-java,29.5.0,30.0.0,read,major,2025-09-30,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover,confirmed,API version,no
+com.stripe:stripe-java,30.0.0,30.1.0,read,minor,2025-10-29,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover,confirmed,API version,no
+com.stripe:stripe-java,30.2.0,31.0.0,read,major,2025-11-18,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover,confirmed,API version,no
+com.stripe:stripe-java,31.0.0,31.1.0,read,minor,2025-12-16,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover,confirmed,API version,no
+com.stripe:stripe-java,31.2.0,31.3.0,read,minor,2026-01-28,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover,confirmed,API version,no
+com.stripe:stripe-java,31.3.0,31.4.1,read,minor,2026-03-06,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover,confirmed,API version,no
+com.stripe:stripe-java,31.4.1,32.0.0,read,major,2026-03-26,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia,confirmed,API version,no
+com.stripe:stripe-java,32.0.0,32.1.0,read,minor,2026-04-24,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia,confirmed,API version,no
+com.stripe:stripe-java,32.1.0,32.2.0,read,minor,2026-06-01,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia,confirmed,API version,no
+com.stripe:stripe-java,33.0.0,33.1.1,read,minor,2026-07-16,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia,confirmed,API version,no
+com.stripe:stripe-java,33.1.1,33.2.0,read,minor,2026-07-29,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia,confirmed,API version,no
+com.stripe:stripe-java,33.3.0,33.4.2,read,minor,2026-09-09,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia,confirmed,API version,no
+com.stripe:stripe-java,33.4.2,34.0.0,read,major,2026-10-01,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive,confirmed,API version,no
+com.stripe:stripe-java,34.0.0,34.1.0,read,minor,2026-10-29,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive,confirmed,API version,no
+com.stripe:stripe-java,34.1.0,34.2.0,read,minor,2026-11-19,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive,confirmed,API version,no
+com.stripe:stripe-java,34.2.0,35.0.0,read,major,2026-12-17,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive,confirmed,API version,no
+com.stripe:stripe-java,26.12.0,27.0.0,write,major,2024-10-01,request,0: header stripe-version,2024-06-20,2024-09-30.acacia,confirmed,API version,no
+com.stripe:stripe-java,26.12.0,27.0.0,write,major,2024-10-01,failure,503: attempts,1 1 1 1 1 attempts; 0.1 s,3 3 3 3 3 attempts; 1.6 s,confirmed,failure,yes
+com.stripe:stripe-java,26.12.0,27.0.0,write,major,2024-10-01,failure,stall: attempts,1 1 1 1 1 attempts; 80.09 s,3 3 3 3 3 attempts; 241.72 s,confirmed,failure,yes
+com.stripe:stripe-java,27.1.2,28.0.1,write,major,2024-11-07,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.0.1,28.1.0,write,minor,2024-11-22,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.1.0,28.2.0,write,minor,2024-12-18,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.2.0,28.3.1,write,minor,2025-02-07,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.3.1,28.4.0,write,minor,2025-02-24,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia,confirmed,API version,no
+com.stripe:stripe-java,28.4.0,29.0.0,write,major,2025-04-01,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil,confirmed,API version,no
+com.stripe:stripe-java,29.0.0,29.1.0,write,minor,2025-04-30,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil,confirmed,API version,no
+com.stripe:stripe-java,29.1.0,29.2.0,write,minor,2025-05-28,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil,confirmed,API version,no
+com.stripe:stripe-java,29.2.0,29.3.0,write,minor,2025-07-01,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil,confirmed,API version,no
+com.stripe:stripe-java,29.3.0,29.4.0,write,minor,2025-07-30,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil,confirmed,API version,no
+com.stripe:stripe-java,29.4.0,29.5.0,write,minor,2025-08-27,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil,confirmed,API version,no
+com.stripe:stripe-java,29.5.0,30.0.0,write,major,2025-09-30,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover,confirmed,API version,no
+com.stripe:stripe-java,30.0.0,30.1.0,write,minor,2025-10-29,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover,confirmed,API version,no
+com.stripe:stripe-java,30.2.0,31.0.0,write,major,2025-11-18,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover,confirmed,API version,no
+com.stripe:stripe-java,31.0.0,31.1.0,write,minor,2025-12-16,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover,confirmed,API version,no
+com.stripe:stripe-java,31.2.0,31.3.0,write,minor,2026-01-28,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover,confirmed,API version,no
+com.stripe:stripe-java,31.3.0,31.4.1,write,minor,2026-03-06,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover,confirmed,API version,no
+com.stripe:stripe-java,31.4.1,32.0.0,write,major,2026-03-26,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia,confirmed,API version,no
+com.stripe:stripe-java,32.0.0,32.1.0,write,minor,2026-04-24,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia,confirmed,API version,no
+com.stripe:stripe-java,32.1.0,32.2.0,write,minor,2026-06-01,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia,confirmed,API version,no
+com.stripe:stripe-java,33.0.0,33.1.1,write,minor,2026-07-16,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia,confirmed,API version,no
+com.stripe:stripe-java,33.1.1,33.2.0,write,minor,2026-07-29,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia,confirmed,API version,no
+com.stripe:stripe-java,33.3.0,33.4.2,write,minor,2026-09-09,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia,confirmed,API version,no
+com.stripe:stripe-java,33.4.2,34.0.0,write,major,2026-10-01,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive,confirmed,API version,no
+com.stripe:stripe-java,34.0.0,34.1.0,write,minor,2026-10-29,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive,confirmed,API version,no
+com.stripe:stripe-java,34.1.0,34.2.0,write,minor,2026-11-19,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive,confirmed,API version,no
+com.stripe:stripe-java,34.2.0,35.0.0,write,major,2026-12-17,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive,confirmed,API version,no
+dev.langchain4j:langchain4j-ollama,0.32.0,0.33.0,write,minor,2024-07-24,request,0: body bytes,"{""model"":""m"",""messages"":[{""role"":""USER"",""content"":""a""}],""options"":{},""stream"":false}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : { },
+  ""stream"" : false
+}",confirmed,bytes only,no
+dev.langchain4j:langchain4j-ollama,0.32.0,0.33.0,write,minor,2024-07-24,request,0: body meaning $.messages[0].role,"""USER""","""user""",confirmed,substantive,yes
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,write,major,2026-06-15,request,0: body bytes,"{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : { },
+  ""stream"" : false
+}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : {
+    ""stop"" : [ ]
+  },
+  ""stream"" : false,
+  ""tools"" : [ ]
+}",confirmed,bytes only,no
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,write,major,2026-06-15,request,0: body meaning $.options,{},None,confirmed,substantive,yes
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,write,major,2026-06-15,request,0: body meaning $.options.stop,None,[],confirmed,substantive,yes
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,write,major,2026-06-15,request,0: body meaning $.tools,None,[],confirmed,substantive,yes
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,write,major,2026-06-15,request,0: header accept-encoding,gzip,None,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,write,major,2026-06-15,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,write,major,2026-06-15,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,write,major,2025-08-07,request,0: body bytes,"{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : { },
+  ""stream"" : false
+}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""options"" : {
+    ""stop"" : [ ]
+  },
+  ""stream"" : false,
+  ""tools"" : [ ]
+}",confirmed,bytes only,no
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,write,major,2025-08-07,request,0: body meaning $.options,{},None,confirmed,substantive,yes
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,write,major,2025-08-07,request,0: body meaning $.options.stop,None,[],confirmed,substantive,yes
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,write,major,2025-08-07,request,0: body meaning $.tools,None,[],confirmed,substantive,yes
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,write,major,2025-08-07,request,0: header accept-encoding,gzip,None,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,write,major,2025-08-07,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-ollama,0.36.2,1.3.0,write,major,2025-08-07,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-ollama,1.22.0,1.23.0,write,minor,2026-10-28,request,0: header http2-settings,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,None,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-ollama,1.22.0,1.23.0,write,minor,2026-10-28,request,0: header upgrade,h2c,None,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-open-ai,0.23.0,0.24.0,write,minor,2023-11-12,request,0: body bytes,"{""model"":""m"",""messages"":[{""role"":""user"",""content"":""a""}],""temperature"":0.7}","{
+  ""model"": ""m"",
+  ""messages"": [
+    {
+      ""role"": ""user"",
+      ""content"": ""a""
+    }
+  ],
+  ""temperature"": 0.7
+}",confirmed,bytes only,no
+dev.langchain4j:langchain4j-open-ai,0.23.0,0.24.0,write,minor,2023-11-12,failure,stall: waiting limit,3 3 3 3 3 attempts; 31.98 s,3 3 3 3 3 attempts; 181.99 s,confirmed,failure,yes
+dev.langchain4j:langchain4j-open-ai,0.33.0,0.34.0,write,minor,2024-09-05,request,0: body bytes,"{
+  ""model"": ""m"",
+  ""messages"": [
+    {
+      ""role"": ""user"",
+      ""content"": ""a""
+    }
+  ],
+  ""temperature"": 0.7
+}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""temperature"" : 0.7
+}",confirmed,bytes only,no
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,write,major,2025-05-20,request,0: body bytes,"{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""temperature"" : 0.7
+}","{
+  ""model"" : ""m"",
+  ""messages"" : [ {
+    ""role"" : ""user"",
+    ""content"" : ""a""
+  } ],
+  ""stream"" : false
+}",confirmed,bytes only,no
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,write,major,2025-05-20,request,0: body meaning $.stream,None,false,confirmed,substantive,yes
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,write,major,2025-05-20,request,0: body meaning $.temperature,0.7,None,confirmed,substantive,yes
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,write,major,2025-05-20,request,0: header accept-encoding,gzip,None,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,write,major,2025-05-20,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.1,write,major,2025-05-20,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-open-ai,1.22.0,1.23.0,write,minor,2026-10-28,request,0: header http2-settings,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,None,confirmed,HTTP library,no
+dev.langchain4j:langchain4j-open-ai,1.22.0,1.23.0,write,minor,2026-10-28,request,0: header upgrade,h2c,None,confirmed,HTTP library,no
+io.fabric8:kubernetes-client,6.4.1,6.5.1,read,minor,2023-03-20,failure,503: attempts,1 1 1 1 1 attempts; 0.1 s,9 9 9 9 9 attempts; 15.0 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.5.1,6.6.2,read,minor,2023-05-15,failure,reset: attempts,1 1 1 1 1 attempts; 0.01 s,11 11 11 11 11 attempts; 19.13 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.5.1,6.6.2,read,minor,2023-05-15,failure,stall: attempts,1 1 1 1 1 attempts; 10.02 s,11 11 11 11 11 attempts; 129.13 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.5.1,6.6.2,read,minor,2023-05-15,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.01 s,2 2 2 2 2 attempts; 0.18 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.6.2,6.7.2,read,minor,2023-06-15,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.07 s,11 11 11 11 11 attempts; 19.19 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.12.1,7.0.1,read,major,2024-12-18,request,0: header accept-encoding,gzip,None,confirmed,HTTP library,no
+io.fabric8:kubernetes-client,6.12.1,7.0.1,read,major,2024-12-18,failure,stall: attempts,11 11 11 11 11 attempts; 129.12 s,1 1 1 1 1 attempts; 9.99 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.4.1,6.5.1,write,minor,2023-03-20,failure,503: attempts,1 1 1 1 1 attempts; 0.04 s,9 9 9 9 9 attempts; 15.0 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.5.1,6.6.2,write,minor,2023-05-15,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,11 11 11 11 11 attempts; 19.13 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.5.1,6.6.2,write,minor,2023-05-15,failure,stall: attempts,1 1 1 1 1 attempts; 10.01 s,11 11 11 11 11 attempts; 129.14 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.5.1,6.6.2,write,minor,2023-05-15,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.15 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.6.2,6.7.2,write,minor,2023-06-15,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.04 s,11 11 11 11 11 attempts; 19.17 s,confirmed,failure,yes
+io.fabric8:kubernetes-client,6.12.1,7.0.1,write,major,2024-12-18,request,0: header accept-encoding,gzip,None,confirmed,HTTP library,no
+io.fabric8:kubernetes-client,6.12.1,7.0.1,write,major,2024-12-18,request,0: header content-type,application/json; charset=utf-8,application/json,confirmed,substantive,yes
+io.fabric8:kubernetes-client,6.12.1,7.0.1,write,major,2024-12-18,failure,stall: attempts,11 11 11 11 11 attempts; 129.11 s,1 1 1 1 1 attempts; 10.0 s,confirmed,failure,yes
+io.ktor:ktor-client-cio-jvm,3.1.3,3.4.5,read,minor,2026-12-17,request,0: header accept-charset,UTF-8,None,confirmed,HTTP library,no
+io.ktor:ktor-client-cio-jvm,3.1.3,3.5.4,read,minor,2026-12-17,request,0: header accept-charset,UTF-8,None,confirmed,HTTP library,no
+io.ktor:ktor-client-cio-jvm,3.1.3,3.6.3,read,minor,2026-12-17,request,0: header accept-charset,UTF-8,None,confirmed,HTTP library,no
+io.ktor:ktor-client-cio-jvm,3.1.3,3.4.5,write,minor,2026-12-17,request,0: header accept-charset,UTF-8,None,confirmed,HTTP library,no
+io.ktor:ktor-client-cio-jvm,3.1.3,3.5.4,write,minor,2026-12-17,request,0: header accept-charset,UTF-8,None,confirmed,HTTP library,no
+io.ktor:ktor-client-cio-jvm,3.1.3,3.6.3,write,minor,2026-12-17,request,0: header accept-charset,UTF-8,None,confirmed,HTTP library,no
+io.kubernetes:client-java,18.0.1,20.0.1,read,major,2024-03-13,request,0: header content-type,application/json,None,confirmed,substantive,yes
+io.kubernetes:client-java,18.0.1,20.0.1,write,major,2024-03-13,request,0: body bytes,"{""metadata"":{""name"":""a""}}","{""metadata"":{""annotations"":{},""labels"":{},""name"":""a""}}",confirmed,bytes only,no
+io.kubernetes:client-java,18.0.1,20.0.1,write,major,2024-03-13,request,0: body meaning $.metadata.annotations,None,{},confirmed,substantive,yes
+io.kubernetes:client-java,18.0.1,20.0.1,write,major,2024-03-13,request,0: body meaning $.metadata.labels,None,{},confirmed,substantive,yes
+io.kubernetes:client-java,21.0.2,22.0.1,write,major,2025-02-11,request,0: body bytes,"{""metadata"":{""annotations"":{},""labels"":{},""name"":""a""}}","{""metadata"":{""annotations"":{},""finalizers"":[],""labels"":{},""name"":""a"",""ownerReferences"":[]}}",confirmed,bytes only,no
+io.kubernetes:client-java,21.0.2,22.0.1,write,major,2025-02-11,request,0: body meaning $.metadata.finalizers,None,[],confirmed,substantive,yes
+io.kubernetes:client-java,21.0.2,22.0.1,write,major,2025-02-11,request,0: body meaning $.metadata.ownerReferences,None,[],confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,0: body bytes,a,3,confirmed,bytes only,no
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,0: body meaning,a,None,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,0: body meaning $,None,3,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,0: method,GET,HELLO,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,1: body bytes,None,a,confirmed,bytes only,no
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,1: body meaning,None,a,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,1: method,None,GET,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,1: path,None,,confirmed,HTTP library,no
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,1: query bytes,None,,confirmed,bytes only,no
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,read,major,2022-01-11,request,number of requests,1,2,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,read,major,2026-05-15,request,1: body bytes,a,MAINT_NOTIFICATIONS on moving-endpoint-type internal-ip,confirmed,bytes only,no
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,read,major,2026-05-15,request,1: body meaning,a,MAINT_NOTIFICATIONS on moving-endpoint-type internal-ip,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,read,major,2026-05-15,request,1: method,GET,CLIENT,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,read,major,2026-05-15,request,2: body bytes,None,a,confirmed,bytes only,no
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,read,major,2026-05-15,request,2: body meaning,None,a,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,read,major,2026-05-15,request,2: method,None,GET,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,read,major,2026-05-15,request,2: path,None,,confirmed,HTTP library,no
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,read,major,2026-05-15,request,2: query bytes,None,,confirmed,bytes only,no
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,read,major,2026-05-15,request,number of requests,2,3,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,0: body bytes,a,3,confirmed,bytes only,no
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,0: body meaning,a,None,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,0: body meaning $,None,3,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,0: method,INCR,HELLO,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,1: body bytes,None,a,confirmed,bytes only,no
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,1: body meaning,None,a,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,1: method,None,INCR,confirmed,substantive,yes
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,1: path,None,,confirmed,HTTP library,no
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,1: query bytes,None,,confirmed,bytes only,no
+io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,write,major,2022-01-11,request,number of requests,1,2,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,write,major,2026-05-15,request,1: body bytes,a,MAINT_NOTIFICATIONS on moving-endpoint-type internal-ip,confirmed,bytes only,no
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,write,major,2026-05-15,request,1: body meaning,a,MAINT_NOTIFICATIONS on moving-endpoint-type internal-ip,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,write,major,2026-05-15,request,1: method,INCR,CLIENT,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,write,major,2026-05-15,request,2: body bytes,None,a,confirmed,bytes only,no
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,write,major,2026-05-15,request,2: body meaning,None,a,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,write,major,2026-05-15,request,2: method,None,INCR,confirmed,substantive,yes
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,write,major,2026-05-15,request,2: path,None,,confirmed,HTTP library,no
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,write,major,2026-05-15,request,2: query bytes,None,,confirmed,bytes only,no
+io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.3.RELEASE,write,major,2026-05-15,request,number of requests,2,3,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,read,major,2020-04-21,request,0: header content-md5,None,1B2M2Y8AsgTpgAmY7PhCfg==,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,read,minor,2020-09-24,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 300.01 s,confirmed,failure,yes
+io.minio:minio,8.6.0,9.0.4,read,major,2026-10-30,failure,503: attempts,1 1 1 1 1 attempts; 0.01 s,5 5 5 5 5 attempts; 1.52 s,confirmed,failure,yes
+io.minio:minio,8.6.0,9.0.4,read,major,2026-10-30,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.02 s,5 5 5 5 5 attempts; 1.16 s,confirmed,failure,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: body bytes,"1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+
+",,confirmed,bytes only,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: body meaning,"1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+
+",,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: header accept-encoding,gzip,identity,confirmed,HTTP library,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: header content-encoding,aws-chunked,None,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: header content-md5,None,1B2M2Y8AsgTpgAmY7PhCfg==,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: header content-type,text/plain,application/octet-stream,confirmed,our program,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: header x-amz-content-sha256,STREAMING-AWS4-HMAC-SHA256-PAYLOAD,UUIDUUID,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: header x-amz-decoded-content-length,1,None,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: method,PUT,POST,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: query bytes,,uploads=,confirmed,bytes only,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,0: query meaning uploads,None,,confirmed,HTTP library,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: body bytes,None,a,confirmed,bytes only,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: body meaning,None,a,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: header accept-encoding,None,identity,confirmed,HTTP library,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: header authorization,None,AWS4-HMAC-SHA256,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: header content-md5,None,DMF1ucDxtqgxw5niaXcmYQ==,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: header content-type,None,application/octet-stream,confirmed,our program,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: header x-amz-content-sha256,None,UUIDUUID,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: header x-amz-date,None,TIME,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: method,None,PUT,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: path,None,/bucket/k,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: query bytes,None,uploadId=u&partNumber=1,confirmed,bytes only,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: query meaning partNumber,None,1,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,1: query meaning uploadId,None,u,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: body bytes,None,"<CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part><PartNumber>1</PartNumber><ETag>a</ETag></Part></CompleteMultipartUpload>",confirmed,bytes only,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: body meaning,None,"<CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part><PartNumber>1</PartNumber><ETag>a</ETag></Part></CompleteMultipartUpload>",confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: header accept-encoding,None,identity,confirmed,HTTP library,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: header authorization,None,AWS4-HMAC-SHA256,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: header content-md5,None,SRwj0AteatVDuLbOe/rJ7w==,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: header content-type,None,application/octet-stream,confirmed,our program,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: header x-amz-content-sha256,None,UUIDUUID,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: header x-amz-date,None,TIME,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: method,None,POST,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: path,None,/bucket/k,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: query bytes,None,uploadId=u,confirmed,bytes only,no
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,2: query meaning uploadId,None,u,confirmed,substantive,yes
+io.minio:minio,6.0.13,7.0.2,write,major,2020-04-21,request,number of requests,1,3,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,0: body bytes,,a,confirmed,bytes only,no
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,0: body meaning,,a,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,0: header content-md5,1B2M2Y8AsgTpgAmY7PhCfg==,DMF1ucDxtqgxw5niaXcmYQ==,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,0: method,POST,PUT,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,0: query bytes,uploads=,,confirmed,bytes only,no
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,0: query meaning uploads,,None,confirmed,HTTP library,no
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: body bytes,a,None,confirmed,bytes only,no
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: body meaning,a,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: header accept-encoding,identity,None,confirmed,HTTP library,no
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: header authorization,AWS4-HMAC-SHA256,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: header content-md5,DMF1ucDxtqgxw5niaXcmYQ==,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: header content-type,application/octet-stream,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: header x-amz-content-sha256,UUIDUUID,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: header x-amz-date,TIME,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: method,PUT,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: path,/bucket/k,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: query bytes,uploadId=u&partNumber=1,None,confirmed,bytes only,no
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: query meaning partNumber,1,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,1: query meaning uploadId,u,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: body bytes,"<CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part><PartNumber>1</PartNumber><ETag>a</ETag></Part></CompleteMultipartUpload>",None,confirmed,bytes only,no
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: body meaning,"<CompleteMultipartUpload xmlns=""http://s3.amazonaws.com/doc/2006-03-01/""><Part><PartNumber>1</PartNumber><ETag>a</ETag></Part></CompleteMultipartUpload>",None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: header accept-encoding,identity,None,confirmed,HTTP library,no
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: header authorization,AWS4-HMAC-SHA256,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: header content-md5,SRwj0AteatVDuLbOe/rJ7w==,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: header content-type,application/octet-stream,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: header x-amz-content-sha256,UUIDUUID,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: header x-amz-date,TIME,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: method,POST,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: path,/bucket/k,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: query bytes,uploadId=u,None,confirmed,bytes only,no
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,2: query meaning uploadId,u,None,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,request,number of requests,3,1,confirmed,substantive,yes
+io.minio:minio,7.0.2,7.1.4,write,minor,2020-09-24,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 300.01 s,confirmed,failure,yes
+io.minio:minio,8.3.9,8.4.6,write,minor,2022-11-20,request,0: header content-md5,DMF1ucDxtqgxw5niaXcmYQ==,None,confirmed,substantive,yes
+io.minio:minio,8.6.0,9.0.4,write,major,2026-10-30,request,0: header x-amz-checksum-crc32c,None,wdBDMA==,confirmed,substantive,yes
+io.minio:minio,8.6.0,9.0.4,write,major,2026-10-30,request,0: header x-amz-sdk-checksum-algorithm,None,crc32c,confirmed,substantive,yes
+io.minio:minio,8.6.0,9.0.4,write,major,2026-10-30,failure,503: attempts,1 1 1 1 1 attempts; 0.01 s,5 5 5 5 5 attempts; 1.16 s,confirmed,failure,yes
+io.minio:minio,8.6.0,9.0.4,write,major,2026-10-30,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.01 s,5 5 5 5 5 attempts; 0.85 s,confirmed,failure,yes
+io.opentelemetry:opentelemetry-exporter-otlp,1.40.0,1.41.0,write,minor,2024-08-09,failure,503: attempts,1 1 1 1 1 attempts; 0.02 s,5 5 5 5 5 attempts; 4.09 s,confirmed,failure,yes
+io.opentelemetry:opentelemetry-exporter-otlp,1.40.0,1.41.0,write,minor,2024-08-09,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.02 s,5 5 5 5 5 attempts; 3.31 s,confirmed,failure,yes
+io.opentelemetry:opentelemetry-exporter-otlp,1.46.0,1.47.0,write,minor,2025-02-07,failure,reset: attempts,1 1 1 1 1 attempts; 0.03 s,5 5 5 5 5 attempts; 2.48 s,confirmed,failure,yes
+io.opentelemetry:opentelemetry-exporter-otlp,1.46.0,1.47.0,write,minor,2025-02-07,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.02 s,2 2 2 2 2 attempts; 0.27 s,confirmed,failure,yes
+io.opentelemetry:opentelemetry-exporter-otlp,1.60.1,1.61.0,write,minor,2026-04-10,request,0: header accept-encoding,gzip,"gzip, identity",confirmed,HTTP library,no
+io.projectreactor.netty:reactor-netty,0.8.23.RELEASE,0.9.25.RELEASE,read,minor,2021-11-09,failure,reset: attempts,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+io.projectreactor.netty:reactor-netty,0.8.23.RELEASE,0.9.25.RELEASE,read,minor,2021-11-09,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.02 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+io.projectreactor.netty:reactor-netty,0.8.23.RELEASE,0.9.25.RELEASE,write,minor,2021-11-09,failure,reset: attempts,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+io.projectreactor.netty:reactor-netty,0.8.23.RELEASE,0.9.25.RELEASE,write,minor,2021-11-09,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,read,minor,2021-01-12,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JAVA_VERSION"":""21.0.13.1"",""JAVA_","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""password"":""****"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,read,minor,2021-01-12,request,1: body bytes,"{""sqlText"":""SELECT 1"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false}","{""sqlText"":""SELECT 1"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,read,minor,2021-01-12,request,1: body meaning $.asyncExec,None,false,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,read,minor,2023-10-31,request,0: header accept-encoding,"deflate, gzip",,confirmed,HTTP library,no
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,read,minor,2023-10-31,request,1: body bytes,"{""sqlText"":""SELECT 1"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}","{""sqlText"":""SELECT 1"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""queryContextDTO"":null,""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,read,minor,2023-10-31,request,1: body meaning $.queryContextDTO,None,null,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,read,minor,2023-10-31,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.02 s,67 64 72 62 68 attempts; None s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,read,minor,2024-01-25,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""password"":""****"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""pass",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,read,minor,2024-01-25,failure,503: attempts,70 76 76 74 61 attempts; None s,9 9 9 9 9 attempts; 24.58 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,read,minor,2024-01-25,failure,429_ra: attempts,67 64 72 62 68 attempts; None s,9 9 9 9 9 attempts; 53.96 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,read,minor,2024-01-25,failure,reset: attempts,72 58 66 65 57 attempts; None s,9 9 9 9 9 attempts; 28.26 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,read,minor,2025-07-21,failure,503: attempts,9 9 9 9 9 attempts; 80.91 s,8 8 8 8 8 attempts; 7.02 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,read,minor,2025-07-21,failure,429_ra: attempts,9 9 9 9 9 attempts; 52.42 s,8 8 8 8 8 attempts; 7.02 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,read,minor,2025-07-21,failure,reset: attempts,9 9 9 9 9 attempts; 52.39 s,8 8 8 8 8 attempts; 7.02 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.26.1,3.27.1,read,minor,2025-10-30,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""pass","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""PLAT",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.27.1,3.28.0,read,minor,2025-12-15,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""PLAT","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""CORE_LOAD_ERROR"":""Minicore is still loading"",",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.28.0,4.0.2,read,major,2026-03-12,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""CORE_LOAD_ERROR"":""Minicore is still loading"",","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_ID"":""12"",""PRETTY_NAME"":",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,read,minor,2026-09-03,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""LIBC_FAMILY"":""glibc"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_I","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,read,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS,{},None,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,read,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountOrgProvided,None,false,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,read,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountProvided,None,true,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,read,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountWithRegion,None,false,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,read,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.hostProvided,None,true,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,read,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.regionProvided,None,false,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.3.4,4.4.2,read,minor,2026-12-10,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,write,minor,2021-01-12,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JAVA_VERSION"":""21.0.13.1"",""JAVA_","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""password"":""****"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,write,minor,2021-01-12,request,1: body bytes,"{""sqlText"":""INSERT INTO a VALUES (1)"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false}","{""sqlText"":""INSERT INTO a VALUES (1)"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.11.1,3.12.17,write,minor,2021-01-12,request,1: body meaning $.asyncExec,None,false,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,write,minor,2023-10-31,request,0: header accept-encoding,"deflate, gzip",,confirmed,HTTP library,no
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,write,minor,2023-10-31,request,1: body bytes,"{""sqlText"":""INSERT INTO a VALUES (1)"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}","{""sqlText"":""INSERT INTO a VALUES (1)"",""sequenceId"":0,""bindings"":null,""bindStage"":null,""describeOnly"":false,""parameters"":{},""queryContextDTO"":null,""describedJobId"":null,""querySubmissionTime"":TIME,""isInternal"":false,""asyncExec"":false}",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,write,minor,2023-10-31,request,1: body meaning $.queryContextDTO,None,null,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,3.12.17,3.13.34,write,minor,2023-10-31,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.02 s,47 63 60 54 60 attempts; None s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,write,minor,2024-01-25,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""password"":""****"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""OS_VERSION"":""7.0.0-1021-aws"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""pass",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,write,minor,2024-01-25,failure,503: attempts,56 57 65 60 65 attempts; None s,9 9 9 9 9 attempts; 37.16 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,write,minor,2024-01-25,failure,429_ra: attempts,47 63 60 54 60 attempts; None s,9 9 9 9 9 attempts; 25.46 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.13.34,3.14.5,write,minor,2024-01-25,failure,reset: attempts,58 65 72 70 52 attempts; None s,9 9 9 9 9 attempts; 52.39 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,write,minor,2025-07-21,failure,503: attempts,9 9 9 9 9 attempts; 82.6 s,8 8 8 8 8 attempts; 7.01 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,write,minor,2025-07-21,failure,429_ra: attempts,9 9 9 9 9 attempts; 83.66 s,8 8 8 8 8 attempts; 7.02 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.24.2,3.25.1,write,minor,2025-07-21,failure,reset: attempts,9 9 9 9 9 attempts; 81.45 s,8 8 8 8 8 attempts; 7.02 s,confirmed,failure,yes
+net.snowflake:snowflake-jdbc,3.26.1,3.27.1,write,minor,2025-10-30,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""pass","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""JDBC_JAR_NAME"":""snowflake-jdbc-VERSION"",""PLAT",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,4.1.0,4.2.0,write,minor,2026-05-07,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_ID"":""12"",""PRETTY_NAME"":","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""LIBC_FAMILY"":""glibc"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_I",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,write,minor,2026-09-03,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVIRONMENT"":{""LIBC_FAMILY"":""glibc"",""tracing"":""INFO"",""OS"":""Linux"",""OCSP_MODE"":""FAIL_OPEN"",""JAVA_VM"":""OpenJDK 64-Bit Server VM"",""APPLICATION"":""Main"",""OS_DETAILS"":{""VERSION_I","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI",confirmed,bytes only,no
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,write,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS,{},None,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,write,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountOrgProvided,None,false,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,write,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountProvided,None,true,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,write,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.accountWithRegion,None,false,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,write,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.hostProvided,None,true,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.2.0,4.3.4,write,minor,2026-09-03,request,0: body meaning $.data.SESSION_PARAMETERS._SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE.regionProvided,None,false,confirmed,substantive,yes
+net.snowflake:snowflake-jdbc,4.3.4,4.4.2,write,minor,2026-12-10,request,0: body bytes,"{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI","{""data"":{""ACCOUNT_NAME"":""c"",""SESSION_PARAMETERS"":{""_SNOWFLAKE.INTERNAL.CONNECTIONIDENTIFIERSHAPE"":{""accountProvided"":true,""accountWithRegion"":false,""accountOrgProvided"":false,""regionProvided"":false,""hostProvided"":true}},""CLIENT_APP_ID"":""JDBC"",""EXT_AUTHN_DUO_METHOD"":""push"",""PASSWORD"":""b"",""CLIENT_ENVI",confirmed,bytes only,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,read,minor,2026-12-04,request,0: header cache-control,no-cache,None,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,read,minor,2026-12-04,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,read,minor,2026-12-04,request,0: header pragma,no-cache,None,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,read,minor,2026-12-04,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,read,major,2026-02-10,request,0: header cache-control,no-cache,None,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,read,major,2026-02-10,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,read,major,2026-02-10,request,0: header pragma,no-cache,None,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,read,major,2026-02-10,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,read,major,2026-02-10,failure,reset: attempts,2 2 2 2 2 attempts; 0.02 s,4 6 4 6 6 attempts; 0.03 s,confirmed,failure,yes
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,read,major,2026-02-10,failure,stall: attempts,1 1 1 1 1 attempts; 60.08 s,1 2 2 2 2 attempts; 60.0 s,not confirmed,failure,no
+org.apache.cxf:cxf-rt-rs-client,4.0.11,4.1.10,read,minor,2026-12-04,failure,reset: attempts,4 6 4 6 6 attempts; 0.03 s,2 2 2 2 2 attempts; 0.03 s,confirmed,failure,yes
+org.apache.cxf:cxf-rt-rs-client,4.0.11,4.1.10,read,minor,2026-12-04,failure,stall: attempts,1 2 2 2 2 attempts; 60.0 s,1 1 1 1 1 attempts; 59.98 s,not confirmed,failure,no
+org.apache.cxf:cxf-rt-rs-client,4.0.11,4.2.5,read,minor,2026-12-04,failure,reset: attempts,4 6 4 6 6 attempts; 0.03 s,2 2 2 2 2 attempts; 0.02 s,confirmed,failure,yes
+org.apache.cxf:cxf-rt-rs-client,4.0.11,4.2.5,read,minor,2026-12-04,failure,stall: attempts,1 2 2 2 2 attempts; 60.0 s,1 1 1 1 1 attempts; 59.98 s,not confirmed,failure,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,write,minor,2026-12-04,request,0: header cache-control,no-cache,None,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,write,minor,2026-12-04,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,write,minor,2026-12-04,request,0: header pragma,no-cache,None,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,write,minor,2026-12-04,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,write,minor,2026-12-04,failure,reset: attempts,2 2 2 2 2 attempts; 0.02 s,1 1 1 1 1 attempts; 0.02 s,confirmed,failure,yes
+org.apache.cxf:cxf-rt-rs-client,3.5.11,3.6.14,write,minor,2026-12-04,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.02 s,confirmed,failure,yes
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,write,major,2026-02-10,request,0: header cache-control,no-cache,None,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,write,major,2026-02-10,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,write,major,2026-02-10,request,0: header pragma,no-cache,None,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,write,major,2026-02-10,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,write,major,2026-02-10,failure,reset: attempts,2 2 2 2 2 attempts; 0.02 s,1 1 1 1 1 attempts; 0.02 s,confirmed,failure,yes
+org.apache.cxf:cxf-rt-rs-client,3.5.11,4.0.11,write,major,2026-02-10,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.02 s,confirmed,failure,yes
+org.apache.pulsar:pulsar-client-admin,2.5.2,2.6.4,read,minor,2021-05-28,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 0.01 s,confirmed,failure,yes
+org.apache.pulsar:pulsar-client-admin,2.5.2,2.6.4,read,minor,2021-05-28,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.04 s,confirmed,failure,yes
+org.apache.pulsar:pulsar-client-admin,3.2.4,3.3.9,read,minor,2025-09-23,request,0: header accept-encoding,None,gzip,confirmed,HTTP library,no
+org.apache.pulsar:pulsar-client-admin,4.2.6,5.0.2,read,major,2026-12-18,failure,reset: attempts,6 6 6 6 6 attempts; 0.03 s,36 36 36 36 36 attempts; 0.06 s,confirmed,failure,yes
+org.apache.pulsar:pulsar-client-admin,2.5.2,2.6.4,write,minor,2021-05-28,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 0.01 s,confirmed,failure,yes
+org.apache.pulsar:pulsar-client-admin,2.5.2,2.6.4,write,minor,2021-05-28,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.02 s,confirmed,failure,yes
+org.apache.pulsar:pulsar-client-admin,3.2.4,3.3.9,write,minor,2025-09-23,request,0: header accept-encoding,None,gzip,confirmed,HTTP library,no
+org.apache.pulsar:pulsar-client-admin,4.2.6,5.0.2,write,major,2026-12-18,failure,reset: attempts,6 6 6 6 6 attempts; 0.03 s,36 36 36 36 36 attempts; 0.1 s,confirmed,failure,yes
+org.apache.solr:solr-solrj,8.10.1,9.0.0,read,major,2022-05-11,request,0: header solr-request-context,None,CLIENT,confirmed,substantive,yes
+org.apache.solr:solr-solrj,8.10.1,9.0.0,read,major,2022-05-11,request,0: header solr-request-type,None,QUERY,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,read,major,2026-03-03,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,read,major,2026-03-03,request,0: header solr-request-context,CLIENT,None,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,read,major,2026-03-03,request,0: header solr-request-type,QUERY,None,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,read,major,2026-03-03,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,read,major,2026-03-03,request,0: query bytes,q=*%3A*&wt=xml&version=2.2,q=*%3A*&wt=xml,confirmed,bytes only,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,read,major,2026-03-03,request,0: query meaning version,2.2,None,confirmed,API version,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,read,major,2026-03-03,failure,reset: attempts,4 4 4 4 4 attempts; 0.01 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,read,major,2026-03-03,failure,stall: waiting limit,1 1 1 1 1 attempts; 120.1 s,1 1 1 1 1 attempts; 599.98 s,confirmed,failure,yes
+org.apache.solr:solr-solrj,10.0.0,10.1.0,read,minor,2026-10-27,request,0: header solr-request-context,None,CLIENT,confirmed,substantive,yes
+org.apache.solr:solr-solrj,10.0.0,10.1.0,read,minor,2026-10-27,request,0: header solr-request-type,None,QUERY,confirmed,substantive,yes
+org.apache.solr:solr-solrj,8.10.1,9.0.0,write,major,2022-05-11,request,0: header solr-request-context,None,CLIENT,confirmed,substantive,yes
+org.apache.solr:solr-solrj,8.10.1,9.0.0,write,major,2022-05-11,request,0: header solr-request-type,None,UPDATE,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: body bytes,"Ãà&paramsÀà&delByQ à'docsMap?  à""id!1 ",,confirmed,bytes only,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: body meaning,"Ãà&paramsÀà&delByQ à'docsMap?  à""id!1 ",,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: header content-type,application/javabin,application/json; charset=UTF-8,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: header solr-request-context,CLIENT,None,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: header solr-request-type,UPDATE,None,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: method,POST,HEAD,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: query bytes,wt=xml&version=2.2,,confirmed,bytes only,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: query meaning version,2.2,None,confirmed,API version,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,0: query meaning wt,xml,None,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: body bytes,None,"Ãà&params à&delByQ à'docsMap?  à""id!1 ",confirmed,bytes only,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: body meaning,None,"Ãà&params à&delByQ à'docsMap?  à""id!1 ",confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: header content-type,None,application/javabin,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: header upgrade,None,h2c,confirmed,HTTP library,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: method,None,POST,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: path,None,/solr/a/update,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: query bytes,None,wt=xml,confirmed,bytes only,no
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,1: query meaning wt,None,xml,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,request,number of requests,1,2,confirmed,substantive,yes
+org.apache.solr:solr-solrj,9.10.1,10.0.0,write,major,2026-03-03,failure,stall: waiting limit,1 1 1 1 1 attempts; 120.1 s,1 1 1 1 1 attempts; 599.99 s,confirmed,failure,yes
+org.apache.solr:solr-solrj,10.0.0,10.1.0,write,minor,2026-10-27,request,0: header solr-request-context,None,CLIENT,confirmed,substantive,yes
+org.apache.solr:solr-solrj,10.0.0,10.1.0,write,minor,2026-10-27,request,0: header solr-request-type,None,QUERY,confirmed,substantive,yes
+org.apache.solr:solr-solrj,10.0.0,10.1.0,write,minor,2026-10-27,request,1: header solr-request-context,None,CLIENT,confirmed,substantive,yes
+org.apache.solr:solr-solrj,10.0.0,10.1.0,write,minor,2026-10-27,request,1: header solr-request-type,None,UPDATE,confirmed,substantive,yes
+org.asynchttpclient:async-http-client,2.16.1,3.0.15,read,major,2026-11-25,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 0.01 s,confirmed,failure,yes
+org.asynchttpclient:async-http-client,2.16.1,3.0.15,read,major,2026-11-25,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.01 s,confirmed,failure,yes
+org.asynchttpclient:async-http-client,2.16.1,3.0.15,write,major,2026-11-25,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 0.01 s,confirmed,failure,yes
+org.asynchttpclient:async-http-client,2.16.1,3.0.15,write,major,2026-11-25,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.01 s,confirmed,failure,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,read,minor,2021-09-20,request,0: path,/a/_doc/1,/,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,read,minor,2021-09-20,request,1: body bytes,None,,confirmed,bytes only,no
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,read,minor,2021-09-20,request,1: body meaning,None,,confirmed,HTTP library,no
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,read,minor,2021-09-20,request,1: method,None,GET,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,read,minor,2021-09-20,request,1: path,None,/a/_doc/1,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,read,minor,2021-09-20,request,1: query bytes,None,,confirmed,bytes only,no
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,read,minor,2021-09-20,request,number of requests,1,2,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,0: body bytes,"{""a"":1}",,confirmed,bytes only,no
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,0: body meaning,None,,confirmed,HTTP library,no
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,0: body meaning $.a,1,None,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,0: header content-type,application/json,None,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,0: method,POST,GET,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,0: path,/a/_doc,/,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,0: query bytes,timeout=1m,,confirmed,bytes only,no
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,0: query meaning timeout,1m,None,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,1: body bytes,None,"{""a"":1}",confirmed,bytes only,no
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,1: body meaning $.a,None,1,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,1: header content-type,None,application/json,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,1: method,None,POST,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,1: path,None,/a/_doc,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,1: query bytes,None,timeout=1m,confirmed,bytes only,no
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,1: query meaning timeout,None,1m,confirmed,substantive,yes
+org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,write,minor,2021-09-20,request,number of requests,1,2,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessAcceptableAaguids,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessAttestationConveyancePreference,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessAuthenticatorAttachment,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessAvoidSameAuthenticatorRegister,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessCreateTimeout,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessRequireResidentKey,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessRpEntityName,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessRpId,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessSignatureAlgorithms,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,8.0.2,9.0.3,write,major,2020-04-14,request,1: body meaning $.webAuthnPolicyPasswordlessUserVerificationRequirement,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,9.0.3,10.0.2,write,major,2020-06-02,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,9.0.3,10.0.2,write,major,2020-06-02,request,1: body meaning $.clientSessionIdleTimeout,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,9.0.3,10.0.2,write,major,2020-06-02,request,1: body meaning $.clientSessionMaxLifespan,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,10.0.2,11.0.3,write,major,2020-11-05,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,10.0.2,11.0.3,write,major,2020-11-05,request,1: body meaning $.clientOfflineSessionIdleTimeout,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,10.0.2,11.0.3,write,major,2020-11-05,request,1: body meaning $.clientOfflineSessionMaxLifespan,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,write,major,2021-05-25,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,write,major,2021-05-25,request,1: body meaning $.clientPolicies,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,write,major,2021-05-25,request,1: body meaning $.clientProfiles,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,write,major,2021-05-25,request,1: body meaning $.defaultRole,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,write,major,2021-05-25,request,1: body meaning $.oauth2DeviceCodeLifespan,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,12.0.4,13.0.1,write,major,2021-05-25,request,1: body meaning $.oauth2DevicePollingInterval,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,13.0.1,14.0.0,write,major,2021-06-18,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,19.0.3,20.0.5,write,major,2023-02-21,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,19.0.3,20.0.5,write,major,2023-02-21,request,1: body meaning $.otpPolicyCodeReusable,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,22.0.5,23.0.7,write,major,2024-02-22,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,22.0.5,23.0.7,write,major,2024-02-22,request,1: body meaning $.localizationTexts,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,22.0.5,23.0.7,write,major,2024-02-22,request,1: body meaning $.webAuthnPolicyExtraOrigins,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,22.0.5,23.0.7,write,major,2024-02-22,request,1: body meaning $.webAuthnPolicyPasswordlessExtraOrigins,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,23.0.7,24.0.5,write,major,2024-06-04,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,23.0.7,24.0.5,write,major,2024-06-04,request,1: body meaning $.firstBrokerLoginFlow,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,23.0.7,24.0.5,write,major,2024-06-04,request,1: body meaning $.maxTemporaryLockouts,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,24.0.5,25.0.6,write,major,2024-09-19,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,24.0.5,25.0.6,write,major,2024-09-19,request,1: body meaning $.organizations,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,24.0.5,25.0.6,write,major,2024-09-19,request,1: body meaning $.organizationsEnabled,None,null,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body bytes,"{""id"":null,""realm"":""a"",""displayName"":null,""displayNameHtml"":null,""notBefore"":null,""defaultSignatureAlgorithm"":null,""revokeRefreshToken"":null,""refreshTokenMaxReuse"":null,""accessTokenLifespan"":null,""accessTokenLifespanForImplicitFlow"":null,""ssoSessionIdleTimeout"":null,""ssoSessionMaxLifespan"":null,""sso","{""realm"":""a""}",confirmed,bytes only,no
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.accessCodeLifespan,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.accessCodeLifespanLogin,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.accessCodeLifespanUserAction,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.accessTokenLifespan,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.accessTokenLifespanForImplicitFlow,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.accountTheme,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.actionTokenGeneratedByAdminLifespan,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.actionTokenGeneratedByUserLifespan,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.adminEventsDetailsEnabled,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.adminEventsEnabled,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.adminTheme,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.applicationScopeMappings,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.applications,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.attributes,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.authenticationFlows,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.authenticatorConfig,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.browserFlow,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.browserSecurityHeaders,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.bruteForceProtected,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.certificate,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientAuthenticationFlow,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientOfflineSessionIdleTimeout,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientOfflineSessionMaxLifespan,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientPolicies,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientProfiles,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientScopeMappings,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientScopes,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientSessionIdleTimeout,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientSessionMaxLifespan,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clientTemplates,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.clients,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.codeSecret,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.components,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.defaultDefaultClientScopes,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.defaultGroups,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.defaultLocale,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.defaultOptionalClientScopes,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.defaultRole,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.defaultRoles,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.defaultSignatureAlgorithm,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.directGrantFlow,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.displayName,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.displayNameHtml,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.dockerAuthenticationFlow,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.duplicateEmailsAllowed,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.editUsernameAllowed,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.emailTheme,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.enabled,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.enabledEventTypes,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.eventsEnabled,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.eventsExpiration,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.eventsListeners,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.failureFactor,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.federatedUsers,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.firstBrokerLoginFlow,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.groups,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.id,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.identityProviderMappers,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.identityProviders,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.internationalizationEnabled,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.keycloakVersion,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.localizationTexts,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.loginTheme,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.loginWithEmailAllowed,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.maxDeltaTimeSeconds,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.maxFailureWaitSeconds,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.maxTemporaryLockouts,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.minimumQuickLoginWaitSeconds,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.notBefore,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.oauth2DeviceCodeLifespan,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.oauth2DevicePollingInterval,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.oauthClients,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.offlineSessionIdleTimeout,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.offlineSessionMaxLifespan,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.offlineSessionMaxLifespanEnabled,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.organizations,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.organizationsEnabled,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.otpPolicyAlgorithm,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.otpPolicyCodeReusable,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.otpPolicyDigits,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.otpPolicyInitialCounter,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.otpPolicyLookAheadWindow,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.otpPolicyPeriod,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.otpPolicyType,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.otpSupportedApplications,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.passwordCredentialGrantAllowed,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.passwordPolicy,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.permanentLockout,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.privateKey,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.protocolMappers,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.publicKey,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.quickLoginCheckMilliSeconds,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.refreshTokenMaxReuse,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.registrationAllowed,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.registrationEmailAsUsername,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.registrationFlow,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.rememberMe,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.requiredActions,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.requiredCredentials,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.resetCredentialsFlow,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.resetPasswordAllowed,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.revokeRefreshToken,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.roles,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.scopeMappings,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.smtpServer,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.social,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.socialProviders,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.sslRequired,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.ssoSessionIdleTimeout,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.ssoSessionIdleTimeoutRememberMe,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.ssoSessionMaxLifespan,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.ssoSessionMaxLifespanRememberMe,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.supportedLocales,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.updateProfileOnInitialSocialLogin,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.userFederationMappers,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.userFederationProviders,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.userManagedAccessAllowed,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.users,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.verifyEmail,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.waitIncrementSeconds,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyAcceptableAaguids,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyAttestationConveyancePreference,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyAuthenticatorAttachment,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyAvoidSameAuthenticatorRegister,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyCreateTimeout,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyExtraOrigins,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessAcceptableAaguids,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessAttestationConveyancePreference,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessAuthenticatorAttachment,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessAvoidSameAuthenticatorRegister,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessCreateTimeout,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessExtraOrigins,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessRequireResidentKey,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessRpEntityName,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessRpId,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessSignatureAlgorithms,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyPasswordlessUserVerificationRequirement,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyRequireResidentKey,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyRpEntityName,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyRpId,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicySignatureAlgorithms,null,None,confirmed,substantive,yes
+org.keycloak:keycloak-admin-client,25.0.6,26.0.13,write,major,2026-11-12,request,1: body meaning $.webAuthnPolicyUserVerificationRequirement,null,None,confirmed,substantive,yes
+org.kohsuke:github-api,1.135,1.300,read,minor,2021-11-22,request,0: header accept,*/*,application/vnd.github.v3+json,confirmed,substantive,yes
+org.kohsuke:github-api,1.135,1.300,read,minor,2021-11-22,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+org.kohsuke:github-api,1.135,1.300,read,minor,2021-11-22,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+org.kohsuke:github-api,1.135,1.300,read,minor,2021-11-22,failure,reset: attempts,6 6 6 6 6 attempts; 0.23 s,2 2 2 2 2 attempts; 0.02 s,confirmed,failure,yes
+org.kohsuke:github-api,1.135,1.300,read,minor,2021-11-22,failure,stall: attempts,3 3 3 3 3 attempts; 30.25 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+org.kohsuke:github-api,1.322,1.323,read,minor,2024-07-01,request,0: header accept,application/vnd.github.v3+json,application/vnd.github+json,confirmed,substantive,yes
+org.kohsuke:github-api,1.322,1.323,read,minor,2024-07-01,request,0: header x-github-api-version,None,2022-11-28,confirmed,API version,no
+org.kohsuke:github-api,1.323,1.324,read,minor,2024-08-19,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.02 s,3 3 3 3 3 attempts; 6.02 s,confirmed,failure,yes
+org.kohsuke:github-api,1.135,1.300,write,minor,2021-11-22,request,0: header accept,*/*,application/vnd.github.v3+json,confirmed,substantive,yes
+org.kohsuke:github-api,1.135,1.300,write,minor,2021-11-22,request,0: header http2-settings,None,AAEAAEAAAAIAAAAAAAMAAAAAAAQBAAAAAAUAAEAAAAYABgAA,confirmed,HTTP library,no
+org.kohsuke:github-api,1.135,1.300,write,minor,2021-11-22,request,0: header upgrade,None,h2c,confirmed,HTTP library,no
+org.kohsuke:github-api,1.135,1.300,write,minor,2021-11-22,failure,reset: attempts,6 6 6 6 6 attempts; 0.24 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+org.kohsuke:github-api,1.135,1.300,write,minor,2021-11-22,failure,stall: attempts,3 3 3 3 3 attempts; 30.25 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+org.kohsuke:github-api,1.135,1.300,write,minor,2021-11-22,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.09 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+org.kohsuke:github-api,1.322,1.323,write,minor,2024-07-01,request,0: header accept,application/vnd.github.v3+json,application/vnd.github+json,confirmed,substantive,yes
+org.kohsuke:github-api,1.322,1.323,write,minor,2024-07-01,request,0: header x-github-api-version,None,2022-11-28,confirmed,API version,no
+org.kohsuke:github-api,1.323,1.324,write,minor,2024-08-19,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.02 s,3 3 3 3 3 attempts; 6.02 s,confirmed,failure,yes
+org.redisson:redisson,3.47.0,3.48.0,read,minor,2025-05-27,failure,reset: attempts,4 4 4 4 4 attempts; 17.15 s,5 5 5 5 5 attempts; 21.6 s,confirmed,failure,yes
+org.redisson:redisson,3.47.0,3.48.0,read,minor,2025-05-27,failure,stall: attempts,4 4 4 4 4 attempts; 17.17 s,5 5 5 5 5 attempts; 20.17 s,confirmed,failure,yes
+org.redisson:redisson,3.51.0,3.52.0,read,minor,2025-09-25,failure,stall: attempts,5 5 5 5 5 attempts; 20.77 s,1 1 1 1 1 attempts; 20.34 s,confirmed,failure,yes
+org.redisson:redisson,3.52.0,4.0.0,read,major,2025-12-16,request,50: body bytes,a,test1 test2,confirmed,bytes only,no
+org.redisson:redisson,3.52.0,4.0.0,read,major,2025-12-16,request,50: body meaning,a,test1 test2,confirmed,substantive,yes
+org.redisson:redisson,3.52.0,4.0.0,read,major,2025-12-16,request,50: method,GET,MGET,confirmed,substantive,yes
+org.redisson:redisson,3.52.0,4.0.0,read,major,2025-12-16,request,51: body bytes,None,a,confirmed,bytes only,no
+org.redisson:redisson,3.52.0,4.0.0,read,major,2025-12-16,request,51: body meaning,None,a,confirmed,substantive,yes
+org.redisson:redisson,3.52.0,4.0.0,read,major,2025-12-16,request,51: method,None,GET,confirmed,substantive,yes
+org.redisson:redisson,3.52.0,4.0.0,read,major,2025-12-16,request,51: path,None,,confirmed,HTTP library,no
+org.redisson:redisson,3.52.0,4.0.0,read,major,2025-12-16,request,51: query bytes,None,,confirmed,bytes only,no
+org.redisson:redisson,3.52.0,4.0.0,read,major,2025-12-16,request,number of requests,51,52,confirmed,substantive,yes
+org.redisson:redisson,4.2.0,4.3.1,read,minor,2026-04-06,request,50: body bytes,test1 test2,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2",confirmed,bytes only,no
+org.redisson:redisson,4.2.0,4.3.1,read,minor,2026-04-06,request,50: body meaning,test1 test2,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2",confirmed,substantive,yes
+org.redisson:redisson,4.2.0,4.3.1,read,minor,2026-04-06,request,50: method,MGET,EVAL,confirmed,substantive,yes
+org.redisson:redisson,4.3.1,4.4.0,read,minor,2026-05-12,request,50: body bytes,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2","redis.call('get', KEYS[1]) redis.call('get', KEYS[2]) 2 test1 test2",confirmed,bytes only,no
+org.redisson:redisson,4.3.1,4.4.0,read,minor,2026-05-12,request,50: body meaning,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2","redis.call('get', KEYS[1]) redis.call('get', KEYS[2]) 2 test1 test2",confirmed,substantive,yes
+org.redisson:redisson,3.48.0,3.49.0,write,minor,2025-06-04,failure,reset: attempts,1 1 1 1 1 attempts; 3.02 s,1 1 1 1 1 attempts; 3.02 s,not confirmed,failure,no
+org.redisson:redisson,3.49.0,3.50.0,write,minor,2025-06-17,failure,reset: attempts,1 1 1 1 1 attempts; 3.02 s,1 1 1 1 1 attempts; 3.01 s,not confirmed,failure,no
+org.redisson:redisson,3.52.0,4.0.0,write,major,2025-12-16,request,50: body bytes,a,test1 test2,confirmed,bytes only,no
+org.redisson:redisson,3.52.0,4.0.0,write,major,2025-12-16,request,50: body meaning,a,test1 test2,confirmed,substantive,yes
+org.redisson:redisson,3.52.0,4.0.0,write,major,2025-12-16,request,50: method,INCR,MGET,confirmed,substantive,yes
+org.redisson:redisson,3.52.0,4.0.0,write,major,2025-12-16,request,51: body bytes,None,a,confirmed,bytes only,no
+org.redisson:redisson,3.52.0,4.0.0,write,major,2025-12-16,request,51: body meaning,None,a,confirmed,substantive,yes
+org.redisson:redisson,3.52.0,4.0.0,write,major,2025-12-16,request,51: method,None,INCR,confirmed,substantive,yes
+org.redisson:redisson,3.52.0,4.0.0,write,major,2025-12-16,request,51: path,None,,confirmed,HTTP library,no
+org.redisson:redisson,3.52.0,4.0.0,write,major,2025-12-16,request,51: query bytes,None,,confirmed,bytes only,no
+org.redisson:redisson,3.52.0,4.0.0,write,major,2025-12-16,request,number of requests,51,52,confirmed,substantive,yes
+org.redisson:redisson,4.2.0,4.3.1,write,minor,2026-04-06,request,50: body bytes,test1 test2,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2",confirmed,bytes only,no
+org.redisson:redisson,4.2.0,4.3.1,write,minor,2026-04-06,request,50: body meaning,test1 test2,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2",confirmed,substantive,yes
+org.redisson:redisson,4.2.0,4.3.1,write,minor,2026-04-06,request,50: method,MGET,EVAL,confirmed,substantive,yes
+org.redisson:redisson,4.3.1,4.4.0,write,minor,2026-05-12,request,50: body bytes,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2","redis.call('get', KEYS[1]) redis.call('get', KEYS[2]) 2 test1 test2",confirmed,bytes only,no
+org.redisson:redisson,4.3.1,4.4.0,write,minor,2026-05-12,request,50: body meaning,"redis.call('get', KEYS[1], ARGV[1]) redis.call('get', KEYS[2], ARGV[2]) 2 test1 test2 value1 value2","redis.call('get', KEYS[1]) redis.call('get', KEYS[2]) 2 test1 test2",confirmed,substantive,yes
+org.springframework.vault:spring-vault-core,3.2.1,4.0.5,read,major,2026-11-19,request,0: header accept,"application/json, application/*+json",*/*,confirmed,substantive,yes
+org.springframework.vault:spring-vault-core,3.2.1,4.1.2,read,major,2026-11-19,request,0: header accept,"application/json, application/*+json",*/*,confirmed,substantive,yes
+org.springframework.vault:spring-vault-core,2.1.5.RELEASE,2.2.3.RELEASE,write,minor,2020-12-10,request,0: header content-type,application/json;charset=UTF-8,application/json,confirmed,substantive,yes
+org.springframework.vault:spring-vault-core,3.2.1,4.0.5,write,major,2026-11-19,request,0: header accept,"application/json, application/*+json",*/*,confirmed,substantive,yes
+org.springframework.vault:spring-vault-core,3.2.1,4.1.2,write,major,2026-11-19,request,0: header accept,"application/json, application/*+json",*/*,confirmed,substantive,yes
+org.springframework:spring-web,5.1.20.RELEASE,5.2.25.RELEASE,write,minor,2023-07-13,request,0: header accept-charset,"big5, big5-hkscs, cesu-8, euc-jp, euc-kr, gb18030, gb2312, gbk, ibm-thai, ibm00858, ibm01140, ibm01141, ibm01142, ibm01143, ibm01144, ibm01145, ibm01146, ibm01147, ibm01148, ibm01149, ibm037, ibm1026, ibm1047, ibm273, ibm277, ibm278, ibm280, ibm284, ibm285, ibm290, ibm297, ibm420, ibm424, ibm437, ib",None,confirmed,HTTP library,no
+org.telegram:telegrambots-client,10.3.0,10.4.0,write,minor,2026-11-24,request,0: body bytes,"{""chat_id"":""1"",""text"":""a"",""method"":""sendmessage""}","{""chat_id"":""1"",""method"":""sendmessage"",""text"":""a""}",confirmed,bytes only,no
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,read,major,2020-04-22,request,0: header accept-encoding,"deflate, gzip",None,confirmed,HTTP library,no
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,read,major,2020-04-22,failure,503: attempts,1 1 1 1 1 attempts; 0.03 s,2 2 2 2 2 attempts; 1.03 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,read,major,2020-04-22,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.07 s,2 2 2 2 2 attempts; 2.03 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,read,major,2020-04-22,failure,reset: attempts,4 4 4 4 4 attempts; 0.02 s,2 2 2 2 2 attempts; 0.01 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,6.3.0,6.4.1,read,minor,2020-10-31,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 180.1 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,8.2.1,8.3.6,read,minor,2024-02-28,failure,429_ra: attempts,2 2 2 2 2 attempts; 2.04 s,1 1 1 1 1 attempts; 0.03 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,8.4.1,8.5.0,read,minor,2024-12-03,request,0: header upgrade,None,TLS/1.2,confirmed,HTTP library,no
+se.michaelthelin.spotify:spotify-web-api-java,9.1.1,9.2.0,read,minor,2025-03-29,request,0: header upgrade,TLS/1.2,None,confirmed,HTTP library,no
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,write,major,2020-04-22,request,0: header accept-encoding,"deflate, gzip",None,confirmed,HTTP library,no
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,write,major,2020-04-22,request,0: header via,1.1 localhost (Apache-HttpClient (cache)),None,confirmed,HTTP library,no
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,write,major,2020-04-22,failure,503: attempts,1 1 1 1 1 attempts; 0.03 s,2 2 2 2 2 attempts; 1.01 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,write,major,2020-04-22,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.03 s,2 2 2 2 2 attempts; 2.02 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,write,major,2020-04-22,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.01 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,4.3.0,5.0.4,write,major,2020-04-22,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,6.3.0,6.4.1,write,minor,2020-10-31,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 180.11 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,8.2.1,8.3.6,write,minor,2024-02-28,failure,429_ra: attempts,2 2 2 2 2 attempts; 2.03 s,1 1 1 1 1 attempts; 0.02 s,confirmed,failure,yes
+se.michaelthelin.spotify:spotify-web-api-java,9.4.0,10.0.0,write,major,2026-09-07,request,0: body bytes,{},,confirmed,bytes only,no
+se.michaelthelin.spotify:spotify-web-api-java,9.4.0,10.0.0,write,major,2026-09-07,request,0: body meaning,None,,confirmed,HTTP library,no
+se.michaelthelin.spotify:spotify-web-api-java,9.4.0,10.0.0,write,major,2026-09-07,request,0: body meaning $,{},None,confirmed,substantive,yes
+se.michaelthelin.spotify:spotify-web-api-java,9.4.0,10.0.0,write,major,2026-09-07,request,0: header content-type,application/json,None,confirmed,substantive,yes
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,write,major,2026-11-19,request,0: body bytes,,"{""ids"":[""1""]}",confirmed,bytes only,no
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,write,major,2026-11-19,request,0: body meaning,,None,confirmed,HTTP library,no
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,write,major,2026-11-19,request,0: body meaning $.ids[0],None,"""1""",confirmed,substantive,yes
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,write,major,2026-11-19,request,0: header content-type,None,application/json,confirmed,substantive,yes
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,write,major,2026-11-19,request,0: query bytes,ids=1,,confirmed,bytes only,no
+se.michaelthelin.spotify:spotify-web-api-java,10.1.0,11.0.0,write,major,2026-11-19,request,0: query meaning ids,1,None,confirmed,substantive,yes
+software.amazon.awssdk:dynamodb,2.24.13,2.25.70,read,minor,2024-06-10,request,0: header x-amz-content-sha256,None,UUIDUUID,confirmed,substantive,yes
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,read,minor,2026-11-11,failure,503: attempts,9 9 9 9 9 attempts; 4.13 s,4 4 4 4 4 attempts; 0.17 s,confirmed,failure,yes
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,read,minor,2026-11-11,failure,429_ra: attempts,9 9 9 9 9 attempts; 52.08 s,4 4 4 4 4 attempts; 1.92 s,confirmed,failure,yes
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,read,minor,2026-11-11,failure,reset: attempts,9 9 9 9 9 attempts; 3.37 s,4 4 4 4 4 attempts; 0.03 s,confirmed,failure,yes
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,read,minor,2026-11-11,failure,stall: attempts,9 9 9 9 9 attempts; 271.2 s,4 4 4 4 4 attempts; 120.23 s,confirmed,failure,yes
+software.amazon.awssdk:dynamodb,2.24.13,2.25.70,write,minor,2024-06-10,request,0: header x-amz-content-sha256,None,UUIDUUID,confirmed,substantive,yes
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,write,minor,2026-11-11,failure,503: attempts,9 9 9 9 9 attempts; 2.1 s,4 4 4 4 4 attempts; 0.14 s,confirmed,failure,yes
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,write,minor,2026-11-11,failure,429_ra: attempts,9 9 9 9 9 attempts; 50.99 s,4 4 4 4 4 attempts; 2.04 s,confirmed,failure,yes
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,write,minor,2026-11-11,failure,reset: attempts,9 9 9 9 9 attempts; 4.27 s,4 4 4 4 4 attempts; 0.11 s,confirmed,failure,yes
+software.amazon.awssdk:dynamodb,2.57.13,2.58.0,write,minor,2026-11-11,failure,stall: attempts,9 9 9 9 9 attempts; 274.12 s,4 4 4 4 4 attempts; 120.25 s,confirmed,failure,yes
+software.amazon.awssdk:s3,2.29.52,2.30.38,read,minor,2025-03-11,request,0: header x-amz-checksum-crc32,None,AAAAAA==,confirmed,substantive,yes
+software.amazon.awssdk:s3,2.57.13,2.58.0,read,minor,2026-11-11,failure,503: attempts,4 4 4 4 4 attempts; 0.37 s,3 3 3 3 3 attempts; 0.11 s,confirmed,failure,yes
+software.amazon.awssdk:s3,2.57.13,2.58.0,read,minor,2026-11-11,failure,429_ra: attempts,4 4 4 4 4 attempts; 6.06 s,3 3 3 3 3 attempts; 1.18 s,confirmed,failure,yes
+software.amazon.awssdk:s3,2.57.13,2.58.0,read,minor,2026-11-11,failure,reset: attempts,4 4 4 4 4 attempts; 0.35 s,3 3 3 3 3 attempts; 0.06 s,confirmed,failure,yes
+software.amazon.awssdk:s3,2.57.13,2.58.0,read,minor,2026-11-11,failure,stall: attempts,4 4 4 4 4 attempts; 120.71 s,3 3 3 3 3 attempts; 90.19 s,confirmed,failure,yes
+software.amazon.awssdk:s3,2.29.52,2.30.38,write,minor,2025-03-11,request,0: body bytes,"1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+
+","1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+x-amz-checksum-crc32:6Le+Qw==
+x-amz-trailer-signature:UUIDUUID
+
+",confirmed,bytes only,no
+software.amazon.awssdk:s3,2.29.52,2.30.38,write,minor,2025-03-11,request,0: body meaning,"1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+
+","1;chunk-signature=SIGNATURE
+a
+0;chunk-signature=SIGNATURE
+x-amz-checksum-crc32:6Le+Qw==
+x-amz-trailer-signature:UUIDUUID
+
+",confirmed,substantive,yes
+software.amazon.awssdk:s3,2.29.52,2.30.38,write,minor,2025-03-11,request,0: header x-amz-content-sha256,STREAMING-AWS4-HMAC-SHA256-PAYLOAD,STREAMING-AWS4-HMAC-SHA256-PAYLOAD-TRAILER,confirmed,substantive,yes
+software.amazon.awssdk:s3,2.29.52,2.30.38,write,minor,2025-03-11,request,0: header x-amz-sdk-checksum-algorithm,None,CRC32,confirmed,substantive,yes
+software.amazon.awssdk:s3,2.29.52,2.30.38,write,minor,2025-03-11,request,0: header x-amz-trailer,None,x-amz-checksum-crc32,confirmed,substantive,yes
+software.amazon.awssdk:s3,2.45.1,2.46.21,write,minor,2026-07-02,request,0: header expect,100-continue,None,confirmed,HTTP library,no
+software.amazon.awssdk:s3,2.57.13,2.58.0,write,minor,2026-11-11,failure,503: attempts,4 4 4 4 4 attempts; 0.23 s,3 3 3 3 3 attempts; 0.12 s,confirmed,failure,yes
+software.amazon.awssdk:s3,2.57.13,2.58.0,write,minor,2026-11-11,failure,429_ra: attempts,4 4 4 4 4 attempts; 6.08 s,3 3 3 3 3 attempts; 0.73 s,confirmed,failure,yes
+software.amazon.awssdk:s3,2.57.13,2.58.0,write,minor,2026-11-11,failure,reset: attempts,4 4 4 4 4 attempts; 0.49 s,3 3 3 3 3 attempts; 0.06 s,confirmed,failure,yes
+software.amazon.awssdk:s3,2.57.13,2.58.0,write,minor,2026-11-11,failure,stall: attempts,4 4 4 4 4 attempts; 120.63 s,3 3 3 3 3 attempts; 90.11 s,confirmed,failure,yes
+software.amazon.awssdk:ses,2.23.21,2.24.13,read,minor,2024-02-28,request,0: header x-amz-content-sha256,None,UUIDUUID,confirmed,substantive,yes
+software.amazon.awssdk:ses,2.57.13,2.58.0,read,minor,2026-11-11,failure,503: attempts,4 4 4 4 4 attempts; 0.6 s,3 3 3 3 3 attempts; 0.13 s,confirmed,failure,yes
+software.amazon.awssdk:ses,2.57.13,2.58.0,read,minor,2026-11-11,failure,429_ra: attempts,4 4 4 4 4 attempts; 6.04 s,3 3 3 3 3 attempts; 1.68 s,confirmed,failure,yes
+software.amazon.awssdk:ses,2.57.13,2.58.0,read,minor,2026-11-11,failure,reset: attempts,4 4 4 4 4 attempts; 0.39 s,3 3 3 3 3 attempts; 0.09 s,confirmed,failure,yes
+software.amazon.awssdk:ses,2.57.13,2.58.0,read,minor,2026-11-11,failure,stall: attempts,4 4 4 4 4 attempts; 120.48 s,3 3 3 3 3 attempts; 90.13 s,confirmed,failure,yes
+software.amazon.awssdk:ses,2.23.21,2.24.13,write,minor,2024-02-28,request,0: header x-amz-content-sha256,None,UUIDUUID,confirmed,substantive,yes
+software.amazon.awssdk:ses,2.57.13,2.58.0,write,minor,2026-11-11,failure,503: attempts,4 4 4 4 4 attempts; 0.42 s,3 3 3 3 3 attempts; 0.09 s,confirmed,failure,yes
+software.amazon.awssdk:ses,2.57.13,2.58.0,write,minor,2026-11-11,failure,429_ra: attempts,4 4 4 4 4 attempts; 6.06 s,3 3 3 3 3 attempts; 0.54 s,confirmed,failure,yes
+software.amazon.awssdk:ses,2.57.13,2.58.0,write,minor,2026-11-11,failure,reset: attempts,4 4 4 4 4 attempts; 0.32 s,3 3 3 3 3 attempts; 0.14 s,confirmed,failure,yes
+software.amazon.awssdk:ses,2.57.13,2.58.0,write,minor,2026-11-11,failure,stall: attempts,4 4 4 4 4 attempts; 120.57 s,3 3 3 3 3 attempts; 90.16 s,confirmed,failure,yes
+software.amazon.awssdk:sqs,2.23.21,2.24.13,read,minor,2024-02-28,request,0: header x-amz-content-sha256,None,UUIDUUID,confirmed,substantive,yes
+software.amazon.awssdk:sqs,2.28.29,2.29.52,read,minor,2025-01-14,request,0: header x-amzn-query-mode,None,true,confirmed,substantive,yes
+software.amazon.awssdk:sqs,2.57.13,2.58.0,read,minor,2026-11-11,failure,503: attempts,4 4 4 4 4 attempts; 0.12 s,3 3 3 3 3 attempts; 0.14 s,confirmed,failure,yes
+software.amazon.awssdk:sqs,2.57.13,2.58.0,read,minor,2026-11-11,failure,429_ra: attempts,4 4 4 4 4 attempts; 6.05 s,3 3 3 3 3 attempts; 1.97 s,confirmed,failure,yes
+software.amazon.awssdk:sqs,2.57.13,2.58.0,read,minor,2026-11-11,failure,reset: attempts,4 4 4 4 4 attempts; 0.3 s,3 3 3 3 3 attempts; 0.12 s,confirmed,failure,yes
+software.amazon.awssdk:sqs,2.57.13,2.58.0,read,minor,2026-11-11,failure,stall: attempts,4 4 4 4 4 attempts; 120.51 s,3 3 3 3 3 attempts; 90.14 s,confirmed,failure,yes
+software.amazon.awssdk:sqs,2.23.21,2.24.13,write,minor,2024-02-28,request,0: header x-amz-content-sha256,None,UUIDUUID,confirmed,substantive,yes
+software.amazon.awssdk:sqs,2.28.29,2.29.52,write,minor,2025-01-14,request,0: header x-amzn-query-mode,None,true,confirmed,substantive,yes
+software.amazon.awssdk:sqs,2.57.13,2.58.0,write,minor,2026-11-11,failure,503: attempts,4 4 4 4 4 attempts; 0.27 s,3 3 3 3 3 attempts; 0.16 s,confirmed,failure,yes
+software.amazon.awssdk:sqs,2.57.13,2.58.0,write,minor,2026-11-11,failure,429_ra: attempts,4 4 4 4 4 attempts; 6.05 s,3 3 3 3 3 attempts; 0.17 s,confirmed,failure,yes
+software.amazon.awssdk:sqs,2.57.13,2.58.0,write,minor,2026-11-11,failure,reset: attempts,4 4 4 4 4 attempts; 0.48 s,3 3 3 3 3 attempts; 0.13 s,confirmed,failure,yes
+software.amazon.awssdk:sqs,2.57.13,2.58.0,write,minor,2026-11-11,failure,stall: attempts,4 4 4 4 4 attempts; 120.56 s,3 3 3 3 3 attempts; 90.22 s,confirmed,failure,yes

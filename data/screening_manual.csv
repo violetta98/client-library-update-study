@@ -1,0 +1,321 @@
+rank,package,decision,reason,summary
+1,boto3,excluded,rule 6: wrapper of a pilot or selected library,The AWS SDK for Python (Boto3)
+8,requests,pilot,,Python HTTP for Humans.
+27,botocore,pilot,,"Low-level, data-driven core of boto 3."
+31,httpx,pilot,,The next generation HTTP client.
+36,s3transfer,excluded,rule 6: wrapper of a pilot or selected library,An Amazon S3 Transfer Manager
+60,aiobotocore,excluded,rule 6: wrapper of a pilot or selected library,Async client for aws services using botocore and aiohttp
+96,openai,pilot,,The official Python library for the openai API
+98,grpcio-status,excluded,not plain HTTP: gRPC,Status proto mapping for gRPC
+109,google-api-core,excluded,rule 6: wrapper of a pilot or selected library,Google API client core library
+110,mcp,excluded,"rule 4: application, framework, or developer tool",Model Context Protocol SDK
+118,huggingface-hub,pilot,,"Client library to download and publish models, datasets and other repos on the huggingface.co hub"
+142,s3fs,excluded,rule 6: wrapper of a pilot or selected library,Convenient Filesystem interface over S3
+147,opentelemetry-exporter-otlp-proto-http,selected,,OpenTelemetry Collector Protobuf over HTTP Exporter
+152,tiktoken,excluded,rule 4: service address is fixed or needs HTTPS,tiktoken is a fast BPE tokeniser for use with OpenAI's models
+166,anthropic,pilot,,The official Python library for the anthropic API
+185,azure-core,selected,,Microsoft Azure Core Library for Python
+188,google-cloud-core,excluded,rule 6: wrapper of a pilot or selected library,Google Cloud API client core library
+195,msal,excluded,rule 4: service address is fixed or needs HTTPS,The Microsoft Authentication Library (MSAL) for Python library enables your app to access the Microsoft Cloud 
+203,google-genai,selected,,GenAI Python SDK
+204,google-cloud-storage,pilot,,Google Cloud Storage API client library
+207,google-cloud-bigquery,selected,,Google BigQuery API client library
+214,langchain-core,excluded,rule 6: wrapper of a pilot or selected library,Building applications with LLMs through composability
+217,docker,pilot,,A Python library for the Docker Engine API.
+227,sentry-sdk,selected,,Python client for Sentry (https://sentry.io)
+229,grpcio-tools,excluded,not plain HTTP: gRPC,Protobuf code generator for gRPC
+241,azure-identity,excluded,rule 4: service address is fixed or needs HTTPS,Microsoft Azure Identity Library for Python
+258,google-api-python-client,selected,,Google API Client Library for Python
+262,httplib2,selected,added by hand: missed by the dependency filter,A comprehensive HTTP client library.
+265,google-auth-httplib2,excluded,rule 6: wrapper of a pilot or selected library,Google Authentication Library: httplib2 transport
+267,tornado,selected,added by hand: missed by the dependency filter,"Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed."
+270,opentelemetry-exporter-otlp-proto-grpc,excluded,not plain HTTP: gRPC,OpenTelemetry Collector Protobuf over gRPC Exporter
+275,grpc-google-iam-v1,excluded,not plain HTTP: gRPC,IAM API client library
+277,google-auth-oauthlib,excluded,rule 4: helper without its own service call,Google Authentication Library
+290,azure-storage-blob,pilot,,Microsoft Azure Blob Storage Client Library for Python
+294,litellm,excluded,rule 6: wrapper of a pilot or selected library,Library to easily interface with LLM API providers
+295,cachecontrol,excluded,rule 4: helper without its own service call,httplib2 caching for requests
+315,langsmith,selected,,Client library to connect to the LangSmith Observability and Evaluation Platform.
+323,jupyter-client,excluded,"rule 4: application, framework, or developer tool",Jupyter protocol implementation and client libraries
+330,databricks-sdk,selected,,Databricks SDK for Python (Beta)
+334,google-cloud-aiplatform,excluded,rule 6: wrapper of a pilot or selected library,Vertex AI API client library
+337,awscli,excluded,rule 6: wrapper of a pilot or selected library,Universal Command Line Environment for AWS.
+341,awswrangler,excluded,rule 6: wrapper of a pilot or selected library,Pandas on AWS.
+352,kubernetes,pilot,,Kubernetes python client
+359,types-requests,excluded,rule 4: helper without its own service call,Typing stubs for requests
+388,responses,excluded,rule 4: helper without its own service call,A utility library for mocking out the `requests` Python library.
+398,ipykernel,excluded,"rule 4: application, framework, or developer tool",IPython Kernel for Jupyter
+428,google-cloud-secret-manager,excluded,not plain HTTP: gRPC,Google Cloud Secret Manager API client library
+430,langgraph-sdk,selected,,SDK for interacting with LangGraph API
+439,redshift-connector,excluded,rule 6: wrapper of a pilot or selected library,Redshift interface library
+448,datadog,pilot,,The Datadog Python library
+449,requests-aws4auth,excluded,rule 4: helper without its own service call,AWS4 authentication for Requests
+452,dulwich,excluded,"rule 4: application, framework, or developer tool",Python Git Library
+456,moto,excluded,rule 4: helper without its own service call,A library that allows you to easily mock out tests based on AWS infrastructure
+465,stripe,pilot,,Python bindings for the Stripe API
+482,posthog,selected,,Integrate PostHog into any python application.
+492,google-cloud-resource-manager,excluded,not plain HTTP: gRPC,Google Cloud Resource Manager API client library
+495,modal,excluded,"rule 4: application, framework, or developer tool",Python client library for Modal
+524,azure-keyvault-secrets,excluded,rule 4: service address is fixed or needs HTTPS,Microsoft Corporation Key Vault Secrets Client Library for Python
+525,pygithub,pilot,,Use the full Github API v3
+526,google-cloud-pubsub,excluded,not plain HTTP: gRPC,Google Cloud Pub/Sub API client library
+527,poetry,excluded,"rule 4: application, framework, or developer tool",Python dependency management and packaging made easy.
+543,pip-audit,excluded,"rule 4: application, framework, or developer tool",A tool for scanning Python environments for known vulnerabilities
+546,testcontainers,excluded,"rule 4: application, framework, or developer tool",Python library for throwaway instances of anything that can run in a Docker container
+551,tldextract,excluded,rule 4: service address is fixed or needs HTTPS,"Accurately separates a URL's subdomain, domain, and public suffix, using the Public Suffix List (PSL). By defa"
+571,strands-agents,excluded,rule 6: wrapper of a pilot or selected library,A model-driven approach to building AI agents in just a few lines of code
+573,genai-prices,excluded,rule 4: helper without its own service call,Calculate prices for calling LLM inference APIs.
+579,databricks-sql-connector,excluded,not plain HTTP request and response,Databricks SQL Connector for Python
+580,pydantic-ai-slim,excluded,rule 6: wrapper of a pilot or selected library,"AI Agent Framework, the Pydantic way, slim package"
+583,fastapi-cloud-cli,excluded,"rule 4: application, framework, or developer tool",Deploy and manage FastAPI Cloud apps from the command line 🚀
+593,jupyter-server,excluded,"rule 4: application, framework, or developer tool","The backend—i.e. core services, APIs, and REST endpoints—to Jupyter web applications."
+594,google-cloud-firestore,excluded,not plain HTTP: gRPC,Google Cloud Firestore API client library
+597,elasticsearch,pilot,,Python client for Elasticsearch
+600,opensearch-py,pilot,,Python client for OpenSearch
+605,postgrest,selected,,PostgREST client for Python. This library provides an ORM interface to PostgREST.
+606,realtime,excluded,not plain HTTP request and response,
+607,storage3,selected,,Supabase Storage client for Python.
+608,google-cloud-appengine-logging,excluded,not plain HTTP: gRPC,Google Cloud Appengine Logging API client library
+609,supabase,excluded,rule 6: wrapper of a pilot or selected library,Supabase client for Python.
+622,terminado,excluded,"rule 4: application, framework, or developer tool",Tornado websocket backend for the Xterm.js Javascript terminal emulator library.
+628,langchain-google-vertexai,excluded,rule 6: wrapper of a pilot or selected library,An integration package connecting Google VertexAI and LangChain
+629,google-cloud-logging,excluded,not plain HTTP: gRPC,Google Cloud Logging API client library
+631,clickhouse-connect,excluded,not plain HTTP request and response,"ClickHouse Database Core Driver for Python, Pandas, and Superset"
+633,respx,excluded,rule 4: helper without its own service call,A utility for mocking out the Python HTTPX and HTTP Core libraries.
+638,jupyterlab,excluded,"rule 4: application, framework, or developer tool",JupyterLab computational environment
+644,supabase-auth,selected,,Python Client Library for Supabase Auth
+648,supabase-functions,selected,,Library for Supabase Functions
+653,langfuse,excluded,"eligible, no adapter built","Langfuse Python SDK - LLM observability/tracing, datasets, experiments, LLM-as-a-judge evaluation, and prompt "
+656,jupyterlab-server,excluded,"rule 4: application, framework, or developer tool",A set of server components for JupyterLab and JupyterLab like applications.
+665,notebook,excluded,"rule 4: application, framework, or developer tool",Jupyter Notebook - A web-based notebook environment for interactive computing
+676,mlflow-skinny,selected,,MLflow is an open source platform for the complete machine learning lifecycle
+681,gcsfs,selected,,Convenient Filesystem interface over GCS
+683,langchain-community,excluded,rule 6: wrapper of a pilot or selected library,Community contributed LangChain integrations.
+701,selenium,selected,,Official Python bindings for Selenium WebDriver
+744,dbt-common,excluded,"rule 4: application, framework, or developer tool",The shared common utilities that dbt-core and adapter implementations use
+756,spacy,excluded,"rule 4: application, framework, or developer tool",Industrial-strength Natural Language Processing (NLP) in Python
+765,azure-mgmt-core,excluded,rule 6: wrapper of a pilot or selected library,Microsoft Azure Management Core Library for Python
+771,twilio,selected,,Twilio API client and TwiML generator
+775,dbt-core,excluded,"rule 4: application, framework, or developer tool","With dbt, data analysts and engineers can build analytics the way engineers build applications."
+778,pyiceberg,selected,,Apache Iceberg is an open table format for huge analytic datasets
+780,mlflow,excluded,"rule 4: application, framework, or developer tool",MLflow is an open source platform for the complete machine learning lifecycle
+781,semgrep,excluded,"rule 4: application, framework, or developer tool",Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.
+782,sendgrid,selected,added by hand: missed by the dependency filter,Twilio SendGrid library for Python
+783,papermill,excluded,"rule 4: application, framework, or developer tool",Parameterize and run Jupyter and nteract Notebooks
+788,weasel,excluded,"rule 4: application, framework, or developer tool",Weasel: A small and easy workflow system
+789,datadog-api-client,selected,,Collection of all Datadog Public endpoints
+793,grpcio-health-checking,excluded,not plain HTTP: gRPC,Standard Health Checking Service for gRPC
+794,markitdown,excluded,"rule 4: application, framework, or developer tool",Utility tool for converting various files to Markdown
+802,elastic-transport,excluded,rule 6: wrapper of a pilot or selected library,Transport classes and utilities shared among Python Elastic client libraries
+803,hvac,pilot,,HashiCorp Vault API client
+808,streamlit,excluded,"rule 4: application, framework, or developer tool",The agent-native framework for data apps and dashboards
+818,google-cloud-monitoring,excluded,not plain HTTP: gRPC,Google Cloud Monitoring API client library
+825,google-cloud-bigquery-storage,excluded,not plain HTTP: gRPC,Google Cloud Bigquery Storage API client library
+830,azure-storage-queue,selected,,Microsoft Corporation Azure Storage Queue Client Library for Python
+845,azure-keyvault-keys,excluded,rule 4: service address is fixed or needs HTTPS,Microsoft Corporation Azure Key Vault Keys Client Library for Python
+849,snowplow-tracker,selected,,"Snowplow event tracker for Python. Add analytics to your Python and Django apps, webapps and games"
+850,simple-salesforce,selected,,A basic Salesforce.com REST API client.
+851,sphinx,excluded,"rule 4: application, framework, or developer tool",Python documentation generator
+854,pooch,selected,,A friend to fetch your data files
+856,openai-agents,excluded,rule 6: wrapper of a pilot or selected library,OpenAI Agents SDK
+861,wandb,excluded,"rule 4: application, framework, or developer tool",A CLI and library for interacting with the Weights & Biases API.
+869,azure-storage-file-datalake,selected,,Microsoft Azure File DataLake Storage Client Library for Python
+874,great-expectations,excluded,"rule 4: application, framework, or developer tool",Always know what to expect from your data.
+886,firebase-admin,excluded,rule 4: service address is fixed or needs HTTPS,Firebase Admin Python SDK
+908,courlan,excluded,rule 4: helper without its own service call,"Filter, clean, and sample URLs for web crawling, with spam, content type, and language filters."
+912,tensorboard,excluded,not plain HTTP: gRPC,TensorBoard lets you watch Tensors Flow
+921,azure-servicebus,excluded,not plain HTTP request and response,Microsoft Azure Service Bus Client Library for Python
+923,htmldate,excluded,rule 4: helper without its own service call,Fast and robust extraction of original and updated publication dates from URLs and web pages.
+934,trafilatura,excluded,"rule 4: application, framework, or developer tool","Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as C"
+938,aws-xray-sdk,excluded,rule 6: wrapper of a pilot or selected library,The AWS X-Ray SDK for Python (the SDK) enables Python developers to record and emit information from within th
+942,langchain-classic,excluded,rule 6: wrapper of a pilot or selected library,Building applications with LLMs through composability
+946,jira,selected,,Python library for interacting with JIRA via REST APIs.
+950,qdrant-client,pilot,,Client library for the Qdrant vector search engine
+956,youtube-transcript-api,excluded,rule 4: service address is fixed or needs HTTPS,This is a python API which allows you to get the transcripts/subtitles for a given YouTube video. It also work
+957,ray,excluded,"rule 4: application, framework, or developer tool","Ray provides a simple, universal API for building distributed applications."
+964,mkdocs-material,excluded,"rule 4: application, framework, or developer tool",Documentation that simply works
+965,yfinance,excluded,rule 4: service address is fixed or needs HTTPS,Download market data from Yahoo! Finance API
+969,trino,selected,,Client for the Trino distributed SQL Engine
+978,pyathena,excluded,rule 6: wrapper of a pilot or selected library,Python DB API 2.0 (PEP 249) client for Amazon Athena
+980,groq,pilot,,The official Python library for the groq API
+982,pandas-gbq,excluded,rule 6: wrapper of a pilot or selected library,Google BigQuery connector for pandas
+997,google-cloud-kms,excluded,not plain HTTP: gRPC,Google Cloud Kms API client library
+1008,python-gitlab,pilot,,The python wrapper for the GitLab REST and GraphQL APIs.
+1014,swebench,excluded,"rule 4: application, framework, or developer tool",The official SWE-bench package - a benchmark for evaluating LMs on software engineering
+1019,twine,excluded,"rule 4: application, framework, or developer tool",Collection of utilities for publishing packages on PyPI
+1020,resend,selected,,Resend Python SDK
+1023,pydata-google-auth,excluded,rule 4: helper without its own service call,PyData helpers for authenticating to Google APIs
+1039,a2a-sdk,excluded,not plain HTTP request and response,A2A Python SDK
+1043,pywebpush,excluded,rule 4: service address is fixed or needs HTTPS,WebPush publication library
+1047,google-cloud-spanner,excluded,not plain HTTP: gRPC,Google Cloud Spanner API client library
+1050,mini-swe-agent,excluded,"rule 4: application, framework, or developer tool",Mini SWE Agent - A simple AI software engineering agent
+1054,azure-monitor-opentelemetry,excluded,rule 4: helper without its own service call,Microsoft Azure Monitor Opentelemetry Distro Client Library for Python
+1056,cdp-use,excluded,not plain HTTP request and response,Type safe generator/client library for CDP
+1064,google-cloud-storage-control,excluded,not plain HTTP: gRPC,Google Cloud Storage Control API client library
+1069,mistralai,pilot,,Python Client SDK for the Mistral AI API.
+1071,watchtower,excluded,rule 6: wrapper of a pilot or selected library,Python CloudWatch Logging
+1109,google-cloud-tasks,excluded,not plain HTTP: gRPC,Google Cloud Tasks API client library
+1113,launchdarkly-eventsource,excluded,not plain HTTP request and response,LaunchDarkly SSE Client
+1124,langchain-google-community,excluded,not plain HTTP: gRPC,An integration package connecting miscellaneous Google's products and LangChain
+1127,azure-cosmos,selected,,Microsoft Azure Cosmos Client Library for Python
+1129,opensearch-protobufs,excluded,not plain HTTP: gRPC,Protocol Buffer definitions for OpenSearch gRPC APIs
+1133,kubernetes-asyncio,selected,,Kubernetes Asynchronous Python Client
+1134,ollama,selected,,The official Python client for Ollama.
+1144,geoip2,excluded,rule 4: service address is fixed or needs HTTPS,MaxMind GeoIP API
+1155,google-cloud-bigtable,excluded,not plain HTTP: gRPC,Google Cloud Bigtable API client library
+1157,google-ads,excluded,not plain HTTP: gRPC,Client library for the Google Ads API
+1172,google-cloud-speech,excluded,not plain HTTP: gRPC,Google Cloud Speech API client library
+1179,launchdarkly-server-sdk,selected,,LaunchDarkly SDK for Python
+1187,azure-batch,excluded,rule 4: service address is fixed or needs HTTPS,Microsoft Corporation Azure Batch Client Library for Python
+1192,kfp,excluded,"rule 4: application, framework, or developer tool",Kubeflow Pipelines SDK
+1201,acryl-datahub,excluded,"rule 4: application, framework, or developer tool","DataHub ingestion framework and CLI — connect, extract, and push metadata from 50+ data sources into your Data"
+1203,line-bot-sdk,selected,,LINE Messaging API SDK for Python
+1206,locust,excluded,"rule 4: application, framework, or developer tool",Developer-friendly load testing framework
+1216,google-adk,excluded,"rule 4: application, framework, or developer tool",Agent Development Kit
+1217,minio,selected,,MinIO Python SDK for Amazon S3 Compatible Cloud Storage
+1223,elevenlabs,selected,,
+1231,google-cloud-run,excluded,not plain HTTP: gRPC,Google Cloud Run API client library
+1232,google-cloud-dataproc,excluded,not plain HTTP: gRPC,Google Cloud Dataproc API client library
+1237,edge-tts,excluded,rule 4: service address is fixed or needs HTTPS,Use Microsoft Edge's online text-to-speech service from Python or the command line
+1241,cohere,pilot,,
+1243,gremlinpython,excluded,not plain HTTP request and response,Gremlin-Python for Apache TinkerPop
+1244,cloud-sql-python-connector,excluded,rule 4: service address is fixed or needs HTTPS,Google Cloud SQL Python Connector library
+1245,httpx-ws,excluded,rule 4: helper without its own service call,WebSockets support for HTTPX
+1246,langchain-aws,excluded,rule 6: wrapper of a pilot or selected library,An integration package connecting AWS and LangChain
+1250,tensorflow,excluded,not plain HTTP: gRPC,TensorFlow is an open source machine learning framework for everyone.
+1253,adlfs,excluded,rule 6: wrapper of a pilot or selected library,Access Azure Blobs and Data Lake Storage (ADLS) Gen2 with fsspec and dask
+1260,dagster,excluded,not plain HTTP: gRPC,"Dagster is an orchestration platform for the development, production, and observation of data assets."
+1266,instructor,excluded,rule 6: wrapper of a pilot or selected library,"Extract, validate, and stream structured LLM outputs in Python with Pydantic."
+1271,office365-rest-python-client,selected,,Microsoft 365 & Microsoft Graph Library for Python
+1276,gcloud-aio-auth,selected,,Python Client for Google Cloud Auth
+1277,azure-data-tables,selected,,Microsoft Azure Azure Data Tables Client Library for Python
+1281,workos,selected,,WorkOS Python Client
+1282,microsoft-kiota-http,selected,,Core abstractions for kiota generated libraries in Python
+1284,microsoft-kiota-authentication-azure,excluded,rule 4: helper without its own service call,Core abstractions for kiota generated libraries in Python
+1286,e2b,selected,,E2B SDK that give agents cloud environments
+1287,svix,selected,,Svix webhooks API client and webhook verification library
+1290,apprise,excluded,"eligible, no adapter built",Push Notifications that work with just about every platform!
+1298,google-cloud-vision,excluded,not plain HTTP: gRPC,Google Cloud Vision API client library
+1310,azure-storage-file-share,selected,,Microsoft Corporation Azure Storage File Share Client Library for Python
+1316,harbor,excluded,"rule 4: application, framework, or developer tool",A framework for evaluating and optimizing agents and models using sandboxed environments.
+1329,tritonclient,selected,,Python client library and utilities for communicating with Triton Inference Server
+1335,livekit-api,selected,,Python Server API for LiveKit
+1340,google-cloud-compute,excluded,not plain HTTP: gRPC,Google Cloud Compute API client library
+1345,google-cloud-trace,excluded,not plain HTTP: gRPC,Google Cloud Trace API client library
+1346,azure-keyvault-certificates,excluded,rule 4: service address is fixed or needs HTTPS,Microsoft Corporation Key Vault Certificates Client Library for Python
+1351,prefect,excluded,"rule 4: application, framework, or developer tool",Workflow orchestration and management.
+1358,google-ai-generativelanguage,excluded,not plain HTTP: gRPC,Google Ai Generativelanguage API client library
+1361,browser-harness,excluded,"rule 4: application, framework, or developer tool","The simplest, thinnest, and most powerful harness to control your real browser with your agent."
+1367,google-cloud-iam,excluded,not plain HTTP: gRPC,Google Cloud Iam API client library
+1372,msgraph-core,selected,,Core component of the Microsoft Graph Python SDK
+1375,flower,excluded,"rule 4: application, framework, or developer tool",Celery Flower
+1385,google-cloud-dlp,excluded,not plain HTTP: gRPC,Google Cloud Dlp API client library
+1386,azure-eventhub,excluded,not plain HTTP request and response,Microsoft Azure Event Hubs Client Library for Python
+1393,azure-monitor-query,excluded,rule 4: service address is fixed or needs HTTPS,Microsoft Corporation Azure Monitor Query Client Library for Python
+1396,fastembed,excluded,"rule 4: application, framework, or developer tool","Fast, light, accurate library built for retrieval embedding generation"
+1415,auth0-python,excluded,rule 4: service address is fixed or needs HTTPS,Auth0 Python SDK - Management and Authentication APIs
+1421,dagster-graphql,excluded,"eligible, no adapter built",The GraphQL API for Dagster.
+1426,dash,excluded,"rule 4: application, framework, or developer tool",A Python framework for building reactive web-apps. Developed by Plotly.
+1433,braintrust,excluded,"eligible, no adapter built",SDK for integrating Braintrust
+1434,aws-sam-translator,excluded,"rule 4: application, framework, or developer tool",AWS SAM Translator is a library that transform SAM templates into AWS CloudFormation templates
+1441,cookiecutter,excluded,"rule 4: application, framework, or developer tool","A command-line utility that creates projects from project templates, e.g. creating a Python package project fr"
+1445,atlassian-python-api,selected,,Python Atlassian REST API Wrapper
+1451,google-cloud-translate,selected,,Google Cloud Translate API client library
+1453,chromadb,selected,,Chroma.
+1457,google-generativeai,selected,,Google Generative AI High level API client library and tools.
+1459,daytona-api-client,excluded,"eligible, no adapter built",Daytona
+1461,daytona-api-client-async,excluded,"eligible, no adapter built",Daytona
+1465,google-cloud-texttospeech,excluded,not plain HTTP: gRPC,Google Cloud Texttospeech API client library
+1469,daytona-toolbox-api-client,excluded,"eligible, no adapter built",Daytona Toolbox API
+1470,daytona-toolbox-api-client-async,excluded,"eligible, no adapter built",Daytona Toolbox API
+1473,azure-ai-projects,excluded,rule 4: service address is fixed or needs HTTPS,Microsoft Corporation Azure AI Projects Client Library for Python
+1498,grpcio-reflection,excluded,not plain HTTP: gRPC,Standard Protobuf Reflection Service for gRPC
+1504,sqlalchemy-bigquery,excluded,rule 6: wrapper of a pilot or selected library,SQLAlchemy dialect for BigQuery
+1519,daytona,excluded,rule 6: wrapper of a pilot or selected library,Daytona Python SDK.
+1521,bedrock-agentcore,excluded,rule 6: wrapper of a pilot or selected library,An SDK for using Bedrock AgentCore
+1526,mixpanel,selected,,Official Mixpanel library for Python
+1528,rapidocr,excluded,"rule 4: application, framework, or developer tool",Awesome OCR Library
+1534,python-telegram-bot,selected,,We have made you a wrapper you can't refuse
+1538,google-cloud-language,excluded,not plain HTTP: gRPC,Google Cloud Language API client library
+1552,lance-namespace-urllib3-client,excluded,"eligible, no adapter built",Lance Namespace Specification
+1566,google-cloud-videointelligence,excluded,not plain HTTP: gRPC,Google Cloud Videointelligence API client library
+1569,exa-py,selected,,Python SDK for Exa API.
+1577,google-cloud-dataplex,excluded,not plain HTTP: gRPC,Google Cloud Dataplex API client library
+1579,firecrawl-py,selected,,"Python SDK for Firecrawl, the knowledge infrastructure to make your agents smarter. Search, scrape and interac"
+1585,azure-kusto-data,excluded,rule 4: service address is fixed or needs HTTPS,Kusto Data Client: query Azure Data Explorer and Microsoft Fabric Eventhouse with KQL
+1593,django-oauth-toolkit,excluded,"rule 4: application, framework, or developer tool",OAuth 2.0 authorization server for Django
+1594,tavily-python,selected,,Python wrapper for the Tavily API
+1603,dlt,excluded,"rule 4: application, framework, or developer tool",dlt is an open-source python-first scalable data loading library that does not require any backend to run.
+1605,fastapi-sso,excluded,rule 4: service address is fixed or needs HTTPS,"FastAPI plugin to enable SSO to most common providers (such as Facebook login, Google login and login via Micr"
+1607,dspy,excluded,rule 6: wrapper of a pilot or selected library,The framework for programming—rather than prompting—language models.
+1614,docling-core,excluded,"rule 4: application, framework, or developer tool",A python library to define and validate data types in Docling.
+1618,diffusers,excluded,"rule 4: application, framework, or developer tool",State-of-the-art diffusion in PyTorch.
+1619,discord-py,selected,,A Python wrapper for the Discord API
+1636,gradio-client,selected,,Python library for easily interacting with trained machine learning models
+1651,google-cloud-build,excluded,not plain HTTP: gRPC,Google Cloud Build API client library
+1659,gradio,excluded,"rule 4: application, framework, or developer tool",Python library for easily interacting with trained machine learning models
+1662,turbopuffer,selected,,The official Python library for the turbopuffer API
+1672,logfire-sdk,excluded,rule 4: helper without its own service call,The best Python observability tool! 🪵🔥
+1674,webdriver-manager,excluded,"rule 4: application, framework, or developer tool",Library provides the way to automatically manage drivers for different browsers
+1679,azure-appconfiguration,selected,,Microsoft Corporation Azure App Configuration Data Client Library for Python
+1687,pyhanko,excluded,"rule 4: application, framework, or developer tool",Tools for stamping and signing PDF files
+1688,schemathesis,excluded,"rule 4: application, framework, or developer tool","Adaptive API testing for OpenAPI, GraphQL, and gRPC"
+1691,blobfile,excluded,rule 6: wrapper of a pilot or selected library,"Read S3, GCS, ABS and local paths with the same interface, clone of tensorflow.io.gfile"
+1700,google-cloud-batch,excluded,not plain HTTP: gRPC,Google Cloud Batch API client library
+1703,bokeh,excluded,"rule 4: application, framework, or developer tool",Interactive plots and applications in the browser from Python
+1706,pydantic-ai-harness,excluded,rule 6: wrapper of a pilot or selected library,The official capability SDK and harness for Pydantic AI
+1708,databricks-connect,excluded,not plain HTTP: gRPC,Databricks Connect Client
+1709,google-cloud-discoveryengine,excluded,not plain HTTP: gRPC,Google Cloud Discoveryengine API client library
+1715,daytona-analytics-api-client,excluded,"eligible, no adapter built",Daytona Analytics API
+1716,daytona-analytics-api-client-async,excluded,"eligible, no adapter built",Daytona Analytics API
+1720,google-cloud-container,excluded,not plain HTTP: gRPC,Google Cloud Container API client library
+1724,azure-search-documents,excluded,rule 4: service address is fixed or needs HTTPS,Microsoft Corporation Azure Search Documents Client Library for Python
+1726,looker-sdk,selected,,Looker REST API
+1731,pyhanko-certvalidator,excluded,rule 4: helper without its own service call,Validates X.509 certificates and paths; forked from wbond/certvalidator
+1745,mistral-common,excluded,"rule 4: application, framework, or developer tool",Mistral-common is a library of common utilities for Mistral AI.
+1752,pulumi,excluded,not plain HTTP: gRPC,Pulumi's Python SDK
+1753,checkov,excluded,"rule 4: application, framework, or developer tool",Infrastructure as code static analysis
+1757,voyageai,selected,,
+1763,opencensus-ext-azure,selected,,OpenCensus Azure Monitor Exporter
+1770,browser-use-sdk,excluded,"eligible, no adapter built","Official Python SDK for Browser Use Cloud: hosted cloud browsers for AI agents (CDP) and a browser agent API, "
+1773,llama-index-core,excluded,rule 6: wrapper of a pilot or selected library,Interface between LLMs and your data
+1783,google-analytics-data,excluded,not plain HTTP: gRPC,Google Analytics Data API client library
+1784,social-auth-core,excluded,rule 4: helper without its own service call,Python social authentication made simple.
+1796,aioresponses,excluded,rule 4: helper without its own service call,Mock out requests made by ClientSession from aiohttp package
+1797,web3,selected,,web3: A Python library for interacting with Ethereum
+1804,aiohttp-socks,excluded,rule 4: helper without its own service call,Proxy connector for aiohttp
+1806,google-cloud-bigquery-datatransfer,excluded,not plain HTTP: gRPC,Google Cloud Bigquery Datatransfer API client library
+1815,weaviate-client,excluded,not plain HTTP: gRPC,A python native Weaviate client
+1819,gguf,excluded,"rule 4: application, framework, or developer tool",Read and write ML models in GGUF for GGML
+1821,ultralytics,excluded,"rule 4: application, framework, or developer tool","Ultralytics YOLO 🚀 for SOTA object detection, instance segmentation, semantic segmentation, depth estimation, "
+1825,oci,selected,,Oracle Cloud Infrastructure Python SDK
+1837,bc-detect-secrets,excluded,"rule 4: application, framework, or developer tool",Tool for detecting secrets in the codebase
+1844,livekit-agents,excluded,"rule 4: application, framework, or developer tool",A powerful framework for building realtime voice AI agents
+1857,aws-encryption-sdk,excluded,rule 6: wrapper of a pilot or selected library,AWS Encryption SDK implementation for Python
+1860,google-cloud-storage-transfer,excluded,not plain HTTP: gRPC,Google Cloud Storage Transfer API client library
+1863,google-cloud-dataform,excluded,not plain HTTP: gRPC,Google Cloud Dataform API client library
+1867,policy-sentry,excluded,"rule 4: application, framework, or developer tool",Generate locked-down AWS IAM Policies
+1880,dagster-cloud-cli,excluded,"rule 4: application, framework, or developer tool",
+1881,pycurl,selected,added by hand: missed by the dependency filter,PycURL -- A Python Interface To The cURL library
+1886,cloudsplaining,excluded,"rule 4: application, framework, or developer tool",AWS IAM Security Assessment tool that identifies violations of least privilege and generates a risk-prioritize
+1891,hubspot-api-client,selected,,HubSpot API client
+1895,databricks-agents,excluded,rule 6: wrapper of a pilot or selected library,Mosaic AI Agent Framework SDK
+1899,apache-airflow-providers-slack,excluded,rule 6: wrapper of a pilot or selected library,Provider package apache-airflow-providers-slack for Apache Airflow
+1903,docling-slim,excluded,"rule 4: application, framework, or developer tool","Modular version of the Docling package: SDK and CLI for parsing PDF, DOCX, HTML, and more, to a unified docume"
+1916,google-cloud-workflows,excluded,not plain HTTP: gRPC,Google Cloud Workflows API client library
+1922,dagster-aws,excluded,rule 6: wrapper of a pilot or selected library,Package for AWS-specific Dagster framework solid and resource components.
+1924,requests-cache,excluded,rule 4: helper without its own service call,A persistent cache for python requests
+1926,reductoai,selected,,The official Python library for the reducto API
+1940,safehttpx,excluded,rule 4: helper without its own service call,A small Python library created to help developers protect their applications from Server Side Request Forgery 
+1944,apache-airflow-providers-cncf-kubernetes,excluded,rule 6: wrapper of a pilot or selected library,Provider package apache-airflow-providers-cncf-kubernetes for Apache Airflow
+1955,google-cloud-datastore,excluded,not plain HTTP: gRPC,Google Cloud Datastore API client library
+1959,prance,excluded,rule 4: helper without its own service call,Resolving Swagger/OpenAPI 2.0 and 3.0.0 Parser
+1961,mitmproxy,excluded,"rule 4: application, framework, or developer tool","An interactive, SSL/TLS-capable intercepting proxy for HTTP/1, HTTP/2, and WebSockets."
+1968,distributed,excluded,"rule 4: application, framework, or developer tool",Distributed scheduler for Dask
+1969,portkey-ai,selected,,Python client library for the Portkey API
+1972,openapi-python-client,excluded,"rule 4: application, framework, or developer tool",Generate modern Python clients from OpenAPI
+1987,kestra,excluded,"eligible, no adapter built","Kestra is an infinitely scalable orchestration and scheduling platform, creating, running, scheduling, and mon"
+1990,google-cloud-redis,excluded,not plain HTTP: gRPC,Google Cloud Redis API client library
+1991,dbt-bigquery,excluded,rule 6: wrapper of a pilot or selected library,The BigQuery adapter plugin for dbt
+1993,pinecone,selected,,Pinecone Python SDK
+1997,lmnr,excluded,not plain HTTP: gRPC,"Python SDK for Laminar, the open-source observability platform for AI agents, with flow-1, its own model for a"

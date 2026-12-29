@@ -1,0 +1,18 @@
+--- a/internal/sms/twilio.go
++++ b/internal/sms/twilio.go
+@@ -3,6 +3,7 @@
+ import (
+ 	"context"
+ 	"fmt"
++	"time"
+ 
+ 	"github.com/Southclaws/fault"
+ 	"github.com/Southclaws/fault/fctx"
+@@ -42,6 +43,7 @@
+ 		Username: pc.AccountSID,
+ 		Password: pc.AuthToken,
+ 	})
++	client.SetTimeout(5 * time.Second)
+ 
+ 	acc, err := client.Api.FetchAccount(pc.AccountSID)
+ 	if err != nil {

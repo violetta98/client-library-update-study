@@ -1,0 +1,27 @@
+report,author,decision,reason
+botocore/boto3 1.36.0,yes,kept,
+e2b 2.51.0,yes,kept,
+elasticsearch (Python) 7.14.0,yes,kept,
+jira (Python) 3.3.0,yes,"kept, marked",the cause is inferred from the fixed version
+redis-py 8.0.0,yes,kept,
+anthropic (Python) 2.0.0,yes,kept,
+httpx 0.28.0,yes,kept,
+@anthropic-ai/sdk 1.0.0,yes,kept,
+posthog-node 6.0.0,yes,kept,
+software.amazon.awssdk:s3 2.30.0,yes,kept,
+@google-cloud/storage 9.0.0,yes,kept,
+aws-java-sdk-sqs 1.12.584,yes,kept,
+elasticsearch-java 7.16.0,no,removed,"fails because a header is missing in the answer of the server, not because of the new request headers"
+elasticsearch-rest-high-level-client (Java) 7.14.0,yes,kept,
+"redis-py, more reports 8.0.0",yes,kept,
+PyGithub 2.1.0,yes,kept,
+huggingface_hub 2.7.0,yes,kept,
+"e2b, more reports 2.51.0",yes,kept,
+elasticsearch (Python and Node.js) 9,yes,kept,
+kubernetes (Python) 37.0.0,yes,kept,
+"software.amazon.awssdk:s3, more reports 2.30.0",partly,only HDDS-12488 kept,"hadoop: Content-MD5 is missing in a bulk delete, which we did not measure; doris and pinot do not name the failing request"
+mailjet-client 4.5.0,unsure,kept,"issue 129 of the library has the same error, and a longer limit removes it; the limit in the source is 10 ms, our 20 ms are the whole call"
+lettuce-core 7.0.1.RELEASE,yes,kept,
+aws-sdk-go-v2/service/sqs v1.27.0,yes,kept,
+"anthropic (Python), more reports 2.0.0",yes,kept,
+"elasticsearch-rest-high-level-client, more reports 7.14.0",yes,kept,

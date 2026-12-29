@@ -1,0 +1,11 @@
+--- a/client-java/controller/src/main/java/org/evomaster/client/java/controller/redis/RedisClient.java
++++ b/client-java/controller/src/main/java/org/evomaster/client/java/controller/redis/RedisClient.java
+@@ -20,7 +20,7 @@
+             Class<?> redisURIClass = Class.forName("io.lettuce.core.RedisURI");
+ 
+             Method createUri = redisURIClass.getMethod("create", String.class);
+-            Object uri = createUri.invoke(null, "redis://" + host + ":" + port);
++            Object uri = createUri.invoke(null, "redis://" + host + ":" + port + "?timeout=5s");
+ 
+             Method createClient = redisClientClass.getMethod("create", redisURIClass);
+             this.redisClient = createClient.invoke(null, uri);

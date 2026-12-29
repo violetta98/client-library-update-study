@@ -1,0 +1,28 @@
+language,library,reason
+python,selenium,controls a browser driver
+python,pooch,only downloads files
+python,tornado,web framework; its HTTP client is a side feature
+node,selenium-webdriver,controls a browser driver
+node,@cypress/request,part of a test tool
+node,@actions/http-client,helper for build scripts
+java,org.seleniumhq.selenium:selenium-remote-driver,controls a browser driver
+java,org.jsoup:jsoup,reads web pages
+java,org.htmlunit:htmlunit,browser without a window
+java,io.rest-assured:rest-assured,test tool
+java,cn.hutool:hutool-all,collection of utilities; its HTTP client is a side feature
+java,org.apache.jena:jena-arq,data library; its HTTP client is a side feature
+go,cloud.google.com/go/compute/metadata,reads settings of the own machine
+go,github.com/prometheus/client_golang,mainly publishes metrics; its API client is a side feature
+python,pyiceberg,data library; the service call is a side feature
+node,pusher,"3.3 million downloads last month, below the floor of 4.5 million, and not a pilot library"
+python,google-generativeai,archived on GitHub (checked 28 December 2026)
+python,opencensus-ext-azure,archived on GitHub (checked 28 December 2026)
+node,@google/generative-ai,archived on GitHub (checked 28 December 2026)
+node,aws-sdk,archived on GitHub (checked 28 December 2026)
+go,github.com/Azure/go-autorest/autorest,archived on GitHub (checked 28 December 2026)
+go,github.com/aliyun/alibaba-cloud-sdk-go,archived on GitHub (checked 28 December 2026)
+go,github.com/aws/aws-sdk-go,archived on GitHub (checked 28 December 2026)
+python,twilio,the address of the service is fixed in the library
+python,discord-py,the address of the service is fixed in the library
+node,twilio,the address of the service is fixed in the library
+go,github.com/twilio/twilio-go,the address of the service is fixed in the library

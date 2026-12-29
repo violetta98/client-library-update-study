@@ -1,0 +1,17 @@
+id,notes,commits,real,reason
+node-007,hint,hint,,new version of the code generator
+node-056,none,hint,,"corrected after the check of the author: List of API changes; searched for retry, timeout, connection; the generator line stands in every release"
+node-095,hint,hint,,"retries are announced, the key is not"
+node-097,clear,,,names the field that is now always set
+node-112,,clear,,the full list has the title on the Accept header
+node-113,,hint,,another HTTP client
+node-124,,none,,no title on the time limit
+node-004,none,hint,yes,corrected after the check of the author: add support for new API version 2026-10-21
+node-168,,hint,,regenerated code
+node-153,,hint,,"the title announces a new protocol, not the retries"
+node-154,,hint,,"the title announces a new protocol, no path or field"
+node-157,hint,none,,corrected after the check of the author: Increase client tolerance to long and big requests
+node-088,clear,,,The change log names the new default Accept header and its media types
+node-159,clear,,,The change log names the new content type header
+node-160,hint,,,"The change log announces another HTTP client, not the missing null body"
+node-171,clear,hint,yes,the migration guide names the call and the stack trace; the commit title names only the option

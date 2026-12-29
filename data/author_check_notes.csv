@@ -1,0 +1,178 @@
+id,library,old,new,author,reading before the check,blind recheck,author again
+go-002,github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.2.0,v0.3.0,none,hint,hint,none
+go-012,github.com/aws/aws-sdk-go-v2/service/sqs,v1.52.11,v1.53.0,clear,hint,hint,hint
+go-018,github.com/bwmarrin/discordgo,v0.27.1,v0.28.0,clear,clear,clear,
+go-019,github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,hint,hint,,
+go-020,github.com/cloudflare/cloudflare-go,v7.3.0,v7.4.0,clear,clear,,
+go-022,github.com/docker/docker,v24.0.9+incompatible,v25.0.2+incompatible,none,none,,
+go-025,github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,hint,hint,clear,
+go-027,github.com/elastic/go-elasticsearch,v7.17.0,v8.0.0,hint,hint,hint,
+go-028,github.com/elastic/go-elasticsearch,v7.17.0,v8.0.0,none,hint,hint,none
+go-031,github.com/getsentry/sentry-go,v0.28.1,v0.29.0,hint,hint,,
+go-037,github.com/google/go-containerregistry,v0.12.1,v0.13.0,hint,hint,hint,
+go-043,github.com/hashicorp/consul/api,v1.32.1,v1.32.2,none,none,,
+go-046,github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,none,hint,hint,clear
+go-054,github.com/michaelklishin/rabbit-hole,v2.8.0,v2.9.0,none,none,,
+go-072,github.com/svix/svix-webhooks,v1.67.0,v1.68.0,clear,clear,,
+go-074,github.com/svix/svix-webhooks,v2.8.0,v2.9.0,clear,clear,,
+go-076,github.com/valyala/fasthttp,v1.55.0,v1.56.0,hint,hint,,
+java-005,co.elastic.clients:elasticsearch-java,8.19.12,9.0.8,none,none,hint,
+java-007,com.alibaba:dashscope-sdk-java,2.9.2,2.10.0,no notes,no notes,,
+java-009,com.anthropic:anthropic-java,2.75.0,3.0.0,none,hint,none,none
+java-010,com.auth0:auth0,2.27.0,3.0.0,hint,hint,hint,
+java-022,com.clickhouse:clickhouse-jdbc,0.7.2,0.8.5,none,hint,hint,none
+java-024,com.clickhouse:clickhouse-jdbc,0.9.1,0.9.2,none,none,none,
+java-025,com.clickhouse:clickhouse-jdbc,0.9.8,0.10.0,clear,clear,,
+java-028,com.github.binarywang:weixin-java-mp,3.9.0,4.0.0,none,none,,
+java-030,com.google.cloud:google-cloud-bigquery,2.67.0,2.68.0,none,none,hint,
+java-032,com.konghq:unirest-java-core,4.3.2,4.4.0,clear,hint,clear,clear
+java-033,com.mailjet:mailjet-client,4.4.0,4.5.0,no notes,no notes,,
+java-045,com.qiniu:qiniu-java-sdk,7.9.3,7.9.4,clear,clear,,
+java-046,com.restfb:restfb,2025.15.0,2026.1.0,hint,hint,,
+java-047,com.stripe:stripe-java,26.12.0,27.0.0,clear,clear,,
+java-048,dev.langchain4j:langchain4j-ollama,0.32.0,0.33.0,none,hint,,
+java-049,dev.langchain4j:langchain4j-ollama,0.36.2,1.2.0,none,none,,
+java-050,dev.langchain4j:langchain4j-open-ai,0.23.0,0.24.0,clear,clear,clear,
+java-051,dev.langchain4j:langchain4j-open-ai,0.36.2,1.0.0,none,none,clear,clear
+java-059,io.kubernetes:client-java,21.0.2,22.0.0,no notes,none,no notes,no notes
+java-061,io.lettuce:lettuce-core,6.8.2.RELEASE,7.0.1.RELEASE,none,none,hint,
+java-066,io.minio:minio,8.6.0,9.0.0,none,none,none,
+java-068,io.opentelemetry:opentelemetry-exporter-otlp,1.40.0,1.41.0,clear,clear,,
+java-069,io.opentelemetry:opentelemetry-exporter-otlp,1.46.0,1.47.0,clear,clear,,
+java-071,net.snowflake:snowflake-jdbc,3.12.3,3.12.4,hint,none,hint,hint
+java-073,net.snowflake:snowflake-jdbc,3.13.30,3.13.31,hint,none,none,none
+java-075,net.snowflake:snowflake-jdbc,3.24.2,3.25.0,none,none,,
+java-078,org.apache.cxf:cxf-rt-rs-client,4.1.8,4.1.9,none,none,,
+java-080,org.apache.pulsar:pulsar-client-admin,4.2.6,5.0.2,none,none,,
+java-087,org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.0,hint,none,hint,none
+java-091,org.keycloak:keycloak-admin-client,22.0.5,23.0.0,clear,clear,,
+java-092,org.keycloak:keycloak-admin-client,23.0.7,24.0.0,clear,none,clear,hint
+java-094,org.keycloak:keycloak-admin-client,25.0.6,26.0.0,hint,none,hint,none
+java-096,org.keycloak:keycloak-admin-client,9.0.3,10.0.0,no notes,no notes,,
+java-099,org.kohsuke:github-api,1.322,1.323,clear,clear,,
+java-104,org.redisson:redisson,4.3.0,4.3.1,none,none,,
+java-106,org.springframework.vault:spring-vault-core,2.1.5.RELEASE,2.2.2.RELEASE,none,none,,
+java-110,se.michaelthelin.spotify:spotify-web-api-java,6.4.0,6.4.1,none,none,,
+java-111,se.michaelthelin.spotify:spotify-web-api-java,8.2.1,8.3.0,clear,clear,clear,
+java-113,software.amazon.awssdk:dynamodb,2.25.36,2.25.37,none,none,none,
+node-001,@amplitude/analytics-node,1.1.7,1.2.0,none,none,,
+node-004,@anthropic-ai/sdk,0.137.0,1.0.0,none,hint,none,none
+node-009,@azure/core-rest-pipeline,1.2.0,1.3.0,none,none,,
+node-011,@azure/core-rest-pipeline,1.6.0,1.7.0,clear,clear,,
+node-013,@azure/cosmos,4.2.0,4.3.0,none,none,,
+node-022,@clickhouse/client,0.3.1,0.4.0,no notes,no notes,no notes,
+node-024,@clickhouse/client,1.24.1,1.25.0,clear,clear,,
+node-027,@elastic/elasticsearch,7.17.0,8.0.0,none,hint,hint,none
+node-029,@elastic/elasticsearch,8.13.1,8.14.0,clear,clear,,
+node-031,@elastic/elasticsearch,8.19.0,9.0.1,clear,clear,,
+node-032,@elastic/elasticsearch,8.19.1,8.19.2,clear,clear,,
+node-034,@elastic/elasticsearch,9.4.0,9.4.1,none,none,,
+node-042,@google/generative-ai,0.14.1,0.15.0,clear,clear,,
+node-043,@hubspot/api-client,13.5.0,14.0.0,none,hint,hint,none
+node-044,@hubspot/api-client,5.0.0,6.0.1,none,hint,hint,none
+node-049,@libsql/client,0.13.0,0.14.0,no notes,no notes,,
+node-050,@libsql/client,0.3.1,0.3.3,hint,hint,hint,
+node-056,@openrouter/sdk,0.11.2,0.12.0,none,hint,none,none
+node-057,@openrouter/sdk,0.11.2,0.12.0,hint,hint,hint,
+node-059,@opentelemetry/exporter-metrics-otlp-http,0.208.0,0.209.0,clear,clear,,
+node-062,@opentelemetry/exporter-trace-otlp-http,0.205.0,0.206.0,clear,clear,,
+node-067,@pinecone-database/pinecone,8.2.0,9.0.0,clear,clear,,
+node-071,@segment/analytics-node,1.1.0,1.1.1,clear,clear,,
+node-082,@upstash/redis,1.13.1,1.14.0,clear,clear,,
+node-083,@upstash/redis,1.32.0,1.33.0,clear,clear,,
+node-086,@urql/core,2.3.3,2.3.4,none,none,,
+node-087,@urql/core,2.4.4,2.5.0,clear,clear,,
+node-090,@vercel/blob,0.18.0,0.19.0,clear,clear,,
+node-091,@vercel/blob,0.27.1,0.27.2,hint,hint,,
+node-093,@vercel/blob,2.3.3,2.4.0,none,hint,hint,none
+node-097,ably,2.6.0,2.6.1,clear,clear,clear,
+node-099,cloudflare,4.4.1,4.5.0,clear,clear,,
+node-104,e2b,2.50.0,2.51.0,clear,clear,,
+node-106,e2b,2.59.0,2.60.0,clear,clear,,
+node-107,ethers,6.12.2,6.13.0,hint,hint,,
+node-108,exa-js,1.10.2,2.0.0,no notes,no notes,clear,
+node-111,graphql-request,2.0.0,3.0.0,no notes,no notes,no notes,
+node-115,ioredis,5.11.1,6.0.0,hint,hint,hint,
+node-121,jsforce,3.9.4,3.9.5,clear,clear,clear,
+node-125,langsmith,0.1.68,0.2.3,none,none,no notes,
+node-131,livekit-server-sdk,0.5.7,0.5.8,no notes,no notes,,
+node-146,minio,8.0.4,8.0.7,hint,hint,clear,clear
+node-148,notifications-node-client,5.1.0,5.1.1,none,hint,hint,none
+node-150,openapi-fetch,0.11.3,0.12.0,clear,clear,,
+node-156,postmark,2.5.1,2.5.2,hint,hint,hint,
+node-157,postmark,2.6.1,2.7.6,hint,none,clear,none
+node-162,stripe,16.12.0,17.0.0,clear,clear,,
+node-165,typesense,0.6.1,0.6.2,none,none,,
+node-166,typesense,0.7.1,0.8.0,clear,clear,,
+node-167,typesense,1.3.0,1.4.0,none,none,,clear
+node-170,langsmith,0.1.68,0.2.0,none,none,,
+python-002,anthropic,1.17.0,2.0.0,none,hint,,
+python-006,azure-appconfiguration,1.8.1,1.9.0,none,none,,
+python-011,azure-cosmos,4.7.0,4.8.0,hint,hint,hint,
+python-013,azure-cosmos,4.9.0,4.14.0,none,none,none,
+python-018,azure-storage-file-share,12.26.0,12.27.0,none,hint,hint,none
+python-024,chromadb,0.6.3,1.0.0,clear,clear,clear,
+python-026,cohere,4.50,4.51,no notes,no notes,,
+python-027,cohere,4.51,4.52,no notes,no notes,,
+python-029,cohere,4.53,4.54,no notes,no notes,,
+python-031,cohere,4.55,4.56,no notes,no notes,no notes,
+python-032,cohere,4.57,5.0.0,no notes,none,none,no notes
+python-035,cohere,5.20.4,5.20.5,none,hint,hint,none
+python-039,discord-py,2.4.0,2.5.0,none,none,none,
+python-044,e2b,2.50.0,2.51.0,clear,clear,,
+python-045,e2b,2.51.0,2.52.0,clear,clear,clear,
+python-048,elasticsearch,7.13.4,7.14.0,hint,none,hint,hint
+python-049,elasticsearch,7.15.2,7.16.0,none,none,none,
+python-056,exa-py,1.16.1,2.0.0,no notes,no notes,,
+python-067,google-generativeai,0.2.2,0.3.0,none,none,none,
+python-073,gradio-client,0.16.3,0.16.4,none,none,none,
+python-074,gradio-client,0.17.0,1.0.1,hint,hint,,
+python-075,gradio-client,0.6.1,0.7.0,none,none,hint,
+python-080,huggingface-hub,1.4.1,1.5.0,clear,clear,,
+python-083,hvac,0.11.0,0.11.2,clear,clear,,
+python-089,jira,3.4.0,3.4.1,clear,clear,,
+python-093,kubernetes-asyncio,30.1.1,30.3.0,none,none,none,
+python-094,kubernetes-asyncio,31.1.1,32.0.0,clear,clear,,
+python-095,langsmith,0.7.5,0.7.6,hint,hint,,
+python-097,livekit-api,0.2.1,0.3.0,hint,hint,,
+python-100,meilisearch,0.14.2,0.19.0,none,none,clear,clear
+python-101,meilisearch,0.17.0,0.18.0,clear,clear,,
+python-104,microsoft-kiota-http,1.6.2,1.6.3,hint,hint,hint,
+python-106,minio,7.0.1,7.0.2,hint,hint,,
+python-112,mistralai,2.2.0,2.3.0,none,hint,none,none
+python-113,mistralai,2.4.3,2.4.13,none,hint,none,none
+python-114,mixpanel,4.6.0,4.7.0,clear,clear,,
+python-117,mlflow-skinny,3.17.2,3.18.0,clear,none,none,none
+python-118,msgraph-core,0.2.0,0.2.2,none,none,,
+python-119,msgraph-core,0.2.0,0.2.2,none,none,,
+python-120,msgraph-core,0.2.2,1.0.0,none,hint,hint,none
+python-122,office365-rest-python-client,2.6.2,3.0.0,none,none,,
+python-125,ollama,0.3.3,0.6.2,none,none,hint,
+python-126,opentelemetry-exporter-otlp-proto-http,1.11.1,1.12.0,none,hint,hint,none
+python-128,opentelemetry-exporter-otlp-proto-http,1.32.1,1.33.0,hint,hint,,
+python-129,opentelemetry-exporter-otlp-proto-http,1.34.1,1.35.0,clear,clear,,
+python-131,opentelemetry-exporter-otlp-proto-http,1.44.0,1.45.0,none,hint,hint,none
+python-132,pinecone,4.1.2,5.0.0,clear,clear,,
+python-133,pinecone,5.4.2,6.0.0,clear,clear,,
+python-136,pinecone,8.1.2,9.0.0,none,hint,hint,none
+python-140,portkey-ai,1.10.5,1.11.0,clear,clear,,
+python-142,portkey-ai,1.7.0,1.7.1,hint,hint,,
+python-143,portkey-ai,1.7.0,1.7.1,hint,hint,hint,
+python-145,portkey-ai,1.8.6,1.8.7,none,none,hint,
+python-147,postgrest,0.16.3,0.16.4,clear,clear,clear,
+python-148,postgrest,0.19.1,0.19.3,clear,clear,,
+python-149,postgrest,2.21.1,2.22.0,none,hint,hint,none
+python-150,postgrest,2.28.3,2.29.0,clear,clear,clear,
+python-158,redis,5.3.0,6.0.0,clear,clear,,
+python-159,redis,7.4.1,8.0.1,none,none,clear,
+python-160,redis,7.4.1,8.0.1,clear,clear,,
+python-161,reductoai,0.12.0,0.13.0,none,none,,
+python-166,storage3,0.5.0,0.5.1,no notes,none,no notes,no notes
+python-171,svix,2.8.0,2.9.0,clear,clear,,
+python-174,trino,0.320.0,0.321.0,clear,clear,clear,
+python-176,trino,0.331.0,0.332.0,hint,hint,,
+python-177,trino,0.333.0,0.334.0,hint,hint,,
+python-178,trino,0.337.0,0.338.0,hint,hint,,
+python-179,trino,0.338.0,0.339.0,clear,clear,,
+python-184,voyageai,0.6.0,0.6.1,clear,clear,,
+python-185,web3,6.20.2,7.0.0,hint,hint,,

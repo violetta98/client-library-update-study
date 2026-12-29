@@ -1,0 +1,19 @@
+--- a/sensors/triggers/slack/slack.go
++++ b/sensors/triggers/slack/slack.go
+@@ -19,6 +19,7 @@
+ 	"encoding/json"
+ 	"net/http"
+ 	"strings"
++	"time"
+ 
+ 	"github.com/pkg/errors"
+ 	"github.com/slack-go/slack"
+@@ -104,7 +105,7 @@
+ 		return nil, errors.Wrap(err, "failed to retrieve the slack token")
+ 	}
+ 
+-	api := slack.New(slackToken, slack.OptionDebug(true))
++	api := slack.New(slackToken, slack.OptionDebug(true), slack.OptionHTTPClient(&http.Client{Timeout: 5 * time.Second}))
+ 
+ 	params := &slack.GetConversationsParameters{
+ 		Limit: 200,

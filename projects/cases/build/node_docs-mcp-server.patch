@@ -1,0 +1,19 @@
+diff --git a/src/store/DocumentManagementClient.ts b/src/store/DocumentManagementClient.ts
+index f7023ef..61a253a 100644
+--- a/src/store/DocumentManagementClient.ts
++++ b/src/store/DocumentManagementClient.ts
+@@ -23,7 +23,13 @@ export class DocumentManagementClient implements IDocumentManagement {
+   constructor(serverUrl: string) {
+     this.baseUrl = serverUrl.replace(/\/$/, "");
+     this.client = createTRPCProxyClient<DataRouter>({
+-      links: [httpBatchLink({ url: this.baseUrl })],
++      links: [
++        httpBatchLink({
++          url: this.baseUrl,
++          fetch: (url, options) =>
++            fetch(url, { ...options, signal: AbortSignal.timeout(5_000) } as RequestInit),
++        }),
++      ],
+     });
+     logger.debug(`DocumentManagementClient (tRPC) created for: ${this.baseUrl}`);
+   }

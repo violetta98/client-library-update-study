@@ -1,0 +1,41 @@
+order,result,reason,proof
+1,shown,write: checksum headers and trailer with CRC32,
+19,shown,"1 -> 4 requests under 503, silence, reset and 429",
+41,shown,"503 and broken connections: 1 -> 3 requests, read and write",
+50,shown,header stripe-version 2022-08-01 -> 2022-11-15; the main study records an API version but does not count it,
+83,other call or condition,"another failure: the connection was closed by the client itself; ours are 503, silence, reset and 429",add net.ErrClosed to default retry
+96,other call or condition,another service; ours is object storage,operations in the Container Engine for Kubernetes service
+118,not shown,"our server joins the packets before it records the request, so the number of packets is not in the recording",
+132,other call or condition,the answers 500 and 504; 503 and broken connections were retried before,"retry5xxCodes = []int{StatusInternalServerError, StatusBadGateway, StatusServiceUnavailable, StatusGatewayTimeout}; before: e.Code == http.StatusServiceUnavailable || e.Code == http.StatusBadGateway"
+141,not shown,"the recordings differ (no second request within 90 s -> second request after 79 s and 76 s), but both runs were cut off at 90 s and one request more is not counted there; the main study with 660 s counts it",
+143,other call or condition,"only paths with a fixed query, which are those of the beta functions; ours are models and messages","this._client.post('/v1/agents?beta=true', ... (source of 1.2.0)"
+148,other call or condition,another answer,Retry HTTP 408 responses
+160,other call or condition,another error of the service,Requests rejected with `ExpiredToken` or `ExpiredTokenException`
+175,other call or condition,WebSocket; ours are HTTP requests,WebSockets (Node handshakes): A rejected handshake with a 4xx status
+183,shown,429: 1 request -> 10 (read) and 16 (write) within 90 s,
+201,other call or condition,"another error of the service, inside the answer",Server error `159` (`TIMEOUT_EXCEEDED`) is retried only when `client_retry_on_failures` contains the new
+213,could not be run,"neither release can be installed by the rules of the study: a dependency (google-crc32c, cffi) has no ready build for Python 3.10 or 3.12 from that time",
+214,other call or condition,another function; ours are capture and feature flags,`emails.send()` now sends the template ID and distinct ID
+260,shown,write: new header idempotency-key,
+310,shown,header stripe-version 2024-09-30.acacia -> 2024-10-28.acacia; the main study records an API version but does not count it,
+331,shown,header stripe-version 2026-09-30.endive -> 2026-10-28.endive; the main study records an API version but does not count it,
+357,other call or condition,"another answer: our 429 has Retry-After, which goes first","elif ""RateLimit-Reset"" in result.headers: (gitlab/client.py 3.3.0)"
+380,other call or condition,failure of TLS; our server speaks HTTP,retry unmapped TLS transport errors
+403,could not be run,both releases speak only HTTPS and do not reach our server; the main study could not measure this library either,HTTPSConnection ... Failed to establish a new connection: [Errno 101] Network is unreachable
+416,shown,read: header content-type gone,
+423,other call or condition,another function; ours are about zones,`InvestigateReleaseBulkParams.Body []string` replaced by `IDs param.Field[[]string]`
+440,other call or condition,upload of files; ours lists models and generates text,missing X-Goog-Upload-Status header
+447,other call or condition,resumable upload; ours creates and reads a bucket,"getStorageRpcV1().writeWithResponse(getUploadId(), ... (BlobWriteChannel.java 1.113.4)"
+487,shown,write under silence: 2 requests -> 1,
+497,other call or condition,another transport (aiohttp) and a connection that cannot be opened; ours is the default transport with requests,"When using with `aiohttp` 3.10 or later, a connection timeout error"
+524,other call or condition,redirect to another host,to a different host across an HTTP redirect
+570,shown,"1 -> 5 requests under 503, reset and 429",
+581,other call or condition,the name of the server is not found; ours is an address,Add `ENOTFOUND` code to exponential retry policy
+586,other call or condition,another function; ours reads the site,`File.move_by_path`/`MoveCopyUtil.move_file_by_path`
+589,other call or condition,"only parameters that the call passes and the specification does not know, or that change their place; ours pass none. The check raises an alarm for two other changes of this release (accept header, no time limit any more)","If not recognized, and this API accepts a JSON body, put it in the JSON body"
+622,other call or condition,another function; ours list and create datasets,Add default timeout for Client.get_job()
+648,other call or condition,another answer: our Retry-After is a number of seconds,``Retry-After`` header when given in the HTTP date format
+691,not shown,"the old release was installed with @smithy/core 3.40.0, published 13:09 UTC on 10 November 2026, because dependencies are resolved one day after a release; this package holds the new behaviour. With the dependencies of its own day the old release makes 3 requests and the new one 4 (extra run, not counted here)","@smithy/core 3.39.0: static v2026 = ... process.env?.SMITHY_NEW_RETRIES_2026 === ""true""; 3.40.0: static v2026 = true"
+723,shown,silence: 3 requests in 62 s -> 1 request of 60 s,
+733,other call or condition,another service; ours is identity,additional operations in the Application Performance Monitoring service
+745,shown,"silence: next request after 15 s instead of 60 s, 4 requests in 60 s",

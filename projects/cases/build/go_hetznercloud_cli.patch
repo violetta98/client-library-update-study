@@ -1,0 +1,22 @@
+--- a/internal/state/state.go
++++ b/internal/state/state.go
+@@ -4,8 +4,10 @@
+ 	"context"
+ 	"fmt"
+ 	"io"
++	"net/http"
+ 	"os"
+ 	"strings"
++	"time"
+ 
+ 	"github.com/hetznercloud/cli/internal/hcapi2"
+ 	"github.com/hetznercloud/cli/internal/state/config"
+@@ -69,6 +71,8 @@
+ 	opts := []hcloud.ClientOption{
+ 		hcloud.WithToken(tok),
+ 		hcloud.WithApplication("hcloud-cli", version.Version),
++		hcloud.WithHTTPClient(&http.Client{Timeout: 5 * time.Second}),
++		hcloud.WithRetryOpts(hcloud.RetryOpts{MaxRetries: 2}),
+ 	}
+ 
+ 	if ep, err := config.OptionEndpoint.Get(c.config); err == nil && ep != "" {

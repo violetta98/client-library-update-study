@@ -1,0 +1,1139 @@
+library,old,new,operation,level,date,kind,what,before,after,status,group,counted
+atlassian-python-api,3.40.1,3.41.21,read,minor,2025-03-17,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,330 330 330 330 330 attempts; None s,confirmed,failure,yes
+atlassian-python-api,4.0.7,5.0.10,read,major,2026-12-23,failure,429_ra: attempts,330 330 330 330 330 attempts; None s,2 2 2 2 2 attempts; 2.01 s,confirmed,failure,yes
+atlassian-python-api,3.40.1,3.41.21,write,minor,2025-03-17,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,330 330 330 330 330 attempts; None s,confirmed,failure,yes
+atlassian-python-api,4.0.7,5.0.10,write,major,2026-12-23,failure,429_ra: attempts,330 330 330 330 330 attempts; None s,2 2 2 2 2 attempts; 2.0 s,confirmed,failure,yes
+azure-appconfiguration,1.8.1,1.9.0,read,minor,2026-06-25,request,0: header accept,*/*,"application/vnd.microsoft.appconfig.kv+json, application/problem+json",confirmed,substantive,yes
+azure-appconfiguration,1.8.1,1.9.0,read,minor,2026-06-25,request,0: query bytes,api-version=2023-11-01,api-version=2026-04-01,confirmed,bytes only,no
+azure-appconfiguration,1.8.1,1.9.0,read,minor,2026-06-25,request,0: query meaning api-version,2023-11-01,2026-04-01,confirmed,API version,no
+azure-appconfiguration,1.8.1,1.9.0,write,minor,2026-06-25,request,0: header accept,*/*,"application/vnd.microsoft.appconfig.kv+json, application/problem+json",confirmed,substantive,yes
+azure-appconfiguration,1.8.1,1.9.0,write,minor,2026-06-25,request,0: query bytes,api-version=2023-11-01,api-version=2026-04-01,confirmed,bytes only,no
+azure-appconfiguration,1.8.1,1.9.0,write,minor,2026-06-25,request,0: query meaning api-version,2023-11-01,2026-04-01,confirmed,API version,no
+azure-cosmos,4.2.0,4.3.1,read,minor,2023-02-24,request,0: header x-ms-consistency-level,Session,None,confirmed,substantive,yes
+azure-cosmos,4.2.0,4.3.1,read,minor,2023-02-24,request,0: header x-ms-session-token,,None,confirmed,HTTP library,no
+azure-cosmos,4.3.1,4.4.0,read,minor,2023-06-09,failure,503: attempts,4 4 4 4 4 attempts; 4.81 s,8 8 8 8 8 attempts; 9.63 s,confirmed,failure,yes
+azure-cosmos,4.5.1,4.6.0,read,minor,2024-03-14,request,0: header x-ms-version,2018-12-31,2020-07-15,confirmed,API version,no
+azure-cosmos,4.5.1,4.6.0,read,minor,2024-03-14,request,1: header x-ms-version,2018-12-31,2020-07-15,confirmed,API version,no
+azure-cosmos,4.5.1,4.6.0,read,minor,2024-03-14,failure,503: attempts,8 8 8 8 8 attempts; 9.63 s,4 4 4 4 4 attempts; 4.81 s,confirmed,failure,yes
+azure-cosmos,4.7.0,4.8.0,read,minor,2024-11-12,failure,503: attempts,4 4 4 4 4 attempts; 4.81 s,8 8 8 8 8 attempts; 9.63 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,0: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,0: header x-ms-thinclient-proxy-operation-type,None,Read,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,0: header x-ms-thinclient-proxy-resource-type,None,databaseaccount,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,1: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,1: header x-ms-thinclient-proxy-operation-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,1: header x-ms-thinclient-proxy-resource-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: body bytes,None,,confirmed,bytes only,no
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: body meaning,None,,confirmed,HTTP library,no
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header accept,None,application/json,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header accept-encoding,None,"deflate, gzip",confirmed,HTTP library,no
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header authorization,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header cache-control,None,no-cache,confirmed,HTTP library,no
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header x-ms-consistency-level,None,Session,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header x-ms-documentdb-query-iscontinuationexpected,None,False,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header x-ms-thinclient-proxy-operation-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header x-ms-thinclient-proxy-resource-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: header x-ms-version,None,2020-07-15,confirmed,API version,no
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: method,None,GET,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: path,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,2: query bytes,None,,confirmed,bytes only,no
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,request,number of requests,2,3,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,failure,503: attempts,8 8 8 8 8 attempts; 9.63 s,4 4 4 4 4 attempts; 1.51 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,failure,429_ra: attempts,40 40 40 40 40 attempts; 60.15 s,100 100 100 100 100 attempts; 0.2 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.14.7,read,minor,2026-05-18,failure,stall: attempts,3 3 3 3 3 attempts; None s,4 4 4 4 4 attempts; 262.21 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.15.0,read,minor,2026-02-23,request,0: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,read,minor,2026-02-23,request,0: header x-ms-thinclient-proxy-operation-type,None,Read,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,read,minor,2026-02-23,request,0: header x-ms-thinclient-proxy-resource-type,None,databaseaccount,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,read,minor,2026-02-23,request,1: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,read,minor,2026-02-23,request,1: header x-ms-thinclient-proxy-operation-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,read,minor,2026-02-23,request,1: header x-ms-thinclient-proxy-resource-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,read,minor,2026-02-23,failure,503: attempts,8 8 8 8 8 attempts; 9.63 s,4 4 4 4 4 attempts; 1.52 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.15.0,read,minor,2026-02-23,failure,429_ra: attempts,40 40 40 40 40 attempts; 60.15 s,100 100 100 100 100 attempts; 0.17 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.15.0,read,minor,2026-02-23,failure,stall: attempts,3 3 3 3 3 attempts; None s,4 4 4 4 4 attempts; 262.18 s,confirmed,failure,yes
+azure-cosmos,4.2.0,4.3.1,write,minor,2023-02-24,request,0: header x-ms-consistency-level,Session,None,confirmed,substantive,yes
+azure-cosmos,4.2.0,4.3.1,write,minor,2023-02-24,request,0: header x-ms-session-token,,None,confirmed,HTTP library,no
+azure-cosmos,4.5.1,4.6.0,write,minor,2024-03-14,request,0: header x-ms-version,2018-12-31,2020-07-15,confirmed,API version,no
+azure-cosmos,4.5.1,4.6.0,write,minor,2024-03-14,request,1: header x-ms-version,2018-12-31,2020-07-15,confirmed,API version,no
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,0: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,0: header x-ms-thinclient-proxy-operation-type,None,Read,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,0: header x-ms-thinclient-proxy-resource-type,None,databaseaccount,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,1: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,1: header x-ms-thinclient-proxy-operation-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,1: header x-ms-thinclient-proxy-resource-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: body bytes,None,(varies),confirmed,bytes only,no
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header accept,None,application/json,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header accept-encoding,None,"deflate, gzip",confirmed,HTTP library,no
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header authorization,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header cache-control,None,no-cache,confirmed,HTTP library,no
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header x-ms-consistency-level,None,Session,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header x-ms-documentdb-query-iscontinuationexpected,None,False,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header x-ms-thinclient-proxy-operation-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header x-ms-thinclient-proxy-resource-type,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: header x-ms-version,None,2020-07-15,confirmed,API version,no
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: method,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: path,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,2: query bytes,None,,confirmed,bytes only,no
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,request,number of requests,2,3,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,failure,503: attempts,4 4 4 4 4 attempts; 4.81 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,failure,429_ra: attempts,40 40 40 40 40 attempts; 60.15 s,10 10 10 10 10 attempts; 0.02 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.14.7,write,minor,2026-05-18,failure,stall: waiting limit,1 1 1 1 1 attempts; 300.0 s,1 1 1 1 1 attempts; 65.07 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,0: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,0: header x-ms-thinclient-proxy-operation-type,None,Read,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,0: header x-ms-thinclient-proxy-resource-type,None,databaseaccount,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,1: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,1: header x-ms-thinclient-proxy-operation-type,None,Create,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,1: header x-ms-thinclient-proxy-resource-type,None,dbs,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: body bytes,None,,confirmed,bytes only,no
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: body meaning,None,,confirmed,HTTP library,no
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: header accept,None,application/json,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: header accept-encoding,None,"deflate, gzip",confirmed,HTTP library,no
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: header authorization,None,(varies),confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: header cache-control,None,no-cache,confirmed,HTTP library,no
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: header x-ms-cosmos-sdk-supportedcapabilities,None,1,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: header x-ms-documentdb-query-iscontinuationexpected,None,False,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: header x-ms-thinclient-proxy-operation-type,None,Read,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: header x-ms-thinclient-proxy-resource-type,None,databaseaccount,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: header x-ms-version,None,2020-07-15,confirmed,API version,no
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: method,None,GET,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: path,None,/,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,2: query bytes,None,,confirmed,bytes only,no
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,request,number of requests,2,3,confirmed,substantive,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,failure,503: attempts,4 4 4 4 4 attempts; 4.81 s,2 2 2 2 2 attempts; 0.5 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,failure,429_ra: attempts,40 40 40 40 40 attempts; 60.15 s,10 10 10 10 10 attempts; 0.03 s,confirmed,failure,yes
+azure-cosmos,4.9.0,4.15.0,write,minor,2026-02-23,failure,stall: waiting limit,1 1 1 1 1 attempts; 300.0 s,1 1 1 1 1 attempts; 65.07 s,confirmed,failure,yes
+azure-storage-file-datalake,12.6.0,12.7.0,read,minor,2022-05-10,request,0: header x-ms-version,2021-04-10,2021-06-08,confirmed,API version,no
+azure-storage-file-datalake,12.7.0,12.8.0,read,minor,2022-07-07,request,0: header x-ms-version,2021-06-08,2021-08-06,confirmed,API version,no
+azure-storage-file-datalake,12.8.0,12.9.1,read,minor,2022-10-19,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 325.2 s,confirmed,failure,yes
+azure-storage-file-datalake,12.9.1,12.10.1,read,minor,2023-03-09,request,0: header x-ms-version,2021-08-06,2021-12-02,confirmed,API version,no
+azure-storage-file-datalake,12.10.1,12.11.0,read,minor,2023-04-13,request,0: header x-ms-version,2021-12-02,2022-11-02,confirmed,API version,no
+azure-storage-file-datalake,12.11.0,12.12.0,read,minor,2023-07-11,request,0: header x-ms-version,2022-11-02,2023-01-03,confirmed,API version,no
+azure-storage-file-datalake,12.12.0,12.13.2,read,minor,2023-10-10,request,0: header x-ms-version,2023-01-03,2023-08-03,confirmed,API version,no
+azure-storage-file-datalake,12.13.2,12.14.0,read,minor,2023-11-08,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+azure-storage-file-datalake,12.14.0,12.15.0,read,minor,2024-05-08,request,0: header x-ms-version,2023-11-03,2024-05-04,confirmed,API version,no
+azure-storage-file-datalake,12.15.0,12.16.0,read,minor,2024-07-18,request,0: header x-ms-version,2024-05-04,2024-08-04,confirmed,API version,no
+azure-storage-file-datalake,12.16.0,12.17.0,read,minor,2024-09-17,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+azure-storage-file-datalake,12.17.0,12.18.1,read,minor,2025-01-22,request,0: header x-ms-version,2024-11-04,2025-01-05,confirmed,API version,no
+azure-storage-file-datalake,12.18.1,12.19.0,read,minor,2025-03-11,request,0: header x-ms-version,2025-01-05,2025-05-05,confirmed,API version,no
+azure-storage-file-datalake,12.20.0,12.21.0,read,minor,2025-07-16,request,0: header x-ms-version,2025-05-05,2025-07-05,confirmed,API version,no
+azure-storage-file-datalake,12.21.0,12.22.0,read,minor,2025-10-15,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+azure-storage-file-datalake,12.22.0,12.23.0,read,minor,2026-01-07,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+azure-storage-file-datalake,12.23.0,12.24.0,read,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+azure-storage-file-datalake,12.24.0,12.25.0,read,minor,2026-06-08,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+azure-storage-file-datalake,12.25.0,12.26.1,read,minor,2026-10-30,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+azure-storage-file-datalake,12.6.0,12.7.0,write,minor,2022-05-10,request,0: header x-ms-version,2020-10-02,2021-06-08,confirmed,API version,no
+azure-storage-file-datalake,12.7.0,12.8.0,write,minor,2022-07-07,request,0: header x-ms-version,2021-06-08,2021-08-06,confirmed,API version,no
+azure-storage-file-datalake,12.8.0,12.9.1,write,minor,2022-10-19,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 321.77 s,confirmed,failure,yes
+azure-storage-file-datalake,12.9.1,12.10.1,write,minor,2023-03-09,request,0: header x-ms-version,2021-08-06,2021-12-02,confirmed,API version,no
+azure-storage-file-datalake,12.10.1,12.11.0,write,minor,2023-04-13,request,0: header x-ms-version,2021-12-02,2022-11-02,confirmed,API version,no
+azure-storage-file-datalake,12.11.0,12.12.0,write,minor,2023-07-11,request,0: header x-ms-version,2022-11-02,2023-01-03,confirmed,API version,no
+azure-storage-file-datalake,12.12.0,12.13.2,write,minor,2023-10-10,request,0: header x-ms-version,2023-01-03,2023-08-03,confirmed,API version,no
+azure-storage-file-datalake,12.13.2,12.14.0,write,minor,2023-11-08,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+azure-storage-file-datalake,12.14.0,12.15.0,write,minor,2024-05-08,request,0: header x-ms-version,2023-11-03,2024-05-04,confirmed,API version,no
+azure-storage-file-datalake,12.15.0,12.16.0,write,minor,2024-07-18,request,0: header x-ms-version,2024-05-04,2024-08-04,confirmed,API version,no
+azure-storage-file-datalake,12.16.0,12.17.0,write,minor,2024-09-17,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+azure-storage-file-datalake,12.17.0,12.18.1,write,minor,2025-01-22,request,0: header x-ms-version,2024-11-04,2025-01-05,confirmed,API version,no
+azure-storage-file-datalake,12.18.1,12.19.0,write,minor,2025-03-11,request,0: header x-ms-version,2025-01-05,2025-05-05,confirmed,API version,no
+azure-storage-file-datalake,12.20.0,12.21.0,write,minor,2025-07-16,request,0: header x-ms-version,2025-05-05,2025-07-05,confirmed,API version,no
+azure-storage-file-datalake,12.21.0,12.22.0,write,minor,2025-10-15,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+azure-storage-file-datalake,12.22.0,12.23.0,write,minor,2026-01-07,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+azure-storage-file-datalake,12.23.0,12.24.0,write,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+azure-storage-file-datalake,12.24.0,12.25.0,write,minor,2026-06-08,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+azure-storage-file-datalake,12.25.0,12.26.1,write,minor,2026-10-30,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+azure-storage-file-share,12.7.0,12.8.0,read,minor,2022-05-10,request,0: header x-ms-version,2021-04-10,2021-06-08,confirmed,API version,no
+azure-storage-file-share,12.9.0,12.10.1,read,minor,2022-10-19,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 323.0 s,confirmed,failure,yes
+azure-storage-file-share,12.10.1,12.11.1,read,minor,2023-03-09,request,0: header x-ms-version,2021-06-08,2021-12-02,confirmed,API version,no
+azure-storage-file-share,12.11.1,12.12.0,read,minor,2023-04-13,request,0: header x-ms-version,2021-12-02,2022-11-02,confirmed,API version,no
+azure-storage-file-share,12.12.0,12.13.0,read,minor,2023-07-11,request,0: header x-ms-version,2022-11-02,2023-01-03,confirmed,API version,no
+azure-storage-file-share,12.13.0,12.14.2,read,minor,2023-10-10,request,0: header x-ms-version,2023-01-03,2023-08-03,confirmed,API version,no
+azure-storage-file-share,12.14.2,12.15.0,read,minor,2023-11-07,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+azure-storage-file-share,12.15.0,12.16.0,read,minor,2024-05-08,request,0: header x-ms-version,2023-11-03,2024-05-04,confirmed,API version,no
+azure-storage-file-share,12.16.0,12.17.0,read,minor,2024-07-18,request,0: header x-ms-version,2024-05-04,2024-08-04,confirmed,API version,no
+azure-storage-file-share,12.17.0,12.18.0,read,minor,2024-09-17,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+azure-storage-file-share,12.19.0,12.20.1,read,minor,2025-01-22,request,0: header x-ms-version,2024-11-04,2025-01-05,confirmed,API version,no
+azure-storage-file-share,12.20.1,12.21.0,read,minor,2025-03-11,request,0: header x-ms-version,2025-01-05,2025-05-05,confirmed,API version,no
+azure-storage-file-share,12.21.0,12.22.0,read,minor,2025-07-16,request,0: header x-ms-version,2025-05-05,2025-07-05,confirmed,API version,no
+azure-storage-file-share,12.22.0,12.23.1,read,minor,2025-10-29,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+azure-storage-file-share,12.23.1,12.24.0,read,minor,2026-01-07,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+azure-storage-file-share,12.24.0,12.25.0,read,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+azure-storage-file-share,12.25.0,12.26.0,read,minor,2026-06-08,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+azure-storage-file-share,12.26.0,12.27.1,read,minor,2026-10-29,request,0: header accept,application/xml,*/*,confirmed,substantive,yes
+azure-storage-file-share,12.26.0,12.27.1,read,minor,2026-10-29,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+azure-storage-file-share,12.7.0,12.8.0,write,minor,2022-05-10,request,0: header x-ms-version,2021-04-10,2021-06-08,confirmed,API version,no
+azure-storage-file-share,12.9.0,12.10.1,write,minor,2022-10-19,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 317.59 s,confirmed,failure,yes
+azure-storage-file-share,12.10.1,12.11.1,write,minor,2023-03-09,request,0: header x-ms-version,2021-06-08,2021-12-02,confirmed,API version,no
+azure-storage-file-share,12.11.1,12.12.0,write,minor,2023-04-13,request,0: header x-ms-version,2021-12-02,2022-11-02,confirmed,API version,no
+azure-storage-file-share,12.12.0,12.13.0,write,minor,2023-07-11,request,0: header x-ms-version,2022-11-02,2023-01-03,confirmed,API version,no
+azure-storage-file-share,12.13.0,12.14.2,write,minor,2023-10-10,request,0: header x-ms-version,2023-01-03,2023-08-03,confirmed,API version,no
+azure-storage-file-share,12.14.2,12.15.0,write,minor,2023-11-07,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+azure-storage-file-share,12.15.0,12.16.0,write,minor,2024-05-08,request,0: header x-ms-version,2023-11-03,2024-05-04,confirmed,API version,no
+azure-storage-file-share,12.16.0,12.17.0,write,minor,2024-07-18,request,0: header x-ms-version,2024-05-04,2024-08-04,confirmed,API version,no
+azure-storage-file-share,12.17.0,12.18.0,write,minor,2024-09-17,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+azure-storage-file-share,12.19.0,12.20.1,write,minor,2025-01-22,request,0: header x-ms-version,2024-11-04,2025-01-05,confirmed,API version,no
+azure-storage-file-share,12.20.1,12.21.0,write,minor,2025-03-11,request,0: header x-ms-version,2025-01-05,2025-05-05,confirmed,API version,no
+azure-storage-file-share,12.21.0,12.22.0,write,minor,2025-07-16,request,0: header x-ms-version,2025-05-05,2025-07-05,confirmed,API version,no
+azure-storage-file-share,12.22.0,12.23.1,write,minor,2025-10-29,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+azure-storage-file-share,12.23.1,12.24.0,write,minor,2026-01-07,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+azure-storage-file-share,12.24.0,12.25.0,write,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+azure-storage-file-share,12.25.0,12.26.0,write,minor,2026-06-08,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+azure-storage-file-share,12.26.0,12.27.1,write,minor,2026-10-29,request,0: header accept,application/xml,*/*,confirmed,substantive,yes
+azure-storage-file-share,12.26.0,12.27.1,write,minor,2026-10-29,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+azure-storage-queue,12.4.0,12.5.0,read,minor,2022-10-11,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 319.05 s,confirmed,failure,yes
+azure-storage-queue,12.10.0,12.11.0,read,minor,2024-07-18,request,0: header x-ms-version,2021-02-12,2024-08-04,confirmed,API version,no
+azure-storage-queue,12.12.0,12.13.0,read,minor,2025-07-16,request,0: header x-ms-version,2024-08-04,2025-07-05,confirmed,API version,no
+azure-storage-queue,12.13.0,12.14.1,read,minor,2025-10-29,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+azure-storage-queue,12.14.1,12.15.0,read,minor,2026-01-07,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+azure-storage-queue,12.15.0,12.16.0,read,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+azure-storage-queue,12.16.0,12.17.0,read,minor,2026-06-08,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+azure-storage-queue,12.17.0,12.18.2,read,minor,2026-12-03,request,0: header accept,application/xml,*/*,confirmed,substantive,yes
+azure-storage-queue,12.17.0,12.18.2,read,minor,2026-12-03,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+azure-storage-queue,12.4.0,12.5.0,write,minor,2022-10-11,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 323.5 s,confirmed,failure,yes
+azure-storage-queue,12.10.0,12.11.0,write,minor,2024-07-18,request,0: header x-ms-version,2021-02-12,2024-08-04,confirmed,API version,no
+azure-storage-queue,12.12.0,12.13.0,write,minor,2025-07-16,request,0: header x-ms-version,2024-08-04,2025-07-05,confirmed,API version,no
+azure-storage-queue,12.13.0,12.14.1,write,minor,2025-10-29,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+azure-storage-queue,12.14.1,12.15.0,write,minor,2026-01-07,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+azure-storage-queue,12.15.0,12.16.0,write,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+azure-storage-queue,12.16.0,12.17.0,write,minor,2026-06-08,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+azure-storage-queue,12.17.0,12.18.2,write,minor,2026-12-03,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+chromadb,0.6.3,1.0.21,read,major,2025-09-11,request,0: header content-type,None,application/json,confirmed,substantive,yes
+chromadb,0.6.3,1.0.21,read,major,2025-09-11,request,1: header content-type,None,application/json,confirmed,substantive,yes
+chromadb,0.6.3,1.0.21,read,major,2025-09-11,request,2: header content-type,None,application/json,confirmed,substantive,yes
+chromadb,0.6.3,1.0.21,read,major,2025-09-11,request,3: header content-type,None,application/json,confirmed,substantive,yes
+chromadb,1.1.1,1.2.2,write,minor,2025-10-26,request,3: body bytes,"{""name"":""abc"",""metadata"":null,""configuration"":null,""get_or_create"":false}","{""name"":""abc"",""metadata"":null,""configuration"":null,""schema"":null,""get_or_create"":false}",confirmed,bytes only,no
+chromadb,1.1.1,1.2.2,write,minor,2025-10-26,request,3: body meaning $.schema,None,null,confirmed,substantive,yes
+databricks-sdk,0.162.0,0.163.0,write,minor,2026-11-09,failure,stall: attempts,5 5 5 5 5 attempts; 316.42 s,1 1 1 1 1 attempts; 60.05 s,confirmed,failure,yes
+e2b,2.27.1,2.28.2,read,minor,2026-06-12,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 60.06 s,confirmed,failure,yes
+e2b,2.44.0,2.45.1,read,minor,2026-08-21,failure,stall: waiting limit,1 1 1 1 1 attempts; 60.0 s,1 1 1 1 1 attempts; 120.0 s,confirmed,failure,yes
+e2b,2.48.0,2.49.1,read,minor,2026-09-10,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 6.01 s,confirmed,failure,yes
+e2b,2.51.0,2.52.1,read,minor,2026-10-05,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.49 s,confirmed,failure,yes
+e2b,2.51.0,2.52.1,read,minor,2026-10-05,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.45 s,confirmed,failure,yes
+e2b,2.51.0,2.52.1,read,minor,2026-10-05,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.06 s,confirmed,failure,yes
+e2b,2.59.0,2.60.0,read,minor,2026-10-26,failure,reset: attempts,4 4 4 4 4 attempts; 0.54 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+e2b,2.59.0,2.60.0,read,minor,2026-10-26,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.06 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+e2b,2.66.0,2.67.1,read,minor,2026-11-30,failure,stall: waiting limit,1 1 1 1 1 attempts; 120.0 s,1 1 1 1 1 attempts; 60.0 s,confirmed,failure,yes
+e2b,2.27.1,2.28.2,write,minor,2026-06-12,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 60.06 s,confirmed,failure,yes
+e2b,2.34.0,2.35.0,write,minor,2026-07-24,request,0: body bytes,"{""templateID"":""base"",""allow_internet_access"":true,""autoPause"":false,""autoResume"":{""enabled"":false},""envVars"":{},""metadata"":{},""secure"":true,""timeout"":300}","{""templateID"":""base"",""timeout"":300,""autoPause"":false,""autoResume"":{""enabled"":false},""secure"":true,""allow_internet_access"":true,""metadata"":{},""envVars"":{}}",confirmed,bytes only,no
+e2b,2.41.0,2.42.0,write,minor,2026-08-19,request,0: body bytes,"{""templateID"":""base"",""timeout"":300,""autoPause"":false,""autoResume"":{""enabled"":false},""secure"":true,""allow_internet_access"":true,""metadata"":{},""envVars"":{}}","{""templateID"":""base"",""timeout"":300,""secure"":true,""allow_internet_access"":true,""metadata"":{},""envVars"":{}}",confirmed,bytes only,no
+e2b,2.41.0,2.42.0,write,minor,2026-08-19,request,0: body meaning $.autoPause,false,None,confirmed,substantive,yes
+e2b,2.41.0,2.42.0,write,minor,2026-08-19,request,0: body meaning $.autoResume.enabled,false,None,confirmed,substantive,yes
+e2b,2.44.0,2.45.1,write,minor,2026-08-21,failure,stall: waiting limit,1 1 1 1 1 attempts; 60.0 s,1 1 1 1 1 attempts; 120.0 s,confirmed,failure,yes
+e2b,2.48.0,2.49.1,write,minor,2026-09-10,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 6.01 s,confirmed,failure,yes
+e2b,2.50.0,2.51.0,write,minor,2026-09-18,request,0: body bytes,"{""templateID"":""base"",""timeout"":300,""secure"":true,""allow_internet_access"":true,""metadata"":{},""envVars"":{}}","{""templateID"":""base"",""metadata"":{},""envVars"":{}}",confirmed,bytes only,no
+e2b,2.50.0,2.51.0,write,minor,2026-09-18,request,0: body meaning $.allow_internet_access,true,None,confirmed,substantive,yes
+e2b,2.50.0,2.51.0,write,minor,2026-09-18,request,0: body meaning $.secure,true,None,confirmed,substantive,yes
+e2b,2.50.0,2.51.0,write,minor,2026-09-18,request,0: body meaning $.timeout,300,None,confirmed,substantive,yes
+e2b,2.50.0,2.51.0,write,minor,2026-09-18,request,0: path,/sandboxes,/v2/sandboxes,confirmed,substantive,yes
+e2b,2.51.0,2.52.1,write,minor,2026-10-05,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.44 s,confirmed,failure,yes
+e2b,2.66.0,2.67.1,write,minor,2026-11-30,failure,stall: waiting limit,1 1 1 1 1 attempts; 120.0 s,1 1 1 1 1 attempts; 60.0 s,confirmed,failure,yes
+elevenlabs,2.58.0,2.59.0,read,minor,2026-07-22,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 2.92 s,confirmed,failure,yes
+elevenlabs,2.58.0,2.59.0,read,minor,2026-07-22,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 4.01 s,confirmed,failure,yes
+exa-py,1.15.6,2.0.2,write,major,2025-12-19,request,0: body bytes,"{""query"": ""a""}","{""query"": ""a"", ""contents"": {""text"": {""maxCharacters"": 10000}}}",confirmed,bytes only,no
+exa-py,1.15.6,2.0.2,write,major,2025-12-19,request,0: body meaning $.contents.text.maxCharacters,None,10000,confirmed,substantive,yes
+exa-py,2.25.0,2.26.0,write,minor,2026-10-19,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 600.04 s,confirmed,failure,yes
+gcloud-aio-auth,5.3.2,5.4.4,read,minor,2026-02-26,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+gcloud-aio-auth,5.3.2,5.4.4,read,minor,2026-02-26,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+gcsfs,2024.6.1,2024.9.0.post1,read,minor,2024-09-04,failure,reset: attempts,6 6 6 6 6 attempts; 33.23 s,12 12 12 12 12 attempts; 34.16 s,confirmed,failure,yes
+gcsfs,2026.6.0,2026.7.0,read,minor,2026-07-06,failure,stall: waiting limit,2 2 2 2 2 attempts; None s,2 2 2 2 2 attempts; None s,not confirmed,failure,no
+gcsfs,2026.8.2,2026.10.2,read,minor,2026-12-11,failure,503: attempts,1 1 1 1 1 attempts; 0.01 s,6 6 6 6 6 attempts; 32.98 s,only with a short error body,failure,no
+gcsfs,2026.8.2,2026.10.2,read,minor,2026-12-11,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 33.19 s,only with a short error body,failure,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: body bytes,None,,confirmed,bytes only,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: body meaning,None,,confirmed,HTTP library,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: header accept,None,*/*,confirmed,HTTP library,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: header accept-encoding,None,"deflate, gzip",confirmed,HTTP library,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: method,None,GET,confirmed,substantive,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: path,None,/storage/v1/b/b/o,confirmed,substantive,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: query bytes,None,delimiter=/&prefix=o/&maxResults=1,confirmed,bytes only,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: query meaning delimiter,None,/,confirmed,substantive,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: query meaning maxResults,None,1,confirmed,substantive,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,1: query meaning prefix,None,o/,confirmed,substantive,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,2: body bytes,None,,confirmed,bytes only,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,2: body meaning,None,,confirmed,HTTP library,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,2: header accept,None,*/*,confirmed,HTTP library,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,2: header accept-encoding,None,"deflate, gzip",confirmed,HTTP library,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,2: method,None,GET,confirmed,substantive,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,2: path,None,/storage/v1/b/b/o/o,confirmed,substantive,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,2: query bytes,None,,confirmed,bytes only,no
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,request,number of requests,1,3,confirmed,substantive,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,failure,503: attempts,1 1 1 1 1 attempts; 0.01 s,12 12 11 12 11 attempts; 33.93 s,confirmed,failure,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,11 12 12 11 12 attempts; 32.92 s,confirmed,failure,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,failure,reset: attempts,12 12 12 12 12 attempts; 33.77 s,22 24 22 22 24 attempts; 32.42 s,confirmed,failure,yes
+gcsfs,2026.8.2,2026.12.0,read,minor,2026-12-10,failure,stall: attempts,2 2 2 2 2 attempts; None s,12 12 12 12 12 attempts; 393.59 s,confirmed,failure,yes
+gcsfs,2024.2.0,2024.3.1,write,minor,2024-03-18,request,0: query bytes,predefinedAcl=projectPrivate&project=p&predefinedDefaultObjectAcl=bucketOwnerFullControl,predefinedAcl=projectPrivate&project=p&predefinedDefaultObjectAcl=bucketOwnerFullControl&enableObjectRetention=false,confirmed,bytes only,no
+gcsfs,2024.2.0,2024.3.1,write,minor,2024-03-18,request,0: query meaning enableObjectRetention,None,false,confirmed,substantive,yes
+gcsfs,2026.8.2,2026.10.2,write,minor,2026-12-11,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 33.66 s,only with a short error body,failure,no
+gcsfs,2026.8.2,2026.10.2,write,minor,2026-12-11,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 32.19 s,only with a short error body,failure,no
+gcsfs,2026.8.2,2026.12.0,write,minor,2026-12-10,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 33.34 s,only with a short error body,failure,no
+gcsfs,2026.8.2,2026.12.0,write,minor,2026-12-10,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 34.2 s,only with a short error body,failure,no
+gcsfs,2026.8.2,2026.12.0,write,minor,2026-12-10,failure,stall: attempts,1 1 1 1 1 attempts; None s,6 6 6 6 6 attempts; 394.53 s,confirmed,failure,yes
+google-cloud-bigquery,3.6.0,3.7.0,read,minor,2023-03-13,failure,reset: attempts,29 26 24 25 25 attempts; 588.91 s,24 22 26 24 27 attempts; 597.61 s,not confirmed,failure,no
+google-cloud-bigquery,3.10.0,3.11.4,read,minor,2023-07-19,failure,429_ra: attempts,28 29 30 26 26 attempts; 567.77 s,32 30 24 27 24 attempts; 593.3 s,not confirmed,failure,no
+google-cloud-bigquery,3.11.4,3.12.0,read,minor,2023-10-03,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,33 26 26 26 25 attempts; 569.24 s,only with a short error body,failure,no
+google-cloud-bigquery,3.11.4,3.12.0,read,minor,2023-10-03,failure,429_ra: attempts,32 30 24 27 24 attempts; 593.3 s,27 27 25 29 22 attempts; 584.58 s,not confirmed,failure,no
+google-cloud-bigquery,3.15.0,3.16.0,read,minor,2024-01-12,failure,503: attempts,27 30 24 27 21 attempts; 572.15 s,26 26 24 23 30 attempts; 580.74 s,not confirmed,failure,no
+google-cloud-bigquery,3.24.0,3.25.0,read,minor,2024-06-20,failure,429_ra: attempts,25 25 26 26 27 attempts; 553.5 s,24 23 25 30 25 attempts; 548.71 s,not confirmed,failure,no
+google-cloud-bigquery,3.34.0,3.35.1,read,minor,2025-07-24,failure,429_ra: attempts,24 26 30 26 25 attempts; 576.96 s,23 25 21 30 23 attempts; 579.64 s,not confirmed,failure,no
+google-cloud-bigquery,3.40.1,3.41.0,read,minor,2026-03-30,failure,reset: attempts,27 21 27 27 23 attempts; 590.9 s,29 27 25 35 26 attempts; 577.2 s,not confirmed,failure,no
+google-cloud-bigquery,3.44.0,3.45.2,read,minor,2026-09-17,failure,429_ra: attempts,22 26 26 26 28 attempts; 562.28 s,23 26 23 22 28 attempts; 595.07 s,not confirmed,failure,no
+google-cloud-bigquery,3.6.0,3.7.0,write,minor,2023-03-13,failure,reset: attempts,23 28 24 25 24 attempts; 546.34 s,25 22 29 25 24 attempts; 565.63 s,not confirmed,failure,no
+google-cloud-bigquery,3.8.0,3.9.0,write,minor,2023-03-28,failure,reset: attempts,24 28 25 24 24 attempts; 544.02 s,23 25 20 27 24 attempts; 545.37 s,not confirmed,failure,no
+google-cloud-bigquery,3.10.0,3.11.4,write,minor,2023-07-19,failure,reset: attempts,26 26 24 27 31 attempts; 562.27 s,28 24 24 28 23 attempts; 581.79 s,not confirmed,failure,no
+google-cloud-bigquery,3.11.4,3.12.0,write,minor,2023-10-03,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,30 24 25 26 22 attempts; 580.14 s,only with a short error body,failure,no
+google-cloud-bigquery,3.11.4,3.12.0,write,minor,2023-10-03,failure,reset: attempts,28 24 24 28 23 attempts; 581.79 s,27 29 22 31 27 attempts; 570.22 s,not confirmed,failure,no
+google-cloud-bigquery,3.18.0,3.19.0,write,minor,2024-03-11,failure,429_ra: attempts,27 28 25 26 25 attempts; 590.84 s,27 28 21 24 24 attempts; 599.49 s,not confirmed,failure,no
+google-cloud-bigquery,3.26.0,3.27.0,write,minor,2024-11-11,failure,429_ra: attempts,23 21 27 31 28 attempts; 570.25 s,25 26 25 24 28 attempts; 574.66 s,not confirmed,failure,no
+google-cloud-bigquery,3.30.0,3.31.0,write,minor,2025-03-25,failure,429_ra: attempts,27 24 28 29 21 attempts; 594.07 s,27 20 25 24 26 attempts; 564.94 s,not confirmed,failure,no
+google-cloud-bigquery,3.30.0,3.31.0,write,minor,2025-03-25,failure,reset: attempts,27 26 22 22 26 attempts; 547.64 s,24 23 23 28 32 attempts; 553.93 s,not confirmed,failure,no
+google-cloud-bigquery,3.31.0,3.33.0,write,minor,2025-05-19,failure,reset: attempts,24 23 23 28 32 attempts; 553.93 s,23 23 25 28 27 attempts; 582.39 s,not confirmed,failure,no
+google-cloud-bigquery,3.33.0,3.34.0,write,minor,2025-05-29,failure,503: attempts,24 24 22 24 25 attempts; 578.06 s,21 26 23 24 22 attempts; 548.63 s,not confirmed,failure,no
+google-cloud-bigquery,3.34.0,3.35.1,write,minor,2025-07-24,failure,503: attempts,21 26 23 24 22 attempts; 548.63 s,27 25 24 27 24 attempts; 561.97 s,not confirmed,failure,no
+google-cloud-bigquery,3.38.0,3.39.0,write,minor,2025-12-15,failure,503: attempts,26 24 22 26 24 attempts; 594.93 s,24 24 23 27 21 attempts; 581.12 s,not confirmed,failure,no
+google-cloud-bigquery,3.39.0,3.40.1,write,minor,2026-02-12,failure,429_ra: attempts,27 28 26 24 26 attempts; 591.96 s,25 23 24 28 25 attempts; 575.22 s,not confirmed,failure,no
+google-genai,2.34.0,3.0.0,read,major,2026-11-06,request,0: path,/v1beta/models,/v1/models,confirmed,API version,no
+google-genai,2.34.0,3.0.0,write,major,2026-11-06,request,0: path,/v1beta/models/m:generateContent,/v1/models/m:generateContent,confirmed,API version,no
+gradio-client,0.6.1,0.7.3,read,minor,2023-12-14,request,1: body bytes,None,,confirmed,bytes only,no
+gradio-client,0.6.1,0.7.3,read,minor,2023-12-14,request,1: body meaning,None,,confirmed,HTTP library,no
+gradio-client,0.6.1,0.7.3,read,minor,2023-12-14,request,1: header accept,None,*/*,confirmed,HTTP library,no
+gradio-client,0.6.1,0.7.3,read,minor,2023-12-14,request,1: header accept-encoding,None,"deflate, gzip",confirmed,HTTP library,no
+gradio-client,0.6.1,0.7.3,read,minor,2023-12-14,request,1: method,None,GET,confirmed,substantive,yes
+gradio-client,0.6.1,0.7.3,read,minor,2023-12-14,request,1: path,None,/info,confirmed,substantive,yes
+gradio-client,0.6.1,0.7.3,read,minor,2023-12-14,request,1: query bytes,None,,confirmed,bytes only,no
+gradio-client,0.6.1,0.7.3,read,minor,2023-12-14,request,number of requests,1,2,confirmed,substantive,yes
+gradio-client,0.6.1,0.7.3,read,minor,2023-12-14,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 5.0 s,confirmed,failure,yes
+gradio-client,0.8.1,0.9.0,read,minor,2024-02-06,request,1: body bytes,,None,confirmed,bytes only,no
+gradio-client,0.8.1,0.9.0,read,minor,2024-02-06,request,1: body meaning,,None,confirmed,HTTP library,no
+gradio-client,0.8.1,0.9.0,read,minor,2024-02-06,request,1: header accept,*/*,None,confirmed,HTTP library,no
+gradio-client,0.8.1,0.9.0,read,minor,2024-02-06,request,1: header accept-encoding,"deflate, gzip",None,confirmed,HTTP library,no
+gradio-client,0.8.1,0.9.0,read,minor,2024-02-06,request,1: method,GET,None,confirmed,substantive,yes
+gradio-client,0.8.1,0.9.0,read,minor,2024-02-06,request,1: path,/info,None,confirmed,substantive,yes
+gradio-client,0.8.1,0.9.0,read,minor,2024-02-06,request,1: query bytes,,None,confirmed,bytes only,no
+gradio-client,0.8.1,0.9.0,read,minor,2024-02-06,request,number of requests,2,1,confirmed,substantive,yes
+gradio-client,0.14.0,0.15.1,read,minor,2024-04-08,request,1: body bytes,None,,confirmed,bytes only,no
+gradio-client,0.14.0,0.15.1,read,minor,2024-04-08,request,1: body meaning,None,,confirmed,HTTP library,no
+gradio-client,0.14.0,0.15.1,read,minor,2024-04-08,request,1: header accept,None,*/*,confirmed,HTTP library,no
+gradio-client,0.14.0,0.15.1,read,minor,2024-04-08,request,1: header accept-encoding,None,"deflate, gzip",confirmed,HTTP library,no
+gradio-client,0.14.0,0.15.1,read,minor,2024-04-08,request,1: method,None,GET,confirmed,substantive,yes
+gradio-client,0.14.0,0.15.1,read,minor,2024-04-08,request,1: path,None,/info,confirmed,substantive,yes
+gradio-client,0.14.0,0.15.1,read,minor,2024-04-08,request,1: query bytes,None,,confirmed,bytes only,no
+gradio-client,0.14.0,0.15.1,read,minor,2024-04-08,request,number of requests,1,2,confirmed,substantive,yes
+gradio-client,0.15.1,0.16.4,read,minor,2024-05-17,request,1: query bytes,,all_endpoints=True,confirmed,bytes only,no
+gradio-client,0.15.1,0.16.4,read,minor,2024-05-17,request,1: query meaning all_endpoints,None,True,confirmed,substantive,yes
+gradio-client,0.17.0,1.0.2,read,major,2024-06-25,request,1: query bytes,all_endpoints=True,serialize=False,confirmed,bytes only,no
+gradio-client,0.17.0,1.0.2,read,major,2024-06-25,request,1: query meaning all_endpoints,True,None,confirmed,substantive,yes
+gradio-client,0.17.0,1.0.2,read,major,2024-06-25,request,1: query meaning serialize,None,False,confirmed,substantive,yes
+hubspot-api-client,7.5.0,8.0.0,write,major,2023-06-12,request,0: body bytes,"{""properties"": {""email"": ""a@example.com""}}","{""properties"": {""email"": ""a""}}",confirmed,bytes only,no
+hubspot-api-client,7.5.0,8.0.0,write,major,2023-06-12,request,0: body meaning $.properties.email,"""a@example.com""","""a""",confirmed,our program,no
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,0: path,/rest/api/2/field,/rest/api/2/issue/A-1,confirmed,substantive,yes
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: body bytes,,None,confirmed,bytes only,no
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: body meaning,,None,confirmed,HTTP library,no
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: header accept,"application/json,*.*;q=0.9",None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: header accept-encoding,"deflate, gzip",None,confirmed,HTTP library,no
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: header authorization,Basic dTpw,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: header cache-control,no-cache,None,confirmed,HTTP library,no
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: header content-type,application/json,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: header x-atlassian-token,no-check,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: method,GET,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: path,/rest/api/2/issue/A-1,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,1: query bytes,,None,confirmed,bytes only,no
+jira,3.0.1,3.1.1,read,minor,2021-11-11,request,number of requests,2,1,confirmed,substantive,yes
+jira,3.0.1,3.1.1,read,minor,2021-11-11,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 33.36 s,confirmed,failure,yes
+jira,3.0.1,3.1.1,read,minor,2021-11-11,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 4.44 s,confirmed,failure,yes
+jira,3.1.1,3.3.2,read,minor,2022-08-08,request,0: body bytes,,{},confirmed,bytes only,no
+jira,3.1.1,3.3.2,read,minor,2022-08-08,request,0: body meaning,,None,confirmed,HTTP library,no
+jira,3.1.1,3.3.2,read,minor,2022-08-08,request,0: body meaning $,None,{},confirmed,substantive,yes
+jira,3.3.2,3.4.1,read,minor,2022-09-06,request,0: body bytes,{},,confirmed,bytes only,no
+jira,3.3.2,3.4.1,read,minor,2022-09-06,request,0: body meaning,None,,confirmed,HTTP library,no
+jira,3.3.2,3.4.1,read,minor,2022-09-06,request,0: body meaning $,{},None,confirmed,substantive,yes
+jira,3.4.1,3.5.2,read,minor,2023-06-29,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 42.4 s,confirmed,failure,yes
+jira,3.5.2,3.6.0,read,minor,2024-01-05,request,0: header accept,"application/json,*.*;q=0.9","application/json,*/*;q=0.9",confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,0: body bytes,,"{""fields"": {""summary"": ""a"", ""project"": {""key"": ""A""}, ""issuetype"": {""name"": ""Bug""}}}",confirmed,bytes only,no
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,0: body meaning,,None,confirmed,HTTP library,no
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,0: body meaning $.fields.issuetype.name,None,"""Bug""",confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,0: body meaning $.fields.project.key,None,"""A""",confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,0: body meaning $.fields.summary,None,"""a""",confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,0: method,GET,POST,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,0: path,/rest/api/2/field,/rest/api/2/issue,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: body bytes,"{""fields"": {""summary"": ""a"", ""project"": {""key"": ""A""}, ""issuetype"": {""name"": ""Bug""}}}",None,confirmed,bytes only,no
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: body meaning $.fields.issuetype.name,"""Bug""",None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: body meaning $.fields.project.key,"""A""",None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: body meaning $.fields.summary,"""a""",None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: header accept,"application/json,*.*;q=0.9",None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: header accept-encoding,"deflate, gzip",None,confirmed,HTTP library,no
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: header authorization,Basic dTpw,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: header cache-control,no-cache,None,confirmed,HTTP library,no
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: header content-type,application/json,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: header x-atlassian-token,no-check,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: method,POST,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: path,/rest/api/2/issue,None,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,1: query bytes,,None,confirmed,bytes only,no
+jira,3.0.1,3.1.1,write,minor,2021-11-11,request,number of requests,2,1,confirmed,substantive,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 66.82 s,confirmed,failure,yes
+jira,3.0.1,3.1.1,write,minor,2021-11-11,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 12.0 s,confirmed,failure,yes
+jira,3.4.1,3.5.2,write,minor,2023-06-29,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 47.03 s,confirmed,failure,yes
+jira,3.5.2,3.6.0,write,minor,2024-01-05,request,0: header accept,"application/json,*.*;q=0.9","application/json,*/*;q=0.9",confirmed,substantive,yes
+kubernetes-asyncio,30.1.1,30.3.1,read,minor,2024-08-10,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+kubernetes-asyncio,30.1.1,30.3.1,read,minor,2024-08-10,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+kubernetes-asyncio,31.1.1,32.0.0,read,major,2024-12-17,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 301.06 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+kubernetes-asyncio,31.1.1,32.0.0,write,major,2024-12-17,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 300.18 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+langgraph-sdk,0.3.15,0.4.17,read,minor,2026-12-12,request,0: header accept-encoding,"deflate, gzip","deflate, gzip, zstd",confirmed,HTTP library,no
+langgraph-sdk,0.3.15,0.4.17,write,minor,2026-12-12,request,0: header accept-encoding,"deflate, gzip","deflate, gzip, zstd",confirmed,HTTP library,no
+langsmith,0.0.92,0.1.147,read,minor,2024-11-27,failure,stall: waiting limit,4 4 4 4 4 attempts; 43.05 s,4 4 4 4 4 attempts; 363.2 s,confirmed,failure,yes
+langsmith,0.2.11,0.3.45,read,minor,2025-06-05,request,0: header accept-encoding,"deflate, gzip","deflate, gzip, zstd",confirmed,HTTP library,no
+langsmith,0.3.45,0.4.60,read,minor,2025-12-16,request,0: header accept-encoding,"deflate, gzip, zstd","deflate, gzip",confirmed,HTTP library,no
+langsmith,0.3.45,0.4.60,read,minor,2025-12-16,request,1: header accept-encoding,"deflate, gzip, zstd","deflate, gzip",confirmed,HTTP library,no
+langsmith,0.6.9,0.7.38,read,minor,2026-04-29,failure,stall: waiting limit,4 4 4 4 4 attempts; 363.34 s,4 4 4 4 4 attempts; 243.2 s,confirmed,failure,yes
+langsmith,0.2.11,0.3.45,write,minor,2025-06-05,request,0: header accept-encoding,"deflate, gzip","deflate, gzip, zstd",confirmed,HTTP library,no
+langsmith,0.2.11,0.3.45,write,minor,2025-06-05,request,1: header accept-encoding,"deflate, gzip","deflate, gzip, zstd",confirmed,HTTP library,no
+langsmith,0.2.11,0.3.45,write,minor,2025-06-05,request,2: header accept-encoding,"deflate, gzip","deflate, gzip, zstd",confirmed,HTTP library,no
+langsmith,0.3.45,0.4.60,write,minor,2025-12-16,request,0: header accept-encoding,"deflate, gzip, zstd","deflate, gzip",confirmed,HTTP library,no
+langsmith,0.3.45,0.4.60,write,minor,2025-12-16,request,1: header accept-encoding,"deflate, gzip, zstd","deflate, gzip",confirmed,HTTP library,no
+langsmith,0.3.45,0.4.60,write,minor,2025-12-16,request,2: header accept-encoding,"deflate, gzip, zstd","deflate, gzip",confirmed,HTTP library,no
+langsmith,0.6.9,0.7.38,write,minor,2026-04-29,failure,stall: waiting limit,4 4 4 4 4 attempts; 363.31 s,4 4 4 4 4 attempts; 243.2 s,confirmed,failure,yes
+launchdarkly-server-sdk,8.2.1,8.3.0,read,minor,2024-02-14,request,0: header accept-encoding,identity,gzip,confirmed,HTTP library,no
+launchdarkly-server-sdk,9.1.0,9.2.2,read,minor,2024-03-07,request,0: header accept-encoding,identity,gzip,confirmed,HTTP library,no
+launchdarkly-server-sdk,9.17.0,9.18.4,read,minor,2026-10-26,failure,stall: attempts,40 40 40 40 40 attempts; 599.99 s,20 20 20 20 20 attempts; 600.0 s,confirmed,failure,yes
+livekit-api,0.2.1,0.3.0,read,minor,2023-12-06,failure,stall: waiting limit,1 1 1 1 1 attempts; 300.79 s,1 1 1 1 1 attempts; 60.52 s,confirmed,failure,yes
+livekit-api,0.8.2,1.0.7,read,major,2025-10-09,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 60.51 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+livekit-api,2.0.1,2.1.0,read,minor,2026-12-18,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 10.24 s,confirmed,failure,yes
+livekit-api,0.2.1,0.3.0,write,minor,2023-12-06,failure,stall: waiting limit,1 1 1 1 1 attempts; 300.12 s,1 1 1 1 1 attempts; 60.37 s,confirmed,failure,yes
+livekit-api,0.8.2,1.0.7,write,major,2025-10-09,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 60.69 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+livekit-api,2.0.1,2.1.0,write,minor,2026-12-18,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 10.26 s,confirmed,failure,yes
+microsoft-kiota-http,1.3.4,1.4.6,read,minor,2024-10-18,failure,503: attempts,4 4 3 4 4 attempts; 2.27 s,3 3 3 3 3 attempts; 1.44 s,not confirmed,failure,no
+microsoft-kiota-http,1.5.0,1.6.8,read,minor,2025-01-02,failure,503: attempts,3 3 4 3 3 attempts; 2.29 s,4 4 4 4 4 attempts; 13.33 s,not confirmed,failure,no
+microsoft-kiota-http,1.5.0,1.6.8,read,minor,2025-01-02,failure,429_ra: attempts,2 2 2 2 2 attempts; 2.0 s,4 4 4 4 4 attempts; 6.01 s,confirmed,failure,yes
+microsoft-kiota-http,1.3.4,1.4.6,write,minor,2024-10-18,failure,503: attempts,3 3 3 3 4 attempts; 1.61 s,3 3 4 4 3 attempts; 2.08 s,not confirmed,failure,no
+microsoft-kiota-http,1.5.0,1.6.8,write,minor,2025-01-02,failure,503: attempts,3 4 3 3 3 attempts; 1.51 s,4 4 4 4 4 attempts; 12.26 s,not confirmed,failure,no
+microsoft-kiota-http,1.5.0,1.6.8,write,minor,2025-01-02,failure,429_ra: attempts,2 2 2 2 2 attempts; 2.01 s,4 4 4 4 4 attempts; 6.01 s,confirmed,failure,yes
+minio,6.0.2,7.0.4,read,major,2021-06-13,request,0: path,/bucket/,/bucket,confirmed,substantive,yes
+minio,6.0.2,7.0.4,read,major,2021-06-13,failure,stall: attempts,1 1 1 1 1 attempts; None s,3 3 3 3 3 attempts; None s,confirmed,failure,yes
+minio,6.0.2,7.0.4,write,major,2021-06-13,failure,stall: attempts,1 1 1 1 1 attempts; None s,3 3 3 3 3 attempts; None s,confirmed,failure,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,request,0: body meaning data,(varies),None,confirmed,substantive,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,request,0: body meaning data $.event,None,"""a""",confirmed,substantive,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,request,0: body meaning data $.properties.$insert_id,None,"""UUID""",confirmed,substantive,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,request,0: body meaning data $.properties.distinct_id,None,"""u""",confirmed,substantive,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,request,0: body meaning data $.properties.time,None,"""TIME""",confirmed,substantive,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,request,0: body meaning data $.properties.token,None,"""x""",confirmed,substantive,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,5 5 5 5 5 attempts; 3.51 s,confirmed,failure,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,5 5 5 5 5 attempts; 8.01 s,confirmed,failure,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,5 5 5 5 5 attempts; 3.51 s,confirmed,failure,yes
+mixpanel,4.6.0,4.7.0,write,minor,2020-09-12,failure,once_reset: outcome,1 1 1 1 1 attempts; -0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+mixpanel,4.8.4,4.9.0,write,minor,2021-06-21,request,0: header accept,None,*/*,confirmed,HTTP library,no
+mixpanel,4.8.4,4.9.0,write,minor,2021-06-21,request,0: header accept-encoding,identity,"deflate, gzip",confirmed,HTTP library,no
+mixpanel,4.8.4,4.9.0,write,minor,2021-06-21,failure,503: attempts,5 5 5 5 5 attempts; 3.51 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+mixpanel,4.8.4,4.9.0,write,minor,2021-06-21,failure,429_ra: attempts,5 5 5 5 5 attempts; 8.02 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+mixpanel,4.8.4,4.9.0,write,minor,2021-06-21,failure,reset: attempts,5 5 5 5 5 attempts; 3.51 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+mixpanel,4.8.4,4.9.0,write,minor,2021-06-21,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+mlflow-skinny,2.19.0,2.20.4,read,minor,2025-03-13,failure,503: attempts,6 6 6 6 6 attempts; 62.13 s,8 8 8 8 8 attempts; 246.04 s,confirmed,failure,yes
+mlflow-skinny,2.19.0,2.20.4,read,minor,2025-03-13,failure,429_ra: attempts,6 6 6 6 6 attempts; 10.03 s,8 8 8 8 8 attempts; 14.03 s,confirmed,failure,yes
+mlflow-skinny,2.19.0,2.20.4,read,minor,2025-03-13,failure,reset: attempts,6 6 6 6 6 attempts; 61.62 s,8 8 8 8 8 attempts; 246.49 s,confirmed,failure,yes
+mlflow-skinny,2.19.0,2.20.4,write,minor,2025-03-13,failure,503: attempts,6 6 6 6 6 attempts; 62.73 s,8 8 8 8 8 attempts; 245.7 s,confirmed,failure,yes
+mlflow-skinny,2.19.0,2.20.4,write,minor,2025-03-13,failure,429_ra: attempts,6 6 6 6 6 attempts; 10.02 s,8 8 8 8 8 attempts; 14.02 s,confirmed,failure,yes
+mlflow-skinny,2.19.0,2.20.4,write,minor,2025-03-13,failure,reset: attempts,6 6 6 6 6 attempts; 60.99 s,8 8 8 8 8 attempts; 246.93 s,confirmed,failure,yes
+mlflow-skinny,3.17.2,3.18.2,write,minor,2026-12-17,failure,503: attempts,8 8 8 8 8 attempts; 246.37 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+mlflow-skinny,3.17.2,3.18.2,write,minor,2026-12-17,failure,reset: attempts,8 8 8 8 8 attempts; 247.08 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+mlflow-skinny,3.17.2,3.18.2,write,minor,2026-12-17,failure,stall: attempts,5 5 5 5 5 attempts; None s,1 1 1 1 1 attempts; 120.08 s,confirmed,failure,yes
+mlflow-skinny,3.17.2,3.18.2,write,minor,2026-12-17,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.01 s,1 1 1 1 1 attempts; 0.01 s,confirmed,failure,yes
+msgraph-core,0.1.2,0.2.2,read,minor,2021-07-27,request,0: header middleware_control,None,{},confirmed,substantive,yes
+msgraph-core,0.1.2,0.2.2,read,minor,2021-07-27,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 100.0 s,confirmed,failure,yes
+msgraph-core,0.2.2,1.0.0,read,major,2024-01-22,request,0: header middleware_control,{},None,confirmed,substantive,yes
+msgraph-core,0.1.2,0.2.2,write,minor,2021-07-27,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 100.04 s,confirmed,failure,yes
+office365-rest-python-client,2.3.16,2.4.4,read,minor,2023-09-03,request,0: header authorization,None,Bearer x,confirmed,substantive,yes
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,0: method,GET,POST,confirmed,substantive,yes
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,0: path,/_api/Web,/_api/contextInfo,confirmed,substantive,yes
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: body bytes,None,,confirmed,bytes only,no
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: body meaning,None,,confirmed,HTTP library,no
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: header accept,None,application/json;odata=verbose,confirmed,substantive,yes
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: header accept-encoding,None,"deflate, gzip",confirmed,HTTP library,no
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: header authorization,None,Bearer x,confirmed,substantive,yes
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: header content-type,None,application/json;odata=verbose,confirmed,substantive,yes
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: header x-requestdigest,None,None,confirmed,substantive,yes
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: method,None,GET,confirmed,substantive,yes
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: path,None,/_api/Web,confirmed,substantive,yes
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,1: query bytes,None,,confirmed,bytes only,no
+office365-rest-python-client,2.6.2,3.0.0,read,major,2026-08-02,request,number of requests,1,2,confirmed,substantive,yes
+office365-rest-python-client,3.2.0,3.3.1,read,minor,2026-11-07,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 300.1 s,confirmed,failure,yes
+ollama,0.2.1,0.3.3,write,minor,2024-09-09,request,0: body bytes,"{""model"": ""m"", ""prompt"": ""a"", ""system"": """", ""template"": """", ""context"": [], ""stream"": false, ""raw"": false, ""images"": [], ""format"": """", ""options"": {}, ""keep_alive"": null}","{""model"": ""m"", ""prompt"": ""a"", ""suffix"": """", ""system"": """", ""template"": """", ""context"": [], ""stream"": false, ""raw"": false, ""images"": [], ""format"": """", ""options"": {}, ""keep_alive"": null}",confirmed,bytes only,no
+ollama,0.2.1,0.3.3,write,minor,2024-09-09,request,0: body meaning $.suffix,None,"""""",confirmed,substantive,yes
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body bytes,"{""model"": ""m"", ""prompt"": ""a"", ""suffix"": """", ""system"": """", ""template"": """", ""context"": [], ""stream"": false, ""raw"": false, ""images"": [], ""format"": """", ""options"": {}, ""keep_alive"": null}","{""model"":""m"",""stream"":false,""prompt"":""a""}",confirmed,bytes only,no
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body meaning $.context,[],None,confirmed,substantive,yes
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body meaning $.format,"""""",None,confirmed,substantive,yes
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body meaning $.images,[],None,confirmed,substantive,yes
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body meaning $.keep_alive,null,None,confirmed,substantive,yes
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body meaning $.options,{},None,confirmed,substantive,yes
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body meaning $.raw,false,None,confirmed,substantive,yes
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body meaning $.suffix,"""""",None,confirmed,substantive,yes
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body meaning $.system,"""""",None,confirmed,substantive,yes
+ollama,0.3.3,0.6.5,write,minor,2026-12-03,request,0: body meaning $.template,"""""",None,confirmed,substantive,yes
+opentelemetry-exporter-otlp-proto-http,1.11.1,1.12.0,write,minor,2022-08-09,failure,503: attempts,6 6 6 6 6 attempts; 63.08 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+opentelemetry-exporter-otlp-proto-http,1.13.0,1.14.0,write,minor,2022-11-03,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 63.08 s,confirmed,failure,yes
+opentelemetry-exporter-otlp-proto-http,1.32.1,1.33.1,write,minor,2025-05-16,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+opentelemetry-exporter-otlp-proto-http,1.32.1,1.33.1,write,minor,2025-05-16,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.01 s,confirmed,failure,yes
+opentelemetry-exporter-otlp-proto-http,1.34.1,1.35.0,write,minor,2025-07-11,failure,503: attempts,6 6 6 6 6 attempts; 63.08 s,4 4 4 4 4 attempts; 6.19 s,confirmed,failure,yes
+opentelemetry-exporter-otlp-proto-http,1.39.1,1.40.0,write,minor,2026-03-04,failure,reset: attempts,2 2 2 2 2 attempts; 0.0 s,8 8 8 8 8 attempts; 6.6 s,confirmed,failure,yes
+opentelemetry-exporter-otlp-proto-http,1.44.0,1.45.3,write,minor,2026-12-01,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,5 5 5 5 5 attempts; 8.01 s,confirmed,failure,yes
+pinecone,4.1.2,5.0.1,read,major,2024-08-12,request,0: header x-pinecone-api-version,None,2024-07,confirmed,API version,no
+pinecone,5.4.2,6.0.2,read,major,2025-03-13,request,0: header x-pinecone-api-version,2024-07,2025-01,confirmed,API version,no
+pinecone,6.0.2,7.0.2,read,major,2025-05-28,request,0: header x-pinecone-api-version,2025-01,2025-04,confirmed,API version,no
+pinecone,6.0.2,7.0.2,read,major,2025-05-28,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 8.09 s,confirmed,failure,yes
+pinecone,6.0.2,7.0.2,read,major,2025-05-28,failure,429_ra: attempts,4 4 4 4 4 attempts; 6.01 s,6 6 6 6 6 attempts; 10.02 s,confirmed,failure,yes
+pinecone,6.0.2,7.0.2,read,major,2025-05-28,failure,reset: attempts,4 4 4 4 4 attempts; 0.0 s,6 6 6 6 6 attempts; 8.22 s,confirmed,failure,yes
+pinecone,7.3.0,8.0.1,read,major,2026-02-11,request,0: header x-pinecone-api-version,2025-04,2025-10,confirmed,API version,no
+pinecone,8.1.2,9.0.1,read,major,2026-05-19,request,0: header accept,application/json,*/*,confirmed,substantive,yes
+pinecone,8.1.2,9.0.1,read,major,2026-05-19,request,0: header accept-encoding,identity,"deflate, gzip",confirmed,HTTP library,no
+pinecone,8.1.2,9.0.1,read,major,2026-05-19,failure,503: attempts,6 6 6 6 6 attempts; 8.29 s,3 3 3 3 3 attempts; 1.85 s,confirmed,failure,yes
+pinecone,8.1.2,9.0.1,read,major,2026-05-19,failure,429_ra: attempts,6 6 6 6 6 attempts; 10.02 s,3 3 3 3 3 attempts; 4.01 s,confirmed,failure,yes
+pinecone,8.1.2,9.0.1,read,major,2026-05-19,failure,reset: attempts,6 6 6 6 6 attempts; 8.03 s,3 3 3 3 3 attempts; 2.39 s,confirmed,failure,yes
+pinecone,8.1.2,9.0.1,read,major,2026-05-19,failure,stall: attempts,1 1 1 1 1 attempts; None s,3 3 3 3 3 attempts; 91.45 s,confirmed,failure,yes
+pinecone,9.0.1,9.1.0,read,minor,2026-06-03,failure,503: attempts,3 3 3 3 3 attempts; 1.85 s,4 4 4 4 4 attempts; 3.38 s,confirmed,failure,yes
+pinecone,9.0.1,9.1.0,read,minor,2026-06-03,failure,429_ra: attempts,3 3 3 3 3 attempts; 4.01 s,4 4 4 4 4 attempts; 7.48 s,confirmed,failure,yes
+pinecone,9.0.1,9.1.0,read,minor,2026-06-03,failure,reset: attempts,3 3 3 3 3 attempts; 2.39 s,4 4 4 4 4 attempts; 1.45 s,confirmed,failure,yes
+pinecone,9.0.1,9.1.0,read,minor,2026-06-03,failure,stall: attempts,3 3 3 3 3 attempts; 91.45 s,4 4 4 4 4 attempts; 126.71 s,confirmed,failure,yes
+pinecone,9.1.0,10.0.0,read,major,2026-09-03,request,0: header x-pinecone-api-version,2025-10,2026-07,confirmed,API version,no
+pinecone,10.3.0,11.0.0,read,major,2026-12-11,request,0: header x-pinecone-api-version,2026-07,2026-10,confirmed,API version,no
+pinecone,4.1.2,5.0.1,write,major,2024-08-12,request,0: body bytes,"{""name"": ""a"", ""dimension"": 2, ""spec"": {""serverless"": {""cloud"": ""aws"", ""region"": ""us-east-1""}}, ""metric"": ""cosine""}","{""name"": ""a"", ""dimension"": 2, ""spec"": {""serverless"": {""cloud"": ""aws"", ""region"": ""us-east-1""}}, ""metric"": ""cosine"", ""deletion_protection"": ""disabled""}",confirmed,bytes only,no
+pinecone,4.1.2,5.0.1,write,major,2024-08-12,request,0: body meaning $.deletion_protection,None,"""disabled""",confirmed,substantive,yes
+pinecone,4.1.2,5.0.1,write,major,2024-08-12,request,0: header x-pinecone-api-version,None,2024-07,confirmed,API version,no
+pinecone,5.4.2,6.0.2,write,major,2025-03-13,request,0: body bytes,"{""name"": ""a"", ""dimension"": 2, ""spec"": {""serverless"": {""cloud"": ""aws"", ""region"": ""us-east-1""}}, ""metric"": ""cosine"", ""deletion_protection"": ""disabled""}","{""name"": ""a"", ""spec"": {""serverless"": {""cloud"": ""aws"", ""region"": ""us-east-1""}}, ""dimension"": 2, ""metric"": ""cosine"", ""deletion_protection"": ""disabled"", ""vector_type"": ""dense"", ""tags"": {}}",confirmed,bytes only,no
+pinecone,5.4.2,6.0.2,write,major,2025-03-13,request,0: body meaning $.tags,None,{},confirmed,substantive,yes
+pinecone,5.4.2,6.0.2,write,major,2025-03-13,request,0: body meaning $.vector_type,None,"""dense""",confirmed,substantive,yes
+pinecone,5.4.2,6.0.2,write,major,2025-03-13,request,0: header x-pinecone-api-version,2024-07,2025-01,confirmed,API version,no
+pinecone,6.0.2,7.0.2,write,major,2025-05-28,request,0: header x-pinecone-api-version,2025-01,2025-04,confirmed,API version,no
+pinecone,6.0.2,7.0.2,write,major,2025-05-28,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 7.96 s,confirmed,failure,yes
+pinecone,6.0.2,7.0.2,write,major,2025-05-28,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 10.03 s,confirmed,failure,yes
+pinecone,6.0.2,7.0.2,write,major,2025-05-28,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,6 6 6 6 6 attempts; 8.32 s,confirmed,failure,yes
+pinecone,6.0.2,7.0.2,write,major,2025-05-28,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.03 s,confirmed,failure,yes
+pinecone,7.3.0,8.0.1,write,major,2026-02-11,request,0: body bytes,"{""name"": ""a"", ""spec"": {""serverless"": {""cloud"": ""aws"", ""region"": ""us-east-1""}}, ""dimension"": 2, ""metric"": ""cosine"", ""deletion_protection"": ""disabled"", ""vector_type"": ""dense"", ""tags"": {}}","{""name"":""a"",""spec"":{""serverless"":{""cloud"":""aws"",""region"":""us-east-1""}},""dimension"":2,""metric"":""cosine"",""deletion_protection"":""disabled"",""vector_type"":""dense"",""tags"":{}}",confirmed,bytes only,no
+pinecone,7.3.0,8.0.1,write,major,2026-02-11,request,0: header x-pinecone-api-version,2025-04,2025-10,confirmed,API version,no
+pinecone,8.1.2,9.0.1,write,major,2026-05-19,request,0: body bytes,"{""name"":""a"",""spec"":{""serverless"":{""cloud"":""aws"",""region"":""us-east-1""}},""dimension"":2,""metric"":""cosine"",""deletion_protection"":""disabled"",""vector_type"":""dense"",""tags"":{}}","{""name"":""a"",""metric"":""cosine"",""vector_type"":""dense"",""deletion_protection"":""disabled"",""dimension"":2,""spec"":{""serverless"":{""cloud"":""aws"",""region"":""us-east-1""}}}",confirmed,bytes only,no
+pinecone,8.1.2,9.0.1,write,major,2026-05-19,request,0: body meaning $.tags,{},None,confirmed,substantive,yes
+pinecone,8.1.2,9.0.1,write,major,2026-05-19,request,0: header accept,application/json,None,confirmed,substantive,yes
+pinecone,8.1.2,9.0.1,write,major,2026-05-19,request,0: header accept-encoding,identity,None,confirmed,HTTP library,no
+pinecone,8.1.2,9.0.1,write,major,2026-05-19,failure,503: attempts,6 6 6 6 6 attempts; 8.14 s,3 3 3 3 3 attempts; 1.45 s,confirmed,failure,yes
+pinecone,8.1.2,9.0.1,write,major,2026-05-19,failure,429_ra: attempts,6 6 6 6 6 attempts; 10.02 s,3 3 3 3 3 attempts; 4.01 s,confirmed,failure,yes
+pinecone,8.1.2,9.0.1,write,major,2026-05-19,failure,reset: attempts,6 6 6 6 6 attempts; 8.15 s,3 3 3 3 3 attempts; 2.23 s,confirmed,failure,yes
+pinecone,8.1.2,9.0.1,write,major,2026-05-19,failure,stall: attempts,1 1 1 1 1 attempts; None s,3 3 3 3 3 attempts; 91.9 s,confirmed,failure,yes
+pinecone,9.0.1,9.1.0,write,minor,2026-06-03,failure,503: attempts,3 3 3 3 3 attempts; 1.45 s,4 4 4 4 4 attempts; 2.69 s,confirmed,failure,yes
+pinecone,9.0.1,9.1.0,write,minor,2026-06-03,failure,429_ra: attempts,3 3 3 3 3 attempts; 4.01 s,4 4 4 4 4 attempts; 6.91 s,confirmed,failure,yes
+pinecone,9.0.1,9.1.0,write,minor,2026-06-03,failure,reset: attempts,3 3 3 3 3 attempts; 2.23 s,4 4 4 4 4 attempts; 0.86 s,confirmed,failure,yes
+pinecone,9.0.1,9.1.0,write,minor,2026-06-03,failure,stall: attempts,3 3 3 3 3 attempts; 91.9 s,4 4 4 4 4 attempts; 123.23 s,confirmed,failure,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body bytes,"{""name"":""a"",""metric"":""cosine"",""vector_type"":""dense"",""deletion_protection"":""disabled"",""dimension"":2,""spec"":{""serverless"":{""cloud"":""aws"",""region"":""us-east-1""}}}","{""schema"":{""fields"":{""_values"":{""type"":""dense_vector"",""dimension"":2,""metric"":""cosine""}}},""name"":""a"",""deployment"":{""deployment_type"":""managed"",""cloud"":""aws"",""region"":""us-east-1""}}",confirmed,bytes only,no
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.deletion_protection,"""disabled""",None,confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.deployment.cloud,None,"""aws""",confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.deployment.deployment_type,None,"""managed""",confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.deployment.region,None,"""us-east-1""",confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.dimension,2,None,confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.metric,"""cosine""",None,confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.schema.fields._values.dimension,None,2,confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.schema.fields._values.metric,None,"""cosine""",confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.schema.fields._values.type,None,"""dense_vector""",confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.spec.serverless.cloud,"""aws""",None,confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.spec.serverless.region,"""us-east-1""",None,confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: body meaning $.vector_type,"""dense""",None,confirmed,substantive,yes
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: header accept,None,*/*,confirmed,HTTP library,no
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: header accept-encoding,None,"deflate, gzip",confirmed,HTTP library,no
+pinecone,9.1.0,10.0.0,write,major,2026-09-03,request,0: header x-pinecone-api-version,2025-10,2026-07,confirmed,API version,no
+pinecone,10.3.0,11.0.0,write,major,2026-12-11,request,0: header x-pinecone-api-version,2026-07,2026-10,confirmed,API version,no
+portkey-ai,1.5.1,1.7.2,read,minor,2024-07-31,request,0: body bytes,,{},confirmed,bytes only,no
+portkey-ai,1.5.1,1.7.2,read,minor,2024-07-31,request,0: body meaning,,None,confirmed,HTTP library,no
+portkey-ai,1.5.1,1.7.2,read,minor,2024-07-31,request,0: body meaning $,None,{},confirmed,substantive,yes
+portkey-ai,1.5.1,1.7.2,read,minor,2024-07-31,failure,503: attempts,3 3 3 3 3 attempts; 2.52 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+portkey-ai,1.5.1,1.7.2,read,minor,2024-07-31,failure,429_ra: attempts,3 3 3 3 3 attempts; 4.01 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+portkey-ai,1.5.1,1.7.2,read,minor,2024-07-31,failure,reset: attempts,3 3 3 3 3 attempts; 2.4 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+portkey-ai,1.5.1,1.7.2,read,minor,2024-07-31,failure,stall: attempts,2 2 2 2 2 attempts; None s,1 1 1 1 1 attempts; 600.1 s,confirmed,failure,yes
+portkey-ai,1.5.1,1.7.2,read,minor,2024-07-31,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.83 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+portkey-ai,1.7.2,1.8.7,read,minor,2024-09-04,request,0: body bytes,{},,confirmed,bytes only,no
+portkey-ai,1.7.2,1.8.7,read,minor,2024-09-04,request,0: body meaning,None,,confirmed,HTTP library,no
+portkey-ai,1.7.2,1.8.7,read,minor,2024-09-04,request,0: body meaning $,{},None,confirmed,substantive,yes
+portkey-ai,1.8.7,1.9.10,read,minor,2024-12-26,request,0: header authorization,Bearer DUMMY-KEY,Bearer OPENAI_API_KEY,confirmed,substantive,yes
+portkey-ai,1.8.7,1.9.10,read,minor,2024-12-26,request,0: header x-portkey-strict-open-ai-compliance,None,false,confirmed,substantive,yes
+portkey-ai,1.9.10,1.10.5,read,minor,2025-02-27,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.4 s,confirmed,failure,yes
+portkey-ai,1.9.10,1.10.5,read,minor,2025-02-27,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.44 s,confirmed,failure,yes
+portkey-ai,1.9.10,1.10.5,read,minor,2025-02-27,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.46 s,confirmed,failure,yes
+portkey-ai,1.10.5,1.11.2,read,minor,2025-03-27,failure,stall: attempts,1 1 1 1 1 attempts; 600.1 s,2 2 2 2 2 attempts; None s,confirmed,failure,yes
+portkey-ai,1.14.4,1.15.1,read,minor,2025-09-22,request,0: header content-type,application/json,None,confirmed,substantive,yes
+portkey-ai,1.1.7,1.10.5,write,minor,2025-02-27,request,0: body bytes,"{""messages"": [{""role"": ""user"", ""content"": ""a""}], ""stream"": false, ""model"": ""m""}","{""messages"":[{""role"":""user"",""content"":""a""}],""model"":""m""}",confirmed,bytes only,no
+portkey-ai,1.1.7,1.10.5,write,minor,2025-02-27,request,0: body meaning $.stream,false,None,confirmed,substantive,yes
+portkey-ai,1.1.7,1.10.5,write,minor,2025-02-27,request,0: header authorization,None,Bearer OPENAI_API_KEY,confirmed,substantive,yes
+portkey-ai,1.1.7,1.10.5,write,minor,2025-02-27,request,0: header x-portkey-strict-open-ai-compliance,None,false,confirmed,substantive,yes
+portkey-ai,1.1.7,1.10.5,write,minor,2025-02-27,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.5 s,confirmed,failure,yes
+portkey-ai,1.1.7,1.10.5,write,minor,2025-02-27,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.45 s,confirmed,failure,yes
+portkey-ai,1.1.7,1.10.5,write,minor,2025-02-27,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 600.1 s,confirmed,failure,yes
+portkey-ai,1.1.7,1.10.5,write,minor,2025-02-27,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.45 s,confirmed,failure,yes
+portkey-ai,1.10.5,1.11.2,write,minor,2025-03-27,failure,stall: attempts,1 1 1 1 1 attempts; 600.1 s,2 2 2 2 2 attempts; None s,confirmed,failure,yes
+postgrest,0.15.1,0.16.11,read,minor,2024-08-22,failure,stall: waiting limit,1 1 1 1 1 attempts; 5.01 s,1 1 1 1 1 attempts; 120.1 s,confirmed,failure,yes
+postgrest,0.18.0,0.19.3,read,minor,2025-01-24,request,0: body bytes,{},,confirmed,bytes only,no
+postgrest,0.18.0,0.19.3,read,minor,2025-01-24,request,0: body meaning,None,,confirmed,HTTP library,no
+postgrest,0.18.0,0.19.3,read,minor,2025-01-24,request,0: body meaning $,{},None,confirmed,substantive,yes
+postgrest,2.21.1,2.22.4,read,minor,2025-10-30,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 120.1 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+postgrest,2.28.3,2.29.0,read,minor,2026-04-24,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 7.02 s,confirmed,failure,yes
+postgrest,2.33.0,2.34.3,read,minor,2026-12-17,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 7.01 s,confirmed,failure,yes
+postgrest,2.33.0,2.34.3,read,minor,2026-12-17,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 120.08 s,confirmed,failure,yes
+postgrest,2.33.0,2.34.3,read,minor,2026-12-17,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 1.0 s,confirmed,failure,yes
+postgrest,0.15.1,0.16.11,write,minor,2024-08-22,failure,stall: waiting limit,1 1 1 1 1 attempts; 5.01 s,1 1 1 1 1 attempts; 120.09 s,confirmed,failure,yes
+postgrest,0.18.0,0.19.3,write,minor,2025-01-24,request,0: body bytes,"{""a"": 1}","{""a"":1}",confirmed,bytes only,no
+postgrest,2.21.1,2.22.4,write,minor,2025-10-30,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 120.04 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+postgrest,2.33.0,2.34.3,write,minor,2026-12-17,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 120.1 s,confirmed,failure,yes
+posthog,7.82.2,7.83.3,read,minor,2026-11-05,request,0: query bytes,v=2,v=4,confirmed,bytes only,no
+posthog,7.82.2,7.83.3,read,minor,2026-11-05,request,0: query meaning v,2,4,confirmed,substantive,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,request,0: body bytes,"{""batch"": [{""properties"": {""$python_runtime"": ""CPython"", ""$python_version"": ""3.10.22"", ""$os"": ""Linux"", ""$os_version"": ""12"", ""$os_distro"": ""Debian GNU/Linux"", ""$lib"": ""posthog-python"", ""$lib_version"": ""VERSION"", ""$geoip_disable"": true, ""$is_server"": true}, ""timestamp"": ""TIME"", ""distinct_id"": ""u"", ""ev","{""created_at"": ""TIME"", ""batch"": [{""event"": ""a"", ""uuid"": ""UUID"", ""distinct_id"": ""u"", ""timestamp"": ""TIME"", ""options"": {}, ""properties"": {""$python_runtime"": ""CPython"", ""$python_version"": ""3.10.22"", ""$os"": ""Linux"", ""$os_version"": ""12"", ""$os_distro"": ""Debian GNU/Linux"", ""$is_server"": true, ""$geoip_disabl",confirmed,bytes only,no
+posthog,7.91.4,8.0.2,write,major,2026-11-18,request,0: body meaning $.api_key,"""x""",None,confirmed,substantive,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,request,0: body meaning $.batch[0].options,None,{},confirmed,substantive,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,request,0: body meaning $.created_at,None,"""TIME""",confirmed,substantive,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,request,0: body meaning $.historical_migration,false,None,confirmed,substantive,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,request,0: body meaning $.sent_at,"""TIME""",None,confirmed,substantive,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,request,0: header authorization,None,Bearer x,confirmed,substantive,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,request,0: path,/batch/,/i/v1/analytics/events,confirmed,substantive,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.74 s,confirmed,failure,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 6.01 s,confirmed,failure,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.66 s,confirmed,failure,yes
+posthog,7.91.4,8.0.2,write,major,2026-11-18,failure,stall: attempts,1 1 1 1 1 attempts; 15.02 s,4 4 4 4 4 attempts; 60.83 s,confirmed,failure,yes
+python-telegram-bot,13.15,20.0,read,major,2023-01-01,request,0: body bytes,{},,confirmed,bytes only,no
+python-telegram-bot,13.15,20.0,read,major,2023-01-01,request,0: body meaning,None,,confirmed,HTTP library,no
+python-telegram-bot,13.15,20.0,read,major,2023-01-01,request,0: body meaning $,{},None,confirmed,substantive,yes
+python-telegram-bot,13.15,20.0,read,major,2023-01-01,request,0: header accept,None,*/*,confirmed,HTTP library,no
+python-telegram-bot,13.15,20.0,read,major,2023-01-01,request,0: header accept-encoding,identity,"deflate, gzip",confirmed,HTTP library,no
+python-telegram-bot,13.15,20.0,read,major,2023-01-01,request,0: header content-type,application/json,None,confirmed,substantive,yes
+python-telegram-bot,13.15,20.0,write,major,2023-01-01,request,0: body bytes,"{""chat_id"": ""1"", ""text"": ""a""}",chat_id=1&text=a,confirmed,bytes only,no
+python-telegram-bot,13.15,20.0,write,major,2023-01-01,request,0: body meaning $.chat_id,"""1""",None,confirmed,substantive,yes
+python-telegram-bot,13.15,20.0,write,major,2023-01-01,request,0: body meaning $.text,"""a""",None,confirmed,substantive,yes
+python-telegram-bot,13.15,20.0,write,major,2023-01-01,request,0: body meaning chat_id,None,1,confirmed,substantive,yes
+python-telegram-bot,13.15,20.0,write,major,2023-01-01,request,0: body meaning text,None,a,confirmed,substantive,yes
+python-telegram-bot,13.15,20.0,write,major,2023-01-01,request,0: header accept,None,*/*,confirmed,HTTP library,no
+python-telegram-bot,13.15,20.0,write,major,2023-01-01,request,0: header accept-encoding,identity,"deflate, gzip",confirmed,HTTP library,no
+python-telegram-bot,13.15,20.0,write,major,2023-01-01,request,0: header content-type,application/json,application/x-www-form-urlencoded,confirmed,substantive,yes
+reductoai,0.5.0,0.6.0,read,minor,2025-05-06,failure,stall: attempts,3 3 3 3 3 attempts; 181.45 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+reductoai,0.8.0,0.9.0,read,minor,2025-07-21,request,0: header content-type,application/json,None,confirmed,substantive,yes
+reductoai,0.5.0,0.6.0,write,minor,2025-05-06,failure,stall: attempts,3 3 3 3 3 attempts; 181.52 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+reductoai,0.12.0,0.13.0,write,minor,2025-10-14,request,0: body bytes,"{""document_url"":""http://example.com/a.pdf""}","{""input"":""http://example.com/a.pdf""}",confirmed,bytes only,no
+reductoai,0.12.0,0.13.0,write,minor,2025-10-14,request,0: body meaning $.document_url,"""http://example.com/a.pdf""",None,confirmed,substantive,yes
+reductoai,0.12.0,0.13.0,write,minor,2025-10-14,request,0: body meaning $.input,None,"""http://example.com/a.pdf""",confirmed,substantive,yes
+sentry-sdk,2.77.0,3.0.2,write,major,2026-11-30,request,0: body meaning $[2].threads.values[0].crashed,None,false,confirmed,substantive,yes
+sentry-sdk,2.77.0,3.0.2,write,major,2026-11-30,request,0: body meaning $[2].threads.values[0].current,None,true,confirmed,substantive,yes
+storage3,0.4.0,0.5.4,read,minor,2023-08-04,failure,stall: waiting limit,1 1 1 1 1 attempts; 5.0 s,1 1 1 1 1 attempts; 20.02 s,confirmed,failure,yes
+storage3,2.27.3,2.28.3,read,minor,2026-03-20,request,0: header accept-encoding,"deflate, gzip","deflate, gzip, zstd",confirmed,HTTP library,no
+storage3,2.30.1,2.31.0,read,minor,2026-06-04,request,0: header accept-encoding,"deflate, gzip, zstd","deflate, gzip",confirmed,HTTP library,no
+storage3,0.4.0,0.5.4,write,minor,2023-08-04,request,0: body bytes,"{""id"": ""a"", ""name"": ""a"", ""public"": false}","{""id"": ""a"", ""name"": ""a""}",confirmed,bytes only,no
+storage3,0.4.0,0.5.4,write,minor,2023-08-04,request,0: body meaning $.public,false,None,confirmed,substantive,yes
+storage3,0.4.0,0.5.4,write,minor,2023-08-04,failure,stall: waiting limit,1 1 1 1 1 attempts; 5.0 s,1 1 1 1 1 attempts; 20.02 s,confirmed,failure,yes
+storage3,0.10.0,0.11.3,write,minor,2025-01-29,request,0: body bytes,"{""id"": ""a"", ""name"": ""a""}","{""id"":""a"",""name"":""a""}",confirmed,bytes only,no
+storage3,2.27.3,2.28.3,write,minor,2026-03-20,request,0: header accept-encoding,"deflate, gzip","deflate, gzip, zstd",confirmed,HTTP library,no
+storage3,2.30.1,2.31.0,write,minor,2026-06-04,request,0: header accept-encoding,"deflate, gzip, zstd","deflate, gzip",confirmed,HTTP library,no
+supabase-auth,2.6.1,2.7.0,read,minor,2024-08-16,request,0: header x-supabase-api-version,None,2024-01-01,confirmed,API version,no
+supabase-auth,2.6.1,2.7.0,write,minor,2024-08-16,request,0: header x-supabase-api-version,None,2024-01-01,confirmed,API version,no
+supabase-auth,2.10.0,2.11.4,write,minor,2025-02-20,request,0: body bytes,"{""email"": ""a@example.com"", ""password"": ""secret12"", ""data"": {}, ""gotrue_meta_security"": {""captcha_token"": null}}","{""email"":""a@example.com"",""password"":""secret12"",""data"":{},""gotrue_meta_security"":{""captcha_token"":null}}",confirmed,bytes only,no
+supabase-functions,0.4.7,0.5.1,write,minor,2024-07-25,failure,stall: waiting limit,1 1 1 1 1 attempts; 5.01 s,1 1 1 1 1 attempts; 1.0 s,confirmed,failure,yes
+supabase-functions,0.8.0,0.9.4,write,minor,2025-03-26,request,0: body bytes,"{""a"": 1}","{""a"":1}",confirmed,bytes only,no
+supabase-functions,2.32.0,2.33.0,write,minor,2026-10-15,failure,stall: waiting limit,1 1 1 1 1 attempts; 1.0 s,1 1 1 1 1 attempts; 60.06 s,confirmed,failure,yes
+svix,2.8.0,2.9.1,read,minor,2026-10-26,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.36 s,confirmed,failure,yes
+svix,2.8.0,2.9.1,read,minor,2026-10-26,failure,stall: attempts,1 1 1 1 1 attempts; 15.01 s,4 4 4 4 4 attempts; 60.41 s,confirmed,failure,yes
+svix,2.8.0,2.9.1,read,minor,2026-10-26,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.05 s,confirmed,failure,yes
+svix,2.8.0,2.9.1,write,minor,2026-10-26,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.37 s,confirmed,failure,yes
+svix,2.8.0,2.9.1,write,minor,2026-10-26,failure,stall: attempts,1 1 1 1 1 attempts; 15.02 s,4 4 4 4 4 attempts; 60.41 s,confirmed,failure,yes
+svix,2.8.0,2.9.1,write,minor,2026-10-26,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.05 s,confirmed,failure,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body bytes,"{""query"": ""a"", ""search_depth"": ""basic"", ""topic"": ""general"", ""time_range"": null, ""days"": 7, ""include_answer"": false, ""include_raw_content"": false, ""max_results"": 5, ""include_domains"": null, ""exclude_domains"": null, ""include_images"": false}","{""query"": ""a""}",confirmed,bytes only,no
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.days,7,None,confirmed,substantive,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.exclude_domains,null,None,confirmed,substantive,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.include_answer,false,None,confirmed,substantive,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.include_domains,null,None,confirmed,substantive,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.include_images,false,None,confirmed,substantive,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.include_raw_content,false,None,confirmed,substantive,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.max_results,5,None,confirmed,substantive,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.search_depth,"""basic""",None,confirmed,substantive,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.time_range,null,None,confirmed,substantive,yes
+tavily-python,0.6.0,0.7.27,write,minor,2026-07-30,request,0: body meaning $.topic,"""general""",None,confirmed,substantive,yes
+trino,0.304.0,0.305.0,write,minor,2021-01-12,request,0: header x-presto-session,,None,confirmed,HTTP library,no
+trino,0.304.0,0.305.0,write,minor,2021-01-12,request,0: header x-presto-transaction-id,NONE,None,confirmed,substantive,yes
+trino,0.304.0,0.305.0,write,minor,2021-01-12,request,0: header x-presto-user,u,None,confirmed,substantive,yes
+trino,0.304.0,0.305.0,write,minor,2021-01-12,request,0: header x-trino-session,None,,confirmed,HTTP library,no
+trino,0.304.0,0.305.0,write,minor,2021-01-12,request,0: header x-trino-transaction-id,None,NONE,confirmed,substantive,yes
+trino,0.304.0,0.305.0,write,minor,2021-01-12,request,0: header x-trino-user,None,u,confirmed,substantive,yes
+trino,0.320.0,0.321.0,write,minor,2023-01-11,request,0: header x-trino-client-capabilities,None,PARAMETRIC_DATETIME,confirmed,substantive,yes
+trino,0.320.0,0.321.0,write,minor,2023-01-11,request,0: header x-trino-time-zone,None,Etc/UTC,confirmed,substantive,yes
+trino,0.329.0,0.330.0,write,minor,2024-09-26,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 6.01 s,confirmed,failure,yes
+trino,0.331.0,0.332.0,write,minor,2025-01-14,request,0: header accept-encoding,"deflate, gzip","deflate, gzip, zstd",confirmed,HTTP library,no
+trino,0.331.0,0.332.0,write,minor,2025-01-14,request,0: header x-trino-query-data-encoding,None,"json+zstd,json+lz4,json",confirmed,substantive,yes
+trino,0.333.0,0.334.0,write,minor,2025-05-02,request,0: header x-trino-client-capabilities,PARAMETRIC_DATETIME,"PARAMETRIC_DATETIME,SESSION_AUTHORIZATION",confirmed,substantive,yes
+trino,0.336.0,0.337.0,write,minor,2026-03-06,request,0: header accept-encoding,"deflate, gzip, zstd","deflate, gzip",confirmed,HTTP library,no
+trino,0.337.0,0.338.0,write,minor,2026-06-29,request,0: header x-trino-client-capabilities,"PARAMETRIC_DATETIME,SESSION_AUTHORIZATION","NUMBER,PARAMETRIC_DATETIME,SESSION_AUTHORIZATION",confirmed,substantive,yes
+trino,0.338.0,0.339.0,write,minor,2026-08-20,request,0: header content-type,None,text/plain; charset=utf-8,confirmed,substantive,yes
+turbopuffer,1.3.1,1.4.1,read,minor,2025-10-15,request,0: header accept-encoding,"deflate, gzip",gzip,confirmed,HTTP library,no
+turbopuffer,1.9.1,1.10.0,read,minor,2025-12-07,request,0: header accept-encoding,gzip,identity,confirmed,HTTP library,no
+turbopuffer,2.1.0,2.2.0,read,minor,2026-05-28,request,0: header prefer,None,respond-async,confirmed,substantive,yes
+turbopuffer,1.3.1,1.4.1,write,minor,2025-10-15,request,0: header accept-encoding,"deflate, gzip",gzip,confirmed,HTTP library,no
+turbopuffer,1.9.1,1.10.0,write,minor,2025-12-07,request,0: body bytes,"{""distance_metric"": ""cosine_distance"", ""upsert_rows"": [{""id"": 1, ""vector"": ""zczMPQ==""}]}","{""distance_metric"":""cosine_distance"",""upsert_rows"":[{""id"":1,""vector"":""zczMPQ==""}]}",confirmed,bytes only,no
+turbopuffer,1.9.1,1.10.0,write,minor,2025-12-07,request,0: header accept-encoding,gzip,identity,confirmed,HTTP library,no
+turbopuffer,2.1.0,2.2.0,write,minor,2026-05-28,request,0: header prefer,None,respond-async,confirmed,substantive,yes
+voyageai,0.1.7,0.2.4,write,minor,2024-10-14,request,0: body bytes,"{""input"": [""a""], ""model"": ""voyage-2"", ""input_type"": null, ""truncation"": null, ""encoding_format"": ""base64""}","{""input"": [""a""], ""model"": ""voyage-2"", ""input_type"": null, ""truncation"": true, ""encoding_format"": ""base64""}",confirmed,bytes only,no
+voyageai,0.1.7,0.2.4,write,minor,2024-10-14,request,0: body meaning $.truncation,null,true,confirmed,substantive,yes
+voyageai,0.2.4,0.3.7,write,minor,2025-12-16,request,0: body bytes,"{""input"": [""a""], ""model"": ""voyage-2"", ""input_type"": null, ""truncation"": true, ""encoding_format"": ""base64""}","{""input"": [""a""], ""model"": ""voyage-2"", ""input_type"": null, ""truncation"": true, ""output_dtype"": null, ""output_dimension"": null, ""encoding_format"": ""base64""}",confirmed,bytes only,no
+voyageai,0.2.4,0.3.7,write,minor,2025-12-16,request,0: body meaning $.output_dimension,None,null,confirmed,substantive,yes
+voyageai,0.2.4,0.3.7,write,minor,2025-12-16,request,0: body meaning $.output_dtype,None,null,confirmed,substantive,yes
+voyageai,0.5.0,0.6.1,write,minor,2026-12-07,request,0: header x-voyage-model,None,voyage-2,confirmed,substantive,yes
+web3,6.19.0,7.0.0,read,major,2024-08-21,failure,reset: attempts,5 5 5 5 5 attempts; 1.21 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+web3,6.19.0,7.0.0,read,major,2024-08-21,failure,stall: waiting limit,5 5 5 5 5 attempts; 51.26 s,5 5 5 5 5 attempts; 152.02 s,confirmed,failure,yes
+web3,6.19.0,7.0.0,read,major,2024-08-21,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.31 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,read,major,2026-04-24,request,0: header accept,application/json,*/*,confirmed,substantive,yes
+workos,5.46.0,6.0.8,read,major,2026-04-24,request,0: query bytes,limit=10&order=desc,order=desc,confirmed,bytes only,no
+workos,5.46.0,6.0.8,read,major,2026-04-24,request,0: query meaning limit,10,None,confirmed,substantive,yes
+workos,5.46.0,6.0.8,read,major,2026-04-24,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 6.7 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,read,major,2026-04-24,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 6.01 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,read,major,2026-04-24,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 6.98 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,read,major,2026-04-24,failure,stall: attempts,1 1 1 1 1 attempts; 25.03 s,4 4 4 4 4 attempts; 247.0 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,read,major,2026-04-24,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 1.46 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,write,major,2026-04-24,request,0: header accept,application/json,*/*,confirmed,substantive,yes
+workos,5.46.0,6.0.8,write,major,2026-04-24,request,0: header idempotency-key,None,UUID,confirmed,substantive,yes
+workos,5.46.0,6.0.8,write,major,2026-04-24,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 7.3 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,write,major,2026-04-24,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 6.01 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,write,major,2026-04-24,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 7.1 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,write,major,2026-04-24,failure,stall: attempts,1 1 1 1 1 attempts; 25.03 s,4 4 4 4 4 attempts; 249.24 s,confirmed,failure,yes
+workos,5.46.0,6.0.8,write,major,2026-04-24,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 1.08 s,confirmed,failure,yes
+aiohttp,3.9.5,3.10.11,read,minor,2024-11-13,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+aiohttp,3.9.5,3.10.11,read,minor,2024-11-13,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+anthropic,1.17.0,2.0.0,read,major,2026-10-21,request,0: header anthropic-version,2023-06-01,2026-10-21,confirmed,API version,no
+anthropic,1.17.0,2.0.0,read,major,2026-10-21,request,0: header authorization,None,Bearer x,confirmed,substantive,yes
+anthropic,1.17.0,2.0.0,read,major,2026-10-21,request,0: header x-api-key,x,None,confirmed,substantive,yes
+anthropic,1.17.0,2.0.0,write,major,2026-10-21,request,0: header anthropic-version,2023-06-01,2026-10-21,confirmed,API version,no
+anthropic,1.17.0,2.0.0,write,major,2026-10-21,request,0: header authorization,None,Bearer x,confirmed,substantive,yes
+anthropic,1.17.0,2.0.0,write,major,2026-10-21,request,0: header x-api-key,x,None,confirmed,substantive,yes
+azure-storage-blob,12.11.0,12.12.0,read,minor,2022-05-10,request,0: header x-ms-version,2021-04-10,2021-06-08,confirmed,API version,no
+azure-storage-blob,12.12.0,12.13.1,read,minor,2022-08-04,request,0: header x-ms-version,2021-06-08,2021-08-06,confirmed,API version,no
+azure-storage-blob,12.13.1,12.14.1,read,minor,2022-10-19,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 320.16 s,confirmed,failure,yes
+azure-storage-blob,12.14.1,12.15.0,read,minor,2023-02-22,request,0: header x-ms-version,2021-08-06,2021-12-02,confirmed,API version,no
+azure-storage-blob,12.15.0,12.16.0,read,minor,2023-04-13,request,0: header x-ms-version,2021-12-02,2022-11-02,confirmed,API version,no
+azure-storage-blob,12.16.0,12.17.0,read,minor,2023-07-11,request,0: header x-ms-version,2022-11-02,2023-01-03,confirmed,API version,no
+azure-storage-blob,12.17.0,12.18.3,read,minor,2023-10-10,request,0: header x-ms-version,2023-01-03,2023-08-03,confirmed,API version,no
+azure-storage-blob,12.18.3,12.19.1,read,minor,2024-03-06,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+azure-storage-blob,12.19.1,12.20.0,read,minor,2024-05-08,request,0: header x-ms-version,2023-11-03,2024-05-04,confirmed,API version,no
+azure-storage-blob,12.20.0,12.21.0,read,minor,2024-07-18,request,0: header x-ms-version,2024-05-04,2024-08-04,confirmed,API version,no
+azure-storage-blob,12.22.0,12.23.1,read,minor,2024-09-26,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+azure-storage-blob,12.23.1,12.24.1,read,minor,2025-01-22,request,0: header x-ms-version,2024-11-04,2025-01-05,confirmed,API version,no
+azure-storage-blob,12.24.1,12.25.1,read,minor,2025-03-27,request,0: header x-ms-version,2025-01-05,2025-05-05,confirmed,API version,no
+azure-storage-blob,12.25.1,12.26.0,read,minor,2025-07-16,request,0: header x-ms-version,2025-05-05,2025-07-05,confirmed,API version,no
+azure-storage-blob,12.26.0,12.27.1,read,minor,2025-10-29,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+azure-storage-blob,12.27.1,12.28.0,read,minor,2026-01-06,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+azure-storage-blob,12.28.0,12.29.0,read,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+azure-storage-blob,12.29.0,12.30.3,read,minor,2026-09-22,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+azure-storage-blob,12.30.3,12.31.1,read,minor,2026-10-29,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+azure-storage-blob,12.11.0,12.12.0,write,minor,2022-05-10,request,0: header x-ms-version,2021-04-10,2021-06-08,confirmed,API version,no
+azure-storage-blob,12.12.0,12.13.1,write,minor,2022-08-04,request,0: header x-ms-version,2021-06-08,2021-08-06,confirmed,API version,no
+azure-storage-blob,12.13.1,12.14.1,write,minor,2022-10-19,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 317.31 s,confirmed,failure,yes
+azure-storage-blob,12.14.1,12.15.0,write,minor,2023-02-22,request,0: header x-ms-version,2021-08-06,2021-12-02,confirmed,API version,no
+azure-storage-blob,12.15.0,12.16.0,write,minor,2023-04-13,request,0: header x-ms-version,2021-12-02,2022-11-02,confirmed,API version,no
+azure-storage-blob,12.16.0,12.17.0,write,minor,2023-07-11,request,0: header x-ms-version,2022-11-02,2023-01-03,confirmed,API version,no
+azure-storage-blob,12.17.0,12.18.3,write,minor,2023-10-10,request,0: header x-ms-version,2023-01-03,2023-08-03,confirmed,API version,no
+azure-storage-blob,12.18.3,12.19.1,write,minor,2024-03-06,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+azure-storage-blob,12.19.1,12.20.0,write,minor,2024-05-08,request,0: header x-ms-version,2023-11-03,2024-05-04,confirmed,API version,no
+azure-storage-blob,12.20.0,12.21.0,write,minor,2024-07-18,request,0: header x-ms-version,2024-05-04,2024-08-04,confirmed,API version,no
+azure-storage-blob,12.22.0,12.23.1,write,minor,2024-09-26,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+azure-storage-blob,12.23.1,12.24.1,write,minor,2025-01-22,request,0: header x-ms-version,2024-11-04,2025-01-05,confirmed,API version,no
+azure-storage-blob,12.24.1,12.25.1,write,minor,2025-03-27,request,0: header x-ms-version,2025-01-05,2025-05-05,confirmed,API version,no
+azure-storage-blob,12.25.1,12.26.0,write,minor,2025-07-16,request,0: header x-ms-version,2025-05-05,2025-07-05,confirmed,API version,no
+azure-storage-blob,12.26.0,12.27.1,write,minor,2025-10-29,request,0: header x-ms-version,2025-07-05,2025-11-05,confirmed,API version,no
+azure-storage-blob,12.27.1,12.28.0,write,minor,2026-01-06,request,0: header x-ms-version,2025-11-05,2026-02-06,confirmed,API version,no
+azure-storage-blob,12.28.0,12.29.0,write,minor,2026-05-15,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+azure-storage-blob,12.29.0,12.30.3,write,minor,2026-09-22,request,0: header x-ms-version,2026-04-06,2026-06-06,confirmed,API version,no
+azure-storage-blob,12.30.3,12.31.1,write,minor,2026-10-29,request,0: header x-ms-version,2026-06-06,2026-10-06,confirmed,API version,no
+botocore,1.35.99,1.36.26,read,minor,2025-02-21,request,0: header x-amz-checksum-mode,None,ENABLED,confirmed,substantive,yes
+botocore,1.43.127,1.44.23,read,minor,2026-12-10,failure,503: attempts,5 5 5 5 5 attempts; 7.37 s,3 3 3 3 3 attempts; 0.07 s,confirmed,failure,yes
+botocore,1.43.127,1.44.23,read,minor,2026-12-10,failure,429_ra: attempts,5 5 5 5 5 attempts; 7.41 s,3 3 3 3 3 attempts; 1.05 s,confirmed,failure,yes
+botocore,1.43.127,1.44.23,read,minor,2026-12-10,failure,reset: attempts,5 5 5 5 5 attempts; 4.21 s,3 3 3 3 3 attempts; 0.06 s,confirmed,failure,yes
+botocore,1.43.127,1.44.23,read,minor,2026-12-10,failure,stall: attempts,5 5 5 5 5 attempts; 304.01 s,3 3 3 3 3 attempts; 180.14 s,confirmed,failure,yes
+botocore,1.35.99,1.36.26,write,minor,2025-02-21,request,0: header content-md5,DMF1ucDxtqgxw5niaXcmYQ==,None,confirmed,substantive,yes
+botocore,1.35.99,1.36.26,write,minor,2025-02-21,request,0: header x-amz-checksum-crc32,None,6Le+Qw==,confirmed,substantive,yes
+botocore,1.35.99,1.36.26,write,minor,2025-02-21,request,0: header x-amz-sdk-checksum-algorithm,None,CRC32,confirmed,substantive,yes
+botocore,1.43.127,1.44.23,write,minor,2026-12-10,failure,503: attempts,5 5 5 5 5 attempts; 5.85 s,3 3 3 3 3 attempts; 0.1 s,confirmed,failure,yes
+botocore,1.43.127,1.44.23,write,minor,2026-12-10,failure,429_ra: attempts,5 5 5 5 5 attempts; 9.46 s,3 3 3 3 3 attempts; 1.77 s,confirmed,failure,yes
+botocore,1.43.127,1.44.23,write,minor,2026-12-10,failure,reset: attempts,5 5 5 5 5 attempts; 3.09 s,3 3 3 3 3 attempts; 0.06 s,confirmed,failure,yes
+botocore,1.43.127,1.44.23,write,minor,2026-12-10,failure,stall: attempts,5 5 5 5 5 attempts; 308.46 s,3 3 3 3 3 attempts; 180.25 s,confirmed,failure,yes
+cohere,5.0.2,5.1.8,read,minor,2024-04-03,failure,stall: waiting limit,1 1 1 1 1 attempts; 60.05 s,1 1 1 1 1 attempts; 300.1 s,confirmed,failure,yes
+cohere,5.6.2,5.8.1,read,minor,2024-08-15,request,0: path,/models,/v1/models,confirmed,substantive,yes
+cohere,5.19.0,5.20.7,read,minor,2026-02-25,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 2.88 s,confirmed,failure,yes
+cohere,5.19.0,5.20.7,read,minor,2026-02-25,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 4.01 s,confirmed,failure,yes
+cohere,4.50,4.51,write,minor,2024-02-26,failure,stall: attempts,4 4 4 4 4 attempts; 483.38 s,3 3 3 3 3 attempts; None s,confirmed,failure,yes
+cohere,4.51,4.52,write,minor,2024-03-04,request,0: body bytes,"{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_chat_history"": false, ""return_prompt"": false, ""return_preamble"": false, ""chat_history"": null, ""preamble_override"": null, ""temperature"": 0.8, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_on","{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_chat_history"": false, ""return_prompt"": false, ""return_preamble"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": 0.8, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": null",confirmed,bytes only,no
+cohere,4.51,4.52,write,minor,2024-03-04,request,0: body meaning $.preamble,None,null,confirmed,substantive,yes
+cohere,4.51,4.52,write,minor,2024-03-04,request,0: body meaning $.preamble_override,null,None,confirmed,substantive,yes
+cohere,4.52,4.53,write,minor,2024-03-08,request,0: body bytes,"{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_chat_history"": false, ""return_prompt"": false, ""return_preamble"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": 0.8, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": null","{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_chat_history"": false, ""return_prompt"": false, ""return_preamble"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": 0.8, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": null",confirmed,bytes only,no
+cohere,4.52,4.53,write,minor,2024-03-08,request,0: body meaning $.tool_results,None,null,confirmed,substantive,yes
+cohere,4.52,4.53,write,minor,2024-03-08,request,0: body meaning $.tools,None,null,confirmed,substantive,yes
+cohere,4.53,4.54,write,minor,2024-03-12,request,0: body bytes,"{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_chat_history"": false, ""return_prompt"": false, ""return_preamble"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": 0.8, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": null","{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_chat_history"": false, ""return_prompt"": false, ""return_preamble"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": 0.8, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": null",confirmed,bytes only,no
+cohere,4.53,4.54,write,minor,2024-03-12,request,0: body meaning $.raw_prompting,None,false,confirmed,substantive,yes
+cohere,4.54,4.55,write,minor,2024-03-13,request,0: body bytes,"{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_chat_history"": false, ""return_prompt"": false, ""return_preamble"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": 0.8, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": null","{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_chat_history"": false, ""return_prompt"": false, ""return_preamble"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": null, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": nul",confirmed,bytes only,no
+cohere,4.54,4.55,write,minor,2024-03-13,request,0: body meaning $.temperature,0.8,null,confirmed,substantive,yes
+cohere,4.55,4.56,write,minor,2024-03-14,request,0: body bytes,"{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_chat_history"": false, ""return_prompt"": false, ""return_preamble"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": null, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": nul","{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_prompt"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": null, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": null, ""documents"": null, ""connectors"": null, ""tools"": null,",confirmed,bytes only,no
+cohere,4.55,4.56,write,minor,2024-03-14,request,0: body meaning $.return_chat_history,false,None,confirmed,substantive,yes
+cohere,4.55,4.56,write,minor,2024-03-14,request,0: body meaning $.return_preamble,false,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body bytes,"{""message"": ""a"", ""conversation_id"": """", ""model"": null, ""return_prompt"": false, ""chat_history"": null, ""preamble"": null, ""temperature"": null, ""max_tokens"": null, ""stream"": false, ""user_name"": null, ""p"": null, ""k"": null, ""search_queries_only"": null, ""documents"": null, ""connectors"": null, ""tools"": null,","{""message"": ""a"", ""stream"": false}",confirmed,bytes only,no
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.chat_history,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.connectors,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.conversation_id,"""""",None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.documents,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.k,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.max_tokens,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.model,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.p,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.preamble,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.raw_prompting,false,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.return_prompt,false,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.search_queries_only,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.temperature,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.tool_results,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.tools,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: body meaning $.user_name,null,None,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: header authorization,BEARER x,Bearer x,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,request,0: path,/v1/chat,/chat,confirmed,substantive,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,failure,503: attempts,4 4 4 4 4 attempts; 3.01 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,failure,429_ra: attempts,4 4 4 4 4 attempts; 6.01 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,failure,reset: attempts,4 4 4 4 4 attempts; 3.0 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,failure,stall: attempts,3 3 3 3 3 attempts; None s,1 1 1 1 1 attempts; 60.01 s,confirmed,failure,yes
+cohere,4.57,5.0.2,write,major,2024-03-21,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+cohere,5.0.2,5.1.8,write,minor,2024-04-03,failure,stall: waiting limit,1 1 1 1 1 attempts; 60.01 s,1 1 1 1 1 attempts; 300.1 s,confirmed,failure,yes
+cohere,5.6.2,5.8.1,write,minor,2024-08-15,request,0: path,/chat,/v1/chat,confirmed,substantive,yes
+cohere,5.11.4,5.12.0,write,minor,2024-11-28,request,0: body bytes,"{""message"": ""a"", ""stream"": false}","{""message"":""a"",""stream"":false}",confirmed,bytes only,no
+cohere,5.19.0,5.20.7,write,minor,2026-02-25,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 3.05 s,confirmed,failure,yes
+cohere,5.19.0,5.20.7,write,minor,2026-02-25,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 4.01 s,confirmed,failure,yes
+datadog,0.44.0,0.45.0,write,minor,2023-03-15,request,0: header dd-api-key,None,x,confirmed,substantive,yes
+datadog,0.44.0,0.45.0,write,minor,2023-03-15,request,0: header dd-application-key,None,y,confirmed,substantive,yes
+datadog,0.44.0,0.45.0,write,minor,2023-03-15,request,0: query bytes,api_key=x&application_key=y,,confirmed,bytes only,no
+datadog,0.44.0,0.45.0,write,minor,2023-03-15,request,0: query meaning api_key,x,None,confirmed,substantive,yes
+datadog,0.44.0,0.45.0,write,minor,2023-03-15,request,0: query meaning application_key,y,None,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,0: header accept,None,application/json,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,0: path,/a/_doc/1,/,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,1: body bytes,None,,confirmed,bytes only,no
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,1: body meaning,None,,confirmed,HTTP library,no
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,1: header accept-encoding,None,identity,confirmed,HTTP library,no
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,1: header content-type,None,application/json,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,1: method,None,GET,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,1: path,None,/a/_doc/1,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,1: query bytes,None,,confirmed,bytes only,no
+elasticsearch,7.13.4,7.14.2,read,minor,2021-09-21,request,number of requests,1,2,confirmed,substantive,yes
+elasticsearch,7.15.2,7.16.3,read,minor,2022-01-13,request,0: header content-type,application/json,None,confirmed,substantive,yes
+elasticsearch,7.15.2,7.16.3,read,minor,2022-01-13,request,1: header accept,None,application/json,confirmed,substantive,yes
+elasticsearch,7.15.2,7.16.3,read,minor,2022-01-13,request,1: header content-type,application/json,None,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,0: header accept,application/json,application/vnd.elasticsearch+json; compatible-with=8,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,0: path,/,/a/_doc/1,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,1: body bytes,,None,confirmed,bytes only,no
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,1: body meaning,,None,confirmed,HTTP library,no
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,1: header accept,application/json,None,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,1: header accept-encoding,identity,None,confirmed,HTTP library,no
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,1: method,GET,None,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,1: path,/a/_doc/1,None,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,1: query bytes,,None,confirmed,bytes only,no
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,request,number of requests,2,1,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,read,major,2022-03-01,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.0 s,confirmed,failure,yes
+elasticsearch,8.19.3,9.0.5,read,major,2026-01-05,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+elasticsearch,8.19.3,9.2.1,read,major,2025-12-23,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+elasticsearch,9.5.1,9.6.2,read,minor,2026-12-16,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 10.0 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,0: body bytes,"{""a"":1}",,confirmed,bytes only,no
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,0: body meaning,None,,confirmed,HTTP library,no
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,0: body meaning $.a,1,None,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,0: header accept,None,application/json,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,0: method,POST,GET,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,0: path,/a/_doc,/,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,1: body bytes,None,"{""a"":1}",confirmed,bytes only,no
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,1: body meaning $.a,None,1,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,1: header accept-encoding,None,identity,confirmed,HTTP library,no
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,1: header content-type,None,application/json,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,1: method,None,POST,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,1: path,None,/a/_doc,confirmed,substantive,yes
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,1: query bytes,None,,confirmed,bytes only,no
+elasticsearch,7.13.4,7.14.2,write,minor,2021-09-21,request,number of requests,1,2,confirmed,substantive,yes
+elasticsearch,7.15.2,7.16.3,write,minor,2022-01-13,request,1: header accept,None,application/json,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,0: body bytes,,"{""a"":1}",confirmed,bytes only,no
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,0: body meaning,,None,confirmed,HTTP library,no
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,0: body meaning $.a,None,1,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,0: header accept,application/json,application/vnd.elasticsearch+json; compatible-with=8,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,0: header content-type,application/json,application/vnd.elasticsearch+json; compatible-with=8,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,0: method,GET,POST,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,0: path,/,/a/_doc,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,1: body bytes,"{""a"":1}",None,confirmed,bytes only,no
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,1: body meaning $.a,1,None,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,1: header accept,application/json,None,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,1: header accept-encoding,identity,None,confirmed,HTTP library,no
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,1: header content-type,application/json,None,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,1: method,POST,None,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,1: path,/a/_doc,None,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,1: query bytes,,None,confirmed,bytes only,no
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,request,number of requests,2,1,confirmed,substantive,yes
+elasticsearch,7.16.3,8.0.1,write,major,2022-03-01,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.0 s,confirmed,failure,yes
+elasticsearch,8.19.3,9.0.5,write,major,2026-01-05,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+elasticsearch,8.19.3,9.0.5,write,major,2026-01-05,request,0: header content-type,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+elasticsearch,8.19.3,9.2.1,write,major,2025-12-23,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+elasticsearch,8.19.3,9.2.1,write,major,2025-12-23,request,0: header content-type,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9,confirmed,substantive,yes
+elasticsearch,9.5.1,9.6.2,write,minor,2026-12-16,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 10.0 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+google-cloud-storage,1.44.0,2.0.0,read,major,2022-01-12,failure,reset: attempts,9 10 8 8 8 attempts; 120.01 s,8 8 9 9 10 attempts; 120.02 s,not confirmed,failure,no
+google-cloud-storage,2.1.0,2.3.0,read,minor,2022-04-13,failure,reset: attempts,9 9 8 10 9 attempts; 120.0 s,9 9 9 9 9 attempts; 120.01 s,not confirmed,failure,no
+google-cloud-storage,2.1.0,2.3.0,read,minor,2022-04-13,failure,stall: attempts,1 1 1 1 1 attempts; 60.03 s,2 2 2 2 2 attempts; 121.47 s,confirmed,failure,yes
+google-cloud-storage,2.3.0,2.4.0,read,minor,2022-06-08,failure,reset: attempts,9 9 9 9 9 attempts; 120.01 s,9 10 8 9 8 attempts; 120.01 s,not confirmed,failure,no
+google-cloud-storage,2.4.0,2.5.0,read,minor,2022-08-03,failure,503: attempts,9 8 9 10 9 attempts; 120.01 s,8 8 10 9 8 attempts; 120.03 s,not confirmed,failure,no
+google-cloud-storage,2.4.0,2.5.0,read,minor,2022-08-03,failure,429_ra: attempts,9 8 8 8 8 attempts; 120.02 s,9 9 9 9 8 attempts; 120.0 s,not confirmed,failure,no
+google-cloud-storage,2.5.0,2.6.0,read,minor,2022-11-07,failure,503: attempts,8 8 10 9 8 attempts; 120.03 s,8 9 10 8 11 attempts; 120.02 s,not confirmed,failure,no
+google-cloud-storage,2.6.0,2.7.0,read,minor,2022-12-07,failure,429_ra: attempts,8 8 9 8 8 attempts; 120.05 s,9 11 10 9 8 attempts; 107.65 s,not confirmed,failure,no
+google-cloud-storage,2.7.0,2.8.0,read,minor,2023-03-29,failure,429_ra: attempts,9 11 10 9 8 attempts; 107.65 s,9 11 10 10 11 attempts; 100.16 s,not confirmed,failure,no
+google-cloud-storage,2.7.0,2.8.0,read,minor,2023-03-29,failure,reset: attempts,8 9 9 9 9 attempts; 84.12 s,10 11 8 9 8 attempts; 100.5 s,not confirmed,failure,no
+google-cloud-storage,2.9.0,2.10.0,read,minor,2023-06-26,failure,429_ra: attempts,8 8 10 9 10 attempts; 77.95 s,9 9 11 10 10 attempts; 82.33 s,not confirmed,failure,no
+google-cloud-storage,2.9.0,2.10.0,read,minor,2023-06-26,failure,reset: attempts,10 10 10 10 9 attempts; 108.99 s,12 8 11 10 11 attempts; 112.4 s,not confirmed,failure,no
+google-cloud-storage,2.10.0,2.11.0,read,minor,2023-09-19,failure,429_ra: attempts,9 9 11 10 10 attempts; 82.33 s,9 9 10 12 9 attempts; 95.92 s,not confirmed,failure,no
+google-cloud-storage,2.10.0,2.11.0,read,minor,2023-09-19,failure,reset: attempts,12 8 11 10 11 attempts; 112.4 s,11 13 9 8 9 attempts; 119.79 s,not confirmed,failure,no
+google-cloud-storage,2.11.0,2.12.0,read,minor,2023-10-12,failure,503: attempts,9 11 9 9 10 attempts; 87.39 s,10 9 10 9 9 attempts; 100.57 s,not confirmed,failure,no
+google-cloud-storage,2.11.0,2.12.0,read,minor,2023-10-12,failure,reset: attempts,11 13 9 8 9 attempts; 119.79 s,9 8 9 8 12 attempts; 72.04 s,not confirmed,failure,no
+google-cloud-storage,2.12.0,2.13.0,read,minor,2023-10-31,failure,429_ra: attempts,10 10 11 9 11 attempts; 103.49 s,11 10 10 10 9 attempts; 116.2 s,not confirmed,failure,no
+google-cloud-storage,2.13.0,2.14.0,read,minor,2023-12-12,failure,503: attempts,9 10 9 10 8 attempts; 81.91 s,9 9 11 11 9 attempts; 102.35 s,not confirmed,failure,no
+google-cloud-storage,2.13.0,2.14.0,read,minor,2023-12-12,failure,reset: attempts,9 9 10 9 8 attempts; 84.88 s,11 9 10 10 10 attempts; 94.43 s,not confirmed,failure,no
+google-cloud-storage,2.14.0,2.15.0,read,minor,2024-03-04,failure,503: attempts,9 9 11 11 9 attempts; 102.35 s,9 11 9 9 9 attempts; 107.71 s,not confirmed,failure,no
+google-cloud-storage,2.14.0,2.15.0,read,minor,2024-03-04,failure,429_ra: attempts,8 9 9 9 9 attempts; 101.32 s,9 9 8 13 12 attempts; 108.57 s,not confirmed,failure,no
+google-cloud-storage,2.14.0,2.15.0,read,minor,2024-03-04,failure,reset: attempts,11 9 10 10 10 attempts; 94.43 s,10 11 9 9 9 attempts; 116.47 s,not confirmed,failure,no
+google-cloud-storage,2.16.0,2.17.0,read,minor,2024-06-10,failure,503: attempts,9 11 9 8 10 attempts; 105.74 s,10 10 10 9 9 attempts; 91.15 s,not confirmed,failure,no
+google-cloud-storage,2.16.0,2.17.0,read,minor,2024-06-10,failure,429_ra: attempts,8 10 11 10 10 attempts; 99.86 s,10 10 10 9 10 attempts; 75.94 s,not confirmed,failure,no
+google-cloud-storage,2.16.0,2.17.0,read,minor,2024-06-10,failure,reset: attempts,9 8 9 13 9 attempts; 88.16 s,9 10 9 8 10 attempts; 111.1 s,not confirmed,failure,no
+google-cloud-storage,2.17.0,2.18.2,read,minor,2024-08-08,failure,reset: attempts,9 10 9 8 10 attempts; 111.1 s,9 9 9 9 11 attempts; 115.98 s,not confirmed,failure,no
+google-cloud-storage,2.18.2,2.19.0,read,minor,2024-12-05,failure,503: attempts,9 10 8 9 8 attempts; 104.77 s,11 10 9 11 10 attempts; 94.27 s,not confirmed,failure,no
+google-cloud-storage,2.18.2,2.19.0,read,minor,2024-12-05,failure,reset: attempts,9 9 9 9 11 attempts; 115.98 s,13 10 8 10 12 attempts; 108.84 s,not confirmed,failure,no
+google-cloud-storage,3.0.0,3.1.1,read,minor,2025-06-18,failure,429_ra: attempts,10 8 9 10 9 attempts; 115.74 s,10 11 9 8 11 attempts; 86.7 s,not confirmed,failure,no
+google-cloud-storage,3.0.0,3.1.1,read,minor,2025-06-18,failure,reset: attempts,11 8 9 8 10 attempts; 104.15 s,9 10 10 9 9 attempts; 84.5 s,not confirmed,failure,no
+google-cloud-storage,3.1.1,3.2.0,read,minor,2025-07-07,failure,503: attempts,9 8 10 9 10 attempts; 112.87 s,11 10 11 10 8 attempts; 107.22 s,not confirmed,failure,no
+google-cloud-storage,3.1.1,3.2.0,read,minor,2025-07-07,failure,reset: attempts,9 10 10 9 9 attempts; 84.5 s,10 10 8 12 8 attempts; 112.81 s,not confirmed,failure,no
+google-cloud-storage,3.2.0,3.3.1,read,minor,2025-09-01,failure,429_ra: attempts,9 12 10 9 10 attempts; 99.4 s,11 8 10 8 9 attempts; 95.77 s,not confirmed,failure,no
+google-cloud-storage,3.3.1,3.4.1,read,minor,2025-10-08,failure,429_ra: attempts,11 8 10 8 9 attempts; 95.77 s,10 10 8 9 11 attempts; 110.58 s,not confirmed,failure,no
+google-cloud-storage,3.3.1,3.4.1,read,minor,2025-10-08,failure,reset: attempts,9 10 8 12 8 attempts; 101.3 s,10 11 9 9 8 attempts; 75.51 s,not confirmed,failure,no
+google-cloud-storage,3.4.1,3.5.0,read,minor,2025-11-05,failure,reset: attempts,10 11 9 9 8 attempts; 75.51 s,12 12 10 9 10 attempts; 116.97 s,not confirmed,failure,no
+google-cloud-storage,3.5.0,3.6.0,read,minor,2025-11-17,failure,503: attempts,10 9 10 10 9 attempts; 109.73 s,11 9 13 9 11 attempts; 90.42 s,not confirmed,failure,no
+google-cloud-storage,3.6.0,3.7.0,read,minor,2025-12-09,failure,503: attempts,11 9 13 9 11 attempts; 90.42 s,8 9 9 11 9 attempts; 78.72 s,not confirmed,failure,no
+google-cloud-storage,3.6.0,3.7.0,read,minor,2025-12-09,failure,429_ra: attempts,11 9 8 9 11 attempts; 79.63 s,9 11 10 12 9 attempts; 119.99 s,not confirmed,failure,no
+google-cloud-storage,3.7.0,3.8.0,read,minor,2026-01-14,failure,429_ra: attempts,9 11 10 12 9 attempts; 119.99 s,9 9 12 11 10 attempts; 102.69 s,not confirmed,failure,no
+google-cloud-storage,3.8.0,3.9.0,read,minor,2026-02-02,failure,503: attempts,11 9 8 9 9 attempts; 107.49 s,8 10 9 8 11 attempts; 67.56 s,not confirmed,failure,no
+google-cloud-storage,3.8.0,3.9.0,read,minor,2026-02-02,failure,429_ra: attempts,9 9 12 11 10 attempts; 102.69 s,9 9 10 11 11 attempts; 103.22 s,not confirmed,failure,no
+google-cloud-storage,3.8.0,3.9.0,read,minor,2026-02-02,failure,reset: attempts,11 9 8 10 11 attempts; 93.85 s,9 11 10 10 11 attempts; 101.74 s,not confirmed,failure,no
+google-cloud-storage,3.9.0,3.10.1,read,minor,2026-03-23,failure,429_ra: attempts,9 9 10 11 11 attempts; 103.22 s,9 10 9 9 10 attempts; 64.34 s,not confirmed,failure,no
+google-cloud-storage,3.10.1,3.11.0,read,minor,2026-06-03,failure,429_ra: attempts,9 10 9 9 10 attempts; 64.34 s,9 9 12 9 9 attempts; 96.38 s,not confirmed,failure,no
+google-cloud-storage,3.11.0,3.12.1,read,minor,2026-07-08,failure,503: attempts,9 9 10 14 10 attempts; 84.97 s,11 8 10 10 9 attempts; 116.23 s,not confirmed,failure,no
+google-cloud-storage,3.12.1,3.13.1,read,minor,2026-08-06,failure,503: attempts,11 8 10 10 9 attempts; 116.23 s,9 10 10 10 9 attempts; 62.55 s,not confirmed,failure,no
+google-cloud-storage,3.12.1,3.13.1,read,minor,2026-08-06,failure,429_ra: attempts,12 8 10 8 11 attempts; 113.46 s,9 10 10 9 9 attempts; 110.5 s,not confirmed,failure,no
+google-cloud-storage,3.13.1,3.14.1,read,minor,2026-09-08,failure,503: attempts,9 10 10 10 9 attempts; 62.55 s,10 8 10 9 9 attempts; 79.18 s,not confirmed,failure,no
+google-cloud-storage,3.13.1,3.14.1,read,minor,2026-09-08,failure,429_ra: attempts,9 10 10 9 9 attempts; 110.5 s,9 8 9 9 9 attempts; 109.15 s,not confirmed,failure,no
+google-cloud-storage,3.14.1,3.15.1,read,minor,2026-09-29,failure,reset: attempts,8 11 9 13 10 attempts; 74.33 s,10 10 10 8 10 attempts; 100.68 s,not confirmed,failure,no
+google-cloud-storage,3.15.1,3.16.0,read,minor,2026-10-01,failure,429_ra: attempts,10 9 9 8 9 attempts; 104.15 s,8 8 15 11 9 attempts; 93.86 s,not confirmed,failure,no
+google-cloud-storage,3.15.1,3.16.0,read,minor,2026-10-01,failure,reset: attempts,10 10 10 8 10 attempts; 100.68 s,8 9 8 9 9 attempts; 77.53 s,not confirmed,failure,no
+google-cloud-storage,3.16.0,3.17.3,read,minor,2026-12-04,failure,503: attempts,9 8 10 10 10 attempts; 109.39 s,9 10 10 8 10 attempts; 114.37 s,not confirmed,failure,no
+google-cloud-storage,3.16.0,3.17.3,read,minor,2026-12-04,failure,reset: attempts,8 9 8 9 9 attempts; 77.53 s,8 9 9 13 10 attempts; 86.67 s,not confirmed,failure,no
+google-cloud-storage,3.17.3,3.18.2,read,minor,2026-12-17,failure,503: attempts,9 10 10 8 10 attempts; 114.37 s,9 9 9 8 8 attempts; 77.67 s,not confirmed,failure,no
+google-cloud-storage,3.17.3,3.18.2,read,minor,2026-12-17,failure,reset: attempts,8 9 9 13 10 attempts; 86.67 s,9 9 8 11 11 attempts; 97.56 s,not confirmed,failure,no
+google-cloud-storage,2.1.0,2.3.0,write,minor,2022-04-13,request,0: header accept,*/*,application/json,confirmed,substantive,yes
+google-cloud-storage,2.1.0,2.3.0,write,minor,2022-04-13,request,0: header x-upload-content-type,None,text/plain,confirmed,substantive,yes
+google-cloud-storage,2.19.0,3.0.0,write,major,2025-01-29,request,0: body meaning part 0.crc32c,None,"""wdBDMA==""",confirmed,substantive,yes
+google-cloud-storage,2.19.0,3.0.0,write,major,2025-01-29,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,9 8 10 9 10 attempts; 85.3 s,confirmed,failure,yes
+google-cloud-storage,2.19.0,3.0.0,write,major,2025-01-29,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,8 10 9 9 9 attempts; 89.28 s,confirmed,failure,yes
+google-cloud-storage,2.19.0,3.0.0,write,major,2025-01-29,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,9 9 8 9 10 attempts; 118.06 s,confirmed,failure,yes
+google-cloud-storage,2.19.0,3.0.0,write,major,2025-01-29,failure,stall: attempts,1 1 1 1 1 attempts; 60.0 s,2 2 2 2 2 attempts; 120.42 s,confirmed,failure,yes
+google-cloud-storage,2.19.0,3.0.0,write,major,2025-01-29,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.6 s,confirmed,failure,yes
+google-cloud-storage,3.0.0,3.1.1,write,minor,2025-06-18,failure,503: attempts,9 8 10 9 10 attempts; 85.3 s,10 10 9 9 8 attempts; 98.58 s,not confirmed,failure,no
+google-cloud-storage,3.0.0,3.1.1,write,minor,2025-06-18,failure,429_ra: attempts,8 10 9 9 9 attempts; 89.28 s,8 9 10 9 11 attempts; 64.49 s,not confirmed,failure,no
+google-cloud-storage,3.1.1,3.2.0,write,minor,2025-07-07,failure,503: attempts,10 10 9 9 8 attempts; 98.58 s,9 9 9 9 11 attempts; 77.91 s,not confirmed,failure,no
+google-cloud-storage,3.1.1,3.2.0,write,minor,2025-07-07,failure,reset: attempts,11 10 10 10 11 attempts; 106.93 s,11 9 9 10 14 attempts; 93.02 s,not confirmed,failure,no
+google-cloud-storage,3.2.0,3.3.1,write,minor,2025-09-01,failure,503: attempts,9 9 9 9 11 attempts; 77.91 s,10 9 8 10 10 attempts; 119.16 s,not confirmed,failure,no
+google-cloud-storage,3.2.0,3.3.1,write,minor,2025-09-01,failure,429_ra: attempts,9 10 9 9 10 attempts; 112.07 s,11 10 9 13 9 attempts; 106.03 s,not confirmed,failure,no
+google-cloud-storage,3.2.0,3.3.1,write,minor,2025-09-01,failure,reset: attempts,11 9 9 10 14 attempts; 93.02 s,13 8 9 9 9 attempts; 97.62 s,not confirmed,failure,no
+google-cloud-storage,3.3.1,3.4.1,write,minor,2025-10-08,failure,503: attempts,10 9 8 10 10 attempts; 119.16 s,13 10 10 12 12 attempts; 100.19 s,not confirmed,failure,no
+google-cloud-storage,3.3.1,3.4.1,write,minor,2025-10-08,failure,reset: attempts,13 8 9 9 9 attempts; 97.62 s,10 9 10 9 9 attempts; 110.05 s,not confirmed,failure,no
+google-cloud-storage,3.4.1,3.5.0,write,minor,2025-11-05,failure,503: attempts,13 10 10 12 12 attempts; 100.19 s,8 8 10 8 12 attempts; 79.9 s,not confirmed,failure,no
+google-cloud-storage,3.4.1,3.5.0,write,minor,2025-11-05,failure,reset: attempts,10 9 10 9 9 attempts; 110.05 s,8 12 10 10 8 attempts; 79.65 s,not confirmed,failure,no
+google-cloud-storage,3.5.0,3.6.0,write,minor,2025-11-17,failure,503: attempts,8 8 10 8 12 attempts; 79.9 s,10 11 9 11 9 attempts; 95.53 s,not confirmed,failure,no
+google-cloud-storage,3.5.0,3.6.0,write,minor,2025-11-17,failure,429_ra: attempts,9 9 11 9 11 attempts; 84.8 s,10 10 10 9 9 attempts; 108.47 s,not confirmed,failure,no
+google-cloud-storage,3.6.0,3.7.0,write,minor,2025-12-09,failure,429_ra: attempts,10 10 10 9 9 attempts; 108.47 s,9 8 9 10 9 attempts; 115.69 s,not confirmed,failure,no
+google-cloud-storage,3.7.0,3.8.0,write,minor,2026-01-14,failure,429_ra: attempts,9 8 9 10 9 attempts; 115.69 s,13 11 9 8 9 attempts; 106.7 s,not confirmed,failure,no
+google-cloud-storage,3.8.0,3.9.0,write,minor,2026-02-02,failure,503: attempts,11 9 9 9 10 attempts; 108.48 s,9 10 9 8 10 attempts; 108.48 s,not confirmed,failure,no
+google-cloud-storage,3.8.0,3.9.0,write,minor,2026-02-02,failure,429_ra: attempts,13 11 9 8 9 attempts; 106.7 s,10 11 10 10 9 attempts; 112.38 s,not confirmed,failure,no
+google-cloud-storage,3.9.0,3.10.1,write,minor,2026-03-23,failure,503: attempts,9 10 9 8 10 attempts; 108.48 s,10 9 9 9 8 attempts; 119.1 s,not confirmed,failure,no
+google-cloud-storage,3.10.1,3.11.0,write,minor,2026-06-03,failure,429_ra: attempts,8 9 9 11 10 attempts; 81.0 s,9 9 8 9 8 attempts; 98.15 s,not confirmed,failure,no
+google-cloud-storage,3.10.1,3.11.0,write,minor,2026-06-03,failure,reset: attempts,8 9 8 10 10 attempts; 99.84 s,9 10 8 9 8 attempts; 105.23 s,not confirmed,failure,no
+google-cloud-storage,3.11.0,3.12.1,write,minor,2026-07-08,failure,429_ra: attempts,9 9 8 9 8 attempts; 98.15 s,11 10 10 11 10 attempts; 81.96 s,not confirmed,failure,no
+google-cloud-storage,3.11.0,3.12.1,write,minor,2026-07-08,failure,reset: attempts,9 10 8 9 8 attempts; 105.23 s,8 10 9 9 11 attempts; 72.6 s,not confirmed,failure,no
+google-cloud-storage,3.12.1,3.13.1,write,minor,2026-08-06,failure,429_ra: attempts,11 10 10 11 10 attempts; 81.96 s,10 9 10 11 9 attempts; 116.71 s,not confirmed,failure,no
+google-cloud-storage,3.13.1,3.14.1,write,minor,2026-09-08,failure,503: attempts,9 10 9 9 9 attempts; 90.27 s,10 10 11 9 11 attempts; 118.32 s,not confirmed,failure,no
+google-cloud-storage,3.13.1,3.14.1,write,minor,2026-09-08,failure,reset: attempts,11 11 8 9 9 attempts; 111.51 s,10 9 10 10 9 attempts; 117.01 s,not confirmed,failure,no
+google-cloud-storage,3.14.1,3.15.1,write,minor,2026-09-29,failure,503: attempts,10 10 11 9 11 attempts; 118.32 s,11 10 9 11 10 attempts; 90.0 s,not confirmed,failure,no
+google-cloud-storage,3.14.1,3.15.1,write,minor,2026-09-29,failure,reset: attempts,10 9 10 10 9 attempts; 117.01 s,8 10 10 9 8 attempts; 89.6 s,not confirmed,failure,no
+google-cloud-storage,3.15.1,3.16.0,write,minor,2026-10-01,failure,503: attempts,11 10 9 11 10 attempts; 90.0 s,10 9 9 9 9 attempts; 117.93 s,not confirmed,failure,no
+google-cloud-storage,3.15.1,3.16.0,write,minor,2026-10-01,failure,429_ra: attempts,9 9 10 9 10 attempts; 86.05 s,11 11 9 9 9 attempts; 118.91 s,not confirmed,failure,no
+google-cloud-storage,3.16.0,3.17.3,write,minor,2026-12-04,failure,503: attempts,10 9 9 9 9 attempts; 117.93 s,11 9 11 9 11 attempts; 117.3 s,not confirmed,failure,no
+google-cloud-storage,3.16.0,3.17.3,write,minor,2026-12-04,failure,429_ra: attempts,11 11 9 9 9 attempts; 118.91 s,8 9 10 8 11 attempts; 66.66 s,not confirmed,failure,no
+google-cloud-storage,3.16.0,3.17.3,write,minor,2026-12-04,failure,reset: attempts,12 9 9 10 11 attempts; 86.77 s,10 9 10 10 10 attempts; 97.85 s,not confirmed,failure,no
+google-cloud-storage,3.17.3,3.18.2,write,minor,2026-12-17,failure,429_ra: attempts,8 9 10 8 11 attempts; 66.66 s,10 9 9 10 8 attempts; 117.48 s,not confirmed,failure,no
+groq,0.30.0,0.31.1,read,minor,2025-09-04,request,0: header content-type,application/json,None,confirmed,substantive,yes
+groq,0.12.0,0.13.1,write,minor,2024-12-15,request,0: body bytes,"{""messages"": [{""role"": ""user"", ""content"": ""a""}], ""model"": ""m""}","{""messages"":[{""role"":""user"",""content"":""a""}],""model"":""m""}",confirmed,bytes only,no
+httpx,0.27.2,0.28.1,write,minor,2024-12-06,request,0: body bytes,"{""a"": 1, ""b"": ""c d""}","{""a"":1,""b"":""c d""}",confirmed,bytes only,no
+huggingface-hub,1.31.0,1.32.0,read,minor,2026-09-17,request,0: header x-hf-download-counter,None,1,confirmed,substantive,yes
+huggingface-hub,1.31.0,1.32.0,read,minor,2026-09-17,request,1: header x-hf-download-counter,None,1,confirmed,substantive,yes
+huggingface-hub,2.6.0,2.7.0,read,minor,2026-12-10,request,0: header accept,*/*,application/vnd.xet-fileinfo+json,confirmed,substantive,yes
+huggingface-hub,2.7.0,2.8.0,read,minor,2026-12-17,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,7 7 7 7 7 attempts; 23.03 s,confirmed,failure,yes
+huggingface-hub,2.7.0,2.8.0,read,minor,2026-12-17,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 0.01 s,confirmed,failure,yes
+huggingface-hub,1.4.1,1.5.0,write,minor,2026-02-26,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 10.01 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+hvac,0.10.14,0.11.2,read,minor,2021-09-23,request,0: header x-vault-request,None,true,confirmed,substantive,yes
+hvac,0.10.14,0.11.2,write,minor,2021-09-23,request,0: header x-vault-request,None,true,confirmed,substantive,yes
+influxdb-client,1.16.0,1.17.0,read,minor,2021-04-30,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 9.99 s,confirmed,failure,yes
+influxdb-client,1.16.0,1.17.0,write,minor,2021-04-30,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 10.0 s,confirmed,failure,yes
+influxdb-client,1.36.1,1.37.0,write,minor,2023-07-28,request,0: header content-encoding,identity,None,confirmed,substantive,yes
+kubernetes,36.0.3,37.0.3,read,major,2026-11-18,request,0: header content-type,application/json,None,confirmed,substantive,yes
+kubernetes,36.0.3,37.0.3,write,major,2026-11-18,request,0: header content-type,application/json,None,confirmed,substantive,yes
+meilisearch,0.14.2,0.21.0,read,minor,2022-09-26,request,0: body bytes,,null,confirmed,bytes only,no
+meilisearch,0.14.2,0.21.0,read,minor,2022-09-26,request,0: body meaning,,None,confirmed,HTTP library,no
+meilisearch,0.14.2,0.21.0,read,minor,2022-09-26,request,0: body meaning $,None,null,confirmed,substantive,yes
+meilisearch,0.14.2,0.21.0,read,minor,2022-09-26,request,0: header authorization,None,Bearer x,confirmed,substantive,yes
+meilisearch,0.14.2,0.21.0,read,minor,2022-09-26,request,0: header content-type,application/json,None,confirmed,substantive,yes
+meilisearch,0.14.2,0.21.0,read,minor,2022-09-26,request,0: header x-meili-api-key,x,None,confirmed,substantive,yes
+meilisearch,0.26.0,0.27.0,read,minor,2023-06-01,request,0: body bytes,null,,confirmed,bytes only,no
+meilisearch,0.26.0,0.27.0,read,minor,2023-06-01,request,0: body meaning,None,,confirmed,HTTP library,no
+meilisearch,0.26.0,0.27.0,read,minor,2023-06-01,request,0: body meaning $,null,None,confirmed,substantive,yes
+meilisearch,0.8.3,0.9.0,write,minor,2020-03-20,request,0: body bytes,"{""name"": ""a""}","{""uid"": ""a""}",confirmed,bytes only,no
+meilisearch,0.8.3,0.9.0,write,minor,2020-03-20,request,0: body meaning $.name,"""a""",None,confirmed,substantive,yes
+meilisearch,0.8.3,0.9.0,write,minor,2020-03-20,request,0: body meaning $.uid,None,"""a""",confirmed,substantive,yes
+meilisearch,0.17.0,0.18.3,write,minor,2022-05-09,request,0: header authorization,None,Bearer x,confirmed,substantive,yes
+meilisearch,0.17.0,0.18.3,write,minor,2022-05-09,request,0: header x-meili-api-key,x,None,confirmed,substantive,yes
+mistralai,0.4.2,1.0.3,read,major,2024-09-04,request,0: body bytes,{},,confirmed,bytes only,no
+mistralai,0.4.2,1.0.3,read,major,2024-09-04,request,0: body meaning,None,,confirmed,HTTP library,no
+mistralai,0.4.2,1.0.3,read,major,2024-09-04,request,0: body meaning $,{},None,confirmed,substantive,yes
+mistralai,0.4.2,1.0.3,read,major,2024-09-04,request,0: header content-type,application/json,application/octet-stream,confirmed,substantive,yes
+mistralai,0.4.2,1.0.3,read,major,2024-09-04,failure,503: attempts,5 5 5 5 5 attempts; 60.07 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+mistralai,0.4.2,1.0.3,read,major,2024-09-04,failure,429_ra: attempts,5 5 5 5 5 attempts; 60.07 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+mistralai,0.4.2,1.0.3,read,major,2024-09-04,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 120.1 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+mistralai,1.1.0,1.2.6,read,minor,2025-01-06,request,0: header content-type,application/octet-stream,None,confirmed,substantive,yes
+mistralai,2.2.0,2.3.2,read,minor,2026-04-10,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 30.02 s,confirmed,failure,yes
+mistralai,2.3.2,2.4.13,read,minor,2026-06-19,failure,stall: waiting limit,1 1 1 1 1 attempts; 30.02 s,1 1 1 1 1 attempts; 300.03 s,confirmed,failure,yes
+mistralai,0.4.2,1.0.3,write,major,2024-09-04,request,0: body bytes,"{""messages"": [{""role"": ""user"", ""content"": ""a""}], ""model"": ""m"", ""stream"": false}","{""messages"":[{""content"":""a"",""role"":""user""}],""model"":""m"",""safe_prompt"":false,""stream"":false,""temperature"":0.7,""tool_choice"":""auto"",""top_p"":1.0}",confirmed,bytes only,no
+mistralai,0.4.2,1.0.3,write,major,2024-09-04,request,0: body meaning $.safe_prompt,None,false,confirmed,substantive,yes
+mistralai,0.4.2,1.0.3,write,major,2024-09-04,request,0: body meaning $.temperature,None,0.7,confirmed,substantive,yes
+mistralai,0.4.2,1.0.3,write,major,2024-09-04,request,0: body meaning $.tool_choice,None,"""auto""",confirmed,substantive,yes
+mistralai,0.4.2,1.0.3,write,major,2024-09-04,request,0: body meaning $.top_p,None,1.0,confirmed,substantive,yes
+mistralai,0.4.2,1.0.3,write,major,2024-09-04,failure,503: attempts,5 5 5 5 5 attempts; 60.07 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+mistralai,0.4.2,1.0.3,write,major,2024-09-04,failure,429_ra: attempts,5 5 5 5 5 attempts; 60.07 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+mistralai,0.4.2,1.0.3,write,major,2024-09-04,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; 120.01 s,1 1 1 1 1 attempts; None s,confirmed,failure,yes
+mistralai,1.0.3,1.1.0,write,minor,2024-09-17,request,0: body bytes,"{""messages"":[{""content"":""a"",""role"":""user""}],""model"":""m"",""safe_prompt"":false,""stream"":false,""temperature"":0.7,""tool_choice"":""auto"",""top_p"":1.0}","{""messages"":[{""content"":""a"",""role"":""user""}],""model"":""m"",""safe_prompt"":false,""stream"":false,""temperature"":0.7,""top_p"":1.0}",confirmed,bytes only,no
+mistralai,1.0.3,1.1.0,write,minor,2024-09-17,request,0: body meaning $.tool_choice,"""auto""",None,confirmed,substantive,yes
+mistralai,1.1.0,1.2.6,write,minor,2025-01-06,request,0: body bytes,"{""messages"":[{""content"":""a"",""role"":""user""}],""model"":""m"",""safe_prompt"":false,""stream"":false,""temperature"":0.7,""top_p"":1.0}","{""messages"":[{""content"":""a"",""role"":""user""}],""model"":""m"",""stream"":false}",confirmed,bytes only,no
+mistralai,1.1.0,1.2.6,write,minor,2025-01-06,request,0: body meaning $.safe_prompt,false,None,confirmed,substantive,yes
+mistralai,1.1.0,1.2.6,write,minor,2025-01-06,request,0: body meaning $.temperature,0.7,None,confirmed,substantive,yes
+mistralai,1.1.0,1.2.6,write,minor,2025-01-06,request,0: body meaning $.top_p,1.0,None,confirmed,substantive,yes
+mistralai,1.5.2,1.6.0,write,minor,2025-03-21,request,0: body bytes,"{""messages"":[{""content"":""a"",""role"":""user""}],""model"":""m"",""stream"":false}","{""model"":""m"",""messages"":[{""content"":""a"",""role"":""user""}],""stream"":false}",confirmed,bytes only,no
+mistralai,2.2.0,2.3.2,write,minor,2026-04-10,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 30.03 s,confirmed,failure,yes
+mistralai,2.3.2,2.4.13,write,minor,2026-06-19,failure,stall: waiting limit,1 1 1 1 1 attempts; 30.03 s,1 1 1 1 1 attempts; 300.1 s,confirmed,failure,yes
+notion-client,0.6.0,0.7.1,read,minor,2021-10-18,request,0: header notion-version,2021-05-13,2021-08-16,confirmed,API version,no
+notion-client,0.9.0,1.0.0,read,major,2022-04-18,request,0: header notion-version,2021-08-16,2022-02-22,confirmed,API version,no
+notion-client,1.0.0,2.0.0,read,major,2022-12-10,request,0: header notion-version,2022-02-22,2022-06-28,confirmed,API version,no
+notion-client,2.5.0,2.6.0,read,minor,2025-10-23,request,0: header notion-version,2022-06-28,2025-09-03,confirmed,API version,no
+notion-client,0.6.0,0.7.1,write,minor,2021-10-18,request,0: header notion-version,2021-05-13,2021-08-16,confirmed,API version,no
+notion-client,0.9.0,1.0.0,write,major,2022-04-18,request,0: header notion-version,2021-08-16,2022-02-22,confirmed,API version,no
+notion-client,1.0.0,2.0.0,write,major,2022-12-10,request,0: header notion-version,2022-02-22,2022-06-28,confirmed,API version,no
+notion-client,2.2.1,2.3.0,write,minor,2024-12-18,request,0: body bytes,"{""parent"": {""page_id"": ""a""}, ""properties"": {}}","{""parent"":{""page_id"":""a""},""properties"":{}}",confirmed,bytes only,no
+notion-client,2.5.0,2.6.0,write,minor,2025-10-23,request,0: header notion-version,2022-06-28,2025-09-03,confirmed,API version,no
+pygithub,1.59.1,2.1.1,read,major,2023-09-29,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,11 11 11 11 11 attempts; 0.01 s,confirmed,failure,yes
+pygithub,1.59.1,2.1.1,read,major,2023-09-29,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,11 11 11 11 11 attempts; 20.03 s,confirmed,failure,yes
+pygithub,1.59.1,2.1.1,read,major,2023-09-29,failure,reset: attempts,1 1 1 1 1 attempts; -0.0 s,11 11 11 11 11 attempts; 0.0 s,confirmed,failure,yes
+pygithub,1.59.1,2.1.1,read,major,2023-09-29,failure,stall: attempts,1 1 1 1 1 attempts; 15.02 s,11 11 11 11 11 attempts; 165.12 s,confirmed,failure,yes
+pygithub,1.59.1,2.1.1,read,major,2023-09-29,failure,once_reset: outcome,1 1 1 1 1 attempts; -0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+pygithub,1.59.1,2.1.1,write,major,2023-09-29,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,11 11 11 11 11 attempts; 0.0 s,confirmed,failure,yes
+pygithub,1.59.1,2.1.1,write,major,2023-09-29,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,11 11 11 11 11 attempts; 20.03 s,confirmed,failure,yes
+pygithub,1.59.1,2.1.1,write,major,2023-09-29,failure,reset: attempts,1 1 1 1 1 attempts; -0.0 s,11 11 11 11 11 attempts; 0.0 s,confirmed,failure,yes
+pygithub,1.59.1,2.1.1,write,major,2023-09-29,failure,stall: attempts,1 1 1 1 1 attempts; 15.01 s,11 11 11 11 11 attempts; 165.15 s,confirmed,failure,yes
+pygithub,1.59.1,2.1.1,write,major,2023-09-29,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+redis,5.2.1,6.0.0,read,major,2025-04-30,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 2.11 s,confirmed,failure,yes
+redis,5.2.1,6.0.0,read,major,2025-04-30,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 1.14 s,confirmed,failure,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,0: body bytes,a,3,confirmed,bytes only,no
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,0: body meaning,a,None,confirmed,substantive,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,0: body meaning $,None,3,confirmed,substantive,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,0: method,GET,HELLO,confirmed,substantive,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,1: body bytes,None,MAINT_NOTIFICATIONS ON moving-endpoint-type internal-fqdn,confirmed,bytes only,no
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,1: body meaning,None,MAINT_NOTIFICATIONS ON moving-endpoint-type internal-fqdn,confirmed,substantive,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,1: method,None,CLIENT,confirmed,substantive,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,1: path,None,,confirmed,HTTP library,no
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,1: query bytes,None,,confirmed,bytes only,no
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,2: body bytes,None,a,confirmed,bytes only,no
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,2: body meaning,None,a,confirmed,substantive,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,2: method,None,GET,confirmed,substantive,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,2: path,None,,confirmed,HTTP library,no
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,2: query bytes,None,,confirmed,bytes only,no
+redis,7.4.1,8.0.1,read,major,2026-06-23,request,number of requests,1,3,confirmed,substantive,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,failure,reset: attempts,4 4 4 4 4 attempts; 5.54 s,11 11 11 11 11 attempts; 4.25 s,confirmed,failure,yes
+redis,7.4.1,8.0.1,read,major,2026-06-23,failure,stall: attempts,1 1 1 1 1 attempts; None s,11 11 11 11 11 attempts; 57.96 s,confirmed,failure,yes
+redis,5.2.1,6.0.0,write,major,2025-04-30,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 5.84 s,confirmed,failure,yes
+redis,5.2.1,6.0.0,write,major,2025-04-30,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 1.42 s,confirmed,failure,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,0: body bytes,a 1,3,confirmed,bytes only,no
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,0: body meaning,a 1,None,confirmed,substantive,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,0: body meaning $,None,3,confirmed,substantive,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,0: method,INCRBY,HELLO,confirmed,substantive,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,1: body bytes,None,MAINT_NOTIFICATIONS ON moving-endpoint-type internal-fqdn,confirmed,bytes only,no
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,1: body meaning,None,MAINT_NOTIFICATIONS ON moving-endpoint-type internal-fqdn,confirmed,substantive,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,1: method,None,CLIENT,confirmed,substantive,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,1: path,None,,confirmed,HTTP library,no
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,1: query bytes,None,,confirmed,bytes only,no
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,2: body bytes,None,a 1,confirmed,bytes only,no
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,2: body meaning,None,a 1,confirmed,substantive,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,2: method,None,INCRBY,confirmed,substantive,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,2: path,None,,confirmed,HTTP library,no
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,2: query bytes,None,,confirmed,bytes only,no
+redis,7.4.1,8.0.1,write,major,2026-06-23,request,number of requests,1,3,confirmed,substantive,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,failure,reset: attempts,4 4 4 4 4 attempts; 6.52 s,11 11 11 11 11 attempts; 3.56 s,confirmed,failure,yes
+redis,7.4.1,8.0.1,write,major,2026-06-23,failure,stall: attempts,1 1 1 1 1 attempts; None s,11 11 11 11 11 attempts; 58.41 s,confirmed,failure,yes
+slack-sdk,3.47.0,3.48.0,read,minor,2026-11-20,request,0: header content-type,application/json;charset=utf-8,application/x-www-form-urlencoded,confirmed,substantive,yes
+stripe,10.11.0,11.0.0,read,major,2024-10-01,request,0: header stripe-version,2024-06-20,2024-09-30.acacia,confirmed,API version,no
+stripe,10.11.0,11.0.0,read,major,2024-10-01,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 1.3 s,confirmed,failure,yes
+stripe,10.11.0,11.0.0,read,major,2024-10-01,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 1.23 s,confirmed,failure,yes
+stripe,10.11.0,11.0.0,read,major,2024-10-01,failure,stall: attempts,1 1 1 1 1 attempts; 80.08 s,3 3 3 3 3 attempts; 241.34 s,confirmed,failure,yes
+stripe,10.11.0,11.0.0,read,major,2024-10-01,failure,once_reset: outcome,1 1 1 1 1 attempts; -0.0 s,2 2 2 2 2 attempts; 0.5 s,confirmed,failure,yes
+stripe,11.1.1,11.2.0,read,minor,2024-10-29,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia,confirmed,API version,no
+stripe,11.2.0,11.3.0,read,minor,2024-11-20,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia,confirmed,API version,no
+stripe,11.3.0,11.4.1,read,minor,2024-12-19,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia,confirmed,API version,no
+stripe,11.4.1,11.5.0,read,minor,2025-01-27,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia,confirmed,API version,no
+stripe,11.5.0,11.6.1,read,minor,2026-10-26,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia,confirmed,API version,no
+stripe,11.5.0,12.0.1,read,major,2025-04-21,request,0: header stripe-version,2025-01-27.acacia,2025-03-31.basil,confirmed,API version,no
+stripe,12.0.1,12.1.0,read,minor,2025-04-30,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil,confirmed,API version,no
+stripe,12.1.0,12.2.0,read,minor,2025-05-28,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil,confirmed,API version,no
+stripe,12.2.0,12.3.0,read,minor,2025-07-01,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil,confirmed,API version,no
+stripe,12.3.0,12.4.0,read,minor,2025-07-30,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil,confirmed,API version,no
+stripe,12.4.0,12.5.2,read,minor,2026-10-27,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil,confirmed,API version,no
+stripe,12.4.0,13.0.1,read,major,2025-10-03,request,0: header stripe-version,2025-07-30.basil,2025-09-30.clover,confirmed,API version,no
+stripe,13.0.1,13.1.2,read,minor,2025-11-04,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover,confirmed,API version,no
+stripe,13.1.2,14.0.1,read,major,2025-11-22,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover,confirmed,API version,no
+stripe,14.0.1,14.1.0,read,minor,2025-12-16,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover,confirmed,API version,no
+stripe,14.2.0,14.3.0,read,minor,2026-01-28,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover,confirmed,API version,no
+stripe,14.3.0,14.4.2,read,minor,2026-10-27,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover,confirmed,API version,no
+stripe,14.3.0,15.0.1,read,major,2026-04-01,request,0: header stripe-version,2026-01-28.clover,2026-03-25.dahlia,confirmed,API version,no
+stripe,15.0.1,15.1.0,read,minor,2026-04-24,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia,confirmed,API version,no
+stripe,15.1.0,15.2.1,read,minor,2026-06-12,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia,confirmed,API version,no
+stripe,15.2.1,15.3.1,read,minor,2026-07-16,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia,confirmed,API version,no
+stripe,15.3.1,15.4.0,read,minor,2026-07-29,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia,confirmed,API version,no
+stripe,15.5.1,15.6.2,read,minor,2026-10-27,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia,confirmed,API version,no
+stripe,15.6.2,16.0.1,read,major,2026-10-27,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive,confirmed,API version,no
+stripe,16.0.1,16.1.0,read,minor,2026-10-29,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive,confirmed,API version,no
+stripe,17.0.0,17.1.0,read,minor,2026-11-19,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive,confirmed,API version,no
+stripe,17.1.0,17.2.0,read,minor,2026-12-17,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive,confirmed,API version,no
+stripe,10.11.0,11.0.0,write,major,2024-10-01,request,0: header stripe-version,2024-06-20,2024-09-30.acacia,confirmed,API version,no
+stripe,10.11.0,11.0.0,write,major,2024-10-01,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 1.02 s,confirmed,failure,yes
+stripe,10.11.0,11.0.0,write,major,2024-10-01,failure,reset: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 1.12 s,confirmed,failure,yes
+stripe,10.11.0,11.0.0,write,major,2024-10-01,failure,stall: attempts,1 1 1 1 1 attempts; 80.08 s,3 3 3 3 3 attempts; 241.51 s,confirmed,failure,yes
+stripe,10.11.0,11.0.0,write,major,2024-10-01,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.5 s,confirmed,failure,yes
+stripe,11.1.1,11.2.0,write,minor,2024-10-29,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia,confirmed,API version,no
+stripe,11.2.0,11.3.0,write,minor,2024-11-20,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia,confirmed,API version,no
+stripe,11.3.0,11.4.1,write,minor,2024-12-19,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia,confirmed,API version,no
+stripe,11.4.1,11.5.0,write,minor,2025-01-27,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia,confirmed,API version,no
+stripe,11.5.0,11.6.1,write,minor,2026-10-26,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia,confirmed,API version,no
+stripe,11.5.0,12.0.1,write,major,2025-04-21,request,0: header stripe-version,2025-01-27.acacia,2025-03-31.basil,confirmed,API version,no
+stripe,12.0.1,12.1.0,write,minor,2025-04-30,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil,confirmed,API version,no
+stripe,12.1.0,12.2.0,write,minor,2025-05-28,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil,confirmed,API version,no
+stripe,12.2.0,12.3.0,write,minor,2025-07-01,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil,confirmed,API version,no
+stripe,12.3.0,12.4.0,write,minor,2025-07-30,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil,confirmed,API version,no
+stripe,12.4.0,12.5.2,write,minor,2026-10-27,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil,confirmed,API version,no
+stripe,12.4.0,13.0.1,write,major,2025-10-03,request,0: header stripe-version,2025-07-30.basil,2025-09-30.clover,confirmed,API version,no
+stripe,13.0.1,13.1.2,write,minor,2025-11-04,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover,confirmed,API version,no
+stripe,13.1.2,14.0.1,write,major,2025-11-22,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover,confirmed,API version,no
+stripe,14.0.1,14.1.0,write,minor,2025-12-16,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover,confirmed,API version,no
+stripe,14.2.0,14.3.0,write,minor,2026-01-28,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover,confirmed,API version,no
+stripe,14.3.0,14.4.2,write,minor,2026-10-27,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover,confirmed,API version,no
+stripe,14.3.0,15.0.1,write,major,2026-04-01,request,0: header stripe-version,2026-01-28.clover,2026-03-25.dahlia,confirmed,API version,no
+stripe,15.0.1,15.1.0,write,minor,2026-04-24,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia,confirmed,API version,no
+stripe,15.1.0,15.2.1,write,minor,2026-06-12,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia,confirmed,API version,no
+stripe,15.2.1,15.3.1,write,minor,2026-07-16,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia,confirmed,API version,no
+stripe,15.3.1,15.4.0,write,minor,2026-07-29,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia,confirmed,API version,no
+stripe,15.5.1,15.6.2,write,minor,2026-10-27,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia,confirmed,API version,no
+stripe,15.6.2,16.0.1,write,major,2026-10-27,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive,confirmed,API version,no
+stripe,16.0.1,16.1.0,write,minor,2026-10-29,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive,confirmed,API version,no
+stripe,17.0.0,17.1.0,write,minor,2026-11-19,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive,confirmed,API version,no
+stripe,17.1.0,17.2.0,write,minor,2026-12-17,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive,confirmed,API version,no

@@ -1,0 +1,8 @@
+service,date,clients,what changed
+Elasticsearch,August 2021,"Python, Node.js, Java, Go",An extra request that checks the server
+Elasticsearch,February 2022,"Python, Node.js, Go",The extra request is gone
+Stripe,October 2024,"Python, Node.js, Java",Three attempts by default
+AWS,January 2025,"Python, Java",A new checksum for uploads to S3
+AWS,November 2026,"Python, Node.js, Java, Go",Common rules for retries
+Anthropic,October 2026,"Python, Node.js, Java, Go",The key moves to another header
+PostHog,November 2026,"Python, Node.js",A new address for events

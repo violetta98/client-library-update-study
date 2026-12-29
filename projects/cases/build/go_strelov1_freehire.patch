@@ -1,0 +1,23 @@
+--- a/internal/application/mailingest/source_ses.go
++++ b/internal/application/mailingest/source_ses.go
+@@ -7,7 +7,9 @@
+ 	"fmt"
+ 	"io"
+ 	"log"
++	"time"
+ 
++	awshttp "github.com/aws/aws-sdk-go-v2/aws/transport/http"
+ 	awsconfig "github.com/aws/aws-sdk-go-v2/config"
+ 	"github.com/aws/aws-sdk-go-v2/service/s3"
+ 	"github.com/aws/aws-sdk-go-v2/service/sqs"
+@@ -29,7 +31,9 @@
+ // NewSESSource builds the source from AWS config resolved via the default chain
+ // (SSO / IAM role / env) — credentials never come from app config.
+ func NewSESSource(ctx context.Context, region, queueURL, bucket string) (*SESSource, error) {
+-	cfg, err := awsconfig.LoadDefaultConfig(ctx, awsconfig.WithRegion(region))
++	cfg, err := awsconfig.LoadDefaultConfig(ctx, awsconfig.WithRegion(region),
++		awsconfig.WithRetryMaxAttempts(3),
++		awsconfig.WithHTTPClient(awshttp.NewBuildableClient().WithTimeout(5*time.Second)))
+ 	if err != nil {
+ 		return nil, fmt.Errorf("aws config: %w", err)
+ 	}

@@ -1,0 +1,8 @@
+question,check,result
+Does the server work correctly?,Clients with known retries and time limits,All tests pass
+Do we find real changes?,Three changes known from the pilot,All three found
+Do two runs of one version agree?,A random 10% of the measurements done twice,0.4% differ
+Does our short error text cause the change?,Changes repeated with a detailed error text,95% remain; the others are not counted
+Does HTTPS change the result?,Random updates repeated over HTTPS,Same verdict in all 103 that accept our certificate
+Do real servers show the same?,"Changes repeated on Redis, Elasticsearch, and MinIO",211 of 217 agree
+Does a newer language version matter?,Changed updates repeated with new versions of all four languages,All 411 that still run change again; 75 do not run

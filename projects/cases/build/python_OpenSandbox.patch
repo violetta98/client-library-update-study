@@ -1,0 +1,30 @@
+diff --git a/server/opensandbox_server/services/k8s/client.py b/server/opensandbox_server/services/k8s/client.py
+index b289cfa89..bb4432031 100644
+--- a/server/opensandbox_server/services/k8s/client.py
++++ b/server/opensandbox_server/services/k8s/client.py
+@@ -75,14 +75,15 @@ class K8sClient:
+                 config.load_kube_config(config_file=self.config.kubeconfig_path)
+             else:
+                 config.load_incluster_config()
++            cfg = client.Configuration.get_default_copy()
++            cfg.retries = 0
+             if self.config.insecure_skip_tls_verify:
+                 logger.warning(
+                     "kubernetes.insecure_skip_tls_verify is enabled; TLS certificate "
+                     "verification for the Kubernetes API server is disabled"
+                 )
+-                cfg = client.Configuration.get_default_copy()
+                 cfg.verify_ssl = False
+-                client.Configuration.set_default(cfg)
++            client.Configuration.set_default(cfg)
+         except Exception as e:
+             raise Exception(f"Failed to load Kubernetes configuration: {e}") from e
+ 
+@@ -200,6 +201,7 @@ class K8sClient:
+             namespace=namespace,
+             plural=plural,
+             body=body,
++            _request_timeout=5,
+         )
+         informer = self._lookup_informer(group, version, plural, namespace)
+         if informer:

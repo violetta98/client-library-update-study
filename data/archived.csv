@@ -1,0 +1,2415 @@
+repository,now,archived,last push,roles
+0no-co/gql.tada,0no-co/gql.tada,False,2026-12-21,practices
+0xOstium/ostium-python-sdk,0xOstium/ostium-python-sdk,False,2026-07-22,practices
+0xSpaceShard/starknet-devnet,software-mansion/starknet-devnet,False,2026-12-21,practices
+1-platform/one-platform,1-Platform/one-platform,False,2026-12-27,practices tried
+1171736840/spring-file-storage,dromara/x-file-storage,False,2026-05-07,practices
+17media/node-logger,17media/node-logger,False,2026-12-24,practices
+2501Pr0ject/RAGnarok-AI,2501Pr0ject/RAGnarok-AI,False,2026-11-27,practices
+514-labs/moosestack,514-labs/moosestack,True,2026-11-20,tried
+52North/arctic-sea,52North/arctic-sea,False,2026-11-13,practices
+52North/SOS,52North/SOS,False,2026-10-05,tested
+7836246/claude-team-mcp,7836246/claude-team-mcp,False,2026-04-14,practices
+7mind/izumi,7mind/izumi,False,2026-12-07,practices
+aaronshaf/dynamodb-admin,aaronshaf/dynamodb-admin,False,2026-09-10,practices
+abcang/nasne-checker,abcang/nasne-checker,False,2026-12-28,practices
+Abdodiab2005/levix,Abdodiab2005/levix,False,2026-12-28,practices
+AbdoKnbGit/tau,AbdoKnbGit/tau,False,2026-12-26,practices
+AbenezerAtnafu/better-media,AbenezerAtnafu/better-media,False,2026-12-23,practices
+ably/ably-pubsub-js,ably/ably-pubsub-js,False,2026-12-23,library
+accordproject/template-engine,accordproject/template-engine,False,2026-12-20,practices
+actions/toolkit,actions/toolkit,False,2026-12-23,tried
+activecampaign/postmark-cli,ActiveCampaign/postmark-cli,False,2026-11-10,practices tried
+activecampaign/postmark-mcp,ActiveCampaign/postmark-mcp,False,2026-12-21,practices
+ActiveCampaign/postmark.js,ActiveCampaign/postmark.js,False,2026-11-11,library
+ActiveState/cli,ActiveState/cli,False,2026-12-24,practices
+Activiti/Activiti,Activiti/Activiti,False,2026-12-24,practices
+actoron/jadex-v,actoron/jadex-v,False,2026-11-12,practices
+adcontextprotocol/adcp-client,adcontextprotocol/adcp-client,False,2026-12-28,practices
+adguardteam/adguarddnsclient,AdguardTeam/AdGuardDNSCLI,False,2026-12-23,practices
+adobe/aio-lib-core-tvm,adobe/aio-lib-core-tvm,False,2026-04-30,practices
+adobe/aio-lib-files,adobe/aio-lib-files,False,2026-06-03,practices
+adobe/aio-theme,adobe/aio-theme,False,2026-04-10,practices
+adobe/S3Mock,adobe/S3Mock,False,2026-12-03,practices
+adobe/shredder,adobe/shredder,False,2026-12-27,practices
+adonisjs/otel,adonisjs/otel,False,2026-12-09,practices
+adorsys/keycloak-config-cli,adorsys/keycloak-config-cli,False,2026-12-28,own_code practices tested
+adorsys/xs2a,adorsys/xs2a,False,2026-07-20,practices
+advaitpaliwal/feynman,Companion-Inc/feynman,False,2026-12-28,tested
+adzerk/apso,adzerk/apso,False,2026-12-23,practices
+afjcjsbx/picoclaw,afjcjsbx/picoclaw,False,2026-12-28,practices
+ag2ai/ag2,ag2ai/ag2,False,2026-12-28,practices tested
+agent-guide/caddy-llm-router,agent-guide/agent-gateway,False,2026-12-15,practices
+Agentican/agentican-framework,Agentican/agentican-framework,False,2026-05-22,practices
+agentplexus/envoy,plexusone/omniagent,False,2026-12-02,practices
+agents-flex/agents-flex,agents-flex/agents-flex,False,2026-12-28,practices
+agentscope-ai/agentscope-java,agentscope-ai/agentscope-java,False,2026-12-28,practices
+agentscope-ai/agentscope-runtime-java,agentscope-ai/agentscope-runtime-java,False,2026-05-07,practices
+agentscope-ai/QwenPaw,agentscope-ai/QwenPaw,False,2026-12-28,practices tried
+agentuniverse-ai/agentUniverse,agentuniverse-ai/agentUniverse,False,2026-10-25,practices
+agile-lab-dev/wasp,agile-lab-dev/wasp,False,2026-06-23,practices
+agno-agi/agno,agno-agi/agno,False,2026-12-28,practices
+agones-dev/agones,agones-dev/agones,False,2026-12-28,practices
+agorapulse/micronaut-aws-sdk,agorapulse/micronaut-aws-sdk,False,2026-11-13,practices
+agronholm/apscheduler,agronholm/apscheduler,False,2026-12-28,tested
+agurinov/gopl,agurinov/gopl,False,2026-11-08,practices
+Ahoo-Wang/cosky,Ahoo-Wang/CoSky,False,2026-12-28,tried
+Ahoo-Wang/govern-service,Ahoo-Wang/CoSky,False,2026-12-28,tried
+ai-bot-pro/chat-bot,ai-bot-pro/achatbot,False,2025-12-28,practices
+ai-dynamo/aiperf,ai-dynamo/aiperf,False,2026-12-21,practices
+AI-Hypercomputer/maxtext,AI-Hypercomputer/maxtext,False,2026-12-28,tried
+ai-zerolab/lightblue-ai,ai-zerolab/lightblue-ai,False,2026-12-21,practices
+Aider-AI/aider,Aider-AI/aider,False,2026-05-22,practices
+aio-libs/aiohttp,aio-libs/aiohttp,False,2026-12-28,library
+aio-libs/aiohttp_session,aio-libs/aiohttp-session,False,2026-12-27,practices
+airbytehq/airbyte,airbytehq/airbyte,False,2026-12-28,practices
+airflow-laminar/airflow-priority,airflow-laminar/airflow-priority,False,2026-12-27,practices
+aituberapp/aituber-mcp,aituberapp/ai-video-mcp,False,2026-12-28,practices
+Aiven-Open/tiered-storage-for-apache-kafka,Aiven-Open/tiered-storage-for-apache-kafka,False,2026-12-28,practices
+ajvb/kala,ajvb/kala,False,2026-12-20,tried
+akamai/AkamaiOPEN-edgegrid-java,akamai/AkamaiOPEN-edgegrid-java,False,2026-12-28,tested
+akhenakh/geo-bento,akhenakh/geo-bento,False,2026-04-17,practices
+akka/alpakka,akka/alpakka,False,2026-12-09,practices
+Akryum/vue-apollo,vuejs/apollo,False,2026-12-28,practices
+alaeddine-13/harnesdk,alaeddine-13/harnesdk,False,2026-04-26,practices
+alan-turing-institute/data-safe-haven,alan-turing-institute/data-safe-haven,False,2026-12-10,practices
+albertyw/reaction-pics,albertyw/reaction-pics,False,2026-12-27,practices
+alchemy-run/alchemy,alchemy-run/alchemy,False,2026-12-28,practices
+alepha-dev/alepha,alepha-dev/alepha,False,2026-12-28,practices
+alexmond/jhelm,alexmond/jhelm,False,2026-12-28,practices
+alexzhang13/rlm,alexzhang13/rlm,False,2026-12-06,practices
+AlgenAI/algen-agent-runtime,AlgenAI/algen-agent-runtime,False,2026-12-27,practices
+algolia/algoliasearch-client-javascript,algolia/algoliasearch-client-javascript,False,2026-12-18,library
+algolia/algoliasearch-client-scala,algolia/algoliasearch-client-scala,False,2026-12-16,practices
+algolia/algoliasearch-netlify,algolia/algoliasearch-netlify,False,2026-12-28,practices
+algolia/algoliasearch-zendesk,algolia/algoliasearch-zendesk,False,2026-07-23,tried
+algolia/shipjs,algolia/shipjs,False,2026-11-19,practices
+alibaba/canal,alibaba/canal,False,2026-12-10,practices
+alibaba/fastjson2,alibaba/fastjson2,False,2026-12-22,practices tested
+alibaba/fescar,apache/incubator-seata,False,2026-12-28,practices
+alibaba/jetcache,alibaba/jetcache,False,2026-12-26,practices
+alibaba/loongsuite-go-agent,alibaba/loongsuite-go,False,2026-10-19,practices
+alibaba/Sentinel,alibaba/Sentinel,False,2026-05-27,practices
+alibaba/spring-ai-alibaba,alibaba/spring-ai-alibaba,False,2026-12-28,practices tried
+alibaba/spring-cloud-alibaba,alibaba/spring-cloud-alibaba,False,2026-12-22,practices
+alipay/sofa-mosn,mosn/mosn,False,2026-07-14,tested
+AlistGo/alist,AlistGo/alist,False,2026-12-28,practices
+alivnavc/Microsoft-Teams-Meetings-MCP-Server,alivnavc/Microsoft-Teams-Meetings-MCP-Server,False,2026-04-05,practices
+aliyun/alibaba-cloud-sdk-go,aliyun/alibaba-cloud-sdk-go,True,2026-02-11,library
+aliyun/alibabacloud-java-sdk,aliyun/alibabacloud-java-sdk,False,2026-12-28,library
+aliyun/aliyun-log-python-sdk,aliyun/aliyun-log-python-sdk,False,2026-12-07,tested
+aliyun/aliyun-openapi-java-sdk,aliyun/aliyun-openapi-java-sdk,False,2026-12-28,library
+aliyun/aliyun-oss-java-sdk,aliyun/aliyun-oss-java-sdk,False,2026-02-11,library
+aliyun/aliyun_assist_client,aliyun/aliyun_assist_client,False,2026-10-13,practices
+alkacon/opencms-core,alkacon/opencms-core,False,2026-12-04,practices
+Alknoma/minutehand,Alknoma/minutehand,False,2026-12-27,practices
+allegro/hermes,allegro/hermes,False,2026-12-15,practices tested
+allocator-one/rcl,allocator-one/rcl,False,2026-12-07,practices
+alluxio/alluxio,Alluxio/alluxio,False,2026-09-01,practices
+AlphaAvatar/AlphaAvatar,AlphaAvatar/AlphaAvatar,False,2026-12-28,practices
+alphagov/notifications-node-client,alphagov/notifications-node-client,False,2026-10-26,library
+alstafeev/midscene-java,alstafeev/midscene-java,False,2026-05-31,practices
+altair-graphql/altair,altair-graphql/altair,False,2026-12-15,tested
+always-further/deepfabric,nolabs-ai/deepfabric,False,2026-12-13,practices
+AMD-AGI/Hyperloom,AMD-AGI/Hyperloom,False,2026-12-28,practices
+amiable-dev/llm-council,amiable-dev/llm-council,False,2026-12-27,practices
+amitsaha/gitbackup,amitsaha/gitbackup,False,2026-12-11,practices
+amplitude/Amplitude-TypeScript,amplitude/Amplitude-TypeScript,False,2026-12-24,library
+Anarkh-Lee/universal-db-mcp,Anarkh-Lee/universal-db-mcp,False,2026-03-17,tested
+andreisergiu98/baeta,andreisergiu98/baeta,False,2026-12-28,practices
+andrejpk/apollo-datasource-cosmosdb,andrejpk/apollo-datasource-cosmosdb,False,2026-12-15,practices
+andreyryabov/ZeneraNeo,zenera-ai/ZeneraNeo,False,2026-12-28,practices
+andygrunwald/go-jira,andygrunwald/go-jira,False,2026-12-25,library
+angelorc/vmsan,angelorc/vmsan,False,2026-03-25,practices
+anthropics/anthropic-sdk-go,anthropics/anthropic-sdk-go,False,2026-12-22,library
+anthropics/anthropic-sdk-java,anthropics/anthropic-sdk-java,False,2026-12-22,library
+anthropics/anthropic-sdk-python,anthropics/anthropic-sdk-python,False,2026-12-22,library
+anthropics/anthropic-sdk-typescript,anthropics/anthropic-sdk-typescript,False,2026-12-22,library
+antvis/AVA,antvis/AVA,False,2026-12-28,practices tested
+AnujaGajaweera/MindPy,CybersharpX/MindPy,False,2026-11-27,practices
+anvia-hq/anvia,anvia-hq/anvia,False,2026-12-26,tried
+anylineorg/anyline,anylineorg/anyline,False,2026-12-06,practices
+anymail/django-anymail,anymail/django-anymail,False,2026-12-15,practices tried
+anzhiyu-c/anheyu-app,anzhiyu-c/anheyu-app,False,2026-12-01,practices
+apache/airavata,apache/airavata,False,2026-12-28,practices tried
+apache/airflow,apache/airflow,False,2026-12-28,practices
+apache/camel-karaf,apache/camel-karaf,False,2026-12-25,practices tried
+apache/dolphinscheduler,apache/dolphinscheduler,False,2026-12-28,practices tested
+apache/druid,apache/druid,False,2026-12-28,practices
+apache/dubbo,apache/dubbo,False,2026-12-23,practices tested
+apache/eventmesh,apache/eventmesh,False,2026-12-27,practices
+apache/flink,apache/flink,False,2026-12-28,practices
+apache/flink-cdc,apache/flink-cdc,False,2026-12-28,tested
+apache/flink-connector-aws,apache/flink-connector-aws,False,2026-12-16,tested tried
+apache/flink-connector-elasticsearch,apache/flink-connector-elasticsearch,False,2026-11-13,practices
+apache/hamilton,apache/hamilton,False,2026-12-28,practices
+apache/hudi,apache/hudi,False,2026-12-28,practices
+apache/incubator-druid,apache/druid,False,2026-12-28,practices
+apache/incubator-livy,apache/livy,False,2026-12-08,practices
+apache/incubator-seata,apache/incubator-seata,False,2026-12-28,practices
+apache/incubator-shardingsphere,apache/shardingsphere,False,2026-12-28,practices
+apache/incubator-streampipes,apache/streampipes,False,2026-12-28,practices
+apache/karaf-winegrower,apache/karaf-winegrower,False,2026-05-15,practices
+apache/linkis,apache/linkis,False,2026-12-03,practices tried
+apache/pulsar,apache/pulsar,False,2026-12-28,library practices tried
+apache/pulsar-adapters,apache/pulsar-adapters,False,2026-05-15,practices tested
+apache/ranger,apache/ranger,False,2026-12-28,practices
+apache/rocketmq,apache/rocketmq,False,2026-12-22,practices
+apache/seatunnel,apache/seatunnel,False,2026-12-28,practices
+apache/shenyu,apache/shenyu,False,2026-12-28,practices tested
+apache/skywalking,apache/skywalking,False,2026-12-28,practices tried
+apache/storm,apache/storm,False,2026-12-28,practices
+apache/streampipes,apache/streampipes,False,2026-12-28,practices
+apache/tika,apache/tika,False,2026-12-28,practices
+apache/tomee,apache/tomee,False,2026-12-27,practices
+apecloud/kubeblocks,apecloud/kubeblocks,False,2026-12-28,practices
+apereo/cas,apereo/cas,False,2026-12-28,practices
+ApeWorX/ape-hardhat,ApeWorX/ape-hardhat,False,2026-12-04,practices
+ApeWorX/web3.py,ApeWorX/web3.py,False,2026-12-15,library
+ApexCaptain/cdktf-injector,ApexCaptain/cdktf-injector,False,2026-12-21,practices
+apicurio/apicurio-registry,Apicurio/apicurio-registry,False,2026-12-25,practices
+apify/apify-mcp-server,apify/apify-mcp-server,False,2026-12-28,own_code tested
+apocas/dockerode,apocas/dockerode,False,2026-12-13,library
+apolloconfig/apollo,apolloconfig/apollo,False,2026-12-26,practices
+apolloconfig/apollo-java,apolloconfig/apollo-java,False,2026-12-27,library
+apollographql/apollo-cache-persist,apollographql/apollo-cache-persist,False,2026-11-11,practices
+apollographql/apollo-client,apollographql/apollo-client,False,2026-12-28,library
+apollographql/apollo-server,apollographql/apollo-server,False,2026-12-28,practices
+app-sre/qontract-reconcile,app-sre/qontract-reconcile,False,2026-12-28,practices tested
+applike/gosoline,justtrackio/gosoline,False,2026-12-28,practices tested
+aptos-labs/aptos-ts-sdk,aptos-labs/aptos-ts-sdk,False,2026-12-25,practices
+aquasecurity/trivy-aws,aquasecurity/trivy-aws,False,2026-04-20,practices
+aquasecurity/trivy-operator,aquasecurity/trivy-operator,False,2026-12-23,practices
+arabold/docs-mcp-server,arabold/docs-mcp-server,False,2026-12-28,own_code tested
+archesproject/arches,archesproject/arches,False,2026-12-28,practices
+ardatan/graphql-tools,ardatan/graphql-tools,False,2026-12-28,practices
+ardriveapp/turbo-sdk,ardriveapp/turbo-sdk,False,2026-12-22,practices tried
+argentlabs/starknetkit,argentlabs/starknetkit,False,2026-11-10,practices
+argoproj/argo-events,argoproj/argo-events,False,2026-12-28,practices
+argoproj/argo-workflows,argoproj/argo-workflows,False,2026-12-28,practices tested
+argoproj/notifications-engine,argoproj/notifications-engine,False,2026-11-17,practices
+argotorg/sourcify,argotorg/sourcify,False,2026-12-28,tried
+Arize-ai/openinference,Arize-ai/openinference,False,2026-12-28,practices
+arklexai/Agent-First-Organization,arklexai/Agent-First-Organization,False,2026-04-10,practices
+armadaproject/armada,armadaproject/armada,False,2026-12-28,practices tested
+ARPAHLS/skillware,ARPAHLS/skillware,False,2026-12-23,practices
+arterialist/magic-prompt,arterialist/magic-prompt,False,2026-09-14,practices
+arvoreeducacao/arvore-mcp-servers,arvoreeducacao/arvore-mcp-servers,False,2026-12-28,practices
+aserto-dev/topaz,aserto-dev/topaz,False,2026-12-20,practices
+ashishsinha1602/schemagate,ashishsinha1602/schemagate,False,2026-12-26,practices
+asim/go-micro,micro/go-micro,False,2026-12-28,practices
+asim/reminder,asim/reminder,False,2026-12-09,practices
+aspectly-labs/Mikka,aspectly-labs/Mikka,False,2026-12-28,practices
+aspectran/aspectran,aspectran/aspectran,False,2026-12-28,practices
+ASSERT-KTH/collector-sahab,ASSERT-KTH/collector-sahab,False,2026-12-28,practices
+AsyncHttpClient/async-http-client,AsyncHttpClient/async-http-client,False,2026-12-20,library
+AthenZ/athenz,AthenZ/athenz,False,2026-12-24,practices tested
+atlanhq/atlan-java,atlanhq/atlan-java,False,2026-12-28,practices
+atlassian-api/atlassian-python-api,atlassian-api/atlassian-python-api,False,2026-12-27,library
+atlassian/go-sentry-api,atlassian/go-sentry-api,False,2026-12-12,tried
+Atmosphere/atmosphere,Atmosphere/atmosphere,False,2026-12-28,practices
+Atmosphere/nettosphere,Atmosphere/nettosphere,False,2026-02-24,tested
+atoms-studio/nuxt-swiftsearch,atoms-studio/nuxt-swiftsearch,False,2026-11-18,tried
+attenlabs/saa-sdk,attenlabs/saa-sdk,False,2026-12-23,practices
+aurbroszniowski/Rainfall,aurbroszniowski/Rainfall,False,2026-03-30,practices
+aurelio-labs/semantic-router,aurelio-labs/semantic-router,False,2026-12-28,practices
+auth0/auth0-ai-js,auth0/auth0-ai-js,False,2026-12-22,practices
+auth0/auth0-java,auth0/auth0-java,False,2026-12-22,library
+auth0/auth0-java-mvc-common,auth0/auth0-java-mvc-common,False,2026-12-21,practices
+authorizerdev/authorizer,authorizerdev/authorizer,False,2026-12-28,practices
+Automattic/vip-cli,Automattic/vip-cli,False,2026-12-28,tested
+automuteus/automuteus,automuteus/automuteus,False,2026-12-07,tested
+autonity/autonity.py,autonity/autonity.py,False,2026-02-18,practices
+Autonoma-AI/autonoma,Autonoma-AI/autonoma,False,2026-09-04,practices
+autonomy/dianemo,siderolabs/talos,False,2026-12-28,practices tried
+autonomy/talos,siderolabs/talos,False,2026-12-28,practices
+Auxx-Ai/auxx-ai,Auxx-Ai/auxx-ai,False,2026-12-26,practices
+avas-app/agent-bridge,avas-app/agent-bridge,False,2026-12-24,practices
+aviasoletechnologies/shapecraft,aviasoletechnologies/shapecraft,False,2026-10-09,practices
+avito-tech/avito-android,avito-tech/avito-android,False,2026-12-14,practices
+awell-health/awell-extensions,awell-health/awell-extensions,False,2026-12-28,practices
+aws-amplify/amplify-category-api,aws-amplify/amplify-category-api,False,2026-12-28,tried
+aws-cloudformation/aws-cloudformation-rpdk-java-plugin,aws-cloudformation/cloudformation-cli-java-plugin,False,2026-11-30,practices
+aws-powertools/powertools-lambda-java,aws-powertools/powertools-lambda-java,False,2026-12-23,practices
+aws/aws-cdk-cli,aws/aws-cdk-cli,False,2026-12-28,practices tested
+aws/aws-durable-execution-sdk-java,aws/aws-durable-execution-sdk-java,False,2026-12-28,practices
+aws/aws-encryption-sdk-javascript,aws/aws-encryption-sdk-javascript,False,2026-12-23,tried
+aws/aws-msk-iam-sasl-signer-python,aws/aws-msk-iam-sasl-signer-python,False,2026-02-03,practices
+aws/aws-sdk-go,aws/aws-sdk-go,True,2025-07-31,library
+aws/aws-sdk-go-v2,aws/aws-sdk-go-v2,False,2026-12-28,library
+aws/aws-sdk-java,aws/aws-sdk-java,False,2026-09-25,library practices
+aws/aws-sdk-java-v2,aws/aws-sdk-java-v2,False,2026-12-28,practices
+aws/aws-sdk-js,aws/aws-sdk-js,True,2025-12-09,library
+aws/aws-sdk-js-v3,aws/aws-sdk-js-v3,False,2026-12-28,library
+aws/aws-xray-sdk-java,aws/aws-xray-sdk-java,False,2026-12-16,practices
+aws/cdk-blocks,aws/cdk-blocks,False,2026-12-28,tested
+aws/karpenter,aws/karpenter-provider-aws,False,2026-12-28,practices
+awslabs/amazon-kinesis-client,awslabs/amazon-kinesis-client,False,2026-12-28,practices
+awslabs/amazon-sqs-java-extended-client-lib,awslabs/amazon-sqs-java-extended-client-lib,False,2026-07-14,tested
+awslabs/aws-athena-query-federation,awslabs/aws-athena-query-federation,False,2026-12-24,tested
+awslabs/aws-cloudtrail-processing-library,aws/aws-cloudtrail-processing-library,False,2026-03-17,practices
+awslabs/aws-java-nio-spi-for-s3,awslabs/aws-java-nio-spi-for-s3,False,2026-12-25,tested
+awslabs/aws-mobile-appsync-sdk-js,awslabs/aws-mobile-appsync-sdk-js,False,2026-03-30,tried
+awslabs/aws-sam-cli,aws/aws-sam-cli,False,2026-12-28,practices
+awslabs/llmeter,awslabs/llmeter,False,2026-09-04,tested
+awslabs/project-lakechain,awslabs/project-lakechain,False,2026-11-18,practices
+awspring/spring-cloud-aws,awspring/spring-cloud-aws,False,2026-12-26,practices tested
+axelor/axelor-open-platform,axelor/axelor-open-platform,False,2026-12-11,practices tested
+axiaoxin-com/logging,axiaoxin-com/logging,False,2026-12-15,tried
+axios/axios,axios/axios,False,2026-12-28,library
+Azure/aks-engine-azurestack,Azure/aks-engine-azurestack,False,2026-12-24,practices
+Azure/azure-cli,Azure/azure-cli,False,2026-12-28,practices
+Azure/azure-iot-sdk-node,Azure/azure-iot-sdk-node,False,2026-12-17,tried
+Azure/azure-kusto-go,Azure/azure-kusto-go,False,2026-12-22,tested
+Azure/azure-kusto-java,Azure/azure-kusto-java,False,2026-12-23,tested
+Azure/azure-kusto-node,Azure/azure-kusto-node,False,2026-12-28,tried
+Azure/azure-kusto-python,Azure/azure-kusto-python,False,2026-12-28,practices tested
+Azure/azure-sdk-for-go,Azure/azure-sdk-for-go,False,2026-12-28,library
+Azure/azure-sdk-for-java,Azure/azure-sdk-for-java,False,2026-12-28,library practices tried
+Azure/azure-sdk-for-js,Azure/azure-sdk-for-js,False,2026-12-28,library
+Azure/azure-sdk-for-python,Azure/azure-sdk-for-python,False,2026-12-28,library practices tried
+azure/azurite,Azure/Azurite,False,2026-12-24,tried
+Azure/CetiRun,Azure/cetirun,False,2026-12-28,practices
+Azure/go-autorest,Azure/go-autorest,True,2025-02-12,library
+AzureAD/microsoft-authentication-library-for-js,AzureAD/microsoft-authentication-library-for-js,False,2026-12-24,tested
+B2-Code/keycloak-geoaware,B2-Code/Keycloak-GeoAware,False,2026-12-27,practices
+b4b4r07/afx,babarot/afx,False,2026-12-20,practices
+backblaze-labs/genblaze,backblaze-labs/genblaze,False,2026-12-10,practices
+backstage/backstage,backstage/backstage,False,2026-12-28,practices
+baekenough/oh-my-customcode,baekenough/oh-my-customcode,False,2026-12-28,practices
+bahadirarda/namzu,bahadirarda/namzu,False,2026-12-28,practices
+banbox/banbot,banbox/banbot,False,2026-12-24,practices
+bancolombia/bin-stash,bancolombia/bin-stash,False,2026-12-25,practices
+band-ai/band-sdk-python,band-ai/band-sdk-python,False,2026-12-28,practices
+basehub-ai/basehub,basehub-ai/basehub,False,2026-06-08,practices
+basementstudio/xmcp,basementstudio/xmcp,False,2026-12-24,practices
+bbangert/beaker,bbangert/beaker,False,2026-10-30,tested
+bbossgroups/bboss-elastic-tran,bbossgroups/bboss-elastic-tran,False,2026-12-11,practices
+bbossgroups/bboss-plugins,bbossgroups/bboss-plugins,False,2026-12-23,practices
+bbvch-ai/aihub-core,bbvch-ai/aihub-core,False,2026-12-28,practices
+bcmk/siren,bcmk/siren,False,2026-12-26,practices
+bcp-innovations/hyperlane-cosmos,bcp-innovations/hyperlane-cosmos,False,2026-10-19,practices
+beda-software/fhir-py,beda-software/fhir-py,False,2026-12-21,practices
+BenchBox-dev/benchbox,BenchBox-dev/benchbox,False,2026-12-28,practices
+benchflow-ai/benchflow,benchflow-ai/benchflow,False,2026-12-25,tested
+benseverndev-oss/goldenmatch,benseverndev-oss/goldenmatch,False,2026-12-28,practices
+benthosdev/benthos,redpanda-data/connect,False,2026-12-28,tested tried
+berty/go-orbit-db,berty/go-orbit-db,False,2026-12-18,practices
+Bestpart-Irene/secondsign-core,Bestpart-Irene/secondsign-core,False,2026-11-06,practices
+BetterStacks/unrag,BetterStacks/unrag,False,2026-01-26,practices
+bettyblocks/cli,bettyblocks/cli,False,2026-10-05,practices
+beyonai/by-framework-java,beyonai/by-framework-java,False,2026-11-02,practices
+bhecquet/seleniumRobot,bhecquet/seleniumRobot,False,2026-12-14,practices
+billgraziano/xelogstash,billgraziano/xelogstash,False,2026-09-29,tested
+binarywang/weixin-java-tools,binarywang/WxJava,False,2026-12-28,practices
+bincyber/go-sqlcrypter,bincyber/go-sqlcrypter,False,2026-12-20,practices
+BingAds/BingAds-Java-SDK,BingAds/BingAds-Java-SDK,False,2026-11-11,practices tested
+biorate/core,biorate/core,False,2026-12-14,practices
+BitGo/BitGoJS,BitGo/BitGoJS,False,2026-12-28,practices
+bitinn/node-fetch,node-fetch/node-fetch,False,2026-05-12,library
+blackrock/axis,argoproj/argo-events,False,2026-12-28,own_code tested
+blinklabs-io/snek,blinklabs-io/adder,False,2026-12-28,practices
+bluesky/tiled,bluesky/tiled,False,2026-12-21,practices
+bluetape4k/bluetape4k-projects,bluetape4k/bluetape4k-projects,False,2026-12-28,practices
+bnb-chain/bsc,bnb-chain/bsc,False,2026-12-28,practices
+bnb-chain/op-geth,bnb-chain/op-geth,False,2026-12-28,practices
+bodo-ai/PyDough,bodo-ai/PyDough,False,2026-12-22,tested
+bootiful-spring-graalvm/hints,bootiful-spring-graalvm/hints,False,2026-08-24,practices
+borhanst/fastapi-admin-kit,borhanst/fastapi-admin-kit,False,2026-10-16,practices
+borrowdev/borrow,borrowdev/borrow,False,2026-11-10,tried
+botirk38/semanticcache,botirkhaltaev/semanticcache,False,2026-07-20,practices
+boto/botocore,boto/botocore,False,2026-12-28,library
+botpress/packages,botpress/packages,False,2026-12-28,practices
+boxed-dev/cognidb,boxed-dev/cognidb,False,2026-12-14,practices
+bpcoder16/Chestnut,bpcoder16/Chestnut,False,2026-12-18,practices
+braintree/braintree_java,braintree/braintree_java,False,2026-12-15,library
+brave-intl/bat-go,brave-intl/bat-go,False,2026-12-28,tested
+brianonbased-dev/HoloScript,brianonbased-dev/HoloScript,False,2026-12-28,practices
+brightbandtech/extremeweatherbench,brightbandtech/ExtremeWeatherBench,False,2026-11-26,practices
+broadinstitute/gatk,broadinstitute/gatk,False,2026-12-22,practices
+broadinstitute/genomeshader,broadinstitute/genomeshader,False,2026-11-04,practices
+browserbase/openai-cua-toolset,browserbase/openai-cua-toolset,False,2026-10-14,practices
+browserbase/sdk-functions-node,browserbase/sdk-functions-node,False,2026-12-16,practices
+browserbase/sdk-node,browserbase/sdk-node,False,2026-12-28,library
+browserbase/stagehand,browserbase/stagehand,False,2026-12-24,practices tested
+browserless/browserless-mcp,browserless/browserless-mcp,False,2026-12-28,practices
+bryansparks/armature,bryansparks/armature,False,2026-11-19,practices
+bsorrentino/langgraph4j,langgraph4j/langgraph4j,False,2026-12-28,practices
+btraceio/jafar,btraceio/jafar,False,2026-12-20,practices
+bucket4j/bucket4j,bucket4j/bucket4j,False,2026-12-28,tried
+bucketeer-io/bucketeer,bucketeer-io/bucketeer,False,2026-12-26,practices
+buession/buessionframework,buession/buessionframework,False,2026-12-28,practices
+bugsnag/bugsnag-go,bugsnag/bugsnag-go,False,2026-07-22,library
+bugsnag/bugsnag-js,bugsnag/bugsnag-js,False,2026-12-28,library practices
+buildbarn/bb-storage,buildbarn/bb-storage,False,2026-12-24,practices
+BuilderIO/builder,BuilderIO/builder,False,2026-12-24,practices
+buildkite/agent,buildkite/agent,False,2026-12-28,tested
+bwmarrin/discordgo,bwmarrin/discordgo,False,2026-02-14,library
+bytedance/MegaTTS3,bytedance/MegaTTS3,False,2026-06-15,practices
+c9s/bbgo,c9s/bbgo,False,2026-12-28,practices
+cacheplane/dawnai,cacheplane/b4run,False,2026-12-28,practices
+cadet/CADET-RDM,cadet/CADET-RDM,False,2026-12-21,practices
+calchiwo/ExplainThisRepo,calchiwo/ExplainThisRepo,False,2026-12-28,practices
+camel-ai/camel,camel-ai/camel,False,2026-12-21,practices
+camptocamp/tilecloud,camptocamp/tilecloud,False,2026-12-22,practices
+camunda-community-hub/zeebe-cherry-runtime,camunda-community-hub/zeebe-cherry-runtime,False,2026-11-20,practices
+camunda/camunda,camunda/camunda,False,2026-12-28,practices
+camunda/connectors,camunda/connectors,False,2026-12-28,practices
+Canner/WrenAI,Canner/WrenAI,False,2026-12-28,practices
+canonical-web-and-design/canonicalwebteam.flask-base,canonical/canonicalwebteam.flask-base,False,2026-12-16,practices
+cap-java/cds-feature-attachments,cap-java/cds-feature-attachments,False,2026-12-23,practices
+capcom6/service-monitor-tgbot,capcom6/service-monitor-tgbot,False,2026-11-14,practices
+cappyeo/discord-mcp,cappyeo/discord-mcp,False,2026-12-27,practices
+carj/pyPreservica,carj/pyPreservica,False,2026-12-18,tried
+cartography-cncf/cartography,cartography-cncf/cartography,False,2026-12-28,practices tried
+carvel-dev/imgpkg,carvel-dev/imgpkg,False,2026-12-19,practices
+casbin/casbin-forum,the-open-agent/openagent,False,2026-12-19,practices
+casbin/casdoor,casdoor/casdoor,False,2026-12-28,practices
+casdoor/casdoor,casdoor/casdoor,False,2026-12-28,practices
+cased/kit,cased/kit,False,2026-03-03,tried
+casejs/case,mnfst/llm-gateway,False,2026-12-28,practices
+cashapp/misk,cashapp/misk,False,2026-12-28,practices
+cashapp/tempest,cashapp/tempest,False,2026-12-17,practices
+casibase/casibase,the-open-agent/openagent,False,2026-12-19,practices
+caskdata/hydrator-plugins,cdapio/hydrator-plugins,False,2026-12-23,practices
+casual-simulation/casualos,casual-simulation/casualos,False,2026-12-28,practices
+cbsshekhawat18-lab/karni,cbsshekhawat18-lab/karni,False,2026-12-28,practices
+cdapio/hydrator-plugins,cdapio/hydrator-plugins,False,2026-12-23,practices
+cdklabs/cdk-nextjs,cdklabs/cdk-nextjs,False,2026-12-23,practices
+cdsap/Talaiot,cdsap/Talaiot,False,2026-12-11,practices tried
+cel-ai/celai,cel-ai/celai,False,2026-12-21,tested
+celador/ForceCode,celador/ForceCode,False,2026-08-21,practices
+celery/kombu,celery/kombu,False,2026-12-22,practices
+celery/pytest-celery,celery/pytest-celery,False,2026-12-21,practices
+celtrix-os/Celtrix,celtrix-os/Celtrix,False,2026-12-11,practices
+census-instrumentation/opencensus-python,census-instrumentation/opencensus-python,True,2025-06-12,library
+centrifugal/centrifugo,centrifugal/centrifugo,False,2026-12-28,practices
+certimate-go/certimate,certimate-go/certimate,False,2026-12-28,tried
+certsmith/certsmith,certsmith/certsmith,False,2026-11-14,practices
+cfgate/cfgate,cfgate/cfgate,False,2026-12-28,practices
+cgewecke/hardhat-gas-reporter,cgewecke/hardhat-gas-reporter,False,2026-02-09,tried
+cgrtml/reasongate,cgrtml/reasongate,False,2026-12-03,practices
+cgwire/zou,cgwire/zou,False,2026-12-24,practices
+ChainSafe/lodestar,ChainSafe/lodestar,False,2026-12-28,tested
+chanzuckerberg/cztack,chanzuckerberg/cztack,False,2026-12-16,practices
+ChaosChain/chaoschain,ChaosChain/chaoschain,False,2026-04-13,practices
+chaostoolkit/chaostoolkit-lib,chaostoolkit/chaostoolkit-lib,False,2026-09-27,practices
+character-ai/prompt-poet,character-ai/prompt-poet,False,2026-02-12,practices
+charmbracelet/fantasy,charmbracelet/fantasy,False,2026-12-22,practices
+chavaillaz/elasticsearch-log4j-appender,Chavaillaz/elasticsearch-log4j-appender,False,2026-12-27,practices
+checkmarx/2ms,Checkmarx/2ms,False,2026-12-18,tested
+chenhg5/cc-connect,chenhg5/cc-connect,False,2026-12-24,practices
+chillzhuang/blade-tool,chillzhuang/blade-tool,False,2026-11-30,practices
+chinabugotech/hutool,chinabugotech/hutool,False,2026-12-28,tried
+chinonsochikelue/notiq,chinonsochikelue/notiq,False,2026-11-22,practices
+chonkie-inc/chonkie,feyninc/chonkie,False,2026-12-26,practices
+ChristianBirchler/sdc-scissor,christianbirchler-org/sdc-scissor,False,2026-09-29,practices
+chroma-core/chroma,chroma-core/chroma,False,2026-12-25,library
+chromaui/test-archiver,chromaui/chromatic-e2e,False,2026-12-28,tried
+cibseven/cibseven,cibseven/cibseven,False,2026-12-23,practices
+cipherstash/stack,cipherstash/stack,False,2026-12-28,practices tested
+cipherTing/TEA,cipherTing/TEA,False,2026-12-25,practices
+circleci/ex,circleci/ex,False,2026-12-28,practices
+circleci/go-o11y,circleci/ex,False,2026-12-28,practices
+citrusframework/citrus,citrusframework/citrus,False,2026-12-28,practices tested
+ckohen/deploy-interactions,ckohen/deploy-interactions,False,2026-09-16,practices
+clearbluejar/pyghidra-mcp,clearbluejar/pyghidra-mcp,False,2026-12-24,tried
+clescot/kafka-connect-http,clescot/kafka-connect-http,False,2026-12-28,practices
+ClickHouse/clickhouse-java,ClickHouse/clickhouse-java,False,2026-12-28,library
+ClickHouse/clickhouse-js,ClickHouse/clickhouse-js,False,2026-12-28,library
+cloud-barista/cb-spider,cloud-barista/cb-spider,False,2026-12-28,practices
+cloud-barista/cb-tumblebug,cloud-barista/cb-tumblebug,False,2026-12-22,practices
+cloud-carbon-footprint/cloud-carbon-footprint,cloud-carbon-footprint/cloud-carbon-footprint,False,2026-04-23,tested
+cloud-custodian/cloud-custodian,cloud-custodian/cloud-custodian,False,2026-12-22,practices tested
+cloudbees-oss/zendesk-java-client,cloudbees-oss/zendesk-java-client,False,2026-12-21,practices
+cloudflare/cloudflare-go,cloudflare/cloudflare-go,False,2026-12-02,library
+cloudflare/cloudflare-typescript,cloudflare/cloudflare-typescript,False,2026-12-02,library
+cloudflare/terraform-provider-cloudflare,cloudflare/terraform-provider-cloudflare,False,2026-12-21,practices
+cloudflare/workers-sdk,cloudflare/workers-sdk,False,2026-12-28,practices
+cloudfoundry-community/blacksmith,blacksmith-community/blacksmith,False,2026-12-28,practices
+cloudfoundry-incubator/multiapps-controller,cloudfoundry/multiapps-controller,False,2026-12-23,practices
+cloudinary/cloudinary_java,cloudinary/cloudinary_java,False,2026-12-21,library
+CloudNetService/CloudNet,CloudNetService/CloudNet,False,2026-12-19,practices tested
+CloudNetService/CloudNet-v3,CloudNetService/CloudNet,False,2026-12-19,practices tested
+cloudreve/Cloudreve,cloudreve/cloudreve,False,2026-12-11,tested
+CloudSlang/cs-actions,CloudSlang/cs-actions,False,2026-12-28,practices tested
+cloudsmith-io/cloudsmith-cli,cloudsmith-io/cloudsmith-cli,False,2026-12-26,practices
+CloudSnorkel/cdk-github-runners,CloudSnorkel/cdk-github-runners,False,2026-12-24,tested
+cloudwego/eino-examples,cloudwego/eino-examples,False,2026-12-22,practices
+clubpay/ronykit,clubpay/ronykit,False,2026-12-27,tried
+cncf/hub,artifacthub/hub,False,2026-12-17,practices
+co-go/sqs-extended-client-go,co-go/sqs-extended-client-go,False,2026-12-23,practices
+cockroachdb/errors,cockroachdb/errors,False,2026-12-16,tested
+cockroachdb/pebble,cockroachdb/pebble,False,2026-12-28,practices
+codbex/codbex-kronos,codbex/codbex-kronos,False,2026-12-28,practices
+code-payments/code-server,code-payments/code-server,False,2026-03-09,practices
+CodeBoarding/CodeBoarding,CodeBoarding/CodeBoarding,False,2026-12-25,practices
+codegraph-ai/CodeGraph,codegraph-ai/CodeGraph,False,2026-11-15,practices
+codelibs/fess-crawler,codelibs/fess-crawler,False,2026-12-28,practices
+codemask-labs/nestjs-elasticsearch,codemask-labs/nestjs-elasticsearch,False,2026-06-29,practices
+Codeneos/vlocode,Codeneos/vlocode,False,2026-12-28,practices
+coder/xum,coder/xum,False,2026-12-28,tested
+codeready-toolchain/registration-service,codeready-toolchain/registration-service,False,2026-12-22,practices
+codigoencasa/builderbot,codigoencasa/builderbot,False,2026-12-24,tested
+cogine-ai/dsh-claude-tui,cogine-ai/dsh-claude-tui,False,2026-11-06,practices
+cognitedata/neat,cognitedata/neat,False,2026-11-20,practices
+cognitedata/toolkit,cognitedata/toolkit,False,2026-12-27,practices tried
+cohere-ai/cohere-python,cohere-ai/cohere-python,False,2026-12-17,library
+cohesion-org/deepseek-go,cohesion-org/deepseek-go,False,2026-12-23,practices
+Comcast/webpa-common,xmidt-org/webpa-common,True,2026-12-08,tried
+comet-ml/opik,comet-ml/opik,False,2026-12-28,practices
+Comfy-Org/comfy-cli,Comfy-Org/comfy-cli,False,2026-12-28,practices
+commet-labs/commet,commet-labs/commet,False,2026-12-24,practices
+commitsar-app/release-notary,aevea/release-notary,False,2026-12-16,practices
+compliance-framework/api,compliance-framework/api,False,2026-12-27,practices
+computesdk/computesdk,computesdk/computesdk,False,2026-12-28,practices tried
+confluentinc/confluent-kafka-go,confluentinc/confluent-kafka-go,False,2026-12-28,tried
+confluentinc/mcp-confluent,confluentinc/mcp-confluent,False,2026-12-15,practices tested
+constructive-io/constructive,constructive-io/constructive,False,2026-12-28,practices
+containeroo/cloudflare-operator,containeroo/cloudflare-operator,False,2026-12-28,tested
+containous/traefik,traefik/traefik,False,2026-12-24,practices
+contentful-userland/cf-content-types-generator,contentful-userland/cf-content-types-generator,False,2026-06-30,practices
+contentful/contentful-management.js,contentful/contentful-management.js,False,2026-12-23,library
+contentful/contentful-merge,contentful/contentful-merge,False,2026-12-26,practices tried
+contentful/contentful.js,contentful/contentful.js,False,2026-12-20,library
+contentful/create-contentful-app,contentful/create-contentful-app,False,2026-12-24,practices tried
+contentful/optimization,contentful/optimization,False,2026-12-22,practices
+Contentrain/ai,Contentrain/ai,False,2026-11-07,practices
+continuedev/continue,continuedev/continue,False,2026-12-28,practices
+contribsys/faktory,contribsys/faktory,False,2026-11-11,practices
+controlplaneio-fluxcd/flux-operator,controlplaneio-fluxcd/flux-operator,False,2026-12-23,practices
+convex/resend,convex/resend,False,2026-12-26,practices
+cooperspencer/gickup,cooperspencer/gickup,False,2026-12-25,practices
+CoorpAcademy/serverless-plugins,CoorpAcademy/serverless-plugins,False,2026-10-19,tried
+CopilotKit/CopilotKit,CopilotKit/CopilotKit,False,2026-12-28,practices
+CopilotKit/pathfinder,CopilotKit/pathfinder,False,2026-12-19,practices
+corabase/corabase,corabase/corabase,False,2026-12-27,practices
+corda/corda,corda/corda,False,2026-12-28,practices
+coredns/coredns,coredns/coredns,False,2026-12-28,practices
+CortexFoundation/CortexTheseus,CortexFoundation/CortexTheseus,False,2026-07-31,practices
+cosmos/cosmos-sdk,cosmos/cosmos-sdk,False,2026-12-28,practices
+cosmos/evm,cosmos/evm,False,2026-12-17,practices
+cosmos/ibc-go,lfdt-ibc/ibc-go,False,2026-12-16,practices
+coveo/cli,coveo/cli,False,2026-12-28,practices tested
+covia-ai/covia,covia-ai/covia,False,2026-12-28,practices
+cowprotocol/cow-sdk,cowprotocol/cow-sdk,False,2026-12-26,practices
+craigm26/OpenCastor,craigm26/OpenCastor,False,2026-12-28,practices
+credseal/sdk,identArk/identark,False,2026-12-25,practices
+crewAIInc/crewAI,crewAIInc/crewAI,False,2026-12-28,practices
+cri-o/cri-o,cri-o/cri-o,False,2026-12-28,practices
+crossplane/crossplane-runtime,crossplane/crossplane-runtime,False,2026-12-27,practices
+crowdsecurity/crowdsec,crowdsecurity/crowdsec,False,2026-12-28,tested
+CrowdStrike/omigo-data-analytics,CrowdStrike/omigo-data-analytics,False,2026-12-14,practices
+CryptoCultCurt/appfolio-mcp-server,CryptoCultCurt/appfolio-mcp-server,False,2026-09-13,practices
+cryptoquantumwave/khunquant,cryptoquantumwave/khunquant,False,2026-12-28,practices
+csunny/DB-GPT,eosphoros-ai/DB-GPT,False,2026-12-28,practices
+csusters/csust-got,CSUSTers/csust-got,False,2026-12-27,practices
+cube-js/cube,cube-js/cube,False,2026-12-28,tried
+CuriousLearner/django-phone-verify,CuriousLearner/django-phone-verify,False,2026-12-22,practices tested
+curvefi/curve-js,curvefi/curve-js,False,2026-12-27,tried
+cyanheads/mcp-ts-template,cyanheads/mcp-ts-core,False,2026-12-27,practices tested
+CybercentreCanada/jupyterlab-sql-editor,CybercentreCanada/jupyterlab-sql-editor,False,2026-12-16,practices
+cybozu-go/moco,cybozu-go/moco,False,2026-12-24,tested
+cycleplatform/api-client-typescript,cycleplatform/api-client-typescript,False,2026-09-03,practices
+d9d-project/d9d,d9d-project/d9d,False,2026-12-24,practices
+daangn/graplix,daangn/graplix,False,2026-12-23,practices
+daangn/plantae,daangn/plantae,False,2026-12-24,practices tried
+dagster-io/dagster,dagster-io/dagster,False,2026-12-28,practices
+daizhongming/YiQiao,daizhongming/YiQiao,False,2026-08-16,practices
+dalenguyen/typescript-package-starter,dalenguyen/typescript-package-starter,False,2026-06-08,practices
+danielgafni/dagster-ray,danielgafni/dagster-ray,False,2026-12-15,tried
+dante-compass/dante-engine,dante-compass/dante-engine,False,2026-12-28,practices
+dapr/components-contrib,dapr/components-contrib,False,2026-12-28,tested
+dapr/dapr,dapr/dapr,False,2026-12-23,practices
+daqing/airway,daqing/airway,False,2026-12-21,practices
+dask/dask-kubernetes,dask/dask-kubernetes,False,2026-09-18,tried
+dasniko/testcontainers-keycloak,dasniko/testcontainers-keycloak,False,2026-12-23,tried
+data-integrations/google-cloud,data-integrations/google-cloud,False,2026-12-17,practices
+data-integrations/wrangler,data-integrations/wrangler,False,2026-12-17,practices tried
+data-privacy-stack/presidio,data-privacy-stack/presidio,False,2026-12-27,practices
+data-tools/big-data-types,data-tools/big-data-types,False,2026-12-21,practices
+DataBassGit/AgentForge,DataBassGit/AgentForge,False,2026-12-08,tested
+databricks-demos/dbdemos,databricks-demos/dbdemos,False,2026-11-06,practices
+databricks/databricks-ai-bridge,databricks/databricks-ai-bridge,False,2026-12-23,practices
+databricks/databricks-sdk-py,databricks/databricks-sdk-py,False,2026-12-23,library
+datacoves/dbt-coves,datacoves/dbt-coves,False,2026-12-23,practices
+DataCovey/nornweave,DataCovey/nornweave,False,2026-12-21,practices
+DataDog/datadog-agent,DataDog/datadog-agent,False,2026-12-28,practices
+DataDog/datadog-api-client-python,DataDog/datadog-api-client-python,False,2026-12-28,library
+DataDog/datadog-api-client-typescript,DataDog/datadog-api-client-typescript,False,2026-12-28,library
+DataDog/datadog-lambda-go,DataDog/datadog-lambda-go,False,2026-12-16,practices
+DataDog/datadog-lambda-python,DataDog/datadog-lambda-python,False,2026-12-28,practices tested
+DataDog/datadog-operator,DataDog/datadog-operator,False,2026-12-28,practices
+DataDog/datadogpy,DataDog/datadogpy,False,2026-12-16,library
+DataDog/dd-sdk-reactnative,DataDog/dd-sdk-reactnative,False,2026-12-28,practices
+DataDog/integrations-core,DataDog/integrations-core,False,2026-12-28,practices
+datahub-project/datahub,datahub-project/datahub,False,2026-12-28,practices
+datalogix/google-fonts-helper,datalogix/google-fonts-helper,False,2026-05-18,tested
+datamindedbe/dbt-polars,datamindedbe/dbt-polars,False,2026-12-23,tested
+DataSQRL/sqrl,DataSQRL/sqrl,False,2026-12-28,practices tested
+datastax/astra-db-java,datastax/astra-db-java,False,2026-12-09,practices
+datenoio/undatum,datenoio/undatum,False,2026-12-23,practices tried
+davidmoten/aws-lightweight-client-java,davidmoten/aws-lightweight-client-java,False,2026-12-14,practices
+daytonaio/daytona-provider-azure,daytona/legacy-daytona-provider-azure,False,2026-07-24,practices
+dbt-labs/metricflow,dbt-labs/metricflow,False,2026-12-28,practices
+dcostenco/prism-coder,dcostenco/prism-coder,False,2026-12-27,tested
+ddd-ts-kit/ddd-ts-kit,ddd-ts-kit/ddd-ts-kit,False,2026-12-28,practices
+debezium/debezium,debezium/debezium,False,2026-12-28,practices tested
+debpalash/OpenGTM,debpalash/OpenGTM,False,2026-12-25,tested
+decentralized-identity/ethr-did-resolver,decentralized-identity/ethr-did-resolver,False,2026-12-28,tested
+deckhouse/deckhouse-cli,deckhouse/deckhouse-cli,False,2026-12-28,practices
+deepflowio/deepflow,deepflowio/deepflow,False,2026-12-28,practices
+deepgram/deepgram-js-sdk,deepgram/deepgram-js-sdk,False,2026-12-17,library
+deepmind/xmanager,google-deepmind/xmanager,False,2026-12-15,tested
+deepseek-ai/deepseek-harness,deepseek-ai/deepseek-harness,False,2026-12-26,practices
+deepsense-ai/ragbits,deepsense-ai/ragbits,False,2026-12-28,practices
+deepset-ai/hayhooks,deepset-ai/hayhooks,False,2026-12-11,tested
+DefiLlama/defillama-sdk,DefiLlama/defillama-sdk,False,2026-12-21,tried
+definableai/definable.ai,definableai/definable.ai,False,2026-06-26,practices
+DEFRA/rod-licensing,DEFRA/rod-licensing,False,2026-12-28,practices
+delaneyj/toolbelt,delaneyj/toolbelt,False,2026-12-07,practices
+demisto/demisto-sdk,demisto/demisto-sdk,False,2026-12-28,practices
+dennys246/Maxim,dennys246/Maxim,False,2026-12-28,practices
+dentsusoken/iPLAss,dentsusoken/iPLAss,False,2026-12-28,practices
+depensee-dev/trackerkit,depensee-dev/trackerkit,False,2026-12-24,practices
+deshaw/jupyterlab-notify,deshaw/jupyterlab-notify,False,2026-09-09,practices
+desplega-ai/agent-swarm,desplega-ai/agent-swarm,False,2026-12-28,practices
+devfile/registry-support,devfile/registry-support,False,2026-12-27,practices
+devkade/pi-opentelemetry,devkade/pi-opentelemetry,False,2026-02-20,practices
+devopsfaith/krakend-cobra,krakend/krakend-cobra,False,2026-11-16,practices
+dgraph-io/dgraph,dgraph-io/dgraph,False,2026-12-19,practices tested
+dibo-software/diboot,dibo-software/diboot,False,2026-09-02,practices
+DiederikvandenB/apollo-link-sentry,DiederikvandenB/apollo-link-sentry,False,2026-12-23,tested
+digitalocean/godo,digitalocean/godo,False,2026-12-28,library
+digitalocean/langchain-gradient,digitalocean/langchain-gradient,False,2026-12-18,practices
+digitalocean/packer-plugin-digitalocean,digitalocean/packer-plugin-digitalocean,False,2026-10-15,practices
+digitalocean/pydo,digitalocean/pydo,False,2026-12-24,practices
+DigitalPebble/storm-crawler,apache/stormcrawler,False,2026-12-28,practices
+dimaskiddo/go-whatsapp-multidevice-gpt,dimaskiddo/go-whatsapp-multidevice-gpt,False,2026-04-08,practices
+dimensionalOS/edgetam-dimos,,not found,,practices
+dimetron/pi-go,dimetron/pi-go,False,2026-12-27,practices
+DinobaseHQ/dinobase,kappa90/dinobase,False,2026-07-06,practices
+directus/directus,directus/directus,False,2026-12-27,practices tried
+discordjs/discord.js,discordjs/discord.js,False,2026-12-25,library
+dj-stripe/dj-stripe,dj-stripe/dj-stripe,False,2026-12-07,tried
+dkpro/dkpro-core,dkpro/dkpro-core,False,2026-11-24,tried
+dmno-dev/dmno,dmno-dev/dmno,False,2026-11-27,practices
+dmno-dev/varlock,dmno-dev/varlock,False,2026-12-24,practices
+docker-java/docker-java,docker-java/docker-java,False,2026-12-28,library
+docker/buildx,docker/buildx,False,2026-12-23,practices
+docker/docker,moby/moby,False,2026-12-28,library
+docker/docker-py,docker/docker-py,False,2026-12-28,library
+docling-project/docling-jobkit,docling-project/docling-jobkit,False,2026-12-16,practices
+Dodaios/Dodaios,Dodaios/Dodaios,False,2026-12-28,practices
+dofusdude/api,dofusdude/doduapi,False,2026-12-12,practices
+dofusdude/doduapi,dofusdude/doduapi,False,2026-12-12,practices
+dokimos-io/dokimos,dokimos-dev/dokimos,False,2026-12-28,practices
+dolthub/driver,dolthub/driver,False,2026-12-26,practices
+dominodatalab/python-domino,dominodatalab/python-domino,False,2026-10-28,practices
+DonDebonair/slack-machine,DonDebonair/slack-machine,False,2026-12-21,tested
+dotflow-io/dotflow,dotflow-io/dotflow,False,2026-12-28,practices
+dougwithseismic/hogsend,dougwithseismic/hogsend,False,2026-12-10,practices
+Drakkar-Software/OctoBot,Drakkar-Software/OctoBot,False,2026-12-22,practices tested
+dream-horizon-org/pulse,dream-horizon-org/pulse,False,2026-06-12,practices
+drivendataorg/cloudpathlib,drivendataorg/cloudpathlib,False,2026-12-25,tested
+drizzle-team/drizzle-orm,drizzle-team/drizzle-orm,False,2026-12-28,practices
+dromara/dante-cloud,dromara/dante-cloud,False,2026-12-28,practices
+dromara/liteflow,dromara/liteflow,False,2026-11-07,practices
+dromara/x-file-storage,dromara/x-file-storage,False,2026-05-07,practices
+drpedapati/sciclaw,drpedapati/sciclaw,False,2026-11-17,practices
+druid-io/druid,apache/druid,False,2026-12-28,practices
+dtinth/vxbeamer,dtinth/vxbeamer,False,2026-12-17,practices
+Duke1616/ecmdb,Duke1616/ecmdb,False,2026-12-18,practices
+dulnan/nuxt-graphql-middleware,dulnan/nuxt-graphql-middleware,False,2026-12-04,practices
+duolabmeng6/go-efun,duolabmeng6/goefun,False,2026-12-27,tried
+duolabmeng6/goefun,duolabmeng6/goefun,False,2026-12-27,tried
+duracloud/duracloud,duracloud/duracloud,False,2026-06-01,practices
+dxos/dxos,dxos/dxos,False,2026-12-28,practices
+dymmond/lilya,dymmond/lilya,False,2026-12-28,practices
+dynamics365ninja/d365fo-mcp-server,dynamics365ninja/d365fo-mcp-server,False,2026-12-25,practices
+dynamiq-ai/dynamiq,dynamiq-ai/dynamiq,False,2026-12-28,practices
+dynamodb-toolbox/dynamodb-toolbox,dynamodb-toolbox/dynamodb-toolbox,False,2026-12-23,tested
+dyoshikawa/reviewprompt,dyoshikawa/reviewprompt,False,2026-12-28,practices
+dyoshikawa/rulesync,dyoshikawa/rulesync,False,2026-12-28,practices
+e27ai/stagehand,,not found,,practices
+e2b-dev/e2b,e2b-dev/E2B,False,2026-12-28,library
+e2b-dev/infra,e2b-dev/runtime,False,2026-12-28,tested
+earthobservations/wetterdienst,earthobservations/wetterdienst,False,2026-12-28,tried
+easonwang00/nativebot,easonwang00/NativeBot,False,2026-03-25,practices
+ebs-universe/fpv-gcc,ebs-universe/fpv-gcc,False,2026-02-16,tried
+echogarden-project/echogarden,echogarden-project/echogarden,False,2026-09-08,practices
+eclipse-apoapsis/ort-server,eclipse-apoapsis/ort-server,False,2026-12-28,practices
+eclipse-ee4j/ee4j,eclipse-ee4j/ee4j,False,2026-11-05,practices
+eclipse-store/store,eclipse-store/store,False,2026-12-16,practices
+eclipse/che,eclipse-che/che,False,2026-12-28,practices
+eclipse/jnosql-communication-driver,eclipse-jnosql/jnosql-databases,False,2026-12-23,practices tested
+eclipse/jnosql-databases,eclipse-jnosql/jnosql-databases,False,2026-12-23,practices tested
+eclipse/kapua,eclipse-kapua/kapua,False,2026-12-23,tested
+edgelesssys/privatemode-public,edgelesssys/privatemode-public,False,2026-12-24,practices
+edgenesis/shifu,Edgenesis/shifu,False,2026-12-21,practices
+edgestorejs/edgestore,edgestorejs/edgestore,False,2026-12-01,practices
+eegdash/EEGDash,eegdash/EEGDash,False,2026-12-26,practices
+effect-app/libs,effect-app/libs,False,2026-12-27,tried
+egor-tensin/cgitize,egor-tensin/cgitize,False,2026-12-25,practices
+ehsavoie/ai-testing,wildfly/wildfly-ai-feature-pack,False,2026-12-16,practices
+elastic/apm-agent-go,elastic/apm-agent-go,False,2026-12-12,practices
+elastic/apm-agent-nodejs,elastic/apm-agent-nodejs,False,2026-12-27,practices
+elastic/beats,elastic/beats,False,2026-12-28,tried
+elastic/elastic-package,elastic/elastic-package,False,2026-12-28,practices
+elastic/elasticsearch,elastic/elasticsearch,False,2026-12-28,library practices
+elastic/elasticsearch-java,elastic/elasticsearch-java,False,2026-12-21,library
+elastic/elasticsearch-js,elastic/elasticsearch-js,False,2026-12-28,library
+elastic/elasticsearch-js-mock,elastic/elasticsearch-js-mock,False,2026-07-15,tested
+elastic/elasticsearch-labs,elastic/elastic-labs,False,2026-12-22,practices
+elastic/elasticsearch-py,elastic/elasticsearch-py,False,2026-12-28,library
+elastic/fleet-server,elastic/fleet-server,False,2026-12-28,tested
+elastic/go-elasticsearch,elastic/go-elasticsearch,False,2026-12-12,library
+elbwalker/walkerOS,elbwalker/walkerOS,False,2026-12-22,practices tested
+element-plus/element-plus,element-plus/element-plus,False,2026-12-28,practices
+elevenlabs/elevenlabs-js,elevenlabs/elevenlabs-js,False,2026-12-23,library
+elevenlabs/elevenlabs-python,elevenlabs/elevenlabs-python,False,2026-12-28,library
+elifesciences/sciencebeam-parser,eLifePathways/sciencebeam-parser,False,2026-12-24,practices
+elizaos/eliza,elizaOS/eliza,False,2026-12-26,practices
+elliothux/open-compute,elliothux/open-compute,False,2026-12-27,practices
+elrondnetwork/elrond-go-sandbox,multiversx/mx-chain-go,False,2026-12-28,practices
+embeddings-benchmark/mteb,embeddings-benchmark/mteb,False,2026-12-28,practices
+embedpdf/embed-pdf-viewer,embedpdf/embed-pdf-viewer,False,2026-12-28,practices
+emissary-ingress/emissary,emissary-ingress/emissary,False,2026-12-23,practices
+Emurgo/yoroi,Emurgo/yoroi,False,2026-05-13,tried
+encode/httpx,encode/httpx,False,2026-11-26,library
+energywebfoundation/origin,energywebfoundation/origin,False,2026-12-22,practices
+enfiy/enfiy-code,enfiy/enfiy-code,False,2026-12-21,practices
+entando/entando-core,entando/entando-core,False,2026-07-28,practices
+envoyproxy/gateway,envoyproxy/gateway,False,2026-12-28,practices
+epam/Indigo,epam/Indigo,False,2026-12-28,practices
+epiblastai/homeobox,epiblastai/homeobox,False,2026-12-18,practices
+epinio/epinio,epinio/epinio,False,2026-12-22,tested
+episerver/content-js-sdk,episerver/content-js-sdk,False,2026-12-24,practices
+equinor/seismic-zfp,equinor/seismic-zfp,False,2026-11-17,tested
+erfanzar/Xerxes-Agents,erfanzar/Xerxes-Agents,False,2026-12-27,practices
+ericmedvet/jgea,ericmedvet/jgea,False,2026-12-14,practices
+ericwang915/ClawSoul,ericwang915/HerAndHim,False,2026-10-07,practices
+ericwang915/ValueClaw,ericwang915/ValueClaw,False,2026-04-05,practices
+Erriccc/osborn,Erriccc/osborn,False,2026-12-28,practices
+erudika/para-search-elasticsearch,Erudika/para-search-elasticsearch,False,2026-10-01,practices
+erupts/erupt,erupts/erupt,False,2026-12-24,practices
+esa/nanosat-mo-framework,esa/nanosat-mo-framework,False,2026-12-28,practices
+Esposter/Esposter,Esposter/Esposter,False,2026-12-28,tried
+et-do/myelin,et-do/myelin,False,2026-12-22,practices
+etairl/parallel-browser-mcp,etairl/parallel-browser-mcp,False,2026-09-10,practices
+ethereum-optimism/ethereum-optimism.github.io,ethereum-optimism/ethereum-optimism.github.io,False,2026-11-12,practices
+ethereum-optimism/op-geth,ethereum-optimism/op-geth,False,2026-11-20,practices tested
+ethereum-optimism/optimism,ethereum-optimism/optimism,False,2026-12-17,practices
+ethereumjs/ethereumjs-monorepo,ethereumjs/ethereumjs-monorepo,False,2026-12-23,tested
+ethers-io/ethers.js,ethers-io/ethers.js,False,2026-12-19,library
+ethlo/clackshack,ethlo/clackshack,False,2026-11-19,practices
+ethpandaops/xatu,ethpandaops/xatu,False,2026-12-28,tried
+etspaceman/kinesis4cats,etspaceman/kinesis4cats,False,2026-10-02,practices
+evalshift/evalshift-cli,evalshift/evalshift-cli,False,2026-12-18,practices
+evanp/activitypub-bot,evanp/activitypub-bot,False,2026-12-26,practices
+Eventual-Inc/Daft,Eventual-Inc/Daft,False,2026-12-09,practices
+ever-co/works,ever-co/works,False,2026-12-28,practices
+everyx/pi-extensions,everyx/pi-extensions,False,2026-12-28,practices
+evrone/go-service-template,evrone/go-clean-template,False,2026-12-28,practices
+exa-labs/exa-js,exa-labs/exa-js,False,2026-12-18,library
+exa-labs/exa-mcp-server,exa-labs/exa-mcp-server,False,2026-12-19,practices tested
+exactly/protocol,exactly/protocol,False,2026-11-27,tried
+ExpediaGroup/apiary-extensions,ExpediaGroup/apiary-extensions,False,2026-10-08,practices
+explore-de/rage4j,explore-de/rage4j,False,2026-09-16,practices
+expo/eas-cli,expo/eas-cli,False,2026-12-28,practices
+eyaltoledano/claude-task-master,eyaltoledano/claude-task-master,False,2026-12-15,tried
+fabiogouw/spark-aws-messaging,fabiogouw/spark-aws-messaging,False,2026-07-31,tested
+fabric8io/kubernetes-client,fabric8io/kubernetes-client,False,2026-12-21,library practices
+FailproofAI/failproofai,FailproofAI/failproofai,False,2026-12-28,practices
+fair-research/bdbag,fair-research/bdbag,False,2026-06-26,tested
+falcosecurity/build-service,falcosecurity/driverkit,False,2026-12-14,tested
+farcasterxyz/snap,farcasterxyz/snap,False,2026-12-23,practices
+farming-labs/farm.js,farming-labs/farm.js,False,2026-12-28,practices
+fastapi-users/fastapi-users,fastapi-users/fastapi-users,False,2026-11-18,tried
+fastapilabs/fastapi-cloud-cli,fastapilabs/fastapi-cloud-cli,False,2026-12-28,tested
+fastify/fastify-elasticsearch,fastify/fastify-elasticsearch,False,2026-12-27,practices
+fastify/session,fastify/session,False,2026-12-27,practices
+fastly/compute-js-opentelemetry,fastly/compute-js-opentelemetry,False,2026-05-12,practices
+feast-dev/feast,feast-dev/feast,False,2026-12-28,practices
+feathersjs/feathers-elasticsearch,feathersjs/feathers-elasticsearch,False,2026-01-13,tried
+fedify-dev/fedify,fedify-dev/fedify,False,2026-12-28,practices
+felleslosninger/efm-integrasjonspunkt,felleslosninger/efm-integrasjonspunkt,False,2026-12-25,practices
+FERAL-AI/FERAL-AI,FERAL-AI/FERAL-AI,False,2026-11-21,practices
+ff4j/ff4j,ff4j/ff4j,False,2026-12-28,tried
+FgForrest/evitaDB,FgForrest/evitaDB,False,2026-12-28,practices
+fgnt/meeteval,fgnt/meeteval,False,2026-10-14,practices
+FhenixProtocol/cofhesdk,FhenixProtocol/cofhesdk,False,2026-12-18,practices
+fiatconnect/fiatconnect-sdk,fiatconnect/fiatconnect-sdk,False,2026-12-28,practices
+filecoin-project/curio,filecoin-project/curio,False,2026-12-28,practices
+filecoin-project/go-lotus,filecoin-project/lotus,False,2026-12-25,practices
+filecoin-project/storetheindex,ipni/storetheindex,False,2026-12-28,practices
+FiloSottile/sunlight,FiloSottile/sunlight,False,2026-12-25,practices
+finos-fdx/finos-parent-pom,finos/finos-parent-pom,False,2026-12-28,practices
+finos/finos-parent-pom,finos/finos-parent-pom,False,2026-12-28,practices
+finos/spring-bot,finos/spring-bot,False,2026-10-09,practices
+firebase/extensions,firebase/extensions,False,2026-12-28,practices
+firebase/firebase-tools,firebase/firebase-tools,False,2026-12-28,practices
+firecrawl/firecrawl,firecrawl/firecrawl,False,2026-12-28,library
+fivenet-app/fivenet,fivenet-app/fivenet,False,2026-12-28,practices
+fivetran/great_expectations,fivetran/great_expectations,False,2026-12-23,practices tried
+fizzgate/fizz-gateway-community,fizzgate/fizz-gateway-node,False,2026-07-02,practices tried
+flanksource/incident-commander,flanksource/mission-control,False,2026-12-28,practices
+fleaktech/zephflow-core,fleaktech/zephflow-core,False,2026-12-28,practices tested
+fleet-sdk/fleet,fleet-sdk/fleet,False,2026-12-24,practices
+flexprice/flexprice,flexprice/flexprice,False,2026-12-28,practices
+flipkart-incubator/varadhi,flipkart-incubator/varadhi,False,2026-11-03,practices
+flipped-aurora/gin-vue-admin,flipped-aurora/gin-vue-admin,False,2026-12-28,practices
+flipt-io/flipt,flipt-io/flipt,False,2026-12-28,practices
+floci-io/testcontainers-floci,floci-io/testcontainers-floci,False,2026-12-27,practices tested
+floci-io/testcontainers-floci-python,floci-io/testcontainers-floci-python,False,2026-12-28,practices
+flowable/flowable-engine,flowable/flowable-engine,False,2026-12-28,tried
+fluffypony/mcp-code-indexer,fluffypony/mcp-code-indexer,False,2026-02-04,practices tried
+fluxcd/flux2,fluxcd/flux2,False,2026-12-21,practices
+fluxcd/go-git-providers,fluxcd/go-git-providers,False,2026-11-18,tested
+fluxcd/notification-controller,fluxcd/notification-controller,False,2026-12-21,practices
+fluxcd/terraform-provider-flux,fluxcd/terraform-provider-flux,False,2026-12-10,practices
+fluxerjs/core,fluxerjs/core,False,2026-12-13,tried
+flyteorg/flytekit,flyteorg/flytekit,False,2026-12-10,practices
+flyway/flyway,flyway/flyway,False,2026-12-16,practices
+fm-17/poglink,FM-17/poglink,False,2026-11-13,practices
+foo-software/lighthouse-check,foo-software/lighthouse-check,False,2026-06-23,practices
+footprintjs/agentfootprint,footprintjs/agentfootprint,False,2026-12-28,practices
+ForbesLindesay/atdatabases,ForbesLindesay/atdatabases,False,2026-12-17,tried
+forcedotcom/acu-pack,forcedotcom/acu-pack,False,2026-06-02,practices
+forinda/kick-js,forinda/kick-js,False,2026-12-28,practices
+FormidableLabs/urql,urql-graphql/urql,False,2026-12-22,tried
+formula-code/fc-eval,formula-code/fc-eval,False,2026-05-13,practices
+Fortnite-API/py-wrapper,Fortnite-API/py-wrapper,False,2026-09-18,tested
+foxcpp/maddy,foxcpp/maddy,False,2026-12-28,practices
+frankframework/frankframework,frankframework/frankframework,False,2026-12-28,practices
+freelensapp/freelens,freelensapp/freelens,False,2026-12-28,tried
+freenowtech/sauron,freenowtech/sauron,False,2026-08-21,practices tested
+freva-org/freva-admin,freva-org/freva-admin,False,2026-12-27,practices
+frioux/leatherman,frioux/leatherman,False,2026-12-21,tried
+fsouza/go-dockerclient,fsouza/go-dockerclient,False,2026-12-12,library
+fsspec/adlfs,fsspec/adlfs,False,2026-11-25,tried
+fsspec/gcsfs,fsspec/gcsfs,False,2026-12-27,library
+fujiwara/apprun-cli,fujiwara/apprun-cli,False,2026-12-01,practices
+fuma-nama/fumadb,fuma-nama/fumadb,False,2026-12-10,practices
+fuma-nama/fumadocs,fuma-nama/fumadocs,False,2026-12-28,practices
+fuma-nama/vuesho,fuma-nama/vuesho,False,2026-12-26,practices
+fusedio/udfs,fusedio/udfs,False,2026-12-23,practices
+future-agi/traceAI,future-agi/traceAI,False,2026-12-26,practices
+future-architect/vuls,future-architect/vuls,False,2026-12-28,tested
+fvaleye/tracarbon,fvaleye/tracarbon,False,2026-12-23,practices
+fvilers/nestjs-algolia,fvilers/nestjs-algolia,False,2026-12-16,practices
+gabe565/cloudflare-ddns,gabe565/cloudflare-ddns,False,2026-12-19,practices
+gabe565/domain-expiration-notifier,gabe565/domain-watch,False,2026-12-28,tested
+gabrie30/ghorg,gabrie30/ghorg,False,2026-12-27,tested
+gadget-inc/js-clients,gadget-inc/js-clients,False,2026-12-19,practices
+gagoar/github-app-installation-token,gagoar/github-app-installation-token,False,2026-12-18,practices
+gaia-agent/gaia-agent,gaia-agent/gaia-agent,False,2026-04-07,practices
+galaxyproject/galaxy,galaxyproject/galaxy,False,2026-12-28,practices
+gardener/etcd-backup-restore,gardener/etcd-backup-restore,False,2026-12-28,practices
+gardener/external-dns-management,gardener/external-dns-management,False,2026-12-28,tested
+gardener/gardener,gardener/gardener,False,2026-12-28,practices
+gardener/gardener-extension-provider-aws,gardener/gardener-extension-provider-aws,False,2026-12-28,tested
+gardener/gardener-extension-provider-azure,gardener/gardener-extension-provider-azure,False,2026-12-28,practices
+gatsbyjs/gatsby,gatsbyjs/gatsby,False,2026-12-27,practices
+gbicou/nuxt-urql,gbicou/nuxt-urql,False,2026-12-27,tried
+gcpaas/DataRoom,gcpaas/DataRoom,False,2026-12-27,practices
+gcpaas/dataset,gcpaas/dataset,False,2026-08-06,practices
+gee-community/geemap,gee-community/geemap,False,2026-12-22,practices
+geekan/MetaGPT,FoundationAgents/MetaGPT,False,2026-01-21,practices
+Geetur/Notery,Geetur/Notery,False,2026-12-23,practices
+GeLi2001/shopify-mcp,GeLi2001/shopify-mcp,False,2026-04-05,practices
+gematik/app-Tiger,gematik/app-Tiger,False,2026-11-24,practices
+gematik/erp-e2e-testsuite,gematik/erp-e2e-testsuite,False,2026-12-02,practices
+gematik/ref-GemLibPki,gematik/ref-GemLibPki,False,2026-10-14,practices
+gematik/ref-idp-server,gematik/ref-idp-server,False,2026-12-02,practices
+gemini-hlsw/lucuma-odb,gemini-hlsw/lucuma-odb,False,2026-12-28,practices
+General-Sequences/sequence-ai,General-Sequences/sequence-ai,False,2026-12-28,practices
+GeneralBots/BotServer,generalbots/generalbots,False,2026-12-28,practices
+generative-computing/mellea,generative-computing/mellea,False,2026-12-17,practices
+genjidb/genji,chaisql/chai,False,2026-12-12,practices
+genlayerlabs/genlayer-py,genlayerlabs/genlayer-py,False,2026-12-14,practices
+george012/gtbox,george012/gtbox,False,2026-11-03,practices
+getamis/sirius,getamis/sirius,False,2026-12-08,practices
+getpaykit/paykit,getpaykit/paykit,False,2026-09-27,tested
+getporter/porter,getporter/porter,False,2026-12-27,practices
+getsentry/sentry,getsentry/sentry,False,2026-12-28,practices
+getsentry/sentry-go,getsentry/sentry-go,False,2026-12-23,library
+getsentry/sentry-java,getsentry/sentry-java,False,2026-12-28,library
+getsentry/sentry-javascript,getsentry/sentry-javascript,False,2026-12-28,library practices tried
+getsentry/sentry-python,getsentry/sentry-python,False,2026-12-28,library practices tested
+getsentry/warden,getsentry/warden,False,2026-12-23,practices
+getsolus/ferryd,getsolus/ferryd,False,2026-12-14,practices
+getsops/sops,getsops/sops,False,2026-12-28,tested
+GetStream/Vision-Agents,GetStream/Agents,False,2026-12-28,practices
+getzep/graphiti,getzep/graphiti,False,2026-12-28,practices
+ghga-de/ghga,ghga-de/ghga,False,2026-12-28,practices
+github.com/eclipse-xpanse,,not found,,practices
+gitlab4j/gitlab4j-api,gitlab4j/gitlab4j-api,False,2026-10-04,library
+glassflow/glassflow-python-sdk,glassflow/glassflow-python-sdk,False,2026-06-23,practices
+glassflow/tares,glassflow/tares,False,2026-12-28,practices
+glawson6/jaiclaw,glawson6/jaiclaw,False,2026-12-26,practices
+gnolang/gno,gnolang/gno,False,2026-12-28,practices
+go-acme/lego,go-acme/lego,False,2026-12-28,practices tested
+go-chassis/go-chassis,go-chassis/go-chassis,False,2026-08-24,practices
+go-eagle/eagle,go-eagle/eagle,False,2026-04-22,practices
+go-gitea/gitea,go-gitea/gitea,False,2026-12-28,tried
+go-kratos/kratos,go-kratos/kratos,False,2026-12-27,practices
+go-leo/leo,soyacen/goose,False,2026-09-18,practices
+go-resty/resty,go-resty/resty,False,2026-11-15,library
+go-sigma/sigma,go-sigma/sigma,False,2026-12-27,practices
+Go-SIP/conprof,parca-dev/parca,False,2026-12-28,practices
+go-skynet/llama-cli,mudler/LocalAI,False,2026-12-28,practices
+go-spatial/tegola,go-spatial/tegola,False,2026-12-24,tested
+go-sphere/sphere,go-sphere/sphere,False,2026-12-28,practices
+go-telegram/bot,go-telegram/bot,False,2026-12-28,library
+go-tribe/gotribe-admin,Go-Tribe/gotribe-admin,False,2026-04-20,practices
+go.opentelemetry.io/contrib,,not found,,practices
+gojargo/jargo,gojargo/jargo,False,2026-12-28,practices
+golang-migrate/migrate,golang-migrate/migrate,False,2026-12-21,practices
+golang-templates/basic,golang-templates/seed,False,2026-12-23,practices
+golangua/telegram-butler,GolangUA/telegram-butler,False,2026-12-21,practices
+goldstack/goldstack,goldstack/goldstack,False,2026-12-26,practices
+Goldziher/ai-rulez,Goldziher/ai-rulez,False,2026-12-28,practices
+gollem-dev/gollem,gollem-dev/gollem,False,2026-12-17,tested
+gomodule/redigo,gomodule/redigo,False,2025-11-02,library
+gomodules/dns,gomodules/dns,False,2026-09-02,practices
+gomodules/notify,gomodules/notify,False,2026-10-10,practices
+good-lly/s3mini,good-lly/s3mini,False,2026-10-15,practices
+goodrain/rainbond-operator,goodrain/rainbond-operator,False,2026-12-15,practices
+google-deepmind/concordia,google-deepmind/concordia,False,2026-12-22,tested
+google-deepmind/gbench,google-deepmind/gbench,False,2026-12-27,practices
+google-research/text-to-text-transfer-transformer,google-research/text-to-text-transfer-transformer,False,2026-10-12,tried
+google/adk-java,google/adk-java,False,2026-12-28,tested
+google/adk-js,google/adk-js,False,2026-12-26,practices tried
+google/adk-kotlin,google/adk-kotlin,False,2026-12-28,practices
+google/adk-python,google/adk-python,False,2026-12-28,practices tested
+google/ax,google/ax,False,2026-12-28,practices
+google/clasp,google/clasp,False,2026-12-17,practices
+google/data-transfer-project,dtinit/data-transfer-project,False,2026-12-18,practices
+google/generative-ai-js,google-gemini/deprecated-generative-ai-js,True,2025-12-02,library
+google/generative-ai-python,google-gemini/deprecated-generative-ai-python,True,2025-12-16,library
+google/go-containerregistry,google/go-containerregistry,False,2026-12-23,library
+google/go-github,google/go-github,False,2026-12-28,library
+google/tunix,google/tunix,False,2026-12-28,practices
+googleapis/go-genai,googleapis/go-genai,False,2026-12-23,library
+googleapis/google-api-go-client,googleapis/google-api-go-client,False,2026-12-28,library
+googleapis/google-api-nodejs-client,googleapis/google-api-nodejs-client,False,2026-12-28,library
+googleapis/google-api-python-client,googleapis/google-api-python-client,False,2026-12-22,library
+googleapis/google-cloud-go,googleapis/google-cloud-go,False,2026-12-28,library
+googleapis/google-cloud-java,googleapis/google-cloud-java,False,2026-12-28,library practices
+googleapis/google-cloud-node,googleapis/google-cloud-node,False,2026-12-28,library
+googleapis/google-cloud-python,googleapis/google-cloud-python,False,2026-12-28,library
+googleapis/google-http-java-client,googleapis/google-http-java-client,False,2026-12-10,library
+googleapis/java-genai,googleapis/java-genai,False,2026-12-23,library
+googleapis/js-genai,googleapis/js-genai,False,2026-12-23,library
+googleapis/python-genai,googleapis/python-genai,False,2026-12-23,library
+googleapis/repo-automation-bots,googleapis/repo-automation-bots,False,2026-12-21,practices
+GoogleChromeLabs/webmcp-tools,GoogleChromeLabs/webmcp-tools,False,2026-12-28,tested
+GoogleCloudDataproc/flink-bigquery-connector,GoogleCloudDataproc/flink-bigquery-connector,False,2026-12-04,practices
+GoogleCloudPlatform/appengine-java-standard,GoogleCloudPlatform/appengine-java-standard,False,2026-12-25,practices
+GoogleCloudPlatform/cloud-build-notifiers,GoogleCloudPlatform/cloud-build-notifiers,False,2026-12-01,practices tried
+GoogleCloudPlatform/cloud-foundation-toolkit,GoogleCloudPlatform/cloud-foundation-toolkit,False,2026-12-24,practices
+GoogleCloudPlatform/spring-cloud-gcp,GoogleCloudPlatform/spring-cloud-gcp,False,2026-12-21,practices
+gophercloud/gophercloud,gophercloud/gophercloud,False,2026-12-28,library
+goplus/builder,goplus/builder,False,2026-12-28,tested
+goreleaser/goreleaser,goreleaser/goreleaser,False,2026-12-27,practices
+gpwork4u/a-piece-of-shit,gpwork4u/a-piece-of-shit,False,2026-03-16,practices
+gradio-app/gradio,gradio-app/gradio,False,2026-12-28,library tested
+grafana/alloy,grafana/alloy,False,2026-12-28,practices
+grafana/dashboard-linter,grafana/dashboard-linter,False,2026-12-28,practices
+grafana/grafana-app-sdk,grafana/grafana-app-sdk,False,2026-12-28,tested
+grafana/grafana-llm-app,grafana/grafana-llm-app,False,2026-12-28,practices
+grafana/tanka,grafana/tanka,False,2026-12-28,tested
+graffle-js/graffle,graffle-js/graffle,False,2026-05-11,library
+graphene-data/graphene,graphene-data/graphene,False,2026-11-16,practices tried
+graphprotocol/contracts,graphprotocol/contracts,False,2026-12-26,practices tried
+Graylog2/graylog2-server,Graylog2/graylog2-server,False,2026-12-28,own_code practices tested
+great-expectations/great_expectations,fivetran/great_expectations,False,2026-12-23,practices tried
+greenpau/caddy-security,greenpau/caddy-security,False,2026-12-01,practices
+griptape-ai/griptape,griptape-ai/griptape,False,2026-12-17,practices tried
+grishinsana/goftx,grishinsana/goftx,False,2026-03-25,practices
+grokify/videoascode,grokify/videoascode,False,2026-12-21,practices
+gronxb/hot-updater,gronxb/hot-updater,False,2026-12-24,practices tried
+groq/groq-python,groq/groq-python,False,2026-09-04,library
+groq/groq-typescript,groq/groq-typescript,False,2026-10-12,library
+growilabs/growi-mcp-server,growilabs/growi-mcp-server,False,2026-12-02,practices
+grucloud/grucloud,grucloud/grucloud,False,2026-12-27,tried
+gruntwork-io/aws-nuke,gruntwork-io/cloud-nuke,False,2026-12-21,practices
+gruntwork-io/gruntwork-cli,gruntwork-io/go-commons,False,2026-12-22,practices
+gruntwork-io/terratest,gruntwork-io/terratest,False,2026-12-28,practices
+guacsec/guac,guacsec/guac,False,2026-12-28,tried
+hackers365/xiaozhi-esp32-server-golang,hackers365/xiaozhi-esp32-server-golang,False,2026-12-28,practices
+hackmdio/y-socketio-redis,hackmdio/y-socketio-redis,False,2026-12-04,practices
+haesleinhuepf/git-bob,haesleinhuepf/git-bob,False,2026-05-30,tested
+hairyhenderson/gomplate,hairyhenderson/gomplate,False,2026-12-28,tested
+Hakky54/ayza,Hakky54/ayza,False,2026-12-28,tried
+Hakky54/sslcontext-kickstart,Hakky54/ayza,False,2026-12-28,practices tried
+Handshake-AI-Research/gandalf-the-grader,Handshake-AI-Research/gandalf-the-grader,False,2026-11-30,practices
+hanzoai/iam,hanzoai/iam,False,2026-12-28,practices
+hanzoai/ide,hanzoai/ide,False,2026-12-17,practices
+hapifhir/hapi-fhir,hapifhir/hapi-fhir,False,2026-12-22,library tested
+hapijs/wreck,hapijs/wreck,False,2026-12-21,library
+happydomain/happydomain,happyDomain/happydomain,False,2026-12-28,practices
+harlan-zw/nuxt-link-checker,harlan-zw/nuxt-link-checker,False,2026-12-28,practices
+harlan-zw/nuxt-skew-protection,harlan-zw/nuxt-skew-protection,False,2026-12-22,practices
+harmony-one/go-sdk,harmony-one/go-sdk,False,2026-09-04,tried
+hashicorp-services/tfm,hashicorp-services/tfm,False,2026-12-21,practices
+hashicorp/aws-sdk-go-base,hashicorp/aws-sdk-go-base,False,2026-12-25,practices
+hashicorp/consul,hashicorp/consul,False,2026-12-28,library
+hashicorp/consul-k8s,hashicorp/consul-k8s,False,2026-12-28,practices tried
+hashicorp/go-discover,hashicorp/go-discover,False,2026-12-27,practices
+hashicorp/go-retryablehttp,hashicorp/go-retryablehttp,False,2026-11-16,library
+hashicorp/go-tfe,hashicorp/go-tfe,False,2026-12-28,library
+hashicorp/nomad,hashicorp/nomad,False,2026-12-16,practices tested
+hashicorp/packer-plugin-digitalocean,digitalocean/packer-plugin-digitalocean,False,2026-10-15,practices
+hashicorp/packer-plugin-hcloud,hetznercloud/packer-plugin-hcloud,False,2026-12-22,practices
+hashicorp/packer-plugin-outscale,outscale/packer-plugin-outscale,False,2026-12-27,practices
+hashicorp/packer-plugin-qemu,hashicorp/packer-plugin-qemu,False,2026-11-26,practices
+hashicorp/packer-plugin-sdk,hashicorp/packer-plugin-sdk,False,2026-12-16,practices
+hashicorp/packer-plugin-virtualbox,hashicorp/packer-plugin-virtualbox,False,2026-12-21,practices
+hashicorp/packer-plugin-vsphere,vmware/packer-plugin-vsphere,False,2026-12-28,practices
+hashicorp/terraform,hashicorp/terraform,False,2026-12-23,practices
+hashicorp/terraform-cloud-operator,hashicorp/hcp-terraform-operator,False,2026-12-04,practices
+hashicorp/vault,hashicorp/vault,False,2026-12-21,library practices
+hashicorp/vault-plugin-auth-gcp,hashicorp/vault-plugin-auth-gcp,False,2026-12-09,tested
+hashicorp/vault-plugin-auth-kerberos,hashicorp/vault-plugin-auth-kerberos,False,2026-12-17,practices
+hashicorp/vault-plugin-auth-oci,hashicorp/vault-plugin-auth-oci,False,2026-12-07,tried
+hashicorp/vault-plugin-secrets-azure,hashicorp/vault-plugin-secrets-azure,False,2026-12-11,practices
+hassancs91/SimplerLLM,hassancs91/SimplerLLM,False,2026-08-18,practices
+hasura/go-graphql-client,hasura/go-graphql-client,False,2026-12-21,library
+hatchet-dev/hatchet-embedded,hatchet-dev/hatchet-embedded,False,2026-12-28,practices
+haydenbleasel/blume,haydenbleasel/blume,False,2026-12-19,practices
+hazelcast/hazelcast,hazelcast/hazelcast,False,2026-12-28,practices
+HDFGroup/hsds,HDFGroup/hsds,False,2026-12-21,practices tested
+helixml/helix,helixml/helix,False,2026-12-26,practices
+helmfile/vals,helmfile/vals,False,2026-12-28,tested
+henrywhitaker3/Speedtest-Tracker,henrywhitaker3/Speedtest-Tracker,False,2026-12-28,practices
+heptio/velero,velero-io/velero,False,2026-12-28,practices
+hetznercloud/cli,hetznercloud/cli,False,2026-12-27,own_code tested
+hetznercloud/hcloud-go,hetznercloud/hcloud-go,False,2026-12-21,library
+hetznercloud/packer-plugin-hcloud,hetznercloud/packer-plugin-hcloud,False,2026-12-22,practices
+hexlabsio/dynamo-ts,hexlabsio/dynamo-ts,False,2026-11-28,tried
+highlight/highlight,highlight/highlight,False,2026-12-10,practices
+hive-intel/hive-sdk,hive-intel/hive-sdk,False,2026-12-03,practices
+hobbyquaker/she,hobbyquaker/she,False,2026-12-26,practices
+holukas/diive,holukas/diive,False,2026-12-26,practices
+HomenShum/nodebench-ai,HomenShum/NodeBenchAI,False,2026-12-23,practices
+hoophq/hoop,hoophq/hoop,False,2026-12-25,practices
+hpcc-systems/MAF,hpcc-systems/MAF,False,2026-12-10,practices
+Hsn723/ct-monitor,Hsn723/ct-monitor,False,2026-12-28,practices
+http4s/http4s,http4s/http4s,False,2026-12-23,practices
+httplib2/httplib2,httplib2/httplib2,False,2026-12-27,library
+htunn/offsec-ai,Htunn/offensive-ai,False,2026-10-10,practices
+huaweicloud/huaweicloud-sdk-java-obs,huaweicloud/huaweicloud-sdk-java-obs,False,2026-10-10,library
+huaweicloud/Sermant,sermant-io/Sermant,False,2026-02-06,practices
+hub4j/github-api,hub4j/github-api,False,2026-12-27,library
+HubSpot/Horizon,HubSpot/Horizon,False,2026-11-04,practices
+HubSpot/hubspot-api-nodejs,HubSpot/hubspot-api-nodejs,False,2026-11-02,library
+HubSpot/hubspot-api-python,HubSpot/hubspot-api-python,False,2026-11-02,library
+huggingface/datasets,huggingface/datasets,False,2026-12-23,practices
+huggingface/doc-builder,huggingface/doc-builder,False,2026-12-28,practices
+huggingface/huggingface_hub,huggingface/huggingface_hub,False,2026-12-28,library tested
+HuiDBK/py-tools,HuiDBK/py-tools,False,2026-11-29,practices
+humanbound/humanbound,humanbound/humanbound,False,2026-12-24,practices
+HumanSignal/label-studio,HumanSignal/label-studio,False,2026-12-28,practices tried
+hurtener/penguiflow,hurtener/penguiflow,False,2026-12-07,tested
+hussein-awala/async-batcher,hussein-awala/async-batcher,False,2026-12-26,practices
+hussein-awala/spark-on-k8s,hussein-awala/spark-on-k8s,False,2026-12-27,tested tried
+hustcc/mcp-echarts,hustcc/mcp-echarts,False,2026-08-27,practices
+hvac/hvac,hvac/hvac,False,2026-01-06,library
+hwchase17/langchain,langchain-ai/langchain,False,2026-12-28,tried
+hwchase17/langchainjs,langchain-ai/langchainjs,False,2026-12-27,tried
+HY-ZhengWei/hy.common.xjava,HY-ZhengWei/hy.common.XJava,False,2026-12-05,practices
+hypequery/hypequery,hypequery/hypequery,False,2026-12-28,tested
+hyper-light/hyperscale,hyper-light/hyperscale,False,2026-10-16,practices
+hypercube1024/firefly,hypercube1024/firefly,False,2026-03-01,practices
+hyperledger/fabric-x-committer,Chaguar/committer,False,2026-12-28,practices
+i-am-bee/beeai-framework,i-am-bee/beeai-framework,False,2026-12-28,tested
+IABTechLab/uid2-shared,IABTechLab/uid2-shared,False,2026-12-21,practices
+ibis-project/ibis,ibis-project/ibis,False,2026-12-28,tested
+ibissource/iaf,frankframework/frankframework,False,2026-12-28,practices
+ibm-telemetry/telemetry-js,ibm-telemetry/telemetry-js,False,2026-12-28,practices
+ibm/mcp-composer,,not found,,practices
+ice-blockchain/wintr,ice-blockchain/wintr,False,2026-06-23,tried
+icereed/paperless-gpt,icereed/paperless-gpt,False,2026-12-26,practices
+ICIJ/extract,ICIJ/extract,False,2026-12-23,practices
+ictnlp/flexrag,ictnlp/FlexRAG,False,2026-08-31,own_code tested
+idtlab/AIDRIN,idtlab/AIDRIN,False,2026-12-23,practices
+Idun-Group/idun-agent-platform,Idun-Group/idun-agent-platform,False,2026-12-22,tried
+ifixai-ai/iFixAi,ifixai-ai/iFixAi,False,2026-12-24,practices
+ignoxx/caloriemate,ignoxx/caloriemate,False,2026-06-10,practices
+iineva/ipa-server,iineva/ipa-server,False,2026-04-08,practices tried
+iip-ecosphere/platform,iip-ecosphere/platform,False,2026-12-18,practices
+ikasanEIP/ikasan,ikasanEIP/ikasan,False,2026-12-28,practices
+ikollipara/django-meili,ikollipara/django-meili,False,2026-12-16,practices
+illa-family/builder-backend,illacloud/builder-backend,False,2026-05-08,tried
+imixs/imixs-microservice,imixs/imixs-microservice,False,2026-11-13,practices
+imixs/imixs-office-workflow,imixs/imixs-office-workflow,False,2026-12-22,practices
+immobiliare/inca,immobiliare/inca,False,2026-04-07,practices
+imroc/req,imroc/req,False,2026-09-11,library
+infinispan/infinispan,infinispan/infinispan,False,2026-12-23,practices
+infinitelambda/diqu,infinitelambda/diqu,False,2026-03-30,practices
+infinitelambda/dq-tools-cli,infinitelambda/diqu,False,2026-03-30,practices
+infiniticio/infinitic,infiniticio/infinitic,False,2026-04-27,practices
+influxdata/flux,influxdata/flux,False,2026-12-14,practices
+influxdata/influxdb-client-java,influxdata/influxdb-client-java,False,2026-11-26,library practices
+influxdata/influxdb-client-python,influxdata/influxdb-client-python,False,2026-12-04,library
+influxdb/telegraf,influxdata/telegraf,False,2026-12-21,practices
+IngloriousCoderz/inglorious-forge,IngloriousCoderz/inglorious-forge,False,2026-12-28,practices
+inlets/inlets-operator,inlets/inlets-operator,False,2026-10-23,practices
+inngest/inngest-cli,inngest/inngest,False,2026-12-28,practices
+inngest/inngest-js,inngest/inngest-js,False,2026-12-28,library
+innogames/slack-bot,innogames/slack-bot,False,2026-12-23,tested
+Insight-Services-APAC/ingenious,Insight-Services-APAC/ingenious,False,2026-01-13,tried
+insitro/redun,insitro/redun,False,2026-12-12,practices
+instana/nodejs,instana/nodejs,False,2026-12-28,practices
+intelliswarm-ai/swarm-ai,intelliswarm-ai/swarm-ai,False,2026-11-28,practices
+Intense-Visions/harness-engineering,Intense-Visions/harness-engineering,False,2026-12-28,tested
+intentius/choudoufu,INTENTIUS/choudoufu,False,2026-12-26,practices
+Internet2/grouper,Internet2/grouper,False,2026-12-28,practices
+Intersmash/intersmash,Intersmash/intersmash,False,2026-12-23,practices
+iohao/ioGame,iohao/ioGame,False,2026-12-14,practices
+ionelmc/pytest-benchmark,ionelmc/pytest-benchmark,False,2026-11-01,practices
+iota-uz/iota-sdk,iota-uz/iota-sdk,False,2026-12-27,practices
+iotexproject/iotex-core,iotexproject/iotex-core,False,2026-12-28,tried
+irods/irods_capability_automated_ingest,irods/irods_capability_automated_ingest,False,2026-11-30,practices
+irori-ab/claim-check-interceptors,irori-ab/claim-check-interceptors,False,2026-11-09,practices
+isaacharrisholt/supawright,isaacharrisholt/supawright,False,2026-08-20,practices
+isorun/sdk,isorun/sdk,False,2026-12-23,practices
+isovalent/instruqt-go,isovalent/instruqt-go,False,2026-12-23,practices
+iteam-software/gatsby-source-sharepoint-online,iteam-software/gatsby-source-sharepoint-online,False,2026-06-09,practices
+itpropro/nuxt-oidc-auth,itpropro/nuxt-oidc-auth,False,2026-12-28,practices
+j178/chatgpt,j178/chatgpt,False,2026-08-29,practices
+j5ik2o/docker-controller-scala,j5ik2o/docker-controller-scala,False,2026-11-12,practices
+j5ik2o/event-store-adapter-java,j5ik2o/event-store-adapter-java,False,2026-12-16,practices
+jagreehal/autotel,jagreehal/autotel,False,2026-12-28,practices
+jahongir2007/auth-verify,Jahongir2007/auth-verify,False,2026-10-31,practices
+jainal09/envdrift,jainal09/envdrift,False,2026-12-28,practices
+jamesoff/simplemonitor,jamesoff/simplemonitor,False,2026-12-23,practices
+Jason8080/tools,Jason8080/tools,False,2026-09-24,practices
+javaito/HolandaCatalinaFw,javaito/HolandaCatalinaFw,False,2026-07-23,practices
+javen205/IJPay,Javen205/IJPay,False,2026-11-12,practices
+jazzband/django-payments,jazzband/django-payments,False,2026-12-21,tested
+jboss/jboss-parent-pom,jboss/jboss-parent-pom,False,2026-12-28,practices
+jchanghong/kotlin-backend-tool-library,jchanghong/kotlin-backend-tool-library,False,2026-08-15,tried
+jdalrymple/gitbeaker,jdalrymple/gitbeaker,False,2026-12-27,library
+jeap-admin-ch/jeap-spring-boot-starters,jeap-admin-ch/jeap-spring-boot-starters,False,2026-12-27,practices
+jeff-zucker/FediPod,jeff-zucker/FediPod,False,2026-12-28,practices
+Jeffail/benthos,redpanda-data/connect,False,2026-12-28,practices
+jenkins-x-plugins/jx-preview,jenkins-x-plugins/jx-preview,False,2026-12-22,practices
+jenkins-x-plugins/jx-secret,jenkins-x-plugins/jx-secret,False,2026-11-14,practices
+jenkins-x/jx-gitops,jenkins-x-plugins/jx-gitops,False,2026-12-23,practices
+jenkins-x/jx-pipelines-visualizer,jenkins-x/jx-pipelines-visualizer,False,2026-12-13,practices
+jersey/jersey,jersey/jersey,True,2021-01-26,library
+jertel/elastalert2,jertel/elastalert2,False,2026-12-27,practices tested
+JetBrains/koog,JetBrains/koog,False,2026-12-23,practices
+JetBrains/tracy,JetBrains/tracy,False,2026-06-01,practices
+jetlinks/jetlinks,jetlinks/jetlinks,False,2026-12-11,practices
+jetty/jetty.project,jetty/jetty.project,False,2026-12-28,library
+jfrog/froggit-go,jfrog/froggit-go,False,2026-12-12,practices
+jfrog/jfrog-cli-security,jfrog/jfrog-cli-security,False,2026-12-28,practices
+jiayaoqijia/altcode,jiayaoqijia/altcode,False,2026-06-03,practices
+jieliu2000/anyi,jieliu2000/anyi,False,2026-03-10,tested
+jittering/traefik-kop,jittering/traefik-kop,False,2026-12-12,practices
+jodavimehran/code-tracker,jodavimehran/code-tracker,False,2026-12-28,practices tried
+jogold/cloudstructs,jogold/cloudstructs,False,2026-12-28,practices
+johannesboyne/gofakes3,johannesboyne/gofakes3,False,2026-12-01,practices
+johannschopplich/nuxt-kql,johannschopplich/nuxt-kirby,False,2026-12-20,tried
+johnnichev/selectools,johnnichev/selectools,False,2026-11-02,practices
+jooby-project/jooby,jooby-project/jooby,False,2026-12-28,practices
+jordan-gibbs/hyperresearch,jordan-gibbs/hyperresearch,False,2026-12-08,practices
+jqdi/easy-login,jqdi/easy-login,False,2026-12-28,practices
+jqdi/file-storage,jqdi/file-storage,False,2026-09-03,practices
+jreleaser/jreleaser,jreleaser/jreleaser,False,2026-12-28,practices
+jschneier/django-storages,jschneier/django-storages,False,2026-12-26,tried
+jsforce/jsforce,jsforce/jsforce,False,2026-12-17,library
+Ju-Yi-AI-Lab/leonai,OpenDCAI/Mycel,False,2026-06-25,tested
+juicedata/juicefs,juicedata/juicefs,False,2026-12-28,practices
+jumpserver/koko,jumpserver/koko,False,2026-12-28,practices
+JungDev/django-telegrambot,JungDev/django-telegrambot,False,2026-01-22,tried
+junnjiee/pi-exa,junnjiee/pi-exa,False,2026-07-17,practices
+jupyter-naas/abi,jupyter-naas/abi,False,2026-12-28,practices
+jupyter-server/gateway_provisioners,jupyter-server/gateway_provisioners,False,2026-12-02,tried
+jurgen-kluft/go-home,jurgen-kluft/go-home,False,2026-11-10,practices
+juspay/neurolink,juspay/neurolink,False,2026-12-28,practices
+JustinBeckwith/promotime,JustinBeckwith/promotime,False,2026-12-19,practices
+justintime50/github-archive,Justintime50/github-archive,False,2026-12-16,own_code tested
+jyny/outliner,Jyny/outliner,False,2026-07-10,practices
+jyotisham/jyotisha,jyotisham/jyotisha,False,2026-12-28,tried
+k1LoW/octocov,k1LoW/octocov,False,2026-12-27,practices
+k1low/tbls,k1LoW/tbls,False,2026-12-25,practices
+k1LoW/tbls-meta,k1LoW/tbls-meta,False,2026-12-23,practices
+k3s-io/k3s,k3s-io/k3s,False,2026-12-24,tested
+k8sgpt-ai/k8sgpt,k8sgpt-ai/k8sgpt,False,2026-12-28,own_code tested
+kaiachain/kaia-sdk,kaiachain/kaia-sdk,False,2026-12-09,practices
+Kalin-Rudnicki/Oxygen,Kalin-Rudnicki/Oxygen,False,2026-09-14,practices
+kamon-io/Kamon,kamon-io/Kamon,False,2026-09-03,practices
+KaotoIO/forage,KaotoIO/forage,False,2026-12-10,practices
+karakeep-app/karakeep,karakeep-app/karakeep,False,2026-12-28,tried
+kataras/neffos,kataras/neffos,False,2026-12-01,practices
+kawasima/rodriguez,kawasima/rodriguez,False,2026-10-26,practices
+kazupon/vite-test-utils,kazupon/vite-test-utils,False,2026-12-26,tried
+kedacore/keda,kedacore/keda,False,2026-12-28,practices
+kedar49/lazydocs,kedar49/lazydocs,False,2026-06-07,practices
+kekePower/museweb,kekePower/museweb,False,2026-07-15,practices
+kestra-io/plugin-aws,kestra-io/plugin-aws,False,2026-12-28,practices
+kestra-io/plugin-gcp,kestra-io/plugin-gcp,False,2026-12-28,practices
+kestra-io/plugin-github,kestra-io/plugin-github,False,2026-12-28,practices
+kestra-io/plugin-jdbc,kestra-io/plugin-jdbc,False,2026-12-28,practices
+kestra-io/plugin-langchain4j,kestra-io/plugin-ai,False,2026-12-28,practices
+kestra-io/plugin-minio,kestra-io/plugin-minio,False,2026-12-28,practices
+KestrelSovereignAI/kestrel-sovereign,KestrelSovereignAI/kestrel-sovereign,False,2026-12-28,practices
+keycloak/keycloak-client,keycloak/keycloak-client,False,2026-12-10,library practices
+khiopsml/khiops-python,KhiopsML/khiops-python,False,2026-12-16,practices
+kiegroup/droolsjbpm-build-bootstrap,kiegroup/droolsjbpm-build-bootstrap,False,2026-09-25,practices
+kiegroup/droolsjbpm-integration,kiegroup/droolsjbpm-integration,False,2026-10-07,own_code tested
+killbill/killbill-commons,killbill/killbill-commons,False,2026-10-06,practices
+killbill/killbill-stripe-plugin,killbill/killbill-stripe-plugin,False,2026-12-21,practices
+killmenot/nodemailer-postmark-transport,killmenot/nodemailer-postmark-transport,False,2026-08-05,practices tried
+Kiln-AI/Kilntainers,Kiln-AI/Kilntainers,False,2026-12-18,practices
+kingdee/kdesign,kingdee/kdesign,False,2026-07-21,practices
+kiwicom/structlog-sentry,kiwicom/structlog-sentry,False,2026-12-15,practices
+kluctl/kluctl,kluctl/kluctl,False,2026-12-28,own_code tested
+kmwtechnology/lucille,kmwtechnology/lucille,False,2026-12-24,tested
+knative-sandbox/kn-plugin-func,knative/func,False,2026-12-27,practices
+knative/build-pipeline,tektoncd/pipeline,False,2026-12-24,tested
+KnockOutEZ/wigolo,KnockOutEZ/wigolo,False,2026-12-28,practices
+koda-ai-studio/agent-bom,koda-ai-studio/agent-bom,False,2026-12-28,practices tried
+kokizzu/gotro,kokizzu/gotro,False,2026-12-27,practices
+komaa-com/standin,komaa-com/standin,False,2026-09-25,practices
+konflux-ci/e2e-tests,konflux-ci/e2e-tests,False,2026-12-28,practices
+Kong/unirest-java,Kong/unirest-java,False,2026-12-24,library practices
+kontent-ai/cli,kontent-ai/cli,False,2026-12-22,practices
+kopia/kopia,kopia/kopia,False,2026-12-27,tested
+krau/manyacg,krau/ManyACG,False,2026-12-28,practices tried
+kroxylicious/kroxylicious,kroxylicious/kroxylicious,False,2026-12-26,practices tested
+kryptobaseddev/cleo,kryptobaseddev/cleo,False,2026-12-28,practices
+kserve/kserve,kserve/kserve,False,2026-12-28,practices
+kshashov/spring-boot-starter-telegram,kshashov/spring-boot-starter-telegram,False,2026-01-27,practices
+ksilisk/telegram-bot-spring,ksilisk/telegram-bot-spring,False,2026-05-03,practices
+ktirupati/policyaware,ktirupati/policyaware,False,2026-12-23,practices
+ktorio/ktor,ktorio/ktor,False,2026-12-28,library
+ktrysmt/go-bitbucket,ktrysmt/go-bitbucket,False,2026-11-23,library
+kubb-labs/plugins,kubb-labs/plugins,False,2026-12-28,practices
+kube-bind/kube-bind,kbind-dev/kbind,False,2026-12-21,practices
+kube-burner/kube-burner,kube-burner/kube-burner,False,2026-12-15,practices
+kubecost/opencost,opencost/opencost,False,2026-12-22,practices
+kubegems/kubegems,kubegems/kubegems,False,2026-10-20,tested
+kubeops/external-dns-operator,kubeops/external-dns-operator,False,2026-12-24,practices
+kubermatic/kubermatic,kubermatic/kubermatic,False,2026-12-28,practices
+kubermatic/machine-controller,kubermatic/machine-controller,False,2026-12-21,tested
+kubernetes-client/java,kubernetes-client/java,False,2026-12-28,library
+kubernetes-client/javascript,kubernetes-client/javascript,False,2026-12-28,library
+kubernetes-client/python,kubernetes-client/python,False,2026-12-28,library
+kubernetes-incubator/external-dns,kubernetes-sigs/external-dns,False,2026-12-28,practices
+kubernetes-sigs/apiserver-runtime,kubernetes-sigs/apiserver-runtime,False,2026-12-21,tried
+kubernetes-sigs/bom,kubernetes-sigs/bom,False,2026-12-28,practices tested
+kubernetes-sigs/external-dns,kubernetes-sigs/external-dns,False,2026-12-28,practices
+kubernetes-sigs/kustomize,kubernetes-sigs/kustomize,False,2026-12-27,practices
+kubernetes-sigs/release-sdk,kubernetes-sigs/release-sdk,False,2026-12-21,practices
+kubernetes/autoscaler,kubernetes/autoscaler,False,2026-12-28,practices tested
+kubernetes/client-go,kubernetes/client-go,False,2026-12-24,library
+kubernetes/cloud-provider-aws,kubernetes/cloud-provider-aws,False,2026-12-21,practices
+kubernetes/component-base,kubernetes/component-base,False,2026-12-21,tried
+kubernetes/kops,kubernetes/kops,False,2026-12-27,tested
+kubernetes/test-infra,kubernetes/test-infra,False,2026-12-28,practices
+kubescape/regolibrary,kubescape/regolibrary,False,2026-12-28,practices
+kubeshop/testkube,kubeshop/testkube,False,2026-12-28,practices
+kubetail-org/kubetail,kubetail-org/kubetail,False,2026-12-28,practices
+kuehne-trustable-de/ca3sCore,kuehne-trustable-de/ca3sCore,False,2026-12-23,practices
+Kugelaudio/curb.js,Kugelaudio/curb.js,False,2026-12-28,practices
+KuliginStepan/dadata-client,KuliginStepan/dadata-client,False,2026-08-04,practices
+kyoh86/gogh,kyoh86/gogh,False,2026-12-24,practices
+kyverno/kyverno,kyverno/kyverno,False,2026-12-28,own_code practices tested
+ladjs/superagent,forwardemail/superagent,False,2026-11-07,library
+laminlabs/lamindb-setup,laminlabs/lamindb-setup,False,2026-12-28,practices
+langbot-app/LangBot,langbot-app/LangBot,False,2026-12-28,practices
+langchain-ai/langchain,langchain-ai/langchain,False,2026-12-28,practices
+langchain-ai/langchain-azure,langchain-ai/langchain-azure,False,2026-12-28,practices
+langchain-ai/langchain-cohere,langchain-ai/langchain-cohere,False,2026-12-28,practices
+langchain-ai/langchain-pinecone,langchain-ai/langchain-pinecone,False,2026-12-22,practices
+langchain-ai/langchain-redis,langchain-ai/langchain-redis,False,2026-12-28,practices
+langchain-ai/langchain-snowflake,langchain-ai/langchain-snowflake,False,2026-12-28,practices
+langchain-ai/langchainjs,langchain-ai/langchainjs,False,2026-12-27,practices tested tried
+langchain-ai/langgraph,langchain-ai/langgraph,False,2026-12-27,library practices
+langchain-ai/langsmith-go,langchain-ai/langsmith-go,False,2026-12-28,practices
+langchain-ai/langsmith-javascript,langchain-ai/langsmith-javascript,False,2026-12-28,library
+langchain-ai/langsmith-python,langchain-ai/langsmith-python,False,2026-12-28,library
+langchain4j/langchain4j,langchain4j/langchain4j,False,2026-12-28,library practices tested
+langchain4j/langchain4j-community,langchain4j/langchain4j-community,False,2026-12-24,practices
+langflow-ai/langflow,langflow-ai/langflow,False,2026-12-28,practices
+langfuse/langfuse-js,langfuse/langfuse-js,False,2026-12-28,library
+langgraph4j/langgraph4j,langgraph4j/langgraph4j,False,2026-12-28,practices
+langwatch/scenario,langwatch/scenario,False,2026-12-28,practices
+larksuite/oapi-sdk-go,larksuite/oapi-sdk-go,False,2026-12-28,library
+laserdisc-io/fs2-aws,laserdisc-io/fs2-aws,False,2026-12-07,practices
+laserdisc-io/tamer,laserdisc-io/tamer,False,2026-12-07,practices
+last9/mithai,last9/mithai,False,2026-12-28,practices
+lastmile-ai/aiconfig,lastmile-ai/aiconfig,False,2026-02-10,own_code tested
+launchdarkly/observability-sdk,launchdarkly/observability-sdk,False,2026-12-28,practices
+launchdarkly/python-server-sdk,launchdarkly/python-server-sdk,False,2026-12-23,library practices
+lbk-ones/easy4j,lbk-ones/easy4j,False,2026-12-28,practices
+lean-dojo/LeanDojo,lean-dojo/LeanDojo,False,2026-12-20,tried
+LearningCircuit/local-deep-research,LearningCircuit/local-deep-research,False,2026-12-28,practices
+learningeconomy/LearnCard,learningeconomy/LearnCard,False,2026-12-24,practices
+ledgerwatch/turbo-geth,erigontech/erigon,False,2026-12-29,practices
+leg100/otf,leg100/otf,False,2026-07-16,practices
+LennardZuendorf/indexed,LennardZuendorf/indexed,False,2026-12-28,practices
+leogaudin/opencaptions,leogaudin/opencaptions,False,2026-12-27,practices
+lespaceman/athena-flow-cli,lespaceman/athena-flow-cli,False,2026-06-06,tested
+lets-mica/mica,lets-mica/mica,False,2026-12-01,practices
+lf-edge/eve,lf-edge/eve,False,2026-12-28,tried
+lf-edge/openbao,openbao/openbao,False,2026-12-28,practices
+LFDT-web3j/web3j,LFDT-web3j/web3j,False,2026-12-18,library
+lhh/jirate,lhh/jirate,False,2026-12-17,practices
+lifeomic/lambda-tools,lifeomic/lambda-tools,False,2026-12-24,tested
+lifion/lifion-kinesis,lifion/lifion-kinesis,False,2026-12-22,tested
+lightdash/lightdash,lightdash/lightdash,False,2026-12-27,tested
+lightly-ai/lightly-studio,lightly-ai/lightly-studio,False,2026-12-28,practices
+line/line-bot-sdk-python,line/line-bot-sdk-python,False,2026-12-26,library
+linear/linear,linear/linear,False,2026-12-23,library
+linien-org/linien,linien-org/linien,False,2026-12-21,practices
+linkedin/iceberg,linkedin/iceberg,False,2026-11-05,practices
+linode/linodego,linode/linodego,False,2026-12-24,library
+linode/terraform-provider-linode,linode/terraform-provider-linode,False,2026-12-24,practices
+linuxarena/control-tower,linuxarena/control-tower,False,2026-12-28,practices
+linyows/dewy,linyows/dewy,False,2026-11-24,practices
+liquibase/liquibase-bigquery,liquibase/liquibase-bigquery,False,2026-12-21,own_code tested
+liquibase/liquibase-test-harness,liquibase/liquibase-test-harness,False,2026-12-28,practices
+lithops-cloud/lithops,lithops-cloud/lithops,False,2026-11-07,practices
+little-did-I-know/SCPI-Instrument-Control,little-did-I-know/SCPI-Instrument-Control,False,2026-12-24,practices
+liuran001/MusicBot-Go,liuran001/MusicBot-Go,False,2026-12-26,practices
+livekit/agents,livekit/agents,False,2026-12-28,practices
+livekit/agents-js,livekit/agents-js,False,2026-12-25,practices tested
+livekit/node-sdks,livekit/node-sdks,False,2026-12-28,library own_code tried
+livekit/python-sdks,livekit/python-sdks,False,2026-12-28,library
+LivePersonInc/faas-cli,LivePersonInc/faas-cli,False,2026-12-26,practices
+livestorejs/livestore,livestorejs/livestore,False,2026-12-28,practices
+Living-with-machines/MapReader,maps-as-data/MapReader,False,2026-12-26,tried
+livk-cloud/spring-boot-extension,livk-cloud/spring-boot-extension,False,2026-12-24,practices
+liwei1dao/lego,liwei1dao/lego,False,2026-05-18,practices
+llamastack/llama-stack,ogx-ai/ogx,False,2026-12-28,practices
+llm-tools/embedjs,llm-tools/embedJs,False,2026-06-26,practices
+llm011/ethan-agent,llm011/ethan-agent,False,2026-12-28,practices
+llm4s/llm4s,llm4s/llm4s,False,2026-12-27,practices
+llmware-ai/llmware,llmware-ai/llmware,False,2026-12-27,tried
+lmos-ai/arc,eclipse-lmos/arc,False,2026-12-18,practices
+load-game/gamedev,load-game/gamedev,False,2026-11-30,practices
+lobehub/lobe-chat,lobehub/lobehub,False,2026-12-29,practices
+lobehub/lobehub,lobehub/lobehub,False,2026-12-28,practices
+lobu-ai/lobu,lobu-ai/lobu,False,2026-12-28,practices
+loft-sh/vcluster,loft-sh/vcluster,False,2026-12-23,practices
+logzio/samill,,not found,,practices
+lokalise/fastify-extras,lokalise/fastify-extras,False,2026-12-28,practices
+lokalise/shared-ts-libs,,not found,,practices
+lone-cloud/prism,lone-cloud/prism,False,2026-06-26,practices
+lonelam/subconverter-rs,lonelam/subconverter-rs,False,2026-09-01,practices
+longhorn/go-iscsi-helper,longhorn/go-iscsi-helper,False,2026-12-18,practices
+loopingz/webda.io,loopingz/webda.io,False,2026-12-28,practices
+lotas/contentful-graph,lotas/contentful-graph,False,2026-12-05,practices
+LouisBarranqueiro/hexo-algolia,LouisBarranqueiro/hexo-algoliasearch,False,2026-12-27,practices
+LouisMazel/relizy,LouisMazel/relizy,False,2026-12-27,practices
+lquixada/cross-fetch,lquixada/cross-fetch,False,2025-04-15,library
+lucene-gosen/lucene-gosen,lucene-gosen/lucene-gosen,False,2026-12-28,practices
+LucidWorks/spark-solr,lucidworks/spark-solr,False,2026-11-02,practices
+LuisAlejandro/agoras,LuisAlejandro/agoras,False,2026-12-20,practices
+lukas-krecan/ShedLock,lukas-krecan/ShedLock,False,2026-12-28,own_code practices tested
+lureiny/v2raymg,lureiny/v2raymg,False,2026-12-26,practices
+luuduccanh34/gbt-core,luuduccanh34/gbt-core,False,2026-05-29,practices
+lydtechconsulting/component-test-framework,lydtechconsulting/component-test-framework,False,2026-10-07,practices
+lyh200/dynamic-tp,dromara/dynamic-tp,False,2026-08-21,practices tried
+lyh200/dynamic-tp-spring-cloud-starter,dromara/dynamic-tp,False,2026-08-21,tried
+lysine-dev/okhttp,lysine-dev/okhttp,False,2026-12-28,library
+LYZR-OSS/cloudrift,LYZR-OSS/cloudrift,False,2026-12-27,practices
+m-bain/whisperx,m-bain/whisperX,False,2026-12-24,practices
+maartenbreddels/vaex,vaexio/vaex,False,2026-12-12,practices
+Maayanlab/appyter,MaayanLab/appyter,False,2026-12-07,practices
+machinewrapped/llm-subtrans,machinewrapped/llm-subtrans,False,2026-12-27,practices
+mackerelio/mackerel-agent-plugins,mackerelio/mackerel-agent-plugins,False,2026-12-15,practices
+MadaraUchiha-314/the-loop,MadaraUchiha-314/the-loop,False,2026-12-18,practices
+madarco/agentbox,madarco/agentbox,False,2026-12-18,tested
+madrisan/hashicorp-vault-monitor,madrisan/hashicorp-vault-monitor,False,2026-10-01,practices
+maelstrom-co/maelstrom,maelstrom-co/maelstrom,False,2026-12-28,practices
+MagaluCloud/mgc-sdk-go,MagaluCloud/mgc-sdk-go,False,2026-12-19,practices
+magicbell/magicbell-js,magicbell/magicbell-js,False,2026-12-18,practices
+magicpages/ghost-typesense,magicpages/ghost-typesense,False,2026-12-28,practices
+MagnivOrg/prompt-layer-js,MagnivOrg/prompt-layer-js,False,2026-12-19,practices
+MAIF/izanami,MAIF/izanami,False,2026-12-28,practices
+MAIF/otoroshi,MAIF/otoroshi,False,2026-12-28,practices
+MaiHongPhong1902/Hydra-Harness,,not found,,practices
+mailgun/mailgun-go,mailgun/mailgun-go,False,2026-12-28,library
+mailgun/mailgun.js,mailgun/mailgun.js,False,2026-12-23,library
+mailjet/mailjet-apiv3-java,mailjet/mailjet-apiv3-java,False,2026-10-28,library
+makenotion/notion-sdk-js,makenotion/notion-sdk-js,False,2026-12-22,library
+malloydata/malloy,malloydata/malloy,False,2026-12-28,practices tried
+ManoManoTech/firefighter-incident,ManoManoTech/firefighter-incident,False,2026-12-23,practices
+ManyakRus/starter,ManyakRus/starter,False,2026-12-08,practices
+MapleTechLabs/effect-orm,MapleTechLabs/effect-orm,False,2026-12-26,practices
+mapprotocol/atlas,mapprotocol/atlas,False,2026-12-03,practices
+mara/mara-db,mara/mara-db,False,2026-03-27,tried
+MarathonLabs/marathon,MarathonLabs/marathon,False,2026-12-15,practices
+MarcGiffing/bucket4j-spring-boot-starter,MarcGiffing/bucket4j-spring-boot-starter,False,2026-12-23,practices tested
+marciclabas/kv,marciclabas/kv,False,2026-08-30,practices
+marcusschiesser/agentpond,marcusschiesser/agentpond,False,2026-12-15,practices
+maritonx/easy-cms,maritonx/easy-cms,False,2026-12-28,practices
+Marker-Inc-Korea/AutoRAG-legacy,Marker-Inc-Korea/AutoRAG-legacy,False,2026-12-11,practices
+markrussinovich/refchecker,markrussinovich/refchecker,False,2026-12-27,practices
+marmelab/json-graphql-server,marmelab/json-graphql-server,False,2026-12-17,tested
+mashiike/stefunny,mashiike/stefunny,False,2026-12-21,practices
+mastra-ai/mastra,mastra-ai/mastra,False,2026-12-28,practices
+matanbt/TROPT,matanbt/TROPT,False,2026-12-20,practices
+materialsproject/custodian,materialsproject/custodian,False,2026-12-26,tested
+matrix86/driplane,Matrix86/driplane,False,2026-12-23,practices
+matter-labs/hardhat-zksync,matter-labs/hardhat-zksync,False,2026-12-17,tried
+matterminers/tardis,MatterMiners/tardis,False,2026-12-24,practices
+mattermost/mattermost-cloud,mattermost/mattermost-cloud,False,2026-12-21,practices
+mavam/pi-web-providers,mavam/webfox,False,2026-12-04,practices
+maveniverse/mimir,maveniverse/mimir,False,2026-11-06,practices
+Maximilian-Winter/ToolAgents,Maximilian-Winter/ToolAgents,False,2026-09-17,tried
+maxmind/GeoIP2-java,maxmind/GeoIP2-java,False,2026-12-28,library
+maxmind/minfraud-api-java,maxmind/minfraud-api-java,False,2026-12-28,tested
+MaxMLang/pytector,MaxMLang/pytector,False,2026-08-10,tried
+MCPJam/inspector,MCPJam/inspector,False,2026-12-28,practices tested tried
+mdaxf/iac,mdaxf/iac,False,2026-03-13,practices
+mehdihadeli/go-food-delivery-microservices,mehdihadeli/go-food-delivery-microservices,False,2026-12-03,practices
+meilisearch/meilisearch-go,meilisearch/meilisearch-go,False,2026-12-21,library
+meilisearch/meilisearch-js,meilisearch/meilisearch-js,False,2026-12-21,library
+meilisearch/meilisearch-python,meilisearch/meilisearch-python,False,2026-12-22,library
+mem0ai/mem0,mem0ai/mem0,False,2026-12-16,practices tested
+MemberJunction/MJ,MemberJunction/MJ,False,2026-12-28,practices
+membrane/api-gateway,membrane/api-gateway,False,2026-12-28,practices
+MemseekAI/membukkit,memseekai/membukkit,False,2026-11-03,practices
+mennanov/limiters,mennanov/limiters,False,2026-12-01,tried
+menonpg/soul.py,menonpg/soul.py,False,2026-12-16,practices
+mensi/ekzexport,mensi/ekzexport,False,2026-12-21,practices
+mergermarket/acuris-aws-es-connection,mergermarket/acuris-aws-es-connection,False,2026-04-02,practices tried
+meridianlabs-ai/inspect_petri,meridianlabs-ai/inspect_petri,False,2026-12-28,practices
+MervinPraison/PraisonAI-Tools,MervinPraison/PraisonAI-Tools,False,2026-12-26,practices
+mesutpiskin/keycloak-2fa-email-authenticator,mesutpiskin/keycloak-2fa-email-authenticator,False,2026-12-27,practices tested
+meta-llama/llama-api-python,meta-llama/llama-api-python,False,2026-05-12,practices
+meta-pytorch/torchx,meta-pytorch/torchx,False,2026-12-07,tried
+MetaMask/core,MetaMask/core,False,2026-12-28,practices tested
+mevellea/telegram_menu,mevellea/telegram_menu,False,2026-06-24,practices
+michael-borck/slide-stream,michael-borck/slide-stream,False,2026-11-14,practices
+michaelklishin/rabbit-hole,michaelklishin/rabbit-hole,False,2026-12-28,library
+micro/go-micro,micro/go-micro,False,2026-12-28,practices
+microcks/microcks-testcontainers-java,microcks/microcks-testcontainers-java,False,2026-12-13,practices
+microfox-ai/microfox,microfox-ai/microfox,False,2026-10-02,tried
+micronaut-projects/micronaut-core,micronaut-projects/micronaut-core,False,2026-12-28,library practices
+micronaut-projects/micronaut-kubernetes,micronaut-projects/micronaut-kubernetes,False,2026-12-28,practices
+micronaut-projects/micronaut-langchain4j,micronaut-projects/micronaut-langchain4j,False,2026-12-28,practices
+micronaut-projects/micronaut-object-storage,micronaut-projects/micronaut-object-storage,False,2026-12-28,practices
+micronaut-projects/micronaut-r2dbc,micronaut-projects/micronaut-r2dbc,False,2026-12-28,practices
+micronaut-projects/micronaut-redis,micronaut-projects/micronaut-redis,False,2026-12-28,practices
+micronaut-projects/micronaut-test-resources,micronaut-projects/micronaut-test-resources,False,2026-12-28,practices
+microsoft/agent-learning,microsoft/agent-learning,False,2026-11-05,practices
+microsoft/Agents-for-js,microsoft/Agents-for-js,False,2026-12-28,practices
+microsoft/Agents-M365Copilot,microsoft/Agents-M365Copilot,False,2026-12-28,practices
+Microsoft/azure-devops-node-api,microsoft/azure-devops-node-api,False,2026-12-24,library
+microsoft/azure-maven-plugins,microsoft/azure-maven-plugins,False,2026-12-18,practices
+Microsoft/ChakraCore,chakra-core/ChakraCore,False,2026-02-19,practices
+microsoft/graphitation,microsoft/graphitation,False,2026-12-16,tried
+microsoft/kiota-python,microsoft/kiota-python,False,2026-12-28,practices
+microsoft/lisa,microsoft/lisa,False,2026-12-28,practices
+microsoft/MLOS,microsoft/MLOS,False,2026-12-28,practices
+microsoft/monosize,microsoft/monosize,False,2026-10-31,practices
+Microsoft/mssql-jdbc,microsoft/mssql-jdbc,False,2026-12-28,practices
+microsoft/msticpy,microsoft/msticpy,False,2026-12-23,tested
+microsoft/promptflow,microsoft/promptflow,False,2026-11-22,tried
+Microsoft/sarif-web-component,microsoft/sarif-web-component,False,2026-12-11,practices
+microsoft/semantic-kernel,microsoft/semantic-kernel,False,2026-12-25,tested
+Microsoft/typed-rest-client,microsoft/typed-rest-client,False,2026-12-18,library
+microsoft/vscode,microsoft/vscode,False,2026-12-28,practices
+Microsoft/vscode-azuretools,microsoft/vscode-azuretools,False,2026-12-23,tried
+microsoftgraph/msgraph-beta-sdk-python,microsoftgraph/msgraph-beta-sdk-python,False,2026-12-28,practices
+microsoftgraph/msgraph-beta-typescript-typings,microsoftgraph/msgraph-beta-typescript-typings,False,2026-12-15,practices
+microsoftgraph/msgraph-sdk-java,microsoftgraph/msgraph-sdk-java,False,2026-12-17,library
+microsoftgraph/msgraph-sdk-javascript,microsoftgraph/msgraph-sdk-javascript,False,2026-12-23,library
+microsoftgraph/msgraph-sdk-python,microsoftgraph/msgraph-sdk-python,False,2026-12-28,practices
+microsoftgraph/msgraph-sdk-python-core,microsoftgraph/msgraph-sdk-python-core,False,2026-12-02,library practices
+microsoftgraph/msgraph-typescript-typings,microsoftgraph/msgraph-typescript-typings,False,2026-12-28,practices
+miikaok/atlas,wisecom-oy/atlas,False,2026-12-26,practices
+mikavilpas/tui-sandbox,mikavilpas/tui-sandbox,False,2026-12-28,practices
+milaboratory/platforma,milaboratory/platforma,False,2026-12-28,practices
+milvus-io/milvus,milvus-io/milvus,False,2026-12-28,practices
+milvus-io/milvus-sdk-java,milvus-io/milvus-sdk-java,False,2026-12-28,practices
+mindroom-ai/mindroom,mindroom-ai/mindroom,False,2026-12-28,practices
+mindsdb/mindsdb,mindsdb/mindshub,False,2026-12-18,practices
+mindstone/mcp-servers,mindstone/mcp-servers,False,2026-12-28,practices
+MindzKonnected/mindzeval,MindzKonnected/mindzeval,False,2026-12-17,practices
+MinecraftCommands/commanderbot-py,MinecraftCommands/commanderbot-py,False,2026-12-04,practices
+mingcheng/obsync,mingcheng/obsync,False,2026-07-10,tried
+mingcheng/obsync.go,mingcheng/obsync,False,2026-07-10,practices
+minio/minio-go,minio/minio-go,False,2026-12-28,library
+minio/minio-java,minio/minio-java,False,2026-12-21,library
+minio/minio-js,minio/minio-js,False,2026-10-12,library
+minio/minio-py,minio/minio-py,False,2026-09-28,library
+ministackorg/testcontainers-ministack,ministackorg/testcontainers-ministack,False,2026-12-18,practices
+mistralai/client-python,mistralai/client-python,False,2026-12-22,library
+mistralai/client-ts,mistralai/client-ts,False,2026-12-22,library
+mitre/saf,mitre/saf,False,2026-12-27,practices
+mixpanel/mixpanel-node,mixpanel/mixpanel-node,False,2026-12-17,library
+mixpanel/mixpanel-python,mixpanel/mixpanel-python,False,2026-12-22,library
+mizchi/vlmkit,mizchi/vlmkit,False,2026-12-24,practices
+mlflow/mlflow,mlflow/mlflow,False,2026-12-28,library practices
+mlflow/mlflow-export-import,mlflow/mlflow-export-import,False,2026-10-02,tested
+mmarmol/durin,mmarmol/durin,False,2026-12-28,practices
+mmiscool/aiCoder,mmiscool/aiCoder,False,2026-05-08,practices
+mmkal/pgkit,mmkal/pgkit,False,2026-04-08,tried
+mobiusml/hqq,dropbox/hqq,False,2026-12-12,practices
+moderntv/cadre,moderntv/cadre,False,2026-11-02,practices
+ModiiMedia/contentful-hugo,modiimedia/contentful-hugo,False,2026-10-21,practices
+moglearn/pronunciada,moglearn/pronunciada,False,2026-12-28,practices
+mojaloop/ml-testing-toolkit,mojaloop/ml-testing-toolkit,False,2026-12-16,practices
+molecule-dev/molecule,molecule-dev/molecule,False,2026-12-28,practices
+moleculer-java/moleculer-java,moleculer-java/moleculer-java,False,2026-11-18,practices
+mondo-mob/mondokit,mondo-mob/mondokit,False,2026-12-13,practices
+monorist/monorise,monorist/monorise,False,2026-12-28,practices
+monosux/ethereum-block-by-date,monosux/ethereum-block-by-date,False,2026-05-09,tried
+mooltiverse/nyx,mooltiverse/nyx,False,2026-12-26,tested
+mosaxiv/clawlet,mosaxiv/clawlet,True,2026-03-24,own_code tested
+mosip/mosip-functional-tests,mosip/mosip-functional-tests,False,2026-12-28,practices
+mosn/htnn,mosn/htnn,False,2026-12-12,practices
+mozilla-services/markus,mozilla-services/markus,False,2026-11-02,own_code practices tested
+mozilla/sops,getsops/sops,False,2026-12-28,tested
+mpalermiti/outlook-mcp,mpalermiti/outlook-mcp,False,2026-12-27,practices
+mpazik/binder,mpazik/Binder,False,2026-12-17,practices
+mqttsnet/thinglinks,mqttsnet/thinglinks,False,2026-12-24,practices
+mr-zwets/chaingraph-ts,mr-zwets/chaingraph-ts,False,2026-12-22,practices
+mrniko/netty-socketio,mrniko/netty-socketio,False,2026-02-04,tried
+mudler/LocalAGI,mudler/LocalAGI,True,2026-12-26,practices
+mule-ai/mule,mule-ai/mule,False,2026-12-24,practices
+multimind-dev/multimind-sdk,multimindlab/multimind-sdk,False,2026-12-18,practices
+mvallim/amazon-sns-java-messaging-lib,mvallim/amazon-sns-java-messaging-lib,False,2026-12-21,practices
+mxcube/mxcubecore,mxcube/mxcubecore,False,2026-12-18,practices
+MyCoRe-Org/mir,MyCoRe-Org/mir,False,2026-12-22,practices
+mymmrac/telego,mymmrac/telego,False,2026-12-28,library
+myodc/go-micro,micro/go-micro,False,2026-12-28,practices
+n8n-io/n8n,n8n-io/n8n,False,2026-12-28,practices
+NamazuStudios/elements,NamazuStudios/elements,False,2026-12-23,practices
+NameetP/pdfmux,NameetP/pdfmux,False,2026-12-24,practices
+nanovms/ops,nanovms/ops,False,2026-12-06,practices
+natun-ai/natun,raptor-ml/raptor,False,2026-01-31,practices
+nautobot/nautobot,nautobot/nautobot,False,2026-12-28,practices
+nautobot/nautobot-plugin-secrets-providers,nautobot/nautobot-app-secrets-providers,False,2026-12-21,practices
+nearform/lastlight,nearform/lastlight,False,2026-12-28,practices
+nekomeowww/insights-bot,nekomeowww/insights-bot,False,2026-12-12,practices
+NekoWheel/NekoBox,wuhan005/NekoBox,False,2026-12-23,practices
+nemerosa/ontrack,yontrack/yontrack,False,2026-12-28,practices
+neo4j-labs/create-context-graph,neo4j-labs/create-context-graph,False,2026-10-09,own_code practices tested
+neo4j/neo4j-jdbc,neo4j/neo4j-jdbc,False,2026-12-28,practices
+neondatabase/serverless,neondatabase/serverless,False,2026-11-27,library
+NestCrafts/nestjs-minio,NestCrafts/nestjs-minio,False,2026-10-22,practices
+nestjs/azure-database,nestjs/azure-database,False,2026-12-28,own_code tested
+nestjs/drizzle,nestjs/drizzle,False,2026-12-28,practices
+netbirdio/netbird,netbirdio/netbird,False,2026-12-28,practices
+Netflix-Skunkworks/iep-apps,Netflix-Skunkworks/iep-apps,False,2026-12-28,practices
+Netflix/awsobjectmapper,Netflix/awsobjectmapper,False,2026-07-23,practices
+Netflix/iep,Netflix/iep,False,2026-12-23,practices
+Netflix/mantis,Netflix/mantis,False,2026-10-28,practices
+Netflix/metacat,Netflix/metacat,False,2026-12-02,practices
+netgrif/application-engine,netgrif/application-engine,False,2026-12-22,practices
+netlify/cli,netlify/cli,False,2026-12-22,practices
+netlify/primitives,netlify/primitives,False,2026-12-28,library
+netobserv/flowlogs-pipeline,netobserv/flowlogs-pipeline,False,2026-12-24,practices
+neufeldtech/secretmessage-go,neufeldtech/secretmessage-go,False,2026-11-12,own_code tested
+newrelic/go-agent,newrelic/go-agent,False,2026-12-18,practices
+newt239/ginga-ui,newt239/ginga-ui,False,2026-12-14,practices
+nextauthjs/next-auth,nextauthjs/next-auth,False,2026-07-22,practices
+nextblock-cms/nextblock,nextblock-cms/nextblock,False,2026-11-20,tried
+nexus-substrate/nexus-agents,nexus-substrate/nexus-agents,False,2026-12-28,own_code tested
+NexusSoftMDMA/TormentNexus,MDMAtk/TormentNexus,False,2026-12-21,practices
+nf-core/tools,nf-core/tools,False,2026-12-28,practices
+nfraxlab/svc-infra,nfraxlab/svc-infra,False,2026-05-08,practices
+nghyane/ampcode-connector,nghyane/ampcode-connector,False,2026-05-11,practices
+nicklambourne/slackblocks,nicklambourne/slackblocks,False,2026-12-23,practices
+nicolaka/tfbi,nicolaka/TFBI,False,2026-04-27,practices
+nielsbasjes/logparser,nielsbasjes/logparser,False,2026-12-24,tested
+niftylettuce/node-email-templates,forwardemail/email-templates,False,2026-08-27,practices
+nikoSchoinas/routeweiler-python-sdk,nikoSchoinas/routeweiler-python-sdk,False,2026-07-26,practices
+nipun-arora/cool-astro-forms,nipun-arora/cool-astro-forms,False,2026-10-21,practices
+nirholas/crypto-data-aggregator,nirholas/crypto-data-aggregator,False,2026-12-26,tested
+nitrojs/nitro,nitrojs/nitro,False,2026-12-28,tested
+Noble-Lab/casanovo,Noble-Lab/casanovo,False,2026-12-22,practices tested
+nocalhost/nocalhost,nocalhost/nocalhost,False,2026-08-19,practices
+nocodb/nocodb,nocodb/nocodb,False,2026-12-28,practices tried
+nodejs/undici,nodejs/undici,False,2026-12-28,library
+noear/solon,opensolon/solon,False,2026-12-26,practices
+NomicFoundation/edr,NomicFoundation/edr,False,2026-12-28,tried
+NomicFoundation/hardhat,NomicFoundation/hardhat,False,2026-12-28,tried
+nomiclabs/hardhat,NomicFoundation/hardhat,False,2026-12-28,tried
+Norconex/crawler,Norconex/crawler,False,2026-12-28,practices tested
+NorskHelsenett/ror,NorskHelsenett/ror,False,2026-12-18,practices
+nosqlbench/nosqlbench,nosqlbench/nosqlbench,False,2026-12-23,practices
+notaryproject/notation-go-lib,notaryproject/notation-go,False,2026-12-22,tested
+nouamanecodes/lettactl,nouamanecodes/lettactl,False,2026-08-15,tested
+NousResearch/hermes-agent,NousResearch/hermes-agent,False,2026-12-28,practices
+novaura/storyden,Southclaws/storyden,False,2026-12-28,own_code tested
+novuhq/novu,novuhq/novu,False,2026-12-28,practices
+NPC-Worldwide/npcpy,NPC-Worldwide/npcpy,False,2026-12-28,own_code tested
+npm/make-fetch-happen,npm/make-fetch-happen,False,2026-12-18,library
+npm/minipass-fetch,npm/minipass-fetch,False,2026-12-18,library
+NREL/elm,NatLabRockies/elm,False,2026-12-18,practices
+nspr-io/mcp-servers,mindstone/mcp-servers,False,2026-12-28,practices
+nuonco/nuon,nuonco/nuon,False,2026-12-28,practices
+nuxt-modules/algolia,nuxt-modules/algolia,False,2026-12-19,practices
+nuxt-modules/i18n,nuxt-modules/i18n,False,2026-12-28,tested
+nuxt-modules/og-image,nuxt-modules/og-image,False,2026-12-27,tried
+nuxt-modules/sanity,nuxt-modules/sanity,False,2026-12-28,tested
+nuxt-modules/supabase,nuxt-modules/supabase,False,2026-12-28,tried
+nuxt/devtools,nuxt/devtools,False,2026-12-22,tried
+nuxt/modules,nuxt/modules,False,2026-12-28,practices
+NVIDIA-NeMo/nemo-helix,NVIDIA-NeMo/nemo-helix,False,2026-12-28,practices
+NVIDIA/aistore,NVIDIA/aistore,False,2026-12-28,practices tested
+NVIDIA/kumo-engine,NVIDIA/kumo-engine,False,2026-12-25,practices
+NVIDIA/Model-Optimizer,NVIDIA/Model-Optimizer,False,2026-12-28,practices
+NVIDIA/multi-storage-client,NVIDIA/multi-storage-client,False,2026-12-28,practices
+NVIDIA/nvidia-resiliency-ext,NVIDIA/nvidia-resiliency-ext,False,2026-12-23,practices
+nylorun/agents,nylorun/agents,False,2026-12-28,practices
+oam-dev/kubevela,kubevela/kubevela,False,2026-12-28,practices
+oap-project/gluten,apache/gluten,False,2026-12-28,practices
+OAraLabs/Prometheus,OAraLabs/Prometheus,False,2026-12-28,practices
+oasisjs/biscuit,tiramisulabs/seyfert,False,2026-12-25,practices
+oasisprotocol/sapphire-paratime,oasisprotocol/sapphire-paratime,False,2026-12-24,tried
+Obedience-Corp/obey-voice,Obedience-Corp/obey-voice,False,2026-12-28,practices
+observiq/bindplane-agent,observIQ/bindplane-otel-collector,False,2026-12-18,tested
+observiq/observiq-otel-collector,observIQ/bindplane-otel-collector,False,2026-12-18,practices
+OCA/interface-github,OCA/interface-git,False,2026-10-07,practices
+octanejs/octane,octanejs/octane,False,2026-12-28,practices
+octokit/rest.js,octokit/rest.js,False,2026-12-27,library
+ogham-mcp/ogham-mcp,ogham-mcp/ogham-mcp,False,2026-12-27,practices
+ogx-ai/ogx,ogx-ai/ogx,False,2026-12-28,practices
+ohos-ports/ohos-ports,ohos-ports/ohos-ports,False,2026-12-27,practices
+okguitar/agentstudio,,not found,,practices
+okube-ai/laktory,okube-ai/laktory,False,2026-12-28,practices
+olivaresai/olivares,olivaresai/olivares,False,2026-12-28,practices
+ollama/ollama,ollama/ollama,False,2026-12-28,library
+ollama/ollama-js,ollama/ollama-js,False,2026-12-21,library
+ollama/ollama-python,ollama/ollama-python,False,2026-12-18,library
+olric-data/olric,olric-data/olric,False,2026-12-21,practices
+olup/zenstack-trpc,olup/zenstack-trpc,False,2026-11-10,practices
+omnivector-solutions/jobbergate,omnivector-solutions/jobbergate,False,2026-12-10,practices
+omniviser/hexdag,omniviser/hexDAG,False,2026-07-11,tested
+OneOffTech/parxy,OneOffTech/parxy,False,2026-08-17,practices
+onflow/cadence-tools,onflow/cadence-tools,False,2026-08-24,tried
+onion-lang/onion,onion-lang/onion,False,2026-12-28,practices
+onmax/unagent,onmax/unagent,False,2026-12-28,tried
+ontop/ontop,ontop/ontop,False,2026-11-10,own_code practices tested
+ooni/probe-engine,ooni/probe-engine,False,2026-12-16,practices
+opea-project/GenAIComps,opea-project/GenAIComps,False,2026-11-30,practices
+open-aviation/pyopensky,open-aviation/pyopensky,False,2026-12-28,practices
+open-cogsci/sigmund-ai,open-cogsci/sigmund-ai,False,2026-12-23,practices
+open-component-model/open-component-model,open-component-model/open-component-model,False,2026-12-28,practices
+open-devops-agent/open-devops-agent,open-devops-agent/open-devops-agent,False,2026-12-28,practices
+open-mercato/open-mercato,open-mercato/open-mercato,False,2026-12-28,practices
+Open-Metadata/OpenMetadata,open-metadata/OpenMetadata,False,2026-12-28,practices tried
+open-telemetry/opentelemetry-android,open-telemetry/opentelemetry-android,False,2026-12-21,practices
+open-telemetry/opentelemetry-collector-contrib,open-telemetry/opentelemetry-collector-contrib,False,2026-12-28,tested
+open-telemetry/opentelemetry-go,open-telemetry/opentelemetry-go,False,2026-12-22,library
+open-telemetry/opentelemetry-go-contrib,open-telemetry/opentelemetry-go-contrib,False,2026-12-28,practices tested
+open-telemetry/opentelemetry-java,open-telemetry/opentelemetry-java,False,2026-12-23,library
+open-telemetry/opentelemetry-js,open-telemetry/opentelemetry-js,False,2026-12-28,library
+open-telemetry/opentelemetry-lambda,open-telemetry/opentelemetry-lambda,False,2026-12-28,practices
+open-telemetry/opentelemetry-operator,open-telemetry/opentelemetry-operator,False,2026-12-28,practices
+open-telemetry/opentelemetry-python,open-telemetry/opentelemetry-python,False,2026-12-28,library
+open-telemetry/opentelemetry-python-genai,open-telemetry/opentelemetry-python-genai,False,2026-12-28,practices
+open-traffic-generator/snappi,open-traffic-generator/snappi,False,2026-12-17,own_code practices tested
+open-webui/open-webui,open-webui/open-webui,False,2026-12-28,practices
+openagents-org/openagents,openagents-org/openagents,False,2026-12-28,practices
+openai/openai-go,openai/openai-go,False,2026-12-28,library
+openai/openai-java,openai/openai-java,False,2026-12-28,library
+openai/openai-node,openai/openai-node,False,2026-12-28,library
+openai/openai-python,openai/openai-python,False,2026-12-28,library
+openakita/openakita,openakita/openakita,False,2026-09-24,practices
+openapi-ts/openapi-typescript,openapi-ts/openapi-typescript,False,2026-11-29,library
+openauth-dev/openauth,tesseral-labs/tesseral,False,2026-02-14,practices tested tried
+openauth/openauth,tesseral-labs/tesseral,False,2026-02-14,practices tested tried
+openbao/go-kms-wrapping,openbao/go-kms-wrapping,False,2026-12-02,practices
+openbao/openbao,openbao/openbao,False,2026-12-28,practices
+opencb/opencga,opencb/opencga,False,2026-05-22,practices
+openclaw/openclaw,openclaw/openclaw,False,2026-12-28,practices
+opencoredev/sandbox-sdk,polishedsh/sandbox-sdk,False,2026-12-28,practices
+opencrvs/opencrvs-core,opencrvs/opencrvs-core,False,2026-12-28,practices
+opendatacube/odc-tools,opendatacube/odc-tools,False,2026-12-21,tried
+openedx/edx-search,openedx/edx-search,False,2026-12-28,practices
+openemr/openemr,openemr/openemr,False,2026-12-28,practices
+OpenFeign/feign,OpenFeign/feign,False,2026-12-27,library
+openfga/frontend-utils,openfga/frontend-utils,False,2026-12-24,practices
+openfga/js-sdk,openfga/js-sdk,False,2026-12-28,library
+openfga/language,openfga/language,False,2026-12-24,practices
+opengeos/segment-geospatial,opengeos/segment-geospatial,False,2026-12-27,practices
+opengoofy/hippo4j,opengoofy/hippo4j,False,2026-03-12,practices
+openguardrails/openguardrails,openguardrails/openguardrails,False,2026-12-24,practices
+OpenIdentityPlatform/commons,OpenIdentityPlatform/commons,False,2026-12-23,practices
+OpenIdentityPlatform/OpenAM,OpenIdentityPlatform/OpenAM,False,2026-12-26,practices
+openimsdk/open-im-server,openimsdk/open-im-server,False,2026-12-28,practices
+OpenIMSDK/tools,openimsdk/tools,False,2026-11-03,practices
+openJiuwen-ai/agent-core-java,openJiuwen-ai/agent-core-java,False,2026-12-28,practices
+openknowledge/keycloak-admin-client-adapter,openknowledge/keycloak-admin-client-adapter,False,2026-01-26,practices
+openl-tablets/openl-tablets,openl-tablets/openl-tablets,False,2026-12-28,practices
+openlegaldata/oldp,openlegaldata/oldp,False,2026-12-26,practices
+openlit/openlit,openlit/openlit,False,2026-12-28,practices tested
+OpenNeuroOrg/openneuro,OpenNeuroOrg/openneuro,False,2026-12-23,practices
+OpenNMS/opennms,OpenNMS/opennms,False,2026-12-28,practices
+OpenRouterTeam/typescript-sdk,OpenRouterTeam/typescript-sdk,False,2026-12-26,library
+opensandbox-group/OpenSandbox,opensandbox-group/OpenSandbox,False,2026-12-28,own_code tested
+openscout-app/scout,openscout-app/scout,False,2026-12-28,practices
+opensearch-project/data-prepper,opensearch-project/data-prepper,False,2026-12-25,own_code practices tested
+opensearch-project/OpenSearch,opensearch-project/OpenSearch,False,2026-12-24,practices tried
+opensearch-project/opensearch-go,opensearch-project/opensearch-go,False,2026-12-22,practices
+opensearch-project/opensearch-js,opensearch-project/opensearch-js,False,2026-12-07,library
+opensearch-project/opensearch-migrations,opensearch-project/opensearch-migrations,False,2026-12-28,tried
+opensearch-project/opensearch-py,opensearch-project/opensearch-py,False,2026-11-06,library
+openshift-pipelines/opc,openshift-pipelines/opc,False,2026-12-28,practices
+openshift-pipelines/pipelines-as-code,tektoncd/pipelines-as-code,False,2026-12-24,practices
+openshift/assisted-service,openshift/assisted-service,False,2026-12-28,tested
+openshift/ci-chat-bot,openshift/ci-chat-bot,False,2026-12-15,tried
+openshift/ci-tools,openshift/ci-tools,False,2026-12-21,practices
+openshift/library-go,openshift/library-go,False,2026-12-22,practices
+openshift/rosa,openshift/rosa,False,2026-12-28,practices
+OpenSourceAGI/qwksearch-research-agent,OpenSourceAGI/qwksearch-research-agent,False,2026-12-26,practices
+openstandia/connector-keycloak,openstandia/connector-keycloak,False,2026-05-29,practices
+openstates/openstates-scrapers,openstates/openstates-scrapers,False,2026-12-27,practices
+openstatusHQ/health,openstatusHQ/health,False,2026-10-12,practices
+OpenSTEF/openstef,OpenSTEF/openstef,False,2026-12-28,practices
+opentffoundation/opentf,opentofu/opentofu,False,2026-12-28,practices
+opentracing-contrib/java-spring-web,opentracing-contrib/java-spring-web,False,2026-09-02,practices
+openyurtio/openyurt,openyurtio/openyurt,False,2026-12-28,practices
+openzipkin/zipkin-aws,openzipkin/zipkin-aws,False,2026-08-11,practices
+openzipkin/zipkin-reporter-java,openzipkin/zipkin-reporter-java,False,2026-03-25,library
+operator-framework/java-operator-sdk,operator-framework/java-operator-sdk,False,2026-12-25,tested
+operator-framework/operator-registry,operator-framework/operator-registry,False,2026-12-21,practices
+oracle/coherence,oracle/coherence,False,2026-12-28,practices
+oracle/oci-go-sdk,oracle/oci-go-sdk,False,2026-12-21,library
+oracle/oci-python-sdk,oracle/oci-python-sdk,False,2026-12-22,library
+oracle/python-oracledb,oracle/python-oracledb,False,2026-12-18,practices
+oras-project/oras-go,oras-project/oras-go,False,2026-12-28,library
+orientechnologies/orientdb,orientechnologies/orientdb,False,2026-12-28,practices
+orliesaurus/nodemailer-mailgun-transport,orliesaurus/nodemailer-mailgun-transport,False,2026-01-21,practices
+ory/cli,ory/cli,False,2026-12-22,practices
+ory/hive,ory/kratos,False,2026-07-29,tried
+osbuild/images,osbuild/image-builder,False,2026-12-28,practices
+osuAkatsuki/akatsuki-api,osuAkatsuki/akatsuki-api,False,2026-12-27,practices
+OthersideAI/self-operating-computer,OthersideAI/self-operating-computer,False,2026-12-21,practices
+ovh/cds,ovh/cds,False,2026-12-28,tested
+ovh/go-ovh,ovh/go-ovh,False,2026-11-17,library
+oxia-db/oxia-client-java,oxia-db/oxia-client-java,False,2026-12-21,own_code tested
+p2-inc/keycloak-events,p2-inc/keycloak-events,False,2026-12-28,tried
+p2-inc/keycloak-orgs,p2-inc/keycloak-orgs,False,2026-12-23,practices
+p2-inc/phasetwo-java,p2-inc/phasetwo-java,False,2026-12-14,practices
+packethost/pkg,packethost/pkg,False,2026-04-09,practices
+pagopa/dx,pagopa/dx,False,2026-12-28,practices
+paid-ai/paid-python,paid-ai/paid-python,False,2026-12-22,practices
+pallets-eco/cachelib,pallets-eco/cachelib,False,2026-12-22,tried
+pangju666/java-pangju-framework-spring-boot-starter,pangju666/java-pangju-framework-spring-boot-starter,False,2026-09-10,practices
+pardnchiu/agenvoy,pardnchiu/Agenvoy,False,2026-12-28,practices
+ParisNeo/safe_store,ParisNeo/safe_store,False,2026-12-22,practices
+parse-community/parse-server-api-mail-adapter,parse-community/parse-server-api-mail-adapter,False,2026-12-24,practices
+pathwaycom/serviette,pathwaycom/serviette,False,2026-11-10,practices tested
+patricio78/liquibase-kubernetes,patricio78/liquibase-kubernetes,False,2026-03-09,practices
+paulkinlan/reactive-prompt,PaulKinlan/reactive-prompt,False,2026-12-16,practices
+paveg/hono-idempotency,paveg/hono-idempotency,False,2026-12-28,practices
+payara/Cloud-Connectors,payara/Cloud-Connectors,False,2026-11-12,practices
+payload-auth/payload-auth,payload-auth/payload-auth,False,2026-08-05,practices
+payloadcms/payload,payloadcms/payload,False,2026-12-28,practices
+pchalasani/claude-code-tools,pchalasani/claude-code-tools,False,2026-12-28,practices
+pdet/ducklake-dataframe,pdet/ducklake-dataframe,False,2026-05-04,tested
+PeekAndPoke/ultra,PeekAndPoke/ultra,False,2026-12-13,practices
+pengrad/java-telegram-bot-api,pengrad/java-telegram-bot-api,False,2026-12-18,library
+pensarai/apex,pensarai/apex,False,2026-12-28,practices
+pepperize/cdk-github,pepperize/cdk-github,False,2026-12-07,practices
+Percolation-Labs/percolate,Percolation-Labs/percolate,False,2026-11-20,practices
+percona/percona-backup-mongodb,percona/percona-backup-mongodb,False,2026-12-28,tried
+percona/percona-postgresql-operator,percona/percona-postgresql-operator,False,2026-12-28,practices
+perfect-panel/backend,perfect-panel/backend,False,2026-12-17,practices
+petaki/pylon,petaki/pylon,False,2026-11-01,practices
+petro1eum/trust_chain,petro1eum/trust_chain,False,2026-12-20,practices
+pgflow-dev/pgflow,pgflow-dev/pgflow,False,2026-11-24,practices
+phax/phoss-ap,phax/phoss-ap,False,2026-12-23,practices
+phenobarbital/ai-parrot,phenobarbital/ai-parrot,False,2026-12-28,practices
+phenobarbital/async-notify,phenobarbital/async-notify,False,2026-09-29,practices
+phenobarbital/asyncdb,phenobarbital/asyncdb,False,2026-12-24,practices
+phenobarbital/azure_teambots,phenobarbital/azure_teambots,False,2026-02-26,practices
+phenobarbital/navconfig,phenobarbital/NavConfig,False,2026-12-24,practices
+phenobarbital/querysource,phenobarbital/querysource,False,2026-12-28,practices
+PhonePe/sentinel-ai,PhonePe/sentinel-ai,False,2026-11-16,practices
+phospho-app/phosphobot,phospho-app/phosphobot,False,2026-09-15,practices
+pinecone-io/pinecone-mcp,pinecone-io/pinecone-mcp,False,2026-12-23,practices
+pinecone-io/pinecone-ts-client,pinecone-io/pinecone-ts-client,False,2026-12-24,library
+pinecone-io/python-sdk,pinecone-io/python-sdk,False,2026-12-18,library
+pingcap/ticdc,pingcap/ticdc,False,2026-12-28,practices
+pingcap/tidb-binlog,pingcap/tidb-binlog,False,2026-09-17,practices
+pinpoint-apm/pinpoint,pinpoint-apm/pinpoint,False,2026-12-28,practices
+piomin/spring-boot-istio,piomin/spring-boot-istio,False,2026-12-21,practices
+pipecat-ai/pipecat,pipecat-ai/pipecat,False,2026-12-28,practices
+Pipelex/pipelex,Pipelex/pipelex,False,2026-12-28,practices
+pivotal-cf/kiln,pivotal-cf/kiln,False,2026-12-13,tried
+pivotal/kpack,buildpacks-community/kpack,False,2026-12-27,practices
+pivotal/rabbitmq-for-kubernetes,rabbitmq/cluster-operator,False,2026-12-28,practices tried
+PiwiTests/piwi,PiwiTests/piwi,False,2026-12-26,practices
+PixVerseAI/cli,PixVerseAI/cli,False,2026-12-25,practices
+pkiraly/metadata-qa-marc,pkiraly/qa-catalogue,False,2026-12-14,practices
+pkishorez/monorepo,pkishorez/monorepo,False,2026-12-28,own_code tried
+plaid/plaid-node,plaid/plaid-node,False,2026-12-18,library
+PlanetTeamSpeakk/DevLogin,PlanetTeamSpeakk/DevLogin,False,2026-06-23,practices
+platonai/browser4,platonai/Browser4,False,2026-12-28,practices
+PlayQ/playq-tk,PlayQ/playq-tk,False,2026-07-06,practices
+PlaytikaOSS/testcontainers-spring-boot,PlaytikaOSS/testcontainers-spring-boot,False,2026-12-28,practices tried
+plugboard-dev/plugboard,plugboard-dev/plugboard,False,2026-12-15,practices
+pluralsh/plural-cli,pluralsh/plural-cli,False,2026-12-21,practices
+pocketpaw/pocketpaw,,not found,,practices
+polakowo/vectorbt,polakowo/vectorbt,False,2026-12-28,tested
+Polign/recall,Polign/recall,False,2026-12-11,practices
+polyaxon/haupt,polyaxon/haupt,False,2026-12-28,practices
+popcateum/go-popcateum,popcateum/go-popcateum,False,2026-12-23,practices
+popo-fishes/umy-ui,popo-fishes/umy-ui,False,2026-02-27,practices
+Portkey-AI/portkey-python-sdk,Portkey-AI/portkey-python-sdk,False,2026-07-23,library
+posit-dev/pointblank,posit-dev/pointblank,False,2026-12-28,practices
+posit-dev/raghilda,posit-dev/raghilda,False,2026-11-11,practices
+PostHog/posthog-js,PostHog/posthog-js,False,2026-12-28,library
+posthog/posthog-python,PostHog/posthog-python,False,2026-12-28,library
+PostHog/wizard,PostHog/wizard,False,2026-12-25,practices
+posthtml/posthtml-fetch,posthtml/posthtml-fetch,False,2026-01-26,practices
+powerapi-ng/powerapi,powerapi-ng/powerapi,False,2026-12-28,practices
+powerhouse-inc/powerhouse,powerhouse-inc/powerhouse,False,2026-12-28,practices
+PrefectHQ/prefect,PrefectHQ/prefect,False,2026-12-28,practices
+preloop/preloop,preloop/preloop,False,2026-12-28,practices
+preset-io/agor,preset-io/agor,False,2026-12-28,practices
+prestodb/presto,prestodb/presto,False,2026-12-28,practices
+prestosql/presto,trinodb/trino,False,2026-12-29,practices
+PricingFrontier/haute,PricingFrontier/haute,False,2026-12-24,practices
+PRIMOmics/primo-eval,PRIMOmics/primo-eval,False,2026-12-22,practices
+Prism-Shadow/agenthub,Prism-Shadow/model-message-stream-protocol,False,2026-12-28,own_code practices tested
+Prism-Shadow/model-message-stream-protocol,Prism-Shadow/model-message-stream-protocol,False,2026-12-28,practices
+prismatic-io/components,prismatic-io/components,False,2026-12-28,practices
+pritunl/pritunl-cloud,pritunl/pritunl-cloud,False,2026-12-27,tried
+pritunl/pritunl-zero,pritunl/pritunl-zero,False,2026-12-27,tried
+privy-io/go-sdk,privy-io/go-sdk,False,2026-12-04,practices
+probelabs/visor,probelabs/visor,False,2026-12-28,practices
+profullstack/lead-generator,profullstack/lead-generator,False,2026-11-26,practices
+project-zot/zot,project-zot/zot,False,2026-12-28,practices tried
+projectdiscovery/nuclei,projectdiscovery/nuclei,False,2026-12-28,practices
+ProjectEvergreen/greenwood,ProjectEvergreen/greenwood,False,2026-12-28,tried
+projectsveltos/addon-controller,projectsveltos/addon-controller,False,2026-12-27,practices
+prometheus/prometheus,prometheus/prometheus,False,2026-12-28,practices tested
+promptfoo/modelaudit,promptfoo/modelaudit,False,2026-12-28,tried
+psf/requests,psf/requests,False,2026-12-28,library
+psi-probe/psi-probe,psi-probe/psi-probe,False,2026-12-15,tested
+psteinroe/supabase-cache-helpers,psteinroe/supabase-cache-helpers,False,2026-12-14,own_code tried
+pueo-labs/primr,pueo-labs/primr,False,2026-12-26,practices
+pulp/pulpcore,pulp/pulpcore,False,2026-12-18,practices
+pulumi/pulumi-dotnet,pulumi/pulumi-dotnet,False,2026-12-28,practices
+pusher/pusher-http-java,pusher/pusher-http-java,False,2026-10-20,practices
+puzzle/goff,puzzle/goff,False,2026-12-22,practices
+pycontribs/jira,pycontribs/jira,False,2026-12-20,library
+pycurl/pycurl,pycurl/pycurl,False,2026-12-28,library
+pydantic/logfire-js,pydantic/logfire-js,False,2026-12-28,practices
+pydantic/pydantic-ai,pydantic/pydantic-ai,False,2026-12-28,practices
+pyed/transmission-telegram,pyed/transmission-telegram,False,2026-12-22,practices
+pygithub/pygithub,PyGithub/PyGithub,False,2026-12-18,library
+python-gitlab/python-gitlab,python-gitlab/python-gitlab,False,2026-12-24,library
+python-kasa/python-kasa,python-kasa/python-kasa,False,2026-12-16,practices
+python-telegram-bot/python-telegram-bot,python-telegram-bot/python-telegram-bot,False,2026-12-28,library
+QAInsights/jmeter-ai,QAInsights/jmeter-ai,False,2026-12-28,practices
+qdrant/fastembed,qdrant/fastembed,False,2026-12-23,practices
+qdrant/qdrant-client,qdrant/qdrant-client,False,2026-12-25,library
+qiniu/go-sdk,qiniu/go-sdk,False,2026-12-04,library
+qiniu/java-sdk,qiniu/java-sdk,False,2026-10-19,library
+qlack/QLACK-Java,qlack/QLACK-Java,False,2026-12-17,practices
+quantumclaw/quantumclaw,nullclaw/nullclaw,False,2026-12-14,practices
+quarkiverse/quarkiverse-parent,quarkiverse/quarkiverse-parent,False,2026-12-11,practices
+quarkiverse/quarkus-amazon-services,quarkiverse/quarkus-amazon-services,False,2026-12-28,practices
+quarkiverse/quarkus-github-api,quarkiverse/quarkus-github-api,False,2026-12-28,practices
+quarkiverse/quarkus-google-cloud-services,quarkiverse/quarkus-google-cloud-services,False,2026-12-23,practices
+quarkiverse/quarkus-jdbc-clickhouse,quarkiverse/quarkus-jdbc-clickhouse,False,2026-12-14,practices
+quarkiverse/quarkus-langchain4j,quarkiverse/quarkus-langchain4j,False,2026-12-28,practices
+quarkiverse/quarkus-vault,quarkiverse/quarkus-vault,False,2026-12-19,own_code tested
+quarkusio/quarkus,quarkusio/quarkus,False,2026-12-28,practices
+quarkusio/quarkus-platform,quarkusio/quarkus-platform,False,2026-12-19,practices
+quasarframework/app-extension-apollo,quasarframework/app-extension-apollo,False,2026-05-25,practices
+quic/ai-hub-models,qualcomm/ai-hub-models,False,2026-12-24,practices
+quickmsg/smqttx,quickmsg/smqttx,False,2026-02-06,practices
+QuixiAI/Hexis,QuixiAI/Hexis,False,2026-12-24,practices
+quka-ai/quka-ai,quka-ai/quka-ai,False,2026-12-17,practices
+QwenLM/Qwen-Agent,QwenLM/Qwen-Agent,False,2026-03-04,practices
+rabbitmq/cluster-operator,rabbitmq/cluster-operator,False,2026-12-28,practices tried
+rabbitmq/hop,rabbitmq/hop,False,2026-12-28,tried
+rabbitmq/omq,rabbitmq/omq,False,2026-12-09,practices
+rabbitmq/rabbitmq-for-kubernetes,rabbitmq/cluster-operator,False,2026-12-28,practices tried
+radio-t/super-bot,radio-t/super-bot,False,2026-12-24,practices
+RagavRida/mmcp,RagavRida/mmcp,False,2026-06-03,practices
+RaheesAhmed/SajiCode,RaheesAhmed/SajiCode,False,2026-09-14,practices
+Rai220/think-mcp,Rai220/think-mcp,False,2026-03-07,practices
+RailtownAI/railtracks,RailtownAI/railtracks,False,2026-12-24,practices
+ramnes/notion-sdk-py,ramnes/notion-sdk-py,False,2026-12-23,library
+rancher-sandbox/rancher-turtles,rancher/turtles,False,2026-12-28,practices
+rancher/k3s,k3s-io/k3s,False,2026-12-24,practices
+rancher/rancherd,harvester/rancherd,False,2026-12-23,practices
+Rapptz/discord.py,Rapptz/discord.py,False,2026-12-15,library
+raptor-ml/raptor,raptor-ml/raptor,False,2026-01-31,practices
+rasinmuhammed/misata,rasinmuhammed/misata,False,2026-12-04,practices
+ravikant1918/sharepoint-mcp,ravikant1918/sharepoint-mcp,False,2026-03-15,practices
+rdegges/django-twilio,rdegges/django-twilio,False,2026-02-04,practices
+rdnfn/feedback-forensics,rdnfn/feedback-forensics,False,2026-12-22,practices
+react-atomic/react-atomic-organism,react-atomic/react-atomic-organism,False,2026-12-09,practices
+reactor/reactor-netty,reactor/reactor-netty,False,2026-12-25,library
+ready-to-release/eac,ready-to-release/eac,False,2026-11-30,practices
+reagento/dature,reagento/dature,False,2026-12-20,practices
+rebasepro/rebase,corabase/corabase,False,2026-12-27,practices
+reboot-dev/reboot,reboot-dev/reboot,False,2026-12-28,practices
+recap-cloud/recap,gabledata/recap,False,2025-12-30,tested
+receptron/graphai,receptron/graphai,False,2026-12-28,practices
+receptron/graphai-agents,receptron/graphai-agents,False,2026-12-28,practices
+receptron/mulmoclaude,receptron/mulmoclaude,False,2026-12-28,practices
+RedHatInsights/insights-operator-utils,RedHatInsights/insights-operator-utils,False,2026-12-28,practices
+redis/go-redis,redis/go-redis,False,2026-12-28,library
+redis/ioredis,redis/ioredis,False,2026-12-28,library
+redis/jedis,redis/jedis,False,2026-12-23,library
+redis/lettuce,redis/lettuce,False,2026-12-21,library
+redis/node-redis,redis/node-redis,False,2026-12-18,library
+redis/redis-py,redis/redis-py,False,2026-12-22,library
+redis/redis-vl-python,redis/redis-vl-python,False,2026-12-22,tested tried
+redisson/redisson,redisson/redisson,False,2026-12-28,library
+redkale/redkale-plugins,redkale/redkale-plugins,False,2026-12-23,practices
+redouble-ai/nucleo,redouble-ai/nucleo,False,2026-12-27,practices
+redpanda-data/connect,redpanda-data/connect,False,2026-12-28,practices
+redpanda-data/docs-extensions-and-macros,redpanda-data/docs-extensions-and-macros,False,2026-12-28,practices
+reductoai/reducto-python-sdk,reductoai/reducto-python-sdk,False,2026-12-08,library
+reduxjs/redux-toolkit,reduxjs/redux-toolkit,False,2026-12-24,practices
+reeval-ai/reeval,reeval-ai/reeval,False,2026-12-22,practices
+refinedev/refine,refinedev/refine,False,2026-09-10,practices
+rejot-dev/fragno,rejot-dev/fragno,False,2026-12-28,practices
+release-it/release-it,release-it/release-it,False,2026-12-18,practices
+remorses/zele,remorses/zele,False,2026-12-07,practices
+resend/resend-node,resend/resend-node,False,2026-12-26,library
+resendlabs/resend-python,resend/resend-python,False,2026-12-25,library
+resteasy/resteasy,resteasy/resteasy,False,2026-12-28,library practices
+restfb/restfb,restfb/restfb,False,2026-12-21,library
+RichmondAlake/memorizz,RichmondAlake/memorizz,False,2026-12-21,practices tested
+Riduidel/aadarchi,Riduidel/aadarchi,False,2026-09-24,practices
+rimdoo/anthropic-kotlin,rimdoo/anthropic-kotlin,False,2026-05-15,practices
+rishabhpoddar/teamcopilot,rishabhpoddar/teamcopilot,False,2026-06-23,practices
+riverphoenix/mneia,riverphoenix/mneia,False,2026-04-03,practices
+rivet-dev/agentos,rivet-dev/agentos,False,2026-12-23,practices
+rmosolgo/graphql-ruby,rmosolgo/graphql-ruby,False,2026-12-23,practices tested
+RoadieHQ/roadie-backstage-plugins,RoadieHQ/roadie-backstage-plugins,False,2026-12-24,practices
+robocorp/rpaframework,robocorp/rpaframework,False,2026-12-21,practices
+roboflow/inference,roboflow/inference,False,2026-12-28,tested
+rocboss/paopao-ce,rocboss/paopao-ce,False,2026-08-03,practices
+RockyLOMO/rxlib,RockyLOMO/rxlib,False,2026-12-28,practices tried
+rollbar/rollbar-go,rollbar/rollbar-go,False,2025-06-06,library
+rook/rook,rook/rook,False,2026-12-28,tested
+roots/trellis-cli,roots/trellis-cli,False,2026-12-22,practices
+rostmanrk/playwright-orchestrator,rostmanrk/playwright-orchestrator,False,2026-12-28,practices
+rscheiwe/vel,rscheiwe/vel,False,2026-10-15,practices
+rubenlagus/TelegramBots,rubenlagus/TelegramBots,False,2026-12-22,library
+Rubilmax/executooor,Rubilmax/executooor,False,2026-06-26,tried
+rubix-studios-pty-ltd/payload-upstash,rubix-studios-pty-ltd/payload-upstash,False,2026-12-26,practices
+rucio/rucio,rucio/rucio,False,2026-12-14,practices
+rulego/rulego-components,rulego/rulego-components,False,2026-12-20,practices
+run-llama/ParseBench,run-llama/ParseBench,False,2026-12-28,practices
+runatlantis/atlantis,runatlantis/atlantis,False,2026-12-25,practices tested
+runpod/runpod-python,runpod/runpod-python,False,2026-12-21,practices
+Russell-Shean/powerbpy,Russell-Shean/powerbpy,False,2026-12-19,practices
+ruvnet/agentic-flow,ruvnet/agentic-flow,False,2026-11-11,tried
+ruvnet/ruvector,ruvnet/RuVector,False,2026-12-28,practices
+ryanhefner/react-contentful,ryanhefner/react-contentful,False,2026-02-10,practices
+RyjoxTechnologies/Octopoda-OS,,not found,,practices
+s-nagaev/chibi,s-nagaev/chibi,False,2026-12-24,practices
+saas-studio/saaskit,saas-studio/saaskit,False,2026-07-14,practices
+sablier-labs/indexers,sablier-labs/indexers,False,2026-12-28,practices
+sacloud/sacloud-otel-collector,sacloud/sacloud-otel-collector,False,2026-12-07,practices
+safe-global/safe-core-sdk,safe-global/safe-core-sdk,False,2026-12-23,tried
+safe-global/safe-eth-py,safe-global/safe-eth-py,False,2026-12-28,tested
+safedep/dry,safedep/dry,False,2026-12-28,practices
+sagframe/sagacity-sqltoy,sagframe/sagacity-sqltoy,False,2026-12-28,practices
+SagynyshBaitursinov/events-caravan,SagynyshBaitursinov/events-caravan,False,2026-12-26,practices
+saigontechnology/AgentCrew,saigontechnology/AgentCrew,False,2026-12-28,practices
+SaiNageswarS/agent-boot,SaiNageswarS/agent-boot,False,2026-01-21,practices
+salesforce/multicloudj,salesforce/multicloudj,False,2026-12-23,practices tested
+salesforcecli/plugin-dev,salesforcecli/plugin-dev,False,2026-12-22,practices
+salesforcecli/plugin-functions,salesforcecli/plugin-functions,False,2026-11-03,practices
+SalesforceCommerceCloud/b2c-developer-tooling,SalesforceCommerceCloud/b2c-developer-tooling,False,2026-12-28,practices
+salt-extensions/saltext-azurerm,salt-extensions/saltext-azurerm,False,2026-12-01,practices
+saltstack/salt,saltstack/salt,False,2026-12-21,practices
+samber/slog-fiber,samber/slog-fiber,False,2026-11-01,practices
+samcday/hcloud-fip-k8s,samcday/hcloud-fip-k8s,False,2026-12-18,practices
+saniales/golang-crypto-trading-bot,saniales/golang-crypto-trading-bot,False,2026-12-03,practices
+sanity-io/client,sanity-io/client,False,2026-12-25,library
+sanity-io/diff-patch,sanity-io/diff-patch,False,2026-12-28,practices
+sanity-io/export,sanity-io/export,False,2026-12-28,practices
+sanity-io/plugins,sanity-io/plugins,False,2026-12-28,practices tried
+sanity-io/sanity,sanity-io/sanity,False,2026-12-28,tried
+sanity-io/sanity-lint,sanity-labs/sanity-lint,False,2026-12-28,practices
+SAP/cf-java-logging-support,SAP/cf-java-logging-support,False,2026-12-03,tested
+SAP/jenkins-library,SAP/jenkins-library,False,2026-12-27,practices
+sardine-ai/mcp-server-manager,sardine-ai/mcp-server-manager,False,2026-12-15,practices
+sarumaj/ldap-cli,sarumaj/ldap-cli,False,2026-12-28,practices
+sashabaranov/go-openai,sashabaranov/go-openai,False,2026-11-23,library
+satvik314/educhain,satvik314/educhain,False,2026-05-29,practices
+savannahfeder/agentbox,savannahfeder/agentbox,False,2026-12-28,practices
+SawaMEN/3x-ui,SawaMEN/3x-ui,False,2026-12-28,practices
+sbt/sbt-pull-request-validator,sbt/sbt-pull-request-validator,False,2026-12-08,practices
+scalar-labs/scalardb,scalar-labs/scalardb,False,2026-12-28,practices tested
+scalecube/scalecube,scalecube/scalecube-services,False,2026-12-28,practices
+scaleway/packer-plugin-scaleway,scaleway/packer-plugin-scaleway,False,2026-12-28,practices
+Scalingo/go-utils,Scalingo/go-utils,False,2026-12-21,practices
+Scalingo/link,Scalingo/link,False,2026-12-24,practices
+Scalingo/logrus-rollbar,Scalingo/logrus-rollbar,False,2026-12-22,practices
+Scalingo/sand,Scalingo/sand,False,2026-12-10,practices
+score-spec/score-go,score-spec/score-go,False,2026-12-28,practices
+scouter-project/scouter,scouter-project/scouter,False,2026-11-01,practices
+scribejava/scribejava,scribejava/scribejava,False,2026-05-18,practices tested
+scylladb/argus,,not found,,practices
+SDA-SE/sda-dropwizard-commons,SDA-SE/sda-dropwizard-commons,False,2026-12-23,tested
+seamapi/python,seamapi/python,False,2026-12-28,practices
+searchkit/searchkit,searchkit/searchkit,False,2026-12-25,tried
+seata/seata,apache/incubator-seata,False,2026-12-28,practices
+sectum-ai/sectum-ai,sectum-ai/sectum-ai,False,2026-12-28,practices
+seedcord/seedcord,seedcord/seedcord,False,2026-12-28,practices
+segmentio/analytics-next,segmentio/analytics-next,False,2026-12-15,library
+semi-technologies/weaviate,weaviate/weaviate,False,2026-12-29,practices
+SEMOSS/Semoss,SEMOSS/Semoss,False,2026-12-27,practices
+sendgrid/sendgrid-go,sendgrid/sendgrid-go,False,2026-10-29,library
+sendgrid/sendgrid-nodejs,sendgrid/sendgrid-nodejs,False,2026-10-28,library
+sendgrid/sendgrid-python,sendgrid/sendgrid-python,False,2026-11-24,library
+sgl-project/sglang,sgl-project/sglang,False,2026-12-28,practices
+SgtSilvio/oci-registry,SgtSilvio/oci-registry,False,2026-12-27,practices
+shopnex-ai/shopnex,shopnex-ai/shopnex,False,2026-12-27,practices
+shotgun-sh/shotgun,shotgun-sh/shotgun,False,2026-06-02,tested
+Shrivastava-Aditya/boolean-algebra-engine,Shrivastava-Aditya/boolean-algebra-engine,False,2026-06-16,practices
+shuffle/shuffle-shared,Shuffle/shuffle-shared,False,2026-12-16,practices
+shuffle/singul,Shuffle/Singul,False,2026-11-19,practices
+shuigedeng/taotao-cloud-project,shuigedeng/taotao-cloud-project,False,2026-12-21,practices
+shulieTech/Takin-cloud,shulieTech/Takin-cloud,False,2026-02-06,practices
+shulieTech/Takin-web,shulieTech/Takin-web,False,2026-03-03,practices
+Shynixn/PetBlocks,Shynixn/PetBlocks,False,2026-12-11,practices
+SiaFoundation/renterd,SiaFoundation/renterd,False,2026-12-24,practices
+sibson/redbeat,sibson/redbeat,False,2026-12-28,practices
+siddartha19/investormate,siddartha19/investormate,False,2026-08-03,tested
+signalfx/splunk-otel-js,signalfx/splunk-otel-js,False,2026-12-22,practices tried
+SigNoz/signoz-otel-collector,SigNoz/signoz-otel-collector,False,2026-12-28,practices
+sigstore/gitsign,sigstore/gitsign,False,2026-12-28,practices
+silkweave/silkweave,silkweave/silkweave,False,2026-12-10,practices
+simonliu-ai-product/open-dashboard,simonliu-ai-product/open-dashboard,False,2026-12-01,practices tried
+simple-salesforce/simple-salesforce,simple-salesforce/simple-salesforce,False,2026-12-04,library
+sindresorhus/got,sindresorhus/got,False,2026-12-16,library
+sindresorhus/ky,sindresorhus/ky,False,2026-12-09,library
+sinspired/subs-check-pro,sinspired/subs-check-pro,False,2026-12-27,practices
+Sitecore/jss,Sitecore/jss,False,2026-12-21,practices
+sitespeedio/sitespeed.io,sitespeedio/sitespeed.io,False,2026-12-27,practices
+sixb-ai/sixb,sixb-ai/sixb,False,2026-12-28,practices
+siyuan-note/dejavu,siyuan-note/dejavu,False,2026-12-28,tried
+skrun-dev/skrun,skrun-dev/skrun,False,2026-11-18,own_code tested
+sksamuel/cohort,sksamuel/cohort,False,2026-12-25,practices
+sksamuel/hoplite,sksamuel/hoplite,False,2026-12-21,practices
+sksamuel/pulsar4s,CleverCloud/pulsar4s,False,2026-03-24,practices
+slack-go/slack,slack-go/slack,False,2026-12-28,library
+slackapi/bolt-python,slackapi/bolt-python,False,2026-12-25,practices
+slackapi/java-slack-sdk,slackapi/java-slack-sdk,False,2026-12-28,library
+slackapi/node-slack-sdk,slackapi/node-slack-sdk,False,2026-12-25,library
+slackapi/python-slack-sdk,slackapi/python-slack-sdk,False,2026-12-23,library
+slingdata-io/sling-cli,slingdata-io/sling-cli,False,2026-12-26,practices
+slopus/murmur,slopus/murmur,False,2026-08-28,practices
+smallrye/smallrye-reactive-messaging,smallrye/smallrye-reactive-messaging,False,2026-12-21,practices
+smart-data-lake/smart-data-lake,smart-data-lake/smart-data-lake,False,2026-12-08,practices
+SmartBear/smartbear-mcp,SmartBear/smartbear-mcp,False,2026-12-28,practices
+smartcontractkit/ccip-tools-ts,smartcontractkit/ccip-tools-ts,False,2026-12-28,practices
+smartcontractkit/chainlink,smartcontractkit/chainlink,False,2026-12-28,practices
+smartcontractkit/chainlink-testing-framework,smartcontractkit/chainlink-testing-framework,False,2026-12-28,tried
+SneaksAndData/adapta,SneaksAndData/adapta,False,2026-12-22,practices
+snower/syncany-sql,snower/syncany-sql,False,2026-12-09,tested
+snowflakedb/gosnowflake,snowflakedb/gosnowflake,False,2026-12-18,library
+snowflakedb/snowflake-connector-nodejs,snowflakedb/snowflake-connector-nodejs,False,2026-12-10,tried
+snowflakedb/snowflake-jdbc,snowflakedb/snowflake-jdbc,False,2026-12-23,library practices
+snowflakedb/snowpark-java-scala,snowflakedb/snowpark-java-scala,False,2026-12-22,practices
+snowflakedb/spark-snowflake,snowflakedb/spark-snowflake,False,2026-12-28,practices
+snowplow/scala-maxmind-iplookups,snowplow/scala-maxmind-iplookups,False,2026-12-17,practices
+snowplow/sql-runner,snowplow/sql-runner,False,2026-12-17,tested
+snyk/driftctl,snyk/driftctl,False,2026-12-17,practices
+sofastack/sofa-ark,sofastack/sofa-ark,False,2026-12-06,practices tried
+SoftInstigate/restheart,SoftInstigate/restheart,False,2026-12-28,practices
+softquantum/wagtailmeili,softquantum/wagtailmeili,False,2026-10-05,practices
+sokomishalov/skraper,sokomishalov/skraper,False,2026-12-21,practices
+solvapay/solvapay-sdk,solvapay/solvapay-sdk,False,2026-12-20,practices
+Songmu/ecschedule,Songmu/ecschedule,False,2026-12-23,practices
+sonnhfit/sonagent,sonnhfit/SonAgent,False,2026-02-20,practices
+sooperset/mcp-atlassian,sooperset/mcp-atlassian,False,2026-12-27,practices
+SophieZheng998/ALI-Agent,SophieZheng998/ALI-Agent,False,2026-01-31,practices
+Southclaws/cj,Southclaws/cj,False,2026-12-21,tried
+Southclaws/storyden,Southclaws/storyden,False,2026-12-28,tested
+sovereignagents/sovereign-agent,profrodai/sovereign-agent,False,2026-11-12,practices
+spacechunks/explorer,spacechunks/explorer,False,2026-12-25,practices
+spcl/serverless-benchmarks,spcl/serverless-benchmarks,False,2026-12-10,practices tried
+speakeasy-api/gram,speakeasy-api/gram,False,2026-12-27,practices
+spetlr-org/spetlr,spetlr-org/spetlr,False,2026-12-03,practices
+spotify-web-api-java/spotify-web-api-java,spotify-web-api-java/spotify-web-api-java,False,2026-12-21,library
+spring-cloud/spring-cloud-config,spring-cloud/spring-cloud-config,False,2026-12-28,practices tested
+spring-cloud/spring-cloud-vault,spring-cloud/spring-cloud-vault,False,2026-12-28,practices tested
+spring-projects/spring-boot,spring-projects/spring-boot,False,2026-12-25,practices
+spring-projects/spring-framework,spring-projects/spring-framework,False,2026-12-28,library
+spring-projects/spring-vault,spring-projects/spring-vault,False,2026-12-18,library practices
+spruceid/siwe-py,spruceid/siwe-py,False,2026-05-19,practices
+SQLMesh/sqlmesh,SQLMesh/sqlmesh,False,2026-12-28,tested
+square/misk,cashapp/misk,False,2026-12-28,practices
+squashql/squashql,squashql/squashql,False,2026-12-27,practices tested
+ssMMiles/interactions.ts,ssMMiles/discord-interactions,False,2026-10-22,practices
+ssofy/node-sdk,,not found,,practices
+sspanel-uim/uim-server,The-NeXT-Project/NeXT-Server,False,2026-12-28,practices
+stablecog/go-apps,stablecog/sc-go,False,2026-12-24,practices
+StackExchange/dnscontrol,DNSControl/dnscontrol,False,2026-12-26,practices
+stackql/stackql,stackql/stackql,False,2026-12-28,practices
+stagewise-io/stagewise,stagewise-io/stagewise,False,2026-12-26,practices
+starlake-ai/quack-on-demand,starlake-ai/qod,False,2026-12-29,practices
+starlake-ai/starlake,starlake-ai/starflow,False,2026-12-20,practices
+state-alchemists/zrb,state-alchemists/zrb,False,2026-12-28,practices
+steipete/oracle,steipete/oracle,False,2026-12-27,practices
+stellar/stellar-disbursement-platform-backend,stellar/stellar-disbursement-platform-backend,False,2026-12-28,tested
+stellarlinkco/myclaw,stellarlinkco/myclaw,False,2026-03-15,practices
+stellhub/stellflux,stellhub/stellflux,False,2026-06-30,practices
+stevehuang0115/crewly,stevehuang0115/crewly,False,2026-12-28,tested
+stevereiner/flexible-graphrag,stevereiner/flexible-graphrag,False,2026-12-28,tried
+stiggio/stigg-agent-sdk-ts,stiggio/stigg-agent-sdk-ts,False,2026-11-10,practices
+stoa-hq/stoa,stoa-hq/stoa,False,2026-03-27,practices
+stochasticai/xturing,stochasticai/xTuring,False,2026-12-23,practices
+stolostron/hub-of-hubs,stolostron/multicluster-global-hub,False,2026-12-28,practices
+storacha/indexing-service,storacha/indexing-service,False,2026-04-16,practices
+storagesdk/storagesdk,storagesdk/storagesdk,False,2026-12-15,practices
+storyblok/monoblok,storyblok/monoblok,False,2026-12-24,practices
+storyden/storyden,Southclaws/storyden,False,2026-12-28,practices
+strands-agents/harness-sdk,strands-agents/harness-sdk,False,2026-12-28,practices
+strapdata/elassandra,strapdata/elassandra,False,2026-05-17,practices
+streamnative/oxia-java,oxia-db/oxia-client-java,False,2026-12-21,tested
+streamplace/streamplace,streamplace/streamplace,False,2026-12-27,practices
+streamxhub/streamx,apache/streampark,False,2026-12-10,practices
+strelov1/freehire,strelov1/freehire,False,2026-12-28,own_code tested
+strimzi/strimzi-kafka-bridge,strimzi/strimzi-kafka-bridge,False,2026-12-22,practices tried
+stripe/ai,stripe/ai,False,2026-12-24,practices
+stripe/mpp-java,stripe/mpp-java,False,2026-12-14,practices
+stripe/stripe-go,stripe/stripe-go,False,2026-12-28,library
+stripe/stripe-java,stripe/stripe-java,False,2026-12-28,library
+stripe/stripe-node,stripe/stripe-node,False,2026-12-28,library
+stripe/stripe-python,stripe/stripe-python,False,2026-12-28,library
+stylesmile/fastboot,stylesmile/fastboot,False,2026-09-18,practices
+sudoitir/artemis-studio,sudoitir/rahdar,False,2026-12-25,practices
+sudoitir/rahdar,sudoitir/rahdar,False,2026-12-25,practices
+suhail-ak-s/mcp-typesense-server,suhail-ak-2/mcp-typesense-server,False,2026-12-06,practices
+sumeshi/mft2es,sumeshi/mft2es,False,2026-12-27,practices
+sumologic/sumologic-otel-collector,SumoLogic/sumologic-otel-collector,False,2026-12-23,practices
+sunwenbo/smart-api,sunwenbo/smart-api,False,2026-01-09,tried
+sunwu51/nanollm,sunwu51/nanollm,False,2026-12-09,practices
+supabase/supabase-js,supabase/supabase-js,False,2026-12-23,library
+supabase/supabase-py,supabase/supabase-py,False,2026-12-28,library practices tried
+SuperagenticAI/superopt,SuperagenticAI/superopt,False,2025-12-30,practices
+SuperagenticAI/superoptix-ai,SuperagenticAI/superoptix-ai,False,2026-02-09,practices
+SuperagenticAI/superqode,SuperagenticAI/superqode,False,2026-12-28,tried
+superagentxai/superagentx,superagentxai/superagentx,False,2026-12-23,practices tried
+superannotateai/superannotate-python-sdk,superannotateai/superannotate-python-sdk,False,2026-12-10,practices
+superdesigndev/treg,superdesigndev/treg,False,2026-12-28,practices
+superset-studio/majordomo-llm,go-majordomo/majordomo-llm,False,2026-10-28,practices
+supertokens/supertokens-golang,supertokens/supertokens-golang,False,2026-10-21,practices tried
+supertokens/supertokens-python,supertokens/supertokens-python,False,2026-10-21,practices
+surefyresystems/django-workos,surefyresystems/django-workos,False,2026-12-10,practices
+surgioproject/surgio,surgioproject/surgio,False,2026-12-19,tried
+svix/svix-webhooks,svix/svix-webhooks,False,2026-12-28,library
+svix/terraform-provider-svix,svix/terraform-provider-svix,False,2026-12-10,practices
+svtslv/nestjs-s3,svtslv/nestjs-s3,False,2026-01-22,tried
+swarmauri/swarmauri-sdk,swarmauri/swarmauri-sdk,False,2026-12-28,tried
+swedenconnect/saml-identity-provider,swedenconnect/saml-identity-provider,False,2026-10-06,practices
+swissdatasciencecenter/hiraku,SwissDataScienceCenter/hiraku,False,2026-12-20,practices
+synalinks/synalog,SynaLinks/synalog,False,2026-12-28,practices
+SynapseKit/SynapseKit,SynapseKit/SynapseKit,False,2026-11-11,practices tested
+syntasso/kratix,syntasso/kratix,False,2026-12-24,practices
+Syntropylabs-ai/evalkit_sdk_py,Syntropylabs-ai/evalkit_sdk_py,False,2026-12-14,practices
+syrin-labs/syrin-python,syrin-labs/syrin-harness,False,2026-05-18,tested
+syrizelink/OpenFic,syrizelink/OpenFic,False,2026-12-23,practices
+t4db/t4,t4db/t4,False,2026-12-28,practices
+taimos/dvalin,taimos/dvalin,False,2026-01-27,practices
+taketwo/llm-ollama,taketwo/llm-ollama,False,2026-11-13,practices
+Talend/component-runtime,Talend/component-runtime,False,2026-12-28,practices
+talkiq/gcloud-aio,talkiq/gcloud-aio,False,2026-12-28,library practices tried
+talos-systems/talos,siderolabs/talos,False,2026-12-28,practices
+tarekwasfy01/Mustatil-YOLO-AI-Model-Trainer-,tarekwasfy01/Mustatil-YOLO-AI-Model-Trainer-,False,2026-10-02,practices
+tavily-ai/tavily-python,tavily-ai/tavily-python,False,2026-10-26,library
+TBXark/cloudflare-worker-adapter,tbxark/cloudflare-worker-adapter,False,2026-03-20,practices
+teamapps-org/teamapps,teamapps-org/teamapps,False,2026-10-08,practices
+teamhanko/passkeys,teamhanko/passkeys,False,2026-11-24,practices
+tedeh/jayson,tedeh/jayson,False,2026-12-28,library
+tektoncd/pipeline,tektoncd/pipeline,False,2026-12-24,practices
+telecmi/agents,telecmi/agents,False,2026-04-29,practices
+Telefonica/mistica-web,Telefonica/mistica-web,False,2026-12-28,tried
+temporalio/snipsync,temporal-community/snipsync,False,2026-11-24,practices
+Tencent/bk-ci,TencentBlueKing/bk-ci,False,2026-12-28,practices
+Tencent/WeKnora,Tencent/WeKnora,False,2026-12-28,practices
+TencentBlueKing/bkmonitor-datalink,TencentBlueKing/bkmonitor-datalink,False,2026-12-25,practices
+tencentcloud/tencentcloud-sdk-go,TencentCloud/tencentcloud-sdk-go,False,2026-12-25,library
+TencentCloud/tencentcloud-sdk-java,TencentCloud/tencentcloud-sdk-java,False,2026-12-25,library
+TencentCloudADP/youtu-agent,TencentCloudADP/youtu-agent,False,2026-12-09,practices
+tencentmusic/page-eyes-agent,tencentmusic/page-eyes-agent,True,2026-08-06,practices
+tenfingerseddy/resonance-lattice,tenfingerseddy/resonance-lattice,False,2026-08-10,practices
+tenlastic/open-platform,tenlastic/open-platform,False,2026-05-17,practices
+tesseral-labs/tesseral,tesseral-labs/tesseral,False,2026-02-14,practices tested tried
+testcontainers/testcontainers-java,testcontainers/testcontainers-java,False,2026-12-28,practices
+testcontainers/testcontainers-node,testcontainers/testcontainers-node,False,2026-12-28,own_code practices tested tried
+testcontainers/testcontainers-python,testcontainers/testcontainers-python,False,2026-12-23,practices
+testcontainers/testcontainers-scala,testcontainers/testcontainers-scala,False,2026-09-23,practices
+the-vibey-project/vibey,the-vibey-project/vibey,False,2026-12-28,practices
+thedumbterminal/jsonschema-bigquery,thedumbterminal/jsonschema-bigquery,False,2026-12-18,practices tried
+theOGognf/rl8,theOGognf/rl8,False,2026-03-24,practices
+theopenlane/core,theopenlane/core,False,2026-12-28,tested
+thinkchainai/mcpbundles,thinkchainai/mcpbundles,False,2026-10-20,practices
+thomasjallerton/nimbus-core,thomasjallerton/nimbus-framework,False,2026-10-11,tested
+thomaspoignant/go-feature-flag,thomaspoignant/go-feature-flag,False,2026-12-28,own_code practices tested
+ThoTischner/observability-mcp,ThoTischner/observability-mcp,False,2026-12-28,practices
+ThreeDotsLabs/watermill-amazonsqs,ThreeDotsLabs/watermill-aws,False,2026-10-28,practices
+THUDM/AgentRL,THUDM/AgentRL,False,2026-01-17,practices
+tight-studio/openbrand,tight-studio/OpenBrand,False,2026-05-12,practices
+TimothyYe/godns,TimothyYe/godns,False,2026-12-25,tried
+tinacms/sqlite-level,tinacms/sqlite-level,False,2026-06-08,practices
+tingly-dev/tingly-box,tingly-dev/tingly-box,False,2026-12-28,tested
+tinystruct/tinystruct,tinystruct/tinystruct,False,2026-12-26,practices
+Tirasa/ConnIdSCIMBundle,Tirasa/ConnIdSCIMBundle,False,2026-12-18,practices
+tlzmw001/naiyue-test-agent,tlzmw001/naiyue-test-agent,False,2026-12-14,practices
+tmc/langchaingo,tmc/langchaingo,False,2026-12-20,practices
+tmkx/webx-kit,tmkx/webx-kit,False,2026-07-28,tested
+tmpim/caddy,tmpim/casket,False,2026-09-05,practices
+tnb-software/TNB,tnb-software/TNB,False,2026-12-16,practices
+TobikoData/sqlmesh,SQLMesh/sqlmesh,False,2026-12-28,tried
+ToDealMarket/tdm-integration-kit,ToDealMarket/tdm-integration-kit,False,2026-07-12,practices
+todoist/bitmapist,todoist/bitmapist,False,2026-12-21,practices
+tomas/needle,tomas/needle,False,2026-12-28,library
+tonightpass/tonightpass,tonightpass/tonightpass,False,2026-10-13,practices
+ToucanToco/toucan-connectors,ToucanToco/toucan-connectors,False,2026-12-28,practices
+traceloop/openllmetry-js,traceloop/openllmetry-js,False,2026-12-27,practices
+traefik/traefik,traefik/traefik,False,2026-12-24,practices tested
+transform-data/metricflow,dbt-labs/metricflow,False,2026-12-28,practices
+TrebuchetDynamics/gormes-agent,TrebuchetDynamics/gormes-agent,False,2026-11-05,practices
+treeverse/lakeFS,treeverse/lakeFS,False,2026-12-28,practices
+Trendyol/stove,Trendyol/stove,False,2026-12-28,practices
+Trendyol/stove4k,Trendyol/stove,False,2026-12-28,practices
+trezor/trezor-firmware,trezor/trezor-firmware,False,2026-12-28,tested
+trickstarcandina/discordjs-selfbot,,not found,,practices
+trinodb/trino,trinodb/trino,False,2026-12-28,practices
+trinodb/trino-python-client,trinodb/trino-python-client,False,2026-12-18,library
+trisongz/lazyops,trisongz/lazyops,False,2026-01-07,practices
+trpc-group/trpc-agent-go,trpc-group/trpc-agent-go,False,2026-12-28,practices
+trpc-group/trpc-java,trpc-group/trpc-java,False,2026-11-24,practices
+trpc/trpc,trpc/trpc,False,2026-12-28,library
+TrueNine/compose-server,TrueNine/compose-server,False,2026-12-15,practices
+truffle-ai/dexto,truffle-ai/dexto,False,2026-12-22,practices
+trustwallet/go-libs,trustwallet/go-libs,False,2026-09-02,practices
+tsedio/logger,tsedio/logger,False,2026-12-25,practices
+ttoss/ttoss,ttoss/ttoss,False,2026-12-28,practices
+tuihub/librarian,tuihub/librarian,False,2026-09-29,practices
+turbopuffer/turbopuffer-python,turbopuffer/turbopuffer-python,False,2026-12-28,library
+tursodatabase/libsql-client-ts,tursodatabase/libsql-client-ts,False,2026-09-02,library
+tuuject/surowan,tuuject/surowan,False,2026-12-28,practices
+tweedegolf/storage-abstraction,,not found,,practices
+twilio/twilio-go,twilio/twilio-go,False,2026-12-15,library
+twilio/twilio-node,twilio/twilio-node,False,2026-12-22,library
+twilio/twilio-python,twilio/twilio-python,False,2026-12-15,library
+TwillAI/agentbox-sdk,TwillAI/agentbox-sdk,False,2026-10-14,tested
+typeddjango/django-stubs,typeddjango/django-stubs,False,2026-12-28,practices
+typesafegithub/github-workflows-kt,typesafegithub/github-workflows-kt,False,2026-12-28,practices
+typesense/firestore-typesense-search,typesense/firestore-typesense-search,False,2026-10-20,practices tried
+typesense/typesense-instantsearch-adapter,typesense/typesense-instantsearch-adapter,False,2026-12-17,practices tried
+typesense/typesense-js,typesense/typesense-js,False,2026-12-24,library
+uhafner/autograding-github-action,uhafner/autograding-github-action,False,2026-03-20,practices tested tried
+UKGovernmentBEIS/inspect_ai,UKGovernmentBEIS/inspect_ai,False,2026-12-28,own_code tested
+UKGovernmentBEIS/inspect_evals,UKGovernmentBEIS/inspect_evals,False,2026-12-28,practices
+UKHomeOfficeForms/hof,UKHomeOfficeForms/hof,False,2026-11-13,practices
+ukrbublik/react-awesome-query-builder,ukrbublik/react-awesome-query-builder,False,2026-12-16,practices
+underlx/disturbancesmlx,underlx/disturbancesmlx,False,2026-06-29,practices
+unionj-cloud/go-doudou,unionj-cloud/go-doudou,False,2026-05-02,tried
+Uniswap/uniswap-v3-periphery,Uniswap/v3-periphery,False,2026-12-08,practices
+Uniswap/universal-router,Uniswap/universal-router,False,2026-12-17,practices
+unitaryai/osmia,unitaryai/osmia,False,2026-12-28,practices
+unixorn/jira-commands,unixorn/jira-commands,False,2026-12-23,tried
+unjs/changelogen,unjs/changelogen,False,2026-12-28,tried
+unjs/db0,unjs/db0,False,2026-12-28,tried
+unjs/nitro,nitrojs/nitro,False,2026-12-28,tested
+unjs/node-fetch-native,unjs/node-fetch-native,False,2026-12-28,library
+unjs/ofetch,unjs/ofetch,False,2026-12-28,library
+unjs/unstorage,unjs/unstorage,False,2026-12-28,practices tested
+Unleash/unleash,Unleash/unleash,False,2026-12-28,practices
+Unstructured-IO/unstructured,Unstructured-IO/unstructured,False,2026-12-28,practices
+unum-io/tyda,unum-io/tyda,False,2026-11-27,practices
+unytics/bigfunctions,unytics/bigfunctions,False,2026-12-16,tried
+upstash/edge-flags,upstash/edge-flags,False,2026-12-16,tested
+upstash/redis-js,upstash/redis-js,False,2026-12-28,library
+urbanairship/connect-java-library,urbanairship/connect-java-library,False,2026-07-10,practices
+urllib3/urllib3,urllib3/urllib3,False,2026-12-25,library
+urql-graphql/urql,urql-graphql/urql,False,2026-12-22,library tried
+UseJunior/email-agent-mcp,UseJunior/email-agent-mcp,False,2026-11-22,practices
+usememos/memogram,usememos/telegram-integration,False,2026-12-21,practices
+usememos/telegram-integration,usememos/telegram-integration,False,2026-12-21,practices
+utkuozdemir/pv-migrate,utkuozdemir/pv-migrate,False,2026-12-28,practices
+v18268185209/brick-bootkit-springboot,isozone/brick-bootkit-springboot,False,2026-09-11,practices
+v3io/frames,v3io/frames,False,2026-11-04,practices
+vaibhavpandeyvpz/hooman,vaibhavpandeyvpz/hooman,False,2026-12-23,practices
+valen-team/roller,Valen-Team/Roller,False,2026-12-28,practices
+valohai/minique,valohai/minique,False,2026-12-10,practices
+valtimo-platform/valtimo,valtimo-platform/valtimo,False,2026-12-28,practices
+valyala/fasthttp,valyala/fasthttp,False,2026-12-28,library
+vaquarkhan/MCP-Bastion,vaquarkhan/MCP-Bastion,False,2026-12-28,practices
+variantdev/chartify,helmfile/chartify,False,2026-12-13,practices
+variantdev/vals,helmfile/vals,False,2026-12-28,practices tested
+vasilistotskas/grooveshop-django-api,vasilistotskas/grooveshop-django-api,False,2026-12-28,practices
+VecGrep/VecGrep,VecGrep/vecgrep,False,2026-12-24,practices
+vectice/GettingStarted,vectice/GettingStarted,False,2026-01-27,practices
+vectorizedio/redpanda,redpanda-data/redpanda,True,2026-11-12,tried
+vendurehq/vendure,vendurehq/vendure,False,2026-12-28,tried
+vercel/cosmosdb-server,vercel/cosmosdb-server,False,2026-03-09,practices
+vercel/ncc,vercel/ncc,False,2026-12-22,practices tried
+vercel/storage,vercel/storage,False,2026-12-21,library
+vercjames/package-trpc-swagger,Vercjames/package-trpc-swagger,False,2026-06-10,tried
+vercube/vercube,vercube/vercube,False,2026-12-25,practices
+versity/versitygw,versity/versitygw,False,2026-12-25,tested
+vert-x3/vertx-jdbc-client,vert-x3/vertx-jdbc-client,False,2026-12-17,practices
+vert-x3/vertx-web,vert-x3/vertx-web,False,2026-12-25,library
+vertigo-io/vertigo-libs,vertigo-io/vertigo-libs,False,2026-12-18,practices
+vgrem/office365-rest-python-client,vgrem/office365-rest-python-client,False,2026-12-21,library
+vgrichina/nearfs,vgrichina/nearfs,False,2026-02-04,practices
+viant/endly,viant/endly,False,2026-12-17,practices
+vibeunion/svadmin,vibeunion/svadmin,False,2026-12-28,practices
+ViBiOh/kmux,ViBiOh/kmux,False,2026-12-25,practices
+vicfei/dsh-super-agent,vicfei/dsh-super-agent,False,2026-12-09,practices
+VictoriaMetrics/VictoriaMetrics,VictoriaMetrics/VictoriaMetrics,False,2026-12-28,practices
+VIDA-NYU/data-gatherer,VIDA-NYU/data-gatherer,False,2026-10-28,practices
+vigneshv1cky/alphadesk-terminal,vigneshv1cky/alphadesk-terminal,False,2026-12-19,practices
+vikadata/bunny-agent,buda-ai/bunny-agent,False,2026-12-11,practices
+vikadata/sandagent,buda-ai/bunny-agent,False,2026-12-11,tested tried
+vim-jp/slacklog-generator,vim-jp/slacklog-generator,False,2026-09-15,tried
+vinci1it2000/schedula,vinci1it2000/schedula,False,2026-03-21,own_code tested
+vinnymac/worlds,vinnymac/worlds,False,2026-12-10,practices
+vishalmysore/a2ajava,vishalmysore/a2ajava,False,2026-11-08,practices tested
+vishalmysore/Tools4AI,vishalmysore/Tools4AI,False,2026-11-08,practices tested
+vite-hub/vitehub,vite-hub/vitehub,False,2026-12-28,tried
+vivid-planet/comet,vivid-planet/dextinity,False,2026-12-29,practices
+vivid-planet/dextinity,vivid-planet/dextinity,False,2026-12-28,practices
+vivo-project/Vitro,vivo-project/Vitro,False,2026-12-24,practices
+Vizgen/vizgen-postprocessing,Vizgen/vizgen-postprocessing,False,2026-04-30,practices
+vizhub-core/vzcode,vizhub-studio/vzcode,False,2026-12-28,practices tested
+vlocityinc/vlocity_build,vlocityinc/vlocity_build,False,2026-12-04,practices
+vltpkg/vltpkg,vltpkg/vltpkg,False,2026-12-19,practices
+vm0-ai/vm0,okou-ai/okou,False,2026-12-29,practices
+vmware-tanzu/antrea,antrea-io/antrea,False,2026-12-29,practices
+vmware-tanzu/carvel-vendir,carvel-dev/vendir,False,2026-12-19,practices
+vmware/govmomi,vmware/govmomi,False,2026-12-28,library
+volcengine/veadk-java,volcengine/veadk-java,False,2026-12-04,practices
+VoltAgent/voltagent,VoltAgent/voltagent,False,2026-12-21,practices
+voquill/voquill,voquill/voquill,False,2026-12-07,practices
+vortemain/vorte-framework,vortemain/vorte-framework,False,2026-06-15,practices
+vultr/cert-manager-webhook-vultr,vultr/cert-manager-webhook-vultr,False,2026-11-24,tried
+vultr/govultr,vultr/govultr,False,2026-12-28,library
+VVVi/clickhouse-migrations,VVVi/clickhouse-migrations,False,2026-12-07,practices tried
+wabarc/wayback,wabarc/wayback,False,2026-12-24,tested
+wallneradam/esorm,wallneradam/esorm,False,2026-11-05,practices
+wandb/wandb,wandb/wandb,False,2026-12-28,practices tried
+wandb/weave,wandb/weave,False,2026-12-28,practices tested
+warpbuilds/warpbuild-agent,WarpBuilds/warpbuild-agent,False,2026-12-24,practices
+warpstreamlabs/bento,warpstreamlabs/bento,False,2026-12-24,practices
+wearefrank/ladybug,wearefrank/ladybug,False,2026-12-21,practices
+weaveworks/weave-gitops,weaveworks/weave-gitops,False,2026-12-28,tested
+web-push-libs/webpush-java,web-push-libs/webpush-java,False,2026-12-10,practices tried
+Web3Auth/web3auth-web,Web3Auth/web3auth-web,False,2026-12-25,practices
+WeBankBlockchain/WeIdentity,WeBankBlockchain/WeIdentity,False,2026-12-22,practices
+WebFuzzing/evomaster,WebFuzzing/EvoMaster,False,2026-12-28,own_code tested
+webrecorder/warcio,webrecorder/warcio,False,2026-12-09,practices
+webtor-io/web-ui,webtor-io/web-ui,False,2026-12-27,practices
+wechat-group/weixin-java-tools,binarywang/WxJava,False,2026-12-29,practices
+Wechat-Group/WxJava,binarywang/WxJava,False,2026-12-28,library practices tried
+wenerme/wener,wenerme/wener,False,2026-12-15,practices
+wepublish/wepublish,wepublish/wepublish,False,2026-12-28,practices
+wevm/viem,wevm/viem,False,2026-12-28,library
+wgzhao/addax,wgzhao/Addax,False,2026-12-28,practices
+wheattoast11/carl,,not found,,practices
+whetstoneresearch/doppler-sdk,whetstoneresearch/doppler-sdk,False,2026-10-27,practices
+whilein/wcommons,whilein/wcommons,False,2026-03-02,practices
+wildfly-extras/wildfly-ai-feature-pack,wildfly/wildfly-ai-feature-pack,False,2026-12-16,practices
+wineslab/dApp-library,wineslab/dApp-library,False,2026-12-03,practices
+winglang/wing,winglang/wing,False,2026-10-07,practices tested
+wiremind/chartreuse,wiremind/chartreuse,False,2026-12-21,practices
+withastro/astro,withastro/astro,False,2026-12-28,practices
+wombatwisdom/wombat,wombatwisdom/wombat,False,2026-03-16,practices
+woodpecker-ci/autoscaler,woodpecker-ci/autoscaler,False,2026-12-28,tried
+woodpecker-ci/woodpecker,woodpecker-ci/woodpecker,False,2026-12-28,practices
+woojubb/robota,woojubb/robota,False,2026-12-28,practices
+worca-org/worca,worca-org/worca,False,2026-12-28,practices
+workglow-dev/libs,workglow-dev/libs,False,2026-12-23,practices
+workos/authkit-nextjs,workos/authkit-nextjs,False,2026-12-18,practices tested
+workos/authkit-session,workos/authkit-session,False,2026-12-18,practices
+workos/authkit-tanstack-start,workos/authkit-tanstack-start,False,2026-12-18,tested
+workos/workos-nextjs,workos/authkit-nextjs,False,2026-12-18,practices tested
+workos/workos-node,workos/workos-node,False,2026-12-28,library
+workos/workos-python,workos/workos-python,False,2026-12-28,library
+writer/writer-framework,writer/writer-framework,False,2026-12-11,practices tried
+wshobson/maverick-mcp,wshobson/maverick-mcp,False,2026-12-25,practices
+wso2/agent-manager,wso2/agent-manager,False,2026-12-22,practices
+wso2/carbon-identity-framework,wso2/carbon-identity-framework,False,2026-12-22,tried
+wso2/product-apim,wso2/product-apim,False,2026-12-21,practices
+wuhan005/NekoBox,wuhan005/NekoBox,False,2026-12-23,practices
+ww20081120/framework,ww20081120/framework,False,2026-11-26,practices
+Xe/x,Xe/x,False,2026-12-28,practices
+xenolf/lego,go-acme/lego,False,2026-12-28,tested
+xh/hoist-core,xh/hoist-core,False,2026-12-28,practices
+Xhofe/alist,AlistGo/alist,False,2026-12-28,practices
+xiaohei-info/awesome-personal-agent,xiaohei-info/awesome-personal-agent,False,2026-12-25,practices
+xmidt-org/webpa-common,xmidt-org/webpa-common,True,2026-12-08,practices
+xmor/ara,xmor/ara,False,2026-12-23,practices
+xos/probe-lite,xOS/ServerStatus,False,2026-12-17,tried
+xos/serverstatus,xOS/ServerStatus,False,2026-12-17,tried
+XSpoonAi/spoon-core,XSpoonAi/spoon-core,False,2026-12-04,practices
+xtdb/xtdb,xtdb/xtdb,False,2026-12-28,practices
+xxtg666/nonebot-plugin-discord-message-bridge,xxtg666/nonebot-plugin-discord-message-bridge,False,2026-07-12,practices
+yandex/perforator,yandex/perforator,False,2026-12-28,practices
+yangziwen/quick-dao,yangziwen/quick-dao,False,2026-12-24,practices
+yashdev9274/supercli,yashdev9274/supercli,False,2026-12-13,practices
+Yeachan-Heo/oh-my-claudecode,Yeachan-Heo/oh-my-claudecode,False,2026-12-28,practices
+yegor256/netbout,yegor256/netbout,False,2026-12-26,practices
+yegor256/takes,yegor256/takes,False,2026-12-28,practices
+yeongseon/azure-functions-db-python,yeongseon/azure-functions-db-python,False,2026-12-25,practices
+yetone/magpie,yetone/magpie,False,2026-12-28,practices
+yjs/y-redis,yjs/yhub,False,2026-12-26,practices
+ymm-tech/ebatis,ymm-tech/ebatis,False,2026-10-08,practices
+YOU54F/cypress-plugins,YOU54F/cypress-plugins,False,2026-11-14,practices tested
+you54f/cypress-slack-reporter,YOU54F/cypress-plugins,False,2026-11-14,practices tested
+youngmonkeys/ezyfox,youngmonkeys/ezyfox,False,2026-12-24,practices
+YspCoder/clawgo,,not found,,practices
+ytreister/gibr,ytreister/gibr,False,2026-01-18,practices
+yubing744/trading-gpt,yubing744/trading-gpt,False,2026-09-09,practices
+yusufkaraaslan/Skill_Seekers,yusufkaraaslan/Skill_Seekers,False,2026-12-16,practices
+ywatanabe1989/scitex-python,scitex-ai/scitex-python,False,2026-12-25,tried
+z3z1ma/dbt-feature-flags,z3z1ma/dbt-feature-flags,False,2026-07-05,practices
+Zaloog/kanban-tui,Zaloog/kanban-tui,False,2026-11-29,practices
+zama-ai/relayer-sdk,zama-ai/relayer-sdk,False,2026-10-08,tried
+Zamiell/hanabi-live,Hanabi-Live/hanabi-live,False,2026-12-29,practices
+zaproxy/zap-extensions,zaproxy/zap-extensions,False,2026-12-28,practices
+zarf-dev/zarf,zarf-dev/zarf,False,2026-12-27,practices
+zbigniewsobiecki/llmist,zbigniewsobiecki/llmist,False,2026-12-28,practices
+zebradil/cloudflare-dynamic-dns,Zebradil/cloudflare-dynamic-dns,False,2026-12-28,practices
+zeit/ncc,vercel/ncc,False,2026-12-22,practices tried
+zekroTJA/shinpuru,zekroTJA/shinpuru,False,2026-12-24,practices tried
+zendesk/maxwell,zendesk/maxwell,False,2026-12-19,practices tested
+zernie/vigiles,zernie/testbud,False,2026-12-29,practices
+zeromicro/go-zero,zeromicro/go-zero,False,2026-12-28,tested
+zhangchaoxu/onex-boot,zhangchaoxu/onex-boot,False,2026-12-18,practices
+zhaohaoh/es-plus,zhaohaoh/es-plus,False,2026-09-16,practices
+ZHSQJM/tlmqtt,ZHSQJM/tlmqtt,False,2026-11-13,practices
+ZigaStrgar/fastify-bugsnag,ZigaStrgar/fastify-bugsnag,False,2026-06-09,practices
+zilliztech/memsearch,zilliztech/memsearch,False,2026-12-24,practices tested
+zilliztech/mfs,zilliztech/mfs,False,2026-07-31,practices
+zilliztech/VectorDBBench,zilliztech/VectorDBBench,False,2026-12-25,practices tested
+zillow/zdatasets,zillow/zdatasets,False,2026-02-02,practices
+Zimbra/zm-api-js-client,Zimbra/zm-api-js-client,False,2026-12-24,practices
+ZinTrust/ZinTrust,ZinTrust/zintrust,False,2026-12-23,practices
+zio/zio-aws,zio/zio-aws,False,2026-12-24,practices
+ziqizhang/jate,ziqizhang/jate,False,2026-06-03,practices
+zituocn/gow,zituocn/gow,False,2026-03-20,practices
+ZJONSSON/etl-cli,ZJONSSON/etl-cli,False,2026-10-20,practices
+zlliang/pi-spark,zlliang/pi-spark,False,2026-11-02,practices
+zowe/zowe-client-java-sdk,zowe/zowe-client-java-sdk,False,2026-12-07,practices
+zuihou/lamp-util,zuihou/lamp-util,False,2026-10-09,practices
+zuihou/zuihou-commons,zuihou/lamp-util,False,2026-10-09,practices
+zuliaio/zuliasearch,zuliaio/zuliasearch,False,2026-12-26,practices tried
+zwave-js/zwave-js,zwave-js/zwave-js,False,2026-12-28,practices

@@ -1,0 +1,306 @@
+library,version,operation,reason
+azure-devops-node-api,10.1.2,read,SyntaxError: Invalid regular expression: /*/i: Nothing to repeat
+azure-devops-node-api,10.1.2,write,SyntaxError: Invalid regular expression: /*/i: Nothing to repeat
+@azure/cosmos,3.11.5,read,Error: Cannot connect to http://127.0.0.1:33141/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.12.3,read,Error: Cannot connect to http://127.0.0.1:37535/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.13.1,read,Error: Cannot connect to http://127.0.0.1:46609/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.14.1,read,Error: Cannot connect to http://127.0.0.1:45047/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.15.1,read,Error: Cannot connect to http://127.0.0.1:33861/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.16.4,read,Error: Cannot connect to http://127.0.0.1:37149/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.17.3,read,Error: Cannot connect to http://127.0.0.1:37665/dbs while allowInsecureConnection is false.
+@azure/cosmos,4.0.0,read,Error: Cannot connect to http://127.0.0.1:33485/dbs while allowInsecureConnection is false.
+@azure/cosmos,4.1.1,read,Error: Cannot connect to http://127.0.0.1:40571/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.11.5,write,Error: Cannot connect to http://127.0.0.1:34815/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.12.3,write,Error: Cannot connect to http://127.0.0.1:34341/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.13.1,write,Error: Cannot connect to http://127.0.0.1:43259/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.14.1,write,Error: Cannot connect to http://127.0.0.1:39003/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.15.1,write,Error: Cannot connect to http://127.0.0.1:35513/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.16.4,write,Error: Cannot connect to http://127.0.0.1:41085/dbs while allowInsecureConnection is false.
+@azure/cosmos,3.17.3,write,Error: Cannot connect to http://127.0.0.1:35335/dbs while allowInsecureConnection is false.
+@azure/cosmos,4.0.0,write,Error: Cannot connect to http://127.0.0.1:34253/dbs while allowInsecureConnection is false.
+@azure/cosmos,4.1.1,write,Error: Cannot connect to http://127.0.0.1:40881/dbs while allowInsecureConnection is false.
+@browserbasehq/sdk,1.0.1,read,TypeError: c.listSessions is not a function
+@browserbasehq/sdk,1.1.9,read,no request
+@browserbasehq/sdk,1.2.1,read,no request
+@browserbasehq/sdk,1.3.1,read,no request
+@browserbasehq/sdk,1.4.4,read,no request
+@browserbasehq/sdk,1.5.0,read,no request
+@browserbasehq/sdk,1.0.1,write,TypeError: c.createSession is not a function
+@bugsnag/node,6.5.2,write,TypeError: main(...).createClient is not a function
+cloudflare,2.8.0,read,TypeError: c.zones.get is not a function
+cloudflare,2.9.1,read,TypeError: c.zones.get is not a function
+cloudflare,2.8.0,write,TypeError: c.zones.create is not a function
+cloudflare,2.9.1,write,TypeError: c.zones.create is not a function
+dockerode,3.1.0,read,Error: connect ENOENT /var/run/docker.sock
+dockerode,3.1.0,write,Error: connect ENOENT /var/run/docker.sock
+@gitbeaker/rest,39.33.2,read,Error: Cannot find module '/envs/@gitbeaker_rest/39.33.2/node_modules/@gitbeaker/rest/dist/index.mjs' imported from /study/languages/node/adapters.mjs
+@gitbeaker/rest,39.33.2,write,Error: Cannot find module '/envs/@gitbeaker_rest/39.33.2/node_modules/@gitbeaker/rest/dist/index.mjs' imported from /study/languages/node/adapters.mjs
+@google-cloud/bigquery,4.6.1,read,"FetchError: request to https://http//127.0.0.1:45573/bigquery/v2/projects/p/datasets? failed, reason: getaddrinfo EAI_AGAIN http"
+@google-cloud/bigquery,4.7.0,read,"FetchError: request to https://http//127.0.0.1:36681/bigquery/v2/projects/p/datasets? failed, reason: getaddrinfo EAI_AGAIN http"
+@google-cloud/bigquery,5.0.1,read,"FetchError: request to https://http//127.0.0.1:40241/bigquery/v2/projects/p/datasets? failed, reason: getaddrinfo EAI_AGAIN http"
+@google-cloud/bigquery,5.1.0,read,"FetchError: request to https://http//127.0.0.1:40997/bigquery/v2/projects/p/datasets? failed, reason: getaddrinfo EAI_AGAIN http"
+@google-cloud/bigquery,5.2.0,read,"FetchError: request to https://http//127.0.0.1:39909/bigquery/v2/projects/p/datasets? failed, reason: getaddrinfo EAI_AGAIN http"
+@google-cloud/bigquery,4.6.1,write,"FetchError: request to https://http//127.0.0.1:42963/bigquery/v2/projects/p/datasets failed, reason: getaddrinfo EAI_AGAIN http"
+@google-cloud/bigquery,4.7.0,write,"FetchError: request to https://http//127.0.0.1:33859/bigquery/v2/projects/p/datasets failed, reason: getaddrinfo EAI_AGAIN http"
+@google-cloud/bigquery,5.0.1,write,"FetchError: request to https://http//127.0.0.1:33817/bigquery/v2/projects/p/datasets failed, reason: getaddrinfo EAI_AGAIN http"
+@google-cloud/bigquery,5.1.0,write,"FetchError: request to https://http//127.0.0.1:46621/bigquery/v2/projects/p/datasets failed, reason: getaddrinfo EAI_AGAIN http"
+@google-cloud/bigquery,5.2.0,write,"FetchError: request to https://http//127.0.0.1:34419/bigquery/v2/projects/p/datasets failed, reason: getaddrinfo EAI_AGAIN http"
+@kubernetes/client-node,0.17.1,read,"Error: Cannot find module 'openid-client'
+Require stack:
+- /envs/@kubernetes_client-node/0.17.1/node_modules/@kubernetes/client-node/dist/oidc_auth.js
+- /envs/@kubernetes_client-node/0.17.1/node_modules/@kubernetes/client-node/dist/config.js"
+@kubernetes/client-node,1.0.0,read,"TypeError: Protocol ""http:"" not supported. Expected ""https:"""
+@kubernetes/client-node,1.2.0,read,"Error: Cannot find module 'ws'
+Require stack:
+- /envs/@kubernetes_client-node/1.2.0/node_modules/isomorphic-ws/node.js"
+@kubernetes/client-node,0.17.1,write,"Error: Cannot find module 'openid-client'
+Require stack:
+- /envs/@kubernetes_client-node/0.17.1/node_modules/@kubernetes/client-node/dist/oidc_auth.js
+- /envs/@kubernetes_client-node/0.17.1/node_modules/@kubernetes/client-node/dist/config.js"
+@kubernetes/client-node,1.0.0,write,"TypeError: Protocol ""http:"" not supported. Expected ""https:"""
+@kubernetes/client-node,1.2.0,write,"Error: Cannot find module 'ws'
+Require stack:
+- /envs/@kubernetes_client-node/1.2.0/node_modules/isomorphic-ws/node.js"
+ky,0.31.4,read,TypeError: Cannot set property duplex of #<_Request> which has only a getter
+ky,0.32.2,read,TypeError: Cannot set property duplex of #<_Request> which has only a getter
+ky,0.31.4,write,TypeError: Cannot set property duplex of #<_Request> which has only a getter
+ky,0.32.2,write,TypeError: Cannot set property duplex of #<_Request> which has only a getter
+langfuse,3.0.2,read,TypeError: c.getTraces is not a function
+langfuse,3.1.0,read,TypeError: c.getTraces is not a function
+langfuse,3.2.1,read,TypeError: c.getTraces is not a function
+langfuse,3.3.6,read,TypeError: c.getTraces is not a function
+langfuse,3.4.0,read,TypeError: c.getTraces is not a function
+langfuse,3.5.0,read,TypeError: c.getTraces is not a function
+langfuse,3.6.0,read,TypeError: c.getTraces is not a function
+langfuse,3.7.0,read,TypeError: c.getTraces is not a function
+langfuse,3.8.0,read,TypeError: c.getTraces is not a function
+langfuse,3.9.0,read,TypeError: c.getTraces is not a function
+langfuse,3.10.0,read,TypeError: c.getTraces is not a function
+langfuse,3.11.2,read,TypeError: c.getTraces is not a function
+langfuse,3.12.2,read,TypeError: c.getTraces is not a function
+langfuse,3.13.0,read,TypeError: c.getTraces is not a function
+@libsql/client,0.0.9,read,TypeError: Cannot read properties of undefined (reading 'affected_row_count')
+@libsql/client,0.1.6,read,TypeError: Cannot read properties of undefined (reading 'affected_row_count')
+@libsql/client,0.9.0,read,TypeError: RequestInit: duplex option is required when sending a body.
+@libsql/client,0.0.9,write,TypeError: Cannot read properties of undefined (reading 'affected_row_count')
+@libsql/client,0.1.6,write,TypeError: Cannot read properties of undefined (reading 'affected_row_count')
+@libsql/client,0.9.0,write,TypeError: RequestInit: duplex option is required when sending a body.
+mailgun.js,7.0.4,write,Error: ERR_BAD_REQUEST
+mailgun.js,8.0.6,write,Error: ERR_BAD_REQUEST
+@mistralai/mistralai,1.0.4,read,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.0.4/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.0.4/node_modules/@mistralai/mistralai/lib/encodings.js
+- /envs/@mistralai_mistralai/1.0.4/node_modules/@mistralai/mistralai/lib/sdks.js
+- /"
+@mistralai/mistralai,1.1.0,read,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.1.0/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.1.0/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.1.0/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.2.0,read,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.2.0/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.2.0/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.2.0/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.3.6,read,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.3.6/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.3.6/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.3.6/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.4.0,read,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.4.0/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.4.0/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.4.0/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.5.2,read,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.5.2/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.5.2/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.5.2/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.6.1,read,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.6.1/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.6.1/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.6.1/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.7.5,read,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.7.5/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.7.5/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.7.5/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.9.19,read,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.9.19/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.9.19/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.9.19/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.0.4,write,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.0.4/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.0.4/node_modules/@mistralai/mistralai/lib/encodings.js
+- /envs/@mistralai_mistralai/1.0.4/node_modules/@mistralai/mistralai/lib/sdks.js
+- /"
+@mistralai/mistralai,1.1.0,write,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.1.0/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.1.0/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.1.0/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.2.0,write,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.2.0/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.2.0/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.2.0/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.3.6,write,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.3.6/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.3.6/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.3.6/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.4.0,write,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.4.0/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.4.0/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.4.0/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.5.2,write,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.5.2/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.5.2/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.5.2/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.6.1,write,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.6.1/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.6.1/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.6.1/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.7.5,write,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.7.5/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.7.5/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.7.5/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@mistralai/mistralai,1.9.19,write,"Error: Cannot find module 'zod'
+Require stack:
+- /envs/@mistralai_mistralai/1.9.19/node_modules/@mistralai/mistralai/lib/base64.js
+- /envs/@mistralai_mistralai/1.9.19/node_modules/@mistralai/mistralai/lib/sdks.js
+- /envs/@mistralai_mistralai/1.9.19/node_modules/@mistralai/mistralai/sdk/sdk.js"
+@neondatabase/serverless,0.1.13,read,TypeError: m.neon is not a function
+@neondatabase/serverless,0.2.10,read,TypeError: m.neon is not a function
+@neondatabase/serverless,0.3.0,read,TypeError: m.neon is not a function
+@neondatabase/serverless,0.4.26,read,NeonDbError: Error connecting to database: fetch failed
+@neondatabase/serverless,0.1.13,write,TypeError: m.neon is not a function
+@neondatabase/serverless,0.2.10,write,TypeError: m.neon is not a function
+@neondatabase/serverless,0.3.0,write,TypeError: m.neon is not a function
+@neondatabase/serverless,0.4.26,write,NeonDbError: Error connecting to database: fetch failed
+@netlify/blobs,1.4.0,read,TypeError: m.getStore is not a function
+@netlify/blobs,1.5.0,read,TypeError: m.getStore is not a function
+@netlify/blobs,1.6.1,read,TypeError: m.getStore is not a function
+@netlify/blobs,2.0.0,read,TypeError: m.getStore is not a function
+@netlify/blobs,2.1.1,read,TypeError: m.getStore is not a function
+@netlify/blobs,2.2.0,read,TypeError: m.getStore is not a function
+@netlify/blobs,1.4.0,write,TypeError: m.getStore is not a function
+@netlify/blobs,1.5.0,write,TypeError: m.getStore is not a function
+@netlify/blobs,1.6.1,write,TypeError: m.getStore is not a function
+@netlify/blobs,2.0.0,write,TypeError: m.getStore is not a function
+@netlify/blobs,2.1.1,write,TypeError: m.getStore is not a function
+@netlify/blobs,2.2.0,write,TypeError: m.getStore is not a function
+node-fetch-native,0.0.0,read,Error: Cannot find module '/envs/node-fetch-native/0.0.0/node_modules/node-fetch-native/index.js' imported from /study/languages/node/adapters.mjs
+node-fetch-native,0.0.0,write,Error: Cannot find module '/envs/node-fetch-native/0.0.0/node_modules/node-fetch-native/index.js' imported from /study/languages/node/adapters.mjs
+ofetch,0.0.0,read,Error: Cannot find module '/envs/ofetch/0.0.0/node_modules/ofetch/index.js' imported from /study/languages/node/adapters.mjs
+ofetch,0.2.2,read,TypeError: (m.ofetch ?? m.$fetch) is not a function
+ofetch,0.0.0,write,Error: Cannot find module '/envs/ofetch/0.0.0/node_modules/ofetch/index.js' imported from /study/languages/node/adapters.mjs
+ofetch,0.2.2,write,TypeError: (m.ofetch ?? m.$fetch) is not a function
+ollama,0.1.1,read,TypeError: c.list is not a function
+ollama,0.2.2,read,TypeError: c.list is not a function
+ollama,0.3.0,read,TypeError: c.list is not a function
+ollama,0.1.1,write,no request
+ollama,0.2.2,write,no request
+ollama,0.3.0,write,no request
+@openfga/sdk,0.0.2,read,TypeError: m.OpenFgaClient is not a constructor
+@openfga/sdk,0.1.1,read,TypeError: m.OpenFgaClient is not a constructor
+@openfga/sdk,0.0.2,write,TypeError: m.OpenFgaClient is not a constructor
+@openfga/sdk,0.1.1,write,TypeError: m.OpenFgaClient is not a constructor
+@openrouter/sdk,0.4.0,write,"SDKValidationError: Input validation failed: [
+  {
+    ""expected"": ""array"",
+    ""code"": ""invalid_type"",
+    ""path"": [
+      ""messages""
+    ],
+    ""message"": ""Invalid input: expected array, received undefined""
+  }
+]"
+@openrouter/sdk,0.5.1,write,"SDKValidationError: Input validation failed: [
+  {
+    ""expected"": ""array"",
+    ""code"": ""invalid_type"",
+    ""path"": [
+      ""messages""
+    ],
+    ""message"": ""Invalid input: expected array, received undefined""
+  }
+]"
+@openrouter/sdk,1.0.21,write,"SDKValidationError: Input validation failed: [
+  {
+    ""expected"": ""object"",
+    ""code"": ""invalid_type"",
+    ""path"": [
+      ""chatRequest""
+    ],
+    ""message"": ""Invalid input: expected object, received undefined""
+  }
+]"
+@openrouter/sdk,1.1.25,write,"SDKValidationError: Input validation failed: [
+  {
+    ""expected"": ""object"",
+    ""code"": ""invalid_type"",
+    ""path"": [
+      ""chatRequest""
+    ],
+    ""message"": ""Invalid input: expected object, received undefined""
+  }
+]"
+@openrouter/sdk,1.2.149,write,"SDKValidationError: Input validation failed: [
+  {
+    ""expected"": ""object"",
+    ""code"": ""invalid_type"",
+    ""path"": [
+      ""chatRequest""
+    ],
+    ""message"": ""Invalid input: expected object, received undefined""
+  }
+]"
+@openrouter/sdk,1.3.36,write,"SDKValidationError: Input validation failed: [
+  {
+    ""expected"": ""object"",
+    ""code"": ""invalid_type"",
+    ""path"": [
+      ""chatRequest""
+    ],
+    ""message"": ""Invalid input: expected object, received undefined""
+  }
+]"
+@pinecone-database/pinecone,0.0.14,read,TypeError: m.Pinecone is not a constructor
+@pinecone-database/pinecone,0.1.6,read,TypeError: m.Pinecone is not a constructor
+@pinecone-database/pinecone,0.2.2,read,TypeError: m.Pinecone is not a constructor
+@pinecone-database/pinecone,1.0.1,read,PineconeArgumentError: The client configuration must have required property: environment. There were also validation errors: argument must NOT have additional properties.
+@pinecone-database/pinecone,1.1.3,read,PineconeArgumentError: The client configuration must have required property: environment. There were also validation errors: argument must NOT have additional properties.
+@pinecone-database/pinecone,0.0.14,write,TypeError: m.Pinecone is not a constructor
+@pinecone-database/pinecone,0.1.6,write,TypeError: m.Pinecone is not a constructor
+@pinecone-database/pinecone,0.2.2,write,TypeError: m.Pinecone is not a constructor
+@pinecone-database/pinecone,1.0.1,write,PineconeArgumentError: The client configuration must have required property: environment. There were also validation errors: argument must NOT have additional properties.
+@pinecone-database/pinecone,1.1.3,write,PineconeArgumentError: The client configuration must have required property: environment. There were also validation errors: argument must NOT have additional properties.
+plaid,51.0.0,read,TypeError: m.Configuration is not a constructor
+plaid,52.0.0,read,TypeError: m.Configuration is not a constructor
+plaid,52.1.0,read,TypeError: m.Configuration is not a constructor
+plaid,52.2.0,read,TypeError: m.Configuration is not a constructor
+plaid,53.0.0,read,TypeError: m.Configuration is not a constructor
+plaid,51.0.0,write,TypeError: m.Configuration is not a constructor
+plaid,52.0.0,write,TypeError: m.Configuration is not a constructor
+plaid,52.1.0,write,TypeError: m.Configuration is not a constructor
+plaid,52.2.0,write,TypeError: m.Configuration is not a constructor
+plaid,53.0.0,write,TypeError: m.Configuration is not a constructor
+@trpc/client,10.45.4,read,TypeError: shared.createRecursiveProxy is not a function
+@trpc/client,10.45.4,write,TypeError: shared.createRecursiveProxy is not a function
+typed-rest-client,1.7.3,read,SyntaxError: Invalid regular expression: /*/i: Nothing to repeat
+typed-rest-client,1.7.3,write,SyntaxError: Invalid regular expression: /*/i: Nothing to repeat
+@vercel/blob,0.1.4,read,TypeError: m.list is not a function
+@vercel/blob,0.2.6,read,TypeError: m.list is not a function
+@vercel/blob,0.6.3,read,TypeError: m.list is not a function
+@vercel/edge-config,0.1.11,read,Error: @vercel/edge-config: Invalid connection string provided
+@vercel/edge-config,1.0.2,read,Error: Cannot find package '@opentelemetry/api' imported from /envs/@vercel_edge-config/1.0.2/node_modules/@vercel/edge-config/dist/index.js

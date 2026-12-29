@@ -1,0 +1,12 @@
+{
+ "body": [
+  [
+   "",
+   "{\"schemaVersion\":2,\"mediaType\":\"application/vnd.oci.image.manifest.v1+json\",\"config\":{\"mediaType\":\"application/vnd.oci.image.config.v1+json\",\"digest\":\"sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a\",\"size\":2},\"layers\":[]}"
+  ]
+ ],
+ "headers": {
+  "Content-Type": "application/vnd.oci.image.manifest.v1+json",
+  "Docker-Content-Digest": "sha256:f20c43161d73848408ef247f0ec7111b19fe58ffebc0cbcaa0d2c8bda4967268"
+ }
+}

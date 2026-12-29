@@ -1,0 +1,11 @@
+language,library,new,field,reason
+node,@microsoft/microsoft-graph-client,3.0.7,header authorization,"The new version sends the token only to Microsoft hosts or listed hosts; our server is neither"
+go,github.com/hashicorp/go-tfe,v2.0.0,header authorization,"The new version compares the host without the port, and our server has a port"
+go,github.com/hashicorp/go-tfe,v2.0.0,body meaning,"Our call of the new interface sets no name and no email address"
+java,com.auth0:auth0,3.0.0,path,"Our program gives the new client the address without /api/v2"
+java,io.minio:minio,7.0.2,header content-type,"Our call of the old interface sets text/plain; the new one leaves the default"
+java,com.github.pengrad:java-telegram-bot-api,5.0.1,body meaning,"The same form fields in another order"
+go,github.com/getsentry/sentry-go,v0.28.1,body meaning $[1].length,"Only the length of a payload whose content did not change after removing times and random values"
+go,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.31.0,body meaning,"Our span has no start and end time; the new version leaves an empty time out"
+python,hubspot-api-client,8.0.0,body meaning $.properties.email,"Our call of the new interface sends another test address"
+node,posthog-node,6.0.6,stall: waiting limit,"The pause between attempts changed, not the time limit"

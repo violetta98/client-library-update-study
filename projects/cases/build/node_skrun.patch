@@ -1,0 +1,18 @@
+diff --git a/packages/api/src/ratelimit/select.ts b/packages/api/src/ratelimit/select.ts
+index 2510ac6..64db8ee 100644
+--- a/packages/api/src/ratelimit/select.ts
++++ b/packages/api/src/ratelimit/select.ts
+@@ -25,7 +25,12 @@ export function createRateLimiterFactory(env: NodeJS.ProcessEnv = process.env):
+   const token = env.UPSTASH_REDIS_REST_TOKEN;
+ 
+   if (url && token) {
+-    const redis = new Redis({ url, token });
++    const redis = new Redis({
++      url,
++      token,
++      retry: { retries: 0 },
++      signal: () => AbortSignal.timeout(5_000),
++    });
+     logger.info(
+       { event: "ratelimit_backend", backend: "redis" },
+       "Rate limiter: Upstash Redis (multi-instance coordinated)",

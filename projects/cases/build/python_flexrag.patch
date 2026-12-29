@@ -1,0 +1,25 @@
+diff --git a/src/flexrag/ranker/voyage_ranker.py b/src/flexrag/ranker/voyage_ranker.py
+index 9b21e14..dfc44fa 100644
+--- a/src/flexrag/ranker/voyage_ranker.py
++++ b/src/flexrag/ranker/voyage_ranker.py
+@@ -19,16 +19,16 @@ class VoyageRankerConfig(RankerBaseConfig):
+         If not provided, it will use the environment variable `VOYAGE_API_KEY`.
+         Defaults to None.
+     :type api_key: str
+-    :param timeout: the timeout for the request. Default is 3.0.
++    :param timeout: the timeout for the request. Default is 5.0.
+     :type timeout: float
+-    :param max_retries: the maximum number of retries. Default is 3.
++    :param max_retries: the maximum number of retries. Default is 0.
+     :type max_retries: int
+     """
+ 
+     model: str = "rerank-2"
+     api_key: Optional[str] = None
+-    timeout: float = 3.0
+-    max_retries: int = 3
++    timeout: float = 5.0
++    max_retries: int = 0
+ 
+ 
+ @RANKERS("voyage", config_class=VoyageRankerConfig)

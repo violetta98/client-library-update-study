@@ -1,0 +1,16 @@
+diff --git a/github_archive/archive.py b/github_archive/archive.py
+index 7b021a5..8c91208 100644
+--- a/github_archive/archive.py
++++ b/github_archive/archive.py
+@@ -90,9 +90,9 @@ class GithubArchive:
+ 
+         # Internal variables
+         self.github_instance = (
+-            Github(auth=Auth.Token(self.token), base_url=self.base_url)
++            Github(auth=Auth.Token(self.token), base_url=self.base_url, timeout=5, retry=2)
+             if self.token
+-            else Github(base_url=self.base_url)
++            else Github(base_url=self.base_url, timeout=5, retry=2)
+         )
+         self.authenticated_user = self.github_instance.get_user() if self.token else None
+         self.authenticated_username = self.authenticated_user.login.lower() if self.token else None

@@ -1,0 +1,32 @@
+library,version,operation,reason
+co.elastic.clients:elasticsearch-java,8.16.7,read,not installed
+co.elastic.clients:elasticsearch-java,8.16.7,write,not installed
+com.alibaba:dashscope-sdk-java,1.0.5,read,not installed
+com.alibaba:dashscope-sdk-java,1.1,read,not installed
+com.alibaba:dashscope-sdk-java,1.0.5,write,not installed
+com.alibaba:dashscope-sdk-java,1.1,write,not installed
+com.aliyun:dysmsapi20170525,1.0.1,read,not installed
+com.aliyun:dysmsapi20170525,1.0.1,write,not installed
+com.ctrip.framework.apollo:apollo-client,1.6.2,read,ApolloConfigException: Unable to load instance for type com.ctrip.framework.apollo.internals.ConfigManager! / com.ctrip.framework.apollo.exceptions.ApolloConfigException: Unable to initialize Apollo Injector!
+com.ctrip.framework.apollo:apollo-client,1.7.0,read,ApolloConfigException: Unable to load instance for type com.ctrip.framework.apollo.internals.ConfigManager! / com.ctrip.framework.apollo.exceptions.ApolloConfigException: Unable to initialize Apollo Injector!
+com.ctrip.framework.apollo:apollo-client,1.8.0,read,ApolloConfigException: Unable to load instance for type com.ctrip.framework.apollo.internals.ConfigManager! / com.ctrip.framework.apollo.exceptions.ApolloConfigException: Unable to initialize Apollo Injector!
+com.ctrip.framework.apollo:apollo-client,1.9.2,read,ApolloConfigException: Unable to load instance for type com.ctrip.framework.apollo.internals.ConfigManager! / com.ctrip.framework.apollo.exceptions.ApolloConfigException: Unable to initialize Apollo Injector!
+com.github.binarywang:weixin-java-mp,3.7.0,read,not installed
+com.github.binarywang:weixin-java-mp,3.8.0,read,not installed
+com.github.binarywang:weixin-java-mp,3.7.0,write,not installed
+com.github.binarywang:weixin-java-mp,3.8.0,write,not installed
+dev.langchain4j:langchain4j-ollama,0.24.0,read,not installed
+dev.langchain4j:langchain4j-ollama,0.24.0,write,not installed
+io.micronaut:micronaut-http-client,5.0.7,read,not installed
+io.micronaut:micronaut-http-client,5.1.16,read,not installed
+io.micronaut:micronaut-http-client,5.2.30,read,not installed
+io.micronaut:micronaut-http-client,5.3.3,read,not installed
+io.micronaut:micronaut-http-client,5.0.7,write,not installed
+io.micronaut:micronaut-http-client,5.1.16,write,not installed
+io.micronaut:micronaut-http-client,5.2.30,write,not installed
+io.micronaut:micronaut-http-client,5.3.3,write,not installed
+io.opentelemetry:opentelemetry-exporter-otlp,1.52.0,write,NoClassDefFoundError: okhttp3/Interceptor / java.lang.ClassNotFoundException: okhttp3.Interceptor
+org.elasticsearch.client:elasticsearch-rest-high-level-client,6.8.23,read,not installed
+org.elasticsearch.client:elasticsearch-rest-high-level-client,6.8.23,write,not installed
+org.web3j:core,4.11.3,read,not installed
+org.web3j:core,4.11.3,write,not installed

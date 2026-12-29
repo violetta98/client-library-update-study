@@ -1,0 +1,695 @@
+library,old,new,operation,level,date,kind,what,before,after,status,group,counted
+cloud.google.com/go/bigquery,v1.48.0,v1.49.0,read,minor,2023-03-16,failure,503: attempts,41 43 48 41 49 attempts; None s,46 49 44 46 46 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/bigquery,v1.50.0,v1.51.2,read,minor,2023-05-09,failure,503: attempts,43 45 46 51 45 attempts; None s,42 42 43 42 49 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/bigquery,v1.73.1,v1.74.0,read,minor,2026-02-25,failure,reset: attempts,40 49 44 47 44 attempts; None s,50 50 54 53 52 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/bigquery,v1.76.0,v1.77.0,read,minor,2026-05-04,failure,reset: attempts,49 45 45 44 44 attempts; None s,49 49 47 49 43 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/bigquery,v1.83.0,v1.84.0,read,minor,2026-09-17,failure,503: attempts,45 49 49 46 43 attempts; None s,50 44 52 40 44 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.42.0,v1.43.0,read,minor,2024-07-03,failure,reset: attempts,47 45 46 54 46 attempts; None s,59 54 40 54 52 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.43.0,v1.44.0,read,minor,2024-10-03,failure,reset: attempts,59 54 40 54 52 attempts; None s,50 41 48 52 49 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.46.0,v1.47.0,read,minor,2024-11-14,failure,503: attempts,51 49 45 52 47 attempts; None s,49 41 50 47 46 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.52.0,v1.53.0,read,minor,2025-05-02,failure,reset: attempts,52 57 49 47 46 attempts; None s,59 53 50 52 49 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.66.0,v1.67.1,read,minor,2026-09-08,failure,429_ra: attempts,46 46 50 53 49 attempts; None s,52 46 56 45 48 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.67.1,v1.68.0,read,minor,2026-09-17,failure,503: attempts,49 47 54 57 53 attempts; None s,48 60 51 43 53 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.67.1,v1.68.0,read,minor,2026-09-17,failure,429_ra: attempts,52 46 56 45 48 attempts; None s,46 43 48 51 49 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.69.0,v1.70.0,read,minor,2026-10-22,failure,429_ra: attempts,49 54 53 49 44 attempts; None s,45 55 51 46 51 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.38.0,v1.39.1,write,minor,2024-03-11,failure,503: attempts,42 47 52 45 56 attempts; None s,46 45 48 48 53 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.39.1,v1.40.0,write,minor,2024-03-29,failure,503: attempts,46 45 48 48 53 attempts; None s,53 46 46 48 50 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.57.2,v1.58.0,write,minor,2025-12-05,failure,429_ra: attempts,49 44 55 46 49 attempts; None s,45 51 53 52 56 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.57.2,v1.58.0,write,minor,2025-12-05,failure,reset: attempts,51 52 45 52 49 attempts; None s,46 49 48 53 50 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.58.0,v1.59.3,write,minor,2026-05-14,failure,reset: attempts,46 49 48 53 50 attempts; None s,59 58 43 44 49 attempts; None s,not confirmed,failure,no
+cloud.google.com/go/storage,v1.58.0,v1.60.0,write,minor,2026-02-10,failure,429_ra: attempts,45 51 53 52 56 attempts; None s,48 54 51 47 46 attempts; None s,not confirmed,failure,no
+code.gitea.io/sdk/gitea,v0.20.0,v0.21.0,write,minor,2025-03-30,request,1: body bytes,"{""name"":""a"",""description"":"""",""private"":false,""issue_labels"":"""",""auto_init"":false,""template"":false,""gitignores"":"""",""license"":"""",""readme"":"""",""default_branch"":"""",""trust_model"":""""}","{""name"":""a"",""description"":"""",""private"":false,""issue_labels"":"""",""auto_init"":false,""template"":false,""gitignores"":"""",""license"":"""",""readme"":"""",""default_branch"":"""",""trust_model"":"""",""object_format_name"":""""}",confirmed,bytes only,no
+code.gitea.io/sdk/gitea,v0.20.0,v0.21.0,write,minor,2025-03-30,request,1: body meaning $.object_format_name,None,"""""",confirmed,substantive,yes
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.2.0,v0.3.0,read,minor,2022-02-09,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,4 4 4 4 4 attempts; 6.01 s,confirmed,failure,yes
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.3.0,v0.4.1,read,minor,2022-05-13,request,0: header x-ms-version,2019-12-12,2020-10-02,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.1.0,v1.2.1,read,minor,2023-12-13,request,0: header x-ms-version,2020-10-02,2023-08-03,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.2.1,v1.3.2,read,minor,2024-04-08,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.3.2,v1.4.1,read,minor,2024-09-18,request,0: header x-ms-version,2023-11-03,2024-08-04,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.4.1,v1.5.0,read,minor,2024-11-13,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.5.0,v1.6.4,read,minor,2026-01-13,request,0: header x-ms-version,2024-11-04,2026-02-06,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.6.4,v1.7.0,read,minor,2026-05-14,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.7.0,v1.8.4,read,minor,2026-12-01,request,0: header accept,application/xml,None,confirmed,substantive,yes
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.7.0,v1.8.4,read,minor,2026-12-01,request,0: header x-ms-version,2026-04-06,2026-12-06,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.2.0,v0.3.0,write,minor,2022-02-09,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,4 4 4 4 4 attempts; 6.0 s,confirmed,failure,yes
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.3.0,v0.4.1,write,minor,2022-05-13,request,0: header x-ms-version,2019-12-12,2020-10-02,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.1.0,v1.2.1,write,minor,2023-12-13,request,0: header x-ms-version,2020-10-02,2023-08-03,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.2.1,v1.3.2,write,minor,2024-04-08,request,0: header x-ms-version,2023-08-03,2023-11-03,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.3.2,v1.4.1,write,minor,2024-09-18,request,0: header x-ms-version,2023-11-03,2024-08-04,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.4.1,v1.5.0,write,minor,2024-11-13,request,0: header x-ms-version,2024-08-04,2024-11-04,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.5.0,v1.6.4,write,minor,2026-01-13,request,0: header x-ms-version,2024-11-04,2026-02-06,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.6.4,v1.7.0,write,minor,2026-05-14,request,0: header x-ms-version,2026-02-06,2026-04-06,confirmed,API version,no
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.7.0,v1.8.4,write,minor,2026-12-01,request,0: header accept,application/xml,None,confirmed,substantive,yes
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.7.0,v1.8.4,write,minor,2026-12-01,request,0: header x-ms-version,2026-04-06,2026-12-06,confirmed,API version,no
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,read,major,2026-10-21,request,0: header anthropic-version,2023-06-01,2026-10-21,confirmed,API version,no
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,read,major,2026-10-21,request,0: header authorization,None,Bearer x,confirmed,substantive,yes
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,read,major,2026-10-21,request,0: header x-api-key,x,None,confirmed,substantive,yes
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,write,major,2026-10-21,request,0: header anthropic-version,2023-06-01,2026-10-21,confirmed,API version,no
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,write,major,2026-10-21,request,0: header authorization,None,Bearer x,confirmed,substantive,yes
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,write,major,2026-10-21,request,0: header x-api-key,x,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/s3,v1.113.4,v1.114.10,read,minor,2026-11-10,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 1.35 s,confirmed,failure,yes
+github.com/aws/aws-sdk-go-v2/service/s3,v1.113.4,v1.114.10,write,minor,2026-11-10,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 0.34 s,confirmed,failure,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,read,minor,2023-05-04,request,0: body bytes,Action=ListQueues&Version=2012-11-05,{},confirmed,bytes only,no
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,read,minor,2023-05-04,request,0: body meaning $,None,{},confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,read,minor,2023-05-04,request,0: body meaning Action,ListQueues,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,read,minor,2023-05-04,request,0: body meaning Version,2012-11-05,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,read,minor,2023-05-04,request,0: header content-type,application/x-www-form-urlencoded,application/x-amz-json-1.0,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,read,minor,2023-05-04,request,0: header x-amz-target,None,AmazonSQS.ListQueues,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,read,minor,2023-05-05,request,0: body bytes,{},Action=ListQueues&Version=2012-11-05,confirmed,bytes only,no
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,read,minor,2023-05-05,request,0: body meaning $,{},None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,read,minor,2023-05-05,request,0: body meaning Action,None,ListQueues,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,read,minor,2023-05-05,request,0: body meaning Version,None,2012-11-05,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,read,minor,2023-05-05,request,0: header content-type,application/x-amz-json-1.0,application/x-www-form-urlencoded,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,read,minor,2023-05-05,request,0: header x-amz-target,AmazonSQS.ListQueues,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,read,minor,2023-11-08,request,0: body bytes,Action=ListQueues&Version=2012-11-05,{},confirmed,bytes only,no
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,read,minor,2023-11-08,request,0: body meaning $,None,{},confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,read,minor,2023-11-08,request,0: body meaning Action,ListQueues,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,read,minor,2023-11-08,request,0: body meaning Version,2012-11-05,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,read,minor,2023-11-08,request,0: header content-type,application/x-www-form-urlencoded,application/x-amz-json-1.0,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,read,minor,2023-11-08,request,0: header x-amz-target,None,AmazonSQS.ListQueues,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.36.4,v1.37.15,read,minor,2025-02-18,request,0: header x-amzn-query-mode,None,true,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.52.11,v1.53.4,read,minor,2026-12-08,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 0.56 s,confirmed,failure,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,write,minor,2023-05-04,request,0: body meaning $.MessageBody,None,"""a""",confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,write,minor,2023-05-04,request,0: body meaning $.QueueUrl,None,"""http://HOST/q""",confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,write,minor,2023-05-04,request,0: body meaning Action,SendMessage,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,write,minor,2023-05-04,request,0: body meaning MessageBody,a,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,write,minor,2023-05-04,request,0: body meaning QueueUrl,http://HOST/q,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,write,minor,2023-05-04,request,0: body meaning Version,2012-11-05,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,write,minor,2023-05-04,request,0: header content-type,application/x-www-form-urlencoded,application/x-amz-json-1.0,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,write,minor,2023-05-04,request,0: header x-amz-target,None,AmazonSQS.SendMessage,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,write,minor,2023-05-05,request,0: body meaning $.MessageBody,"""a""",None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,write,minor,2023-05-05,request,0: body meaning $.QueueUrl,"""http://HOST/q""",None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,write,minor,2023-05-05,request,0: body meaning Action,None,SendMessage,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,write,minor,2023-05-05,request,0: body meaning MessageBody,None,a,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,write,minor,2023-05-05,request,0: body meaning QueueUrl,None,http://HOST/q,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,write,minor,2023-05-05,request,0: body meaning Version,None,2012-11-05,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,write,minor,2023-05-05,request,0: header content-type,application/x-amz-json-1.0,application/x-www-form-urlencoded,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,write,minor,2023-05-05,request,0: header x-amz-target,AmazonSQS.SendMessage,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,write,minor,2023-11-08,request,0: body meaning $.MessageBody,None,"""a""",confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,write,minor,2023-11-08,request,0: body meaning $.QueueUrl,None,"""http://HOST/q""",confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,write,minor,2023-11-08,request,0: body meaning Action,SendMessage,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,write,minor,2023-11-08,request,0: body meaning MessageBody,a,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,write,minor,2023-11-08,request,0: body meaning QueueUrl,http://HOST/q,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,write,minor,2023-11-08,request,0: body meaning Version,2012-11-05,None,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,write,minor,2023-11-08,request,0: header content-type,application/x-www-form-urlencoded,application/x-amz-json-1.0,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,write,minor,2023-11-08,request,0: header x-amz-target,None,AmazonSQS.SendMessage,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.36.4,v1.37.15,write,minor,2025-02-18,request,0: header x-amzn-query-mode,None,true,confirmed,substantive,yes
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.52.11,v1.53.4,write,minor,2026-12-08,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 0.87 s,confirmed,failure,yes
+github.com/aws/aws-sdk-go-v2/service/sso,v1.38.5,v1.39.9,read,minor,2026-12-08,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 0.8 s,confirmed,failure,yes
+github.com/aws/aws-sdk-go-v2/service/sso,v1.38.5,v1.39.9,write,minor,2026-12-08,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 0.14 s,confirmed,failure,yes
+github.com/aws/aws-sdk-go-v2/service/sts,v1.51.9,v1.52.0,read,minor,2026-11-10,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 0.49 s,confirmed,failure,yes
+github.com/aws/aws-sdk-go-v2/service/sts,v1.51.9,v1.52.0,write,minor,2026-11-10,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 1.04 s,confirmed,failure,yes
+github.com/bugsnag/bugsnag-go,v2.2.1,v2.3.1,write,minor,2024-03-18,request,0: body bytes,"{""apiKey"":""UUID"",""events"":[{""app"":{""releaseStage"":""""},""device"":{""hostname"":""CONTAINER"",""osName"":""linux"",""runtimeVersions"":{""go"":""go1.27.3""}},""exceptions"":[{""errorClass"":""*errors.errorString"",""message"":""a"",""stacktrace"":[{""method"":""call"",""file"":""/envs/github.com_bugsnag_bugsnag-go/vVERSION/adapter.go""","{""apiKey"":""UUID"",""events"":[{""app"":{""releaseStage"":""""},""device"":{""hostname"":""CONTAINER"",""osName"":""linux"",""runtimeVersions"":{""go"":""go1.27.3""}},""exceptions"":[{""errorClass"":""*errors.errorString"",""message"":""a"",""stacktrace"":[{""method"":""call"",""file"":""/envs/github.com_bugsnag_bugsnag-go/vVERSION/adapter.go""",confirmed,bytes only,no
+github.com/bwmarrin/discordgo,v0.23.2,v0.24.2,write,minor,2024-01-10,request,0: body bytes,"{""content"":""a"",""tts"":false}","{""content"":""a"",""tts"":false,""components"":null}",confirmed,bytes only,no
+github.com/bwmarrin/discordgo,v0.23.2,v0.24.2,write,minor,2024-01-10,request,0: body meaning $.components,None,null,confirmed,substantive,yes
+github.com/bwmarrin/discordgo,v0.23.2,v0.24.2,write,minor,2024-01-10,failure,429_ra: attempts,177598 162475 184739 185779 179065 attempts; None s,187443 183594 186723 186409 154767 attempts; None s,not confirmed,failure,no
+github.com/bwmarrin/discordgo,v0.24.2,v0.25.2,write,minor,2024-01-11,request,0: body bytes,"{""content"":""a"",""tts"":false,""components"":null}","{""content"":""a"",""embeds"":null,""tts"":false,""components"":null}",confirmed,bytes only,no
+github.com/bwmarrin/discordgo,v0.24.2,v0.25.2,write,minor,2024-01-11,request,0: body meaning $.embeds,None,null,confirmed,substantive,yes
+github.com/bwmarrin/discordgo,v0.24.2,v0.25.2,write,minor,2024-01-11,failure,429_ra: attempts,187443 183594 186723 186409 154767 attempts; None s,198935 180967 178835 158153 160878 attempts; None s,not confirmed,failure,no
+github.com/bwmarrin/discordgo,v0.25.2,v0.26.3,write,minor,2024-01-11,failure,429_ra: attempts,198935 180967 178835 158153 160878 attempts; None s,205645 202059 163667 159908 179703 attempts; None s,not confirmed,failure,no
+github.com/bwmarrin/discordgo,v0.23.2,v0.27.1,write,minor,2023-03-09,request,0: body bytes,"{""content"":""a"",""tts"":false}","{""content"":""a"",""embeds"":null,""tts"":false,""components"":null}",confirmed,bytes only,no
+github.com/bwmarrin/discordgo,v0.23.2,v0.27.1,write,minor,2023-03-09,request,0: body meaning $.components,None,null,confirmed,substantive,yes
+github.com/bwmarrin/discordgo,v0.23.2,v0.27.1,write,minor,2023-03-09,request,0: body meaning $.embeds,None,null,confirmed,substantive,yes
+github.com/bwmarrin/discordgo,v0.27.1,v0.28.1,write,minor,2024-04-01,request,0: body bytes,"{""content"":""a"",""embeds"":null,""tts"":false,""components"":null}","{""content"":""a"",""embeds"":null,""tts"":false,""components"":null,""sticker_ids"":null}",confirmed,bytes only,no
+github.com/bwmarrin/discordgo,v0.27.1,v0.28.1,write,minor,2024-04-01,request,0: body meaning $.sticker_ids,None,null,confirmed,substantive,yes
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,read,minor,2026-01-16,failure,503: attempts,3 3 3 3 3 attempts; 1.29 s,11 11 11 11 11 attempts; 187.79 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,read,minor,2026-01-16,failure,429_ra: attempts,3 3 3 3 3 attempts; 4.0 s,11 11 11 11 11 attempts; 20.01 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,read,minor,2026-01-16,failure,reset: attempts,3 3 3 3 3 attempts; 1.3 s,11 11 11 11 11 attempts; 170.84 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.3.0,v7.4.0,read,minor,2026-05-29,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 600.1 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,read,minor,2026-07-27,failure,503: attempts,11 11 11 11 11 attempts; 172.79 s,3 3 3 3 3 attempts; 1.22 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,read,minor,2026-07-27,failure,429_ra: attempts,11 11 11 11 11 attempts; 20.01 s,3 3 3 3 3 attempts; 4.0 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,read,minor,2026-07-27,failure,reset: attempts,11 11 11 11 11 attempts; 181.19 s,3 3 3 3 3 attempts; 1.32 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,read,minor,2026-07-27,failure,stall: attempts,1 1 1 1 1 attempts; 600.1 s,2 2 2 2 2 attempts; None s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,write,minor,2026-01-16,failure,503: attempts,3 3 3 3 3 attempts; 1.28 s,11 11 11 11 11 attempts; 183.7 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,write,minor,2026-01-16,failure,429_ra: attempts,3 3 3 3 3 attempts; 4.0 s,11 11 11 11 11 attempts; 20.01 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,write,minor,2026-01-16,failure,reset: attempts,3 3 3 3 3 attempts; 1.16 s,11 11 11 11 11 attempts; 182.07 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.3.0,v7.4.0,write,minor,2026-05-29,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 600.09 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,write,minor,2026-07-27,failure,503: attempts,11 11 11 11 11 attempts; 176.71 s,3 3 3 3 3 attempts; 1.33 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,write,minor,2026-07-27,failure,429_ra: attempts,11 11 11 11 11 attempts; 20.01 s,3 3 3 3 3 attempts; 4.0 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,write,minor,2026-07-27,failure,reset: attempts,11 11 11 11 11 attempts; 175.67 s,3 3 3 3 3 attempts; 1.36 s,confirmed,failure,yes
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,write,minor,2026-07-27,failure,stall: attempts,1 1 1 1 1 attempts; 600.1 s,2 2 2 2 2 attempts; None s,confirmed,failure,yes
+github.com/docker/docker,v20.10.27+incompatible,v23.0.18+incompatible,read,major,2025-05-08,request,0: path,/v1.41/info,/v1.42/info,confirmed,API version,no
+github.com/docker/docker,v20.10.27+incompatible,v24.0.9+incompatible,read,major,2024-02-01,request,0: path,/v1.41/info,/v1.43/info,confirmed,API version,no
+github.com/docker/docker,v24.0.9+incompatible,v25.0.18+incompatible,read,major,2026-08-25,request,0: path,/v1.43/info,/v1.44/info,confirmed,API version,no
+github.com/docker/docker,v24.0.9+incompatible,v26.0.2+incompatible,read,major,2024-04-18,request,0: path,/v1.43/info,/v1.45/info,confirmed,API version,no
+github.com/docker/docker,v26.0.2+incompatible,v27.0.3+incompatible,read,major,2024-06-28,request,0: path,/v1.45/info,/v1.46/info,confirmed,API version,no
+github.com/docker/docker,v27.1.2+incompatible,v27.2.1+incompatible,read,minor,2024-09-06,request,0: path,/v1.46/info,/v1.47/info,confirmed,API version,no
+github.com/docker/docker,v27.5.1+incompatible,v28.0.4+incompatible,read,major,2025-03-25,request,0: path,/v1.47/info,/v1.48/info,confirmed,API version,no
+github.com/docker/docker,v28.0.4+incompatible,v28.1.1+incompatible,read,minor,2025-04-18,request,0: path,/v1.48/info,/v1.49/info,confirmed,API version,no
+github.com/docker/docker,v28.1.1+incompatible,v28.2.2+incompatible,read,minor,2025-05-30,request,0: path,/v1.49/info,/v1.50/info,confirmed,API version,no
+github.com/docker/docker,v28.2.2+incompatible,v28.3.3+incompatible,read,minor,2025-07-25,request,0: path,/v1.50/info,/v1.51/info,confirmed,API version,no
+github.com/docker/docker,v20.10.27+incompatible,v23.0.18+incompatible,write,major,2025-05-08,request,0: path,/v1.41/images/a/tag,/v1.42/images/a/tag,confirmed,API version,no
+github.com/docker/docker,v20.10.27+incompatible,v24.0.9+incompatible,write,major,2024-02-01,request,0: path,/v1.41/images/a/tag,/v1.43/images/a/tag,confirmed,API version,no
+github.com/docker/docker,v24.0.9+incompatible,v25.0.18+incompatible,write,major,2026-08-25,request,0: header content-type,text/plain,None,confirmed,substantive,yes
+github.com/docker/docker,v24.0.9+incompatible,v25.0.18+incompatible,write,major,2026-08-25,request,0: path,/v1.43/images/a/tag,/v1.44/images/a/tag,confirmed,API version,no
+github.com/docker/docker,v24.0.9+incompatible,v26.0.2+incompatible,write,major,2024-04-18,request,0: header content-type,text/plain,None,confirmed,substantive,yes
+github.com/docker/docker,v24.0.9+incompatible,v26.0.2+incompatible,write,major,2024-04-18,request,0: path,/v1.43/images/a/tag,/v1.45/images/a/tag,confirmed,API version,no
+github.com/docker/docker,v26.0.2+incompatible,v27.0.3+incompatible,write,major,2024-06-28,request,0: path,/v1.45/images/a/tag,/v1.46/images/a/tag,confirmed,API version,no
+github.com/docker/docker,v27.1.2+incompatible,v27.2.1+incompatible,write,minor,2024-09-06,request,0: path,/v1.46/images/a/tag,/v1.47/images/a/tag,confirmed,API version,no
+github.com/docker/docker,v27.5.1+incompatible,v28.0.4+incompatible,write,major,2025-03-25,request,0: path,/v1.47/images/a/tag,/v1.48/images/a/tag,confirmed,API version,no
+github.com/docker/docker,v28.0.4+incompatible,v28.1.1+incompatible,write,minor,2025-04-18,request,0: path,/v1.48/images/a/tag,/v1.49/images/a/tag,confirmed,API version,no
+github.com/docker/docker,v28.0.4+incompatible,v28.1.1+incompatible,write,minor,2025-04-18,request,0: query bytes,repo=b&tag=c,repo=docker.io%2Flibrary%2Fb&tag=c,confirmed,bytes only,no
+github.com/docker/docker,v28.0.4+incompatible,v28.1.1+incompatible,write,minor,2025-04-18,request,0: query meaning repo,b,docker.io/library/b,confirmed,substantive,yes
+github.com/docker/docker,v28.1.1+incompatible,v28.2.2+incompatible,write,minor,2025-05-30,request,0: path,/v1.49/images/a/tag,/v1.50/images/a/tag,confirmed,API version,no
+github.com/docker/docker,v28.2.2+incompatible,v28.3.3+incompatible,write,minor,2025-07-25,request,0: path,/v1.50/images/a/tag,/v1.51/images/a/tag,confirmed,API version,no
+github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,read,minor,2021-03-23,failure,503: attempts,3 3 3 3 3 attempts; 0.0 s,4 4 4 4 4 attempts; 0.0 s,confirmed,failure,yes
+github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,read,minor,2021-03-23,failure,reset: attempts,3 3 3 3 3 attempts; -0.0 s,4 4 4 4 4 attempts; 0.0 s,confirmed,failure,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,read,minor,2021-08-03,request,0: path,/a/_doc/1,/,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,read,minor,2021-08-03,request,1: body bytes,None,,confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,read,minor,2021-08-03,request,1: body meaning,None,,confirmed,HTTP library,no
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,read,minor,2021-08-03,request,1: header accept-encoding,None,gzip,confirmed,HTTP library,no
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,read,minor,2021-08-03,request,1: method,None,GET,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,read,minor,2021-08-03,request,1: path,None,/a/_doc/1,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,read,minor,2021-08-03,request,1: query bytes,None,,confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,read,minor,2021-08-03,request,number of requests,1,2,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,read,minor,2021-08-03,failure,reset: attempts,4 4 4 4 4 attempts; 0.0 s,5 5 5 5 5 attempts; 0.0 s,confirmed,failure,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,read,major,2022-02-10,request,0: path,/,/a/_doc/1,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,read,major,2022-02-10,request,1: body bytes,,None,confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,read,major,2022-02-10,request,1: body meaning,,None,confirmed,HTTP library,no
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,read,major,2022-02-10,request,1: header accept-encoding,gzip,None,confirmed,HTTP library,no
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,read,major,2022-02-10,request,1: method,GET,None,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,read,major,2022-02-10,request,1: path,/a/_doc/1,None,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,read,major,2022-02-10,request,1: query bytes,,None,confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,read,major,2022-02-10,request,number of requests,2,1,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,read,major,2022-02-10,failure,reset: attempts,5 5 5 5 5 attempts; 0.0 s,4 4 4 4 4 attempts; 0.0 s,confirmed,failure,yes
+github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,write,minor,2021-03-23,failure,503: attempts,3 3 3 3 3 attempts; -0.0 s,4 4 4 4 4 attempts; -0.0 s,confirmed,failure,yes
+github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,write,minor,2021-03-23,failure,reset: attempts,3 3 3 3 3 attempts; 0.0 s,4 4 4 4 4 attempts; 0.0 s,confirmed,failure,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,0: body bytes,"{""a"":1}",,confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,0: body meaning,None,,confirmed,HTTP library,no
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,0: body meaning $.a,1,None,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,0: header content-type,application/json,None,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,0: method,POST,GET,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,0: path,/a/_doc,/,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,1: body bytes,None,"{""a"":1}",confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,1: body meaning $.a,None,1,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,1: header accept-encoding,None,gzip,confirmed,HTTP library,no
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,1: header content-type,None,application/json,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,1: method,None,POST,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,1: path,None,/a/_doc,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,1: query bytes,None,,confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,write,minor,2021-08-03,request,number of requests,1,2,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,0: body bytes,,"{""a"":1}",confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,0: body meaning,,None,confirmed,HTTP library,no
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,0: body meaning $.a,None,1,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,0: header content-type,None,application/json,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,0: method,GET,POST,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,0: path,/,/a/_doc,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,1: body bytes,"{""a"":1}",None,confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,1: body meaning $.a,1,None,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,1: header accept-encoding,gzip,None,confirmed,HTTP library,no
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,1: header content-type,application/json,None,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,1: method,POST,None,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,1: path,/a/_doc,None,confirmed,substantive,yes
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,1: query bytes,,None,confirmed,bytes only,no
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,write,major,2022-02-10,request,number of requests,2,1,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.11.0,v0.12.0,write,minor,2021-12-22,request,0: body bytes,"{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C","{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C",confirmed,bytes only,no
+github.com/getsentry/sentry-go,v0.13.0,v0.14.0,write,minor,2022-10-04,request,0: body bytes,"{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C","{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C",confirmed,bytes only,no
+github.com/getsentry/sentry-go,v0.18.0,v0.19.0,write,minor,2023-03-05,request,0: body bytes,"{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C","{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C",confirmed,bytes only,no
+github.com/getsentry/sentry-go,v0.19.0,v0.20.0,write,minor,2023-03-31,request,0: body bytes,"{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C","{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C",confirmed,bytes only,no
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $.event_id,"""UUID""",None,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $.level,"""info""",None,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $.message,"""a""",None,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $.platform,"""go""",None,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $.server_name,"""CONTAINER""",None,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $.timestamp,"""TIME""",None,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $.user,{},None,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[0].dsn,None,"""http://key@HOST/1""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[0].event_id,None,"""UUID""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[0].sent_at,None,"""TIME""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[1].length,None,(varies),confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[1].type,None,"""event""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[2].event_id,None,"""UUID""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[2].level,None,"""info""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[2].message,None,"""a""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[2].platform,None,"""go""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[2].server_name,None,"""CONTAINER""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[2].timestamp,None,"""TIME""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: body meaning $[2].user,None,{},confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,write,minor,2023-05-08,request,0: path,/api/1/store/,/api/1/envelope/,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.23.0,v0.24.1,write,minor,2023-09-13,request,0: header content-type,application/json,application/x-sentry-envelope,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.23.0,v0.24.1,write,minor,2023-09-13,request,0: header x-sentry-auth,"Sentry sentry_version=7, sentry_timestamp=TIME, sentry_client=sentry.go/VERSION, sentry_key=key","Sentry sentry_version=7, sentry_client=sentry.go/VERSION, sentry_key=key",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.27.0,v0.28.1,write,minor,2024-06-12,request,0: body bytes,"{""event_id"":""UUID"",""sent_at"":""TIME"",""dsn"":""http://key@HOST/1"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION""}}
+{""type"":""event"",""length"":686}
+{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":","{""event_id"":""UUID"",""sent_at"":""TIME"",""dsn"":""http://key@HOST/1"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION""}}
+{""type"":""event"",""length"":688}
+{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":",confirmed,bytes only,no
+github.com/getsentry/sentry-go,v0.27.0,v0.28.1,write,minor,2024-06-12,request,0: body meaning $[1].length,686,688,confirmed,our program,no
+github.com/getsentry/sentry-go,v0.28.1,v0.29.1,write,minor,2024-10-14,request,0: body meaning $[0].trace.public_key,None,"""key""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.28.1,v0.29.1,write,minor,2024-10-14,request,0: body meaning $[0].trace.trace_id,None,"""UUID""",confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.28.1,v0.29.1,write,minor,2024-10-14,request,0: body meaning $[1].length,688,773,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.43.0,v0.44.1,write,minor,2026-03-24,failure,stall: attempts,1 1 1 1 1 attempts; 30.02 s,1 1 1 2 2 attempts; 30.03 s,not confirmed,failure,no
+github.com/getsentry/sentry-go,v0.45.1,v0.46.2,write,minor,2026-05-04,request,0: body meaning $[2].user,{},None,confirmed,substantive,yes
+github.com/getsentry/sentry-go,v0.47.0,v0.48.0,write,minor,2026-07-14,failure,stall: attempts,1 1 2 2 2 attempts; 30.0 s,1 1 1 2 2 attempts; 30.0 s,not confirmed,failure,no
+github.com/getsentry/sentry-go,v0.48.0,v0.49.0,write,minor,2026-08-26,failure,stall: attempts,1 1 1 2 2 attempts; 30.0 s,0 1 2 1 2 attempts; None s,not confirmed,failure,no
+github.com/getsentry/sentry-go,v0.49.0,v0.50.1,write,minor,2026-12-10,failure,stall: attempts,0 1 2 1 2 attempts; None s,1 2 2 1 2 attempts; 30.0 s,not confirmed,failure,no
+github.com/go-telegram/bot,v0.4.3,v0.5.1,read,minor,2023-02-10,request,0: header content-type,application/json,None,confirmed,substantive,yes
+github.com/go-telegram/bot,v1.16.0,v1.17.0,read,minor,2025-08-18,request,0: body meaning,,None,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.16.0,v1.17.0,read,minor,2025-08-18,request,0: header content-type,None,multipart/form-data; boundary=B,confirmed,substantive,yes
+github.com/go-telegram/bot,v1.16.0,v1.17.0,read,minor,2025-08-18,request,0: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.16.0,v1.17.0,read,minor,2025-08-18,request,1: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.26.0,v1.27.0,read,minor,2026-09-11,request,0: body meaning,None,,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.26.0,v1.27.0,read,minor,2026-09-11,request,0: header content-type,multipart/form-data; boundary=B,None,confirmed,substantive,yes
+github.com/go-telegram/bot,v1.26.0,v1.27.0,read,minor,2026-09-11,request,0: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.26.0,v1.27.0,read,minor,2026-09-11,request,1: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+github.com/go-telegram/bot,v0.4.3,v0.5.1,write,minor,2023-02-10,request,0: header content-type,application/json,None,confirmed,substantive,yes
+github.com/go-telegram/bot,v1.16.0,v1.17.0,write,minor,2025-08-18,request,0: body meaning,,None,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.16.0,v1.17.0,write,minor,2025-08-18,request,0: header content-type,None,multipart/form-data; boundary=B,confirmed,substantive,yes
+github.com/go-telegram/bot,v1.16.0,v1.17.0,write,minor,2025-08-18,request,0: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.16.0,v1.17.0,write,minor,2025-08-18,request,1: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.26.0,v1.27.0,write,minor,2026-09-11,request,0: body meaning,None,,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.26.0,v1.27.0,write,minor,2026-09-11,request,0: header content-type,multipart/form-data; boundary=B,None,confirmed,substantive,yes
+github.com/go-telegram/bot,v1.26.0,v1.27.0,write,minor,2026-09-11,request,0: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+github.com/go-telegram/bot,v1.26.0,v1.27.0,write,minor,2026-09-11,request,1: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+github.com/google/go-containerregistry,v0.12.1,v0.13.0,read,minor,2023-01-20,failure,503: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 0.41 s,confirmed,failure,yes
+github.com/google/go-containerregistry,v0.12.1,v0.13.0,read,minor,2023-01-20,failure,reset: attempts,2 2 2 2 2 attempts; -0.0 s,4 4 4 4 4 attempts; 0.43 s,confirmed,failure,yes
+github.com/google/go-containerregistry,v0.20.8,v0.21.9,read,minor,2026-08-05,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 4.07 s,confirmed,failure,yes
+github.com/google/go-containerregistry,v0.5.1,v0.6.1,write,minor,2021-12-28,failure,503: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 4.06 s,confirmed,failure,yes
+github.com/google/go-containerregistry,v0.5.1,v0.7.0,write,minor,2021-11-12,failure,503: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 4.35 s,confirmed,failure,yes
+github.com/google/go-containerregistry,v0.11.0,v0.12.1,write,minor,2022-11-10,failure,reset: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 4.14 s,confirmed,failure,yes
+github.com/google/go-containerregistry,v0.11.0,v0.12.1,write,minor,2022-11-10,failure,once_reset: outcome,1 1 1 1 1 attempts; -0.0 s,2 2 2 2 2 attempts; 1.04 s,confirmed,failure,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: body bytes,"{""schemaVersion"":2,""mediaType"":""application/vnd.docker.distribution.manifest.v2+json"",""config"":{""mediaType"":""application/vnd.docker.container.image.v1+json"",""size"":115,""digest"":""sha256:UUIDUUID""},""layers"":[]}",,confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: body meaning,None,,confirmed,HTTP library,no
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: body meaning $.config.digest,"""sha256:UUIDUUID""",None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: body meaning $.config.mediaType,"""application/vnd.docker.container.image.v1+json""",None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: body meaning $.config.size,115,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: body meaning $.layers,[],None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: body meaning $.mediaType,"""application/vnd.docker.distribution.manifest.v2+json""",None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: body meaning $.schemaVersion,2,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: header accept,None,"application/vnd.docker.distribution.manifest.v1+json,application/vnd.docker.distribution.manifest.v1+prettyjws,application/vnd.docker.distribution.manifest.v2+json,application/vnd.oci.image.manifest.v1+json,application/vnd.docker.distribution.manifest.list.v2+json,application/vnd.oci.image.index.v1+",confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: header accept-encoding,gzip,None,confirmed,HTTP library,no
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: header content-type,application/vnd.docker.distribution.manifest.v2+json,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,1: method,PUT,HEAD,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,2: body bytes,None,,confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,2: body meaning,None,,confirmed,HTTP library,no
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,2: method,None,HEAD,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,2: path,None,/v2/abc/blobs/sha256:UUIDUUID,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,2: query bytes,None,,confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: body bytes,None,"{""schemaVersion"":2,""mediaType"":""application/vnd.docker.distribution.manifest.v2+json"",""config"":{""mediaType"":""application/vnd.docker.container.image.v1+json"",""size"":115,""digest"":""sha256:UUIDUUID""},""layers"":[]}",confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: body meaning $.config.digest,None,"""sha256:UUIDUUID""",confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: body meaning $.config.mediaType,None,"""application/vnd.docker.container.image.v1+json""",confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: body meaning $.config.size,None,115,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: body meaning $.layers,None,[],confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: body meaning $.mediaType,None,"""application/vnd.docker.distribution.manifest.v2+json""",confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: body meaning $.schemaVersion,None,2,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: header accept-encoding,None,gzip,confirmed,HTTP library,no
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: header content-type,None,application/vnd.docker.distribution.manifest.v2+json,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: method,None,PUT,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: path,None,/v2/abc/manifests/latest,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,3: query bytes,None,,confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,write,minor,2023-05-16,request,number of requests,2,4,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: body bytes,,"{""schemaVersion"":2,""mediaType"":""application/vnd.docker.distribution.manifest.v2+json"",""config"":{""mediaType"":""application/vnd.docker.container.image.v1+json"",""size"":115,""digest"":""sha256:UUIDUUID""},""layers"":[]}",confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: body meaning,,None,confirmed,HTTP library,no
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: body meaning $.config.digest,None,"""sha256:UUIDUUID""",confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: body meaning $.config.mediaType,None,"""application/vnd.docker.container.image.v1+json""",confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: body meaning $.config.size,None,115,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: body meaning $.layers,None,[],confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: body meaning $.mediaType,None,"""application/vnd.docker.distribution.manifest.v2+json""",confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: body meaning $.schemaVersion,None,2,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: header accept,"application/vnd.docker.distribution.manifest.v1+json,application/vnd.docker.distribution.manifest.v1+prettyjws,application/vnd.docker.distribution.manifest.v2+json,application/vnd.oci.image.manifest.v1+json,application/vnd.docker.distribution.manifest.list.v2+json,application/vnd.oci.image.index.v1+",None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: header accept-encoding,None,gzip,confirmed,HTTP library,no
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: header content-type,None,application/vnd.docker.distribution.manifest.v2+json,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,1: method,HEAD,PUT,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,2: body bytes,,None,confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,2: body meaning,,None,confirmed,HTTP library,no
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,2: method,HEAD,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,2: path,/v2/abc/blobs/sha256:UUIDUUID,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,2: query bytes,,None,confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: body bytes,"{""schemaVersion"":2,""mediaType"":""application/vnd.docker.distribution.manifest.v2+json"",""config"":{""mediaType"":""application/vnd.docker.container.image.v1+json"",""size"":115,""digest"":""sha256:UUIDUUID""},""layers"":[]}",None,confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: body meaning $.config.digest,"""sha256:UUIDUUID""",None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: body meaning $.config.mediaType,"""application/vnd.docker.container.image.v1+json""",None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: body meaning $.config.size,115,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: body meaning $.layers,[],None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: body meaning $.mediaType,"""application/vnd.docker.distribution.manifest.v2+json""",None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: body meaning $.schemaVersion,2,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: header accept-encoding,gzip,None,confirmed,HTTP library,no
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: header content-type,application/vnd.docker.distribution.manifest.v2+json,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: method,PUT,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: path,/v2/abc/manifests/latest,None,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,3: query bytes,,None,confirmed,bytes only,no
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,write,minor,2026-02-19,request,number of requests,4,2,confirmed,substantive,yes
+github.com/google/go-containerregistry,v0.20.8,v0.21.9,write,minor,2026-08-05,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 4.18 s,confirmed,failure,yes
+github.com/hashicorp/consul/api,v1.30.0,v1.31.2,read,minor,2025-02-18,request,0: header content-type,None,application/json,confirmed,substantive,yes
+github.com/hashicorp/consul/api,v1.31.2,v1.32.4,read,minor,2025-09-26,request,0: header content-type,application/json,application/json; charset=utf-8,confirmed,substantive,yes
+github.com/hashicorp/consul/api,v1.8.1,v1.9.1,write,minor,2021-06-29,request,0: header content-type,None,application/octet-stream,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.91.1,v1.92.0,read,minor,2025-09-11,failure,reset: attempts,2 2 2 2 2 attempts; 0.0 s,2 2 2 2 2 attempts; -0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.92.0,v1.93.0,read,minor,2025-09-23,failure,reset: attempts,2 2 2 2 2 attempts; -0.0 s,2 2 2 2 2 attempts; -0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.94.0,v1.95.0,read,minor,2025-10-14,failure,reset: attempts,2 2 2 2 2 attempts; 0.0 s,2 2 2 2 2 attempts; -0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.95.0,v1.96.0,read,minor,2025-11-19,failure,reset: attempts,2 2 2 2 2 attempts; -0.0 s,2 2 2 2 2 attempts; 0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.95.0,v1.96.0,read,minor,2025-11-19,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,2 2 2 2 2 attempts; -0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.96.0,v1.97.0,read,minor,2025-12-02,failure,reset: attempts,2 2 2 2 2 attempts; 0.0 s,2 2 2 2 2 attempts; -0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.96.0,v1.97.0,read,minor,2025-12-02,failure,once_reset: outcome,2 2 2 2 2 attempts; -0.0 s,2 2 2 2 2 attempts; 0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.97.0,v1.98.0,read,minor,2025-12-18,failure,reset: attempts,2 2 2 2 2 attempts; -0.0 s,2 2 2 2 2 attempts; 0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.101.0,v1.102.0,read,minor,2026-03-24,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.102.0,v1.103.0,read,minor,2026-03-27,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,2 2 2 2 2 attempts; -0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.104.0,v1.105.0,read,minor,2026-05-07,failure,reset: attempts,2 2 2 3 2 attempts; -0.0 s,2 2 2 2 2 attempts; 0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.104.0,v1.105.0,read,minor,2026-05-07,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.105.0,v1.106.0,read,minor,2026-05-12,failure,reset: attempts,2 2 2 2 2 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.106.0,v1.107.0,read,minor,2026-05-26,failure,reset: attempts,2 2 2 2 2 attempts; 0.0 s,2 2 2 2 2 attempts; -0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.106.0,v1.107.0,read,minor,2026-05-26,failure,once_reset: outcome,2 2 2 2 2 attempts; -0.0 s,2 2 2 2 2 attempts; -0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.107.0,v1.108.0,read,minor,2026-06-03,failure,reset: attempts,2 2 2 2 2 attempts; -0.0 s,2 2 2 2 2 attempts; -0.0 s,not confirmed,failure,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,0: path,/api/v2/ping,/api/v2/organizations/a,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,1: body bytes,,None,confirmed,bytes only,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,1: body meaning,,None,confirmed,our program,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,1: header accept,application/vnd.api+json,None,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,1: header accept-encoding,gzip,None,confirmed,HTTP library,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,1: header authorization,Bearer x,None,confirmed,our program,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,1: method,GET,None,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,1: path,/api/v2/organizations/a,None,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,1: query bytes,,None,confirmed,bytes only,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,request,number of requests,2,1,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,failure,429_ra: attempts,31 31 31 31 31 attempts; 7.35 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,failure,reset: attempts,2 2 2 2 2 attempts; -0.0 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 100.07 s,confirmed,failure,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,read,major,2026-06-22,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,0: body bytes,,"{""data"":{}}",confirmed,bytes only,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,0: body meaning,,None,confirmed,our program,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,0: body meaning $.data,None,{},confirmed,our program,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,0: header content-type,None,application/vnd.api+json,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,0: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,0: method,GET,POST,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,0: path,/api/v2/ping,/api/v2/organizations,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: body bytes,"{""data"":{""type"":""organizations"",""attributes"":{""email"":""a@example.com"",""name"":""a""}}}
+",None,confirmed,bytes only,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: body meaning $.data.attributes.email,"""a@example.com""",None,confirmed,our program,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: body meaning $.data.attributes.name,"""a""",None,confirmed,our program,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: body meaning $.data.type,"""organizations""",None,confirmed,our program,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: header accept,application/vnd.api+json,None,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: header accept-encoding,gzip,None,confirmed,HTTP library,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: header authorization,Bearer x,None,confirmed,our program,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: header content-type,application/vnd.api+json,None,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: method,POST,None,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: path,/api/v2/organizations,None,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,1: query bytes,,None,confirmed,bytes only,no
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,request,number of requests,2,1,confirmed,substantive,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,failure,429_ra: attempts,31 31 31 31 31 attempts; 7.92 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,write,major,2026-06-22,failure,stall: limit appeared or disappeared,1 1 1 1 1 attempts; None s,1 1 1 1 1 attempts; 100.1 s,confirmed,failure,yes
+github.com/hashicorp/vault/api,v1.13.0,v1.14.0,read,minor,2024-05-22,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 3.93 s,confirmed,failure,yes
+github.com/hashicorp/vault/api,v1.13.0,v1.14.0,write,minor,2024-05-22,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,3 3 3 3 3 attempts; 3.4 s,confirmed,failure,yes
+github.com/hetznercloud/hcloud-go,v2.21.1,v2.22.0,read,minor,2025-07-11,request,0: header accept,None,application/json,confirmed,substantive,yes
+github.com/hetznercloud/hcloud-go,v2.21.1,v2.22.0,write,minor,2025-07-11,request,0: header accept,None,application/json,confirmed,substantive,yes
+github.com/ktrysmt/go-bitbucket,v0.8.1,v0.9.100,write,minor,2026-04-30,request,0: body bytes,{},"{""name"":""b""}",confirmed,bytes only,no
+github.com/ktrysmt/go-bitbucket,v0.8.1,v0.9.100,write,minor,2026-04-30,request,0: body meaning $,{},None,confirmed,substantive,yes
+github.com/ktrysmt/go-bitbucket,v0.8.1,v0.9.100,write,minor,2026-04-30,request,0: body meaning $.name,None,"""b""",confirmed,substantive,yes
+github.com/linode/linodego,v1.68.0,v2.0.0,read,major,2026-06-02,failure,503: attempts,32 30 33 34 30 attempts; None s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+github.com/linode/linodego,v1.68.0,v2.0.0,read,major,2026-06-02,failure,429_ra: attempts,220 220 220 220 220 attempts; None s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/linode/linodego,v1.68.0,v2.0.0,write,major,2026-06-02,failure,503: attempts,32 31 33 30 34 attempts; None s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/linode/linodego,v1.68.0,v2.0.0,write,major,2026-06-02,failure,429_ra: attempts,220 220 220 220 220 attempts; None s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/mailgun/mailgun-go,v4.23.0,v5.0.0,read,major,2025-03-15,request,0: path,/v3/domains/example.com,/v4/domains/example.com,confirmed,API version,no
+github.com/meilisearch/meilisearch-go,v0.16.2,v0.17.0,read,minor,2021-11-23,request,0: header content-type,application/json,None,confirmed,substantive,yes
+github.com/meilisearch/meilisearch-go,v0.17.0,v0.18.0,read,minor,2022-02-08,request,0: header authorization,None,Bearer x,confirmed,substantive,yes
+github.com/meilisearch/meilisearch-go,v0.17.0,v0.18.0,read,minor,2022-02-08,request,0: header x-meili-api-key,x,None,confirmed,substantive,yes
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,read,minor,2024-08-21,request,0: header accept-encoding,None,gzip,not repeated,,no
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,read,minor,2024-08-21,failure,reset: attempts,"5 attempts, 0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to ","1 attempts, -0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to ",not repeated,other call,no
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,read,minor,2024-08-21,failure,once_reset: outcome,"2 attempts, -0.0 s, ok","1 attempts, -0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to ",not repeated,other call,no
+github.com/meilisearch/meilisearch-go,v0.28.0,v0.29.0,read,minor,2024-10-28,failure,503: attempts,"1 attempts, 0.0 s, *meilisearch.Error: unaccepted status code found: 503 expect","4 attempts, 6.0 s, *meilisearch.Error: failed to request and max retries exceed",not repeated,other call,no
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,write,minor,2024-08-21,request,0: header accept-encoding,None,gzip,not repeated,,no
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,write,minor,2024-08-21,failure,reset: attempts,"5 attempts, -0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to ","1 attempts, 0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to ",not repeated,other call,no
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,write,minor,2024-08-21,failure,once_reset: outcome,"2 attempts, -0.0 s, ok","1 attempts, -0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to ",not repeated,other call,no
+github.com/meilisearch/meilisearch-go,v0.28.0,v0.29.0,write,minor,2024-10-28,failure,503: attempts,"1 attempts, 0.0 s, *meilisearch.Error: unaccepted status code found: 503 expect","4 attempts, 6.0 s, *meilisearch.Error: failed to request and max retries exceed",not repeated,other call,no
+github.com/meilisearch/meilisearch-go,v0.32.0,v0.33.3,write,minor,2025-09-04,request,0: header transfer-encoding,None,chunked,confirmed,HTTP library,no
+github.com/meilisearch/meilisearch-go,v0.36.3,v0.37.0,write,minor,2026-11-10,request,0: header transfer-encoding,chunked,None,confirmed,HTTP library,no
+github.com/michaelklishin/rabbit-hole,v2.8.0,v2.9.0,write,minor,2021-06-02,request,0: body bytes,"{""tracing"":false}","{""description"":"""",""tags"":"""",""tracing"":false}",confirmed,bytes only,no
+github.com/michaelklishin/rabbit-hole,v2.8.0,v2.9.0,write,minor,2021-06-02,request,0: body meaning $.description,None,"""""",confirmed,substantive,yes
+github.com/michaelklishin/rabbit-hole,v2.8.0,v2.9.0,write,minor,2021-06-02,request,0: body meaning $.tags,None,"""""",confirmed,substantive,yes
+github.com/minio/minio-go/v7,v7.2.1,v7.3.0,write,minor,2026-08-15,request,1: header content-encoding,None,aws-chunked,confirmed,substantive,yes
+github.com/mymmrac/telego,v0.30.2,v0.31.6,read,minor,2025-01-15,request,0: body bytes,"{""chat_id"":1}
+","{""chat_id"":1}",confirmed,bytes only,no
+github.com/mymmrac/telego,v0.30.2,v0.31.6,read,minor,2025-01-15,failure,reset: attempts,5 5 5 5 5 attempts; 0.0 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/mymmrac/telego,v0.30.2,v0.31.6,read,minor,2025-01-15,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+github.com/mymmrac/telego,v0.30.2,v0.31.6,write,minor,2025-01-15,request,0: body bytes,"{""chat_id"":1,""text"":""a""}
+","{""chat_id"":1,""text"":""a""}",confirmed,bytes only,no
+github.com/mymmrac/telego,v0.30.2,v0.31.6,write,minor,2025-01-15,failure,reset: attempts,5 5 5 5 5 attempts; 0.0 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/mymmrac/telego,v0.30.2,v0.31.6,write,minor,2025-01-15,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/ollama/ollama,v0.4.7,v0.5.13,write,minor,2025-03-03,request,0: body bytes,"{""model"":""m"",""messages"":[{""role"":""user"",""content"":""a""}],""format"":"""",""options"":null}","{""model"":""m"",""messages"":[{""role"":""user"",""content"":""a""}],""options"":null}",confirmed,bytes only,no
+github.com/ollama/ollama,v0.4.7,v0.5.13,write,minor,2025-03-03,request,0: body meaning $.format,"""""",None,confirmed,substantive,yes
+github.com/qiniu/go-sdk,v7.12.1,v7.13.0,read,minor,2022-06-08,request,0: header x-qiniu-date,None,TIME,confirmed,substantive,yes
+github.com/qiniu/go-sdk,v7.19.1,v7.20.2,read,minor,2024-05-17,request,0: method,POST,GET,confirmed,substantive,yes
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,read,minor,2024-09-03,failure,503: attempts,1 1 1 1 1 attempts; -0.0 s,4 4 4 4 4 attempts; 0.24 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,read,minor,2024-09-03,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.16 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,read,minor,2024-09-03,failure,reset: attempts,1 1 1 1 1 attempts; -0.0 s,4 4 4 4 4 attempts; 0.22 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,read,minor,2024-09-03,failure,once_reset: outcome,1 1 1 1 1 attempts; -0.0 s,2 2 2 2 2 attempts; 0.07 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.22.0,v7.23.0,read,minor,2024-09-24,failure,reset: attempts,4 4 4 4 4 attempts; 0.22 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.22.0,v7.23.0,read,minor,2024-09-24,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.07 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.12.1,v7.13.0,write,minor,2022-06-08,request,0: header x-qiniu-date,None,TIME,confirmed,substantive,yes
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,write,minor,2024-09-03,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.19 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,write,minor,2024-09-03,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,4 4 4 4 4 attempts; 0.23 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,write,minor,2024-09-03,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.22 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,write,minor,2024-09-03,failure,once_reset: outcome,1 1 1 1 1 attempts; -0.0 s,2 2 2 2 2 attempts; 0.06 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.22.0,v7.23.0,write,minor,2024-09-24,failure,reset: attempts,4 4 4 4 4 attempts; 0.22 s,1 1 1 1 1 attempts; 0.0 s,confirmed,failure,yes
+github.com/qiniu/go-sdk,v7.22.0,v7.23.0,write,minor,2024-09-24,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.06 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,read,minor,2025-09-27,request,1: body bytes,a,maint_notifications on moving-endpoint-type internal-ip,confirmed,bytes only,no
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,read,minor,2025-09-27,request,1: body meaning,a,maint_notifications on moving-endpoint-type internal-ip,confirmed,substantive,yes
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,read,minor,2025-09-27,request,1: method,GET,CLIENT,confirmed,substantive,yes
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,read,minor,2025-09-27,request,2: body bytes,None,a,confirmed,bytes only,no
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,read,minor,2025-09-27,request,2: body meaning,None,a,confirmed,substantive,yes
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,read,minor,2025-09-27,request,2: method,None,GET,confirmed,substantive,yes
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,read,minor,2025-09-27,request,2: path,None,,confirmed,HTTP library,no
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,read,minor,2025-09-27,request,2: query bytes,None,,confirmed,bytes only,no
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,read,minor,2025-09-27,request,number of requests,2,3,confirmed,substantive,yes
+github.com/redis/go-redis/v9,v9.21.0,v9.22.0,read,minor,2026-08-03,failure,stall: waiting limit,4 4 4 4 4 attempts; 12.1 s,4 4 4 4 4 attempts; 20.16 s,not confirmed,failure,no
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,write,minor,2025-09-27,request,1: body bytes,a,maint_notifications on moving-endpoint-type internal-ip,confirmed,bytes only,no
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,write,minor,2025-09-27,request,1: body meaning,a,maint_notifications on moving-endpoint-type internal-ip,confirmed,substantive,yes
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,write,minor,2025-09-27,request,1: method,INCR,CLIENT,confirmed,substantive,yes
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,write,minor,2025-09-27,request,2: body bytes,None,a,confirmed,bytes only,no
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,write,minor,2025-09-27,request,2: body meaning,None,a,confirmed,substantive,yes
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,write,minor,2025-09-27,request,2: method,None,INCR,confirmed,substantive,yes
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,write,minor,2025-09-27,request,2: path,None,,confirmed,HTTP library,no
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,write,minor,2025-09-27,request,2: query bytes,None,,confirmed,bytes only,no
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,write,minor,2025-09-27,request,number of requests,2,3,confirmed,substantive,yes
+github.com/rollbar/rollbar-go,v1.3.0,v1.4.8,write,minor,2025-06-05,request,0: body bytes,"{""access_token"":""x"",""data"":{""body"":{""message"":{""body"":""a""}},""code_version"":""1"",""environment"":""test"",""language"":""go"",""level"":""error"",""notifier"":{""diagnostic"":{""configuredOptions"":{""captureIp"":0,""checkIgnore"":""github.com/rollbar/rollbar-go.createConfiguration.func1"",""codeVersion"":""1"",""endpoint"":""http:","{""data"":{""body"":{""message"":{""body"":""a""},""telemetry"":[]},""code_version"":""1"",""environment"":""test"",""language"":""go"",""level"":""error"",""notifier"":{""diagnostic"":{""configuredOptions"":{""captureIp"":0,""checkIgnore"":""github.com/rollbar/rollbar-go.createConfiguration.func1"",""codeVersion"":""1"",""endpoint"":""http://HO",confirmed,bytes only,no
+github.com/rollbar/rollbar-go,v1.3.0,v1.4.8,write,minor,2025-06-05,request,0: body meaning $.access_token,"""x""",None,confirmed,substantive,yes
+github.com/rollbar/rollbar-go,v1.3.0,v1.4.8,write,minor,2025-06-05,request,0: body meaning $.data.body.telemetry,None,[],confirmed,substantive,yes
+github.com/rollbar/rollbar-go,v1.3.0,v1.4.8,write,minor,2025-06-05,request,0: header x-rollbar-access-token,None,x,confirmed,substantive,yes
+github.com/sashabaranov/go-openai,v1.18.3,v1.19.4,read,minor,2024-02-16,request,0: header accept,application/json; charset=utf-8,application/json,confirmed,substantive,yes
+github.com/sashabaranov/go-openai,v1.18.3,v1.19.4,read,minor,2024-02-16,request,0: header content-type,application/json; charset=utf-8,application/json,confirmed,substantive,yes
+github.com/sashabaranov/go-openai,v1.18.3,v1.19.4,write,minor,2024-02-16,request,0: header accept,application/json; charset=utf-8,application/json,confirmed,substantive,yes
+github.com/sashabaranov/go-openai,v1.18.3,v1.19.4,write,minor,2024-02-16,request,0: header content-type,application/json; charset=utf-8,application/json,confirmed,substantive,yes
+github.com/sashabaranov/go-openai,v1.41.2,v1.42.1,write,minor,2026-09-11,request,0: body bytes,"{""model"":""gpt-3.5-turbo"",""messages"":[{""role"":""user"",""content"":""a""}]}","{""model"":""gpt-3.5-turbo"",""messages"":[{""role"":""user"",""content"":""a""}],""stream"":false}",confirmed,bytes only,no
+github.com/sashabaranov/go-openai,v1.41.2,v1.42.1,write,minor,2026-09-11,request,0: body meaning $.stream,None,false,confirmed,substantive,yes
+github.com/slack-go/slack,v0.6.6,v0.7.4,read,minor,2020-12-11,request,0: body bytes,exclude_archived=&token=x,token=x,confirmed,bytes only,no
+github.com/slack-go/slack,v0.6.6,v0.7.4,read,minor,2020-12-11,request,0: body meaning exclude_archived,,None,confirmed,HTTP library,no
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,read,minor,2021-04-27,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""1.4.2"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,read,minor,2021-04-27,failure,503: attempts,9 12 17 11 10 attempts; None s,34 17 10 17 15 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,read,minor,2021-04-27,failure,429_ra: attempts,24 17 10 10 12 attempts; None s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,read,minor,2021-04-27,failure,reset: attempts,13 10 12 19 11 attempts; None s,15 20 16 11 12 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,read,minor,2021-06-22,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""1.4.2"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,read,minor,2021-06-22,failure,503: attempts,34 17 10 17 15 attempts; None s,14 16 10 10 13 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,read,minor,2021-06-22,failure,reset: attempts,15 20 16 11 12 attempts; None s,10 13 15 11 26 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,read,minor,2023-09-26,request,1: body bytes,"{""sqlText"":""SELECT 1"",""asyncExec"":false,""sequenceId"":1,""isInternal"":false}","{""sqlText"":""SELECT 1"",""asyncExec"":false,""sequenceId"":1,""isInternal"":false,""queryContextDTO"":{}}",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,read,minor,2023-09-26,request,1: body meaning $.queryContextDTO,None,{},confirmed,substantive,yes
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,read,minor,2023-09-26,request,1: query bytes,clientStartTime=TIME&requestId=UUID&request_guid=UUID,requestId=UUID&request_guid=UUID,confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,read,minor,2023-09-26,request,1: query meaning clientStartTime,TIME,None,confirmed,substantive,yes
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,read,minor,2023-09-26,failure,429_ra: attempts,1 1 1 1 1 attempts; 0.0 s,17 11 11 13 23 attempts; None s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.7.2,v1.8.0,read,minor,2024-02-20,failure,503: attempts,29 10 11 13 10 attempts; None s,12 18 9 11 20 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.7.2,v1.8.0,read,minor,2024-02-20,failure,reset: attempts,15 9 11 20 12 attempts; None s,14 9 24 10 14 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,read,minor,2024-03-28,failure,503: attempts,12 18 9 11 20 attempts; None s,71 61 65 64 66 attempts; None s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,read,minor,2024-03-28,failure,429_ra: attempts,29 18 12 12 9 attempts; None s,72 62 75 61 72 attempts; None s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,read,minor,2024-03-28,failure,reset: attempts,14 9 24 10 14 attempts; None s,64 68 69 60 76 attempts; None s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.9.0,v1.10.1,read,minor,2024-05-29,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN"",""GO",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.11.2,v1.12.1,read,minor,2024-12-05,failure,503: attempts,91 61 71 69 67 attempts; None s,58 62 62 59 52 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.13.3,v1.14.1,read,minor,2025-05-28,failure,429_ra: attempts,62 66 52 60 82 attempts; None s,53 78 62 54 55 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,read,minor,2025-08-14,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN"",""GO","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,read,minor,2025-08-14,failure,503: attempts,59 80 73 78 62 attempts; None s,8 8 8 8 8 attempts; 69.18 s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,read,minor,2025-08-14,failure,429_ra: attempts,57 56 57 68 70 attempts; None s,8 8 8 8 8 attempts; 16.9 s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,read,minor,2025-08-14,failure,reset: attempts,62 63 61 61 51 attempts; None s,8 8 8 8 8 attempts; 18.32 s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.17.1,v1.18.1,read,minor,2025-12-15,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,write,minor,2021-04-27,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""1.4.2"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,write,minor,2021-04-27,failure,503: attempts,11 12 18 19 18 attempts; None s,25 11 14 24 15 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,write,minor,2021-04-27,failure,429_ra: attempts,28 25 17 10 10 attempts; None s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,write,minor,2021-04-27,failure,reset: attempts,10 16 14 21 15 attempts; None s,11 16 18 19 13 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,write,minor,2021-06-22,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""1.4.2"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,write,minor,2021-06-22,failure,503: attempts,25 11 14 24 15 attempts; None s,22 12 10 17 15 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,write,minor,2021-06-22,failure,reset: attempts,11 16 18 19 13 attempts; None s,11 11 22 12 14 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,write,minor,2023-09-26,request,1: body bytes,"{""sqlText"":""INSERT INTO a VALUES (1)"",""asyncExec"":false,""sequenceId"":1,""isInternal"":false}","{""sqlText"":""INSERT INTO a VALUES (1)"",""asyncExec"":false,""sequenceId"":1,""isInternal"":false,""queryContextDTO"":{}}",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,write,minor,2023-09-26,request,1: body meaning $.queryContextDTO,None,{},confirmed,substantive,yes
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,write,minor,2023-09-26,request,1: query bytes,clientStartTime=TIME&requestId=UUID&request_guid=UUID,requestId=UUID&request_guid=UUID,confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,write,minor,2023-09-26,request,1: query meaning clientStartTime,TIME,None,confirmed,substantive,yes
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,write,minor,2023-09-26,failure,503: attempts,22 12 10 17 15 attempts; None s,17 11 14 11 9 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,write,minor,2023-09-26,failure,429_ra: attempts,1 1 1 1 1 attempts; -0.0 s,12 9 14 19 19 attempts; None s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,write,minor,2023-09-26,failure,reset: attempts,11 11 22 12 14 attempts; None s,13 13 11 13 14 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.6.25,v1.7.2,write,minor,2024-01-15,failure,503: attempts,17 11 14 11 9 attempts; None s,11 20 12 16 10 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.6.25,v1.7.2,write,minor,2024-01-15,failure,429_ra: attempts,12 9 14 19 19 attempts; None s,12 13 10 13 9 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.7.2,v1.8.0,write,minor,2024-02-20,failure,429_ra: attempts,12 13 10 13 9 attempts; None s,12 16 14 16 12 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.7.2,v1.8.0,write,minor,2024-02-20,failure,reset: attempts,13 22 27 12 12 attempts; None s,18 21 16 21 13 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,write,minor,2024-03-28,failure,503: attempts,13 9 13 13 32 attempts; None s,83 54 68 67 77 attempts; None s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,write,minor,2024-03-28,failure,429_ra: attempts,12 16 14 16 12 attempts; None s,54 71 59 58 73 attempts; None s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,write,minor,2024-03-28,failure,reset: attempts,18 21 16 21 13 attempts; None s,67 63 62 56 60 attempts; None s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.9.0,v1.10.1,write,minor,2024-05-29,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN"",""GO",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.10.1,v1.11.2,write,minor,2024-10-03,failure,503: attempts,50 51 56 67 59 attempts; None s,70 63 54 56 57 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.10.1,v1.11.2,write,minor,2024-10-03,failure,429_ra: attempts,63 52 71 53 56 attempts; None s,56 60 59 79 55 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.11.2,v1.12.1,write,minor,2024-12-05,failure,503: attempts,70 63 54 56 57 attempts; None s,54 60 62 55 59 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.13.3,v1.14.1,write,minor,2025-05-28,failure,429_ra: attempts,71 64 64 70 63 attempts; None s,68 69 70 67 66 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.14.1,v1.15.0,write,minor,2025-07-01,failure,429_ra: attempts,68 69 70 67 66 attempts; None s,69 53 56 65 69 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.14.1,v1.15.0,write,minor,2025-07-01,failure,reset: attempts,67 59 61 52 67 attempts; None s,60 69 72 64 54 attempts; None s,not confirmed,failure,no
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,write,minor,2025-08-14,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN"",""GO","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,write,minor,2025-08-14,failure,503: attempts,65 61 63 56 67 attempts; None s,8 8 8 8 8 attempts; 22.14 s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,write,minor,2025-08-14,failure,429_ra: attempts,69 53 56 65 69 attempts; None s,8 8 8 8 8 attempts; 18.91 s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,write,minor,2025-08-14,failure,reset: attempts,60 69 72 64 54 attempts; None s,8 8 8 8 8 attempts; 32.75 s,confirmed,failure,yes
+github.com/snowflakedb/gosnowflake,v1.17.1,v1.18.1,write,minor,2025-12-15,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE",confirmed,bytes only,no
+github.com/snowflakedb/gosnowflake,v1.18.1,v1.19.1,write,minor,2026-04-08,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE",confirmed,bytes only,no
+github.com/stripe/stripe-go,v79.12.0,v80.0.0,read,major,2024-10-01,request,0: header stripe-version,2024-06-20,2024-09-30.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v80.2.1,v81.0.0,read,major,2024-10-29,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.0.0,v81.1.1,read,minor,2024-12-05,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.1.1,v81.2.0,read,minor,2024-12-18,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.2.0,v81.3.1,read,minor,2025-02-03,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.3.1,v81.4.0,read,minor,2025-02-24,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.4.0,v82.0.0,read,major,2025-04-01,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.0.0,v82.1.0,read,minor,2025-04-30,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.0.0,v82.1.0,read,minor,2025-04-30,failure,503: attempts,3 3 3 3 3 attempts; 1.28 s,1 1 1 1 1 attempts; -0.0 s,only with a short error body,failure,no
+github.com/stripe/stripe-go,v82.1.0,v82.2.1,read,minor,2025-06-04,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.2.1,v82.3.0,read,minor,2025-07-01,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.3.0,v82.4.1,read,minor,2025-08-11,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.4.1,v82.5.1,read,minor,2025-09-17,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.5.1,v83.0.2,read,major,2025-10-21,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v83.0.2,v83.1.1,read,minor,2025-11-04,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v83.2.1,v84.0.0,read,major,2025-11-18,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v84.0.0,v84.1.0,read,minor,2025-12-16,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v84.2.0,v84.3.0,read,minor,2026-01-28,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v84.3.0,v84.4.1,read,minor,2026-03-06,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v84.4.1,v85.0.1,read,major,2026-04-07,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v85.0.1,v85.1.0,read,minor,2026-04-24,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v85.1.0,v85.2.0,read,minor,2026-05-27,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v86.0.0,v86.1.1,read,minor,2026-07-16,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v86.1.1,v86.2.0,read,minor,2026-07-29,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v86.3.0,v86.4.2,read,minor,2026-09-09,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v86.4.2,v87.0.0,read,major,2026-10-01,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive,confirmed,API version,no
+github.com/stripe/stripe-go,v87.0.0,v87.1.0,read,minor,2026-10-29,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive,confirmed,API version,no
+github.com/stripe/stripe-go,v87.0.0,v87.1.0,read,minor,2026-10-29,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 1.27 s,only with a short error body,failure,no
+github.com/stripe/stripe-go,v87.1.0,v87.2.0,read,minor,2026-11-19,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive,confirmed,API version,no
+github.com/stripe/stripe-go,v87.2.0,v87.3.0,read,minor,2026-12-17,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive,confirmed,API version,no
+github.com/stripe/stripe-go,v79.12.0,v80.0.0,write,major,2024-10-01,request,0: header stripe-version,2024-06-20,2024-09-30.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v80.2.1,v81.0.0,write,major,2024-10-29,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.0.0,v81.1.1,write,minor,2024-12-05,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.1.1,v81.2.0,write,minor,2024-12-18,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.2.0,v81.3.1,write,minor,2025-02-03,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.3.1,v81.4.0,write,minor,2025-02-24,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia,confirmed,API version,no
+github.com/stripe/stripe-go,v81.4.0,v82.0.0,write,major,2025-04-01,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.0.0,v82.1.0,write,minor,2025-04-30,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.0.0,v82.1.0,write,minor,2025-04-30,failure,503: attempts,3 3 3 3 3 attempts; 1.42 s,1 1 1 1 1 attempts; -0.0 s,only with a short error body,failure,no
+github.com/stripe/stripe-go,v82.1.0,v82.2.1,write,minor,2025-06-04,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.2.1,v82.3.0,write,minor,2025-07-01,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.3.0,v82.4.1,write,minor,2025-08-11,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.4.1,v82.5.1,write,minor,2025-09-17,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil,confirmed,API version,no
+github.com/stripe/stripe-go,v82.5.1,v83.0.2,write,major,2025-10-21,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v83.0.2,v83.1.1,write,minor,2025-11-04,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v83.2.1,v84.0.0,write,major,2025-11-18,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v84.0.0,v84.1.0,write,minor,2025-12-16,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v84.2.0,v84.3.0,write,minor,2026-01-28,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v84.3.0,v84.4.1,write,minor,2026-03-06,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover,confirmed,API version,no
+github.com/stripe/stripe-go,v84.4.1,v85.0.1,write,major,2026-04-07,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v85.0.1,v85.1.0,write,minor,2026-04-24,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v85.1.0,v85.2.0,write,minor,2026-05-27,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v86.0.0,v86.1.1,write,minor,2026-07-16,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v86.1.1,v86.2.0,write,minor,2026-07-29,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v86.3.0,v86.4.2,write,minor,2026-09-09,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia,confirmed,API version,no
+github.com/stripe/stripe-go,v86.4.2,v87.0.0,write,major,2026-10-01,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive,confirmed,API version,no
+github.com/stripe/stripe-go,v87.0.0,v87.1.0,write,minor,2026-10-29,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive,confirmed,API version,no
+github.com/stripe/stripe-go,v87.0.0,v87.1.0,write,minor,2026-10-29,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,3 3 3 3 3 attempts; 1.47 s,only with a short error body,failure,no
+github.com/stripe/stripe-go,v87.1.0,v87.2.0,write,minor,2026-11-19,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive,confirmed,API version,no
+github.com/stripe/stripe-go,v87.2.0,v87.3.0,write,minor,2026-12-17,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive,confirmed,API version,no
+github.com/svix/svix-webhooks,v2.8.0,v2.9.1,read,minor,2026-10-26,failure,stall: waiting limit,4 4 4 4 4 attempts; 240.17 s,4 4 4 4 4 attempts; 60.4 s,confirmed,failure,yes
+github.com/svix/svix-webhooks,v1.67.0,v1.68.0,write,minor,2025-06-25,request,0: header idempotency-key,None,auto_UUID,confirmed,substantive,yes
+github.com/svix/svix-webhooks,v1.69.0,v1.70.1,write,minor,2025-08-06,failure,503: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.0 s,confirmed,failure,yes
+github.com/svix/svix-webhooks,v1.69.0,v1.70.1,write,minor,2025-08-06,failure,reset: attempts,1 1 1 1 1 attempts; 0.0 s,4 4 4 4 4 attempts; 0.01 s,confirmed,failure,yes
+github.com/svix/svix-webhooks,v1.69.0,v1.70.1,write,minor,2025-08-06,failure,stall: attempts,1 1 1 1 1 attempts; 60.0 s,4 4 4 4 4 attempts; 240.18 s,confirmed,failure,yes
+github.com/svix/svix-webhooks,v1.69.0,v1.70.1,write,minor,2025-08-06,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.0 s,confirmed,failure,yes
+github.com/svix/svix-webhooks,v2.8.0,v2.9.1,write,minor,2026-10-26,failure,stall: waiting limit,4 4 4 4 4 attempts; 240.17 s,4 4 4 4 4 attempts; 60.41 s,confirmed,failure,yes
+github.com/valyala/fasthttp,v1.55.0,v1.56.0,write,minor,2024-09-22,failure,reset: attempts,5 5 5 5 5 attempts; 0.0 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/valyala/fasthttp,v1.55.0,v1.56.0,write,minor,2024-09-22,failure,once_reset: outcome,2 2 2 2 2 attempts; 0.0 s,1 1 1 1 1 attempts; -0.0 s,confirmed,failure,yes
+github.com/vultr/govultr,v2.17.2,v3.0.3,read,major,2023-06-07,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 21.35 s,confirmed,failure,yes
+github.com/vultr/govultr,v3.17.0,v3.18.0,read,minor,2025-03-28,failure,stall: waiting limit,4 4 4 4 4 attempts; 21.35 s,4 4 4 4 4 attempts; 241.57 s,confirmed,failure,yes
+github.com/vultr/govultr,v2.17.2,v3.0.3,write,major,2023-06-07,failure,stall: attempts,1 1 1 1 1 attempts; None s,4 4 4 4 4 attempts; 21.35 s,confirmed,failure,yes
+github.com/vultr/govultr,v3.17.0,v3.18.0,write,minor,2025-03-28,failure,stall: waiting limit,4 4 4 4 4 attempts; 21.35 s,4 4 4 4 4 attempts; 241.55 s,confirmed,failure,yes
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.9.0,v1.10.0,write,minor,2022-09-12,failure,429_ra: attempts,6 6 6 5 5 attempts; 56.41 s,5 5 5 5 5 attempts; 42.59 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.10.0,v1.11.2,write,minor,2022-12-05,failure,429_ra: attempts,5 5 5 5 5 attempts; 42.59 s,5 5 5 5 5 attempts; 44.33 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.14.0,v1.15.1,write,minor,2023-05-02,failure,429_ra: attempts,5 5 5 6 5 attempts; 38.53 s,5 5 5 5 5 attempts; 48.9 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.15.1,v1.16.0,write,minor,2023-05-22,failure,503: attempts,5 5 6 5 5 attempts; 41.47 s,5 5 5 6 5 attempts; 37.02 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.15.1,v1.16.0,write,minor,2023-05-22,failure,429_ra: attempts,5 5 5 5 5 attempts; 48.9 s,6 6 5 5 5 attempts; 52.6 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.16.0,v1.17.0,write,minor,2023-08-28,failure,503: attempts,5 5 5 6 5 attempts; 37.02 s,5 5 5 5 6 attempts; 42.66 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.17.0,v1.18.0,write,minor,2023-09-12,failure,503: attempts,5 5 5 5 6 attempts; 42.66 s,6 6 5 6 5 attempts; 50.45 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.17.0,v1.18.0,write,minor,2023-09-12,failure,429_ra: attempts,5 5 6 6 5 attempts; 47.18 s,5 5 6 5 6 attempts; 46.24 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.18.0,v1.19.0,write,minor,2023-09-28,failure,503: attempts,6 6 5 6 5 attempts; 50.45 s,5 5 5 6 5 attempts; 43.42 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.18.0,v1.19.0,write,minor,2023-09-28,failure,429_ra: attempts,5 5 6 5 6 attempts; 46.24 s,5 5 5 6 6 attempts; 42.82 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.19.0,v1.20.0,write,minor,2023-11-10,failure,stall: attempts,1 1 1 1 1 attempts; 10.01 s,4 4 4 4 4 attempts; 64.27 s,confirmed,failure,yes
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.20.0,v1.21.0,write,minor,2023-11-16,failure,429_ra: attempts,6 5 5 5 6 attempts; 49.03 s,5 5 5 5 5 attempts; 38.46 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.22.0,v1.23.1,write,minor,2024-02-07,failure,503: attempts,6 6 5 5 5 attempts; 46.99 s,6 5 5 5 5 attempts; 56.81 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.22.0,v1.23.1,write,minor,2024-02-07,failure,429_ra: attempts,5 5 5 5 5 attempts; 42.04 s,6 5 5 5 5 attempts; 52.75 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.23.1,v1.24.0,write,minor,2024-02-23,failure,503: attempts,6 5 5 5 5 attempts; 56.81 s,6 6 5 5 5 attempts; 47.41 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.23.1,v1.24.0,write,minor,2024-02-23,failure,stall: waiting limit,4 4 4 4 4 attempts; 58.89 s,4 4 4 4 4 attempts; 58.04 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.25.0,v1.26.0,write,minor,2024-04-24,request,0: body bytes,"
+753
+                        *a9  =ë²¡A  =ë²¡z ","
+=;9
+                        *a9  =ë²¡A  =ë²¡z    ",confirmed,bytes only,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.25.0,v1.26.0,write,minor,2024-04-24,request,0: body meaning,"
+753
+                        *a9  =ë²¡A  =ë²¡z ","
+=;9
+                        *a9  =ë²¡A  =ë²¡z    ",confirmed,substantive,yes
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.25.0,v1.26.0,write,minor,2024-04-24,failure,stall: attempts,4 4 4 4 4 attempts; 62.12 s,3 4 3 3 4 attempts; 46.83 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.26.0,v1.27.0,write,minor,2024-05-21,failure,429_ra: attempts,5 5 5 6 5 attempts; 42.12 s,5 5 6 5 5 attempts; 39.36 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.26.0,v1.27.0,write,minor,2024-05-21,failure,stall: attempts,3 4 3 3 4 attempts; 46.83 s,4 4 4 4 4 attempts; 69.77 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.27.0,v1.28.0,write,minor,2024-07-02,failure,429_ra: attempts,5 5 6 5 5 attempts; 39.36 s,5 6 6 5 6 attempts; 51.2 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.30.0,v1.31.0,write,minor,2024-10-11,request,0: body bytes,"
+=;9
+                        *a9  =ë²¡A  =ë²¡z    ","
++)'
+                        *az    ",confirmed,bytes only,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.30.0,v1.31.0,write,minor,2024-10-11,request,0: body meaning,"
+=;9
+                        *a9  =ë²¡A  =ë²¡z    ","
++)'
+                        *az    ",confirmed,our program,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.31.0,v1.32.0,write,minor,2024-11-08,failure,429_ra: attempts,5 5 6 5 5 attempts; 39.26 s,6 5 5 5 5 attempts; 54.82 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.32.0,v1.33.0,write,minor,2024-12-12,failure,429_ra: attempts,6 5 5 5 5 attempts; 54.82 s,5 6 5 6 6 attempts; 42.11 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.32.0,v1.33.0,write,minor,2024-12-12,failure,stall: waiting limit,4 4 4 4 4 attempts; 61.12 s,4 4 4 3 4 attempts; 67.7 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.33.0,v1.34.0,write,minor,2025-01-17,failure,503: attempts,5 6 5 5 5 attempts; 36.17 s,6 5 6 6 5 attempts; 52.44 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.34.0,v1.35.0,write,minor,2025-03-05,failure,503: attempts,6 5 6 6 5 attempts; 52.44 s,6 6 5 5 6 attempts; 43.39 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.35.0,v1.36.0,write,minor,2025-05-21,failure,503: attempts,6 6 5 5 6 attempts; 43.39 s,7 6 6 6 6 attempts; 79.52 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.35.0,v1.36.0,write,minor,2025-05-21,failure,429_ra: attempts,5 6 6 5 5 attempts; 35.59 s,7 6 7 6 6 attempts; 77.36 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.39.0,v1.40.0,write,minor,2026-02-02,failure,503: attempts,6 6 7 6 6 attempts; 79.79 s,6 6 6 7 7 attempts; 64.5 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.40.0,v1.41.0,write,minor,2026-03-02,failure,stall: attempts,4 5 4 5 5 attempts; 62.13 s,4 4 4 4 4 attempts; 61.64 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.41.0,v1.42.0,write,minor,2026-03-06,failure,503: attempts,7 6 6 6 6 attempts; 71.24 s,6 6 6 6 6 attempts; 60.33 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.41.0,v1.42.0,write,minor,2026-03-06,failure,429_ra: attempts,6 6 6 6 6 attempts; 83.97 s,6 6 6 7 6 attempts; 67.8 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.41.0,v1.42.0,write,minor,2026-03-06,failure,stall: attempts,4 4 4 4 4 attempts; 61.64 s,4 4 5 4 4 attempts; 64.31 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.42.0,v1.43.0,write,minor,2026-04-03,failure,429_ra: attempts,6 6 6 7 6 attempts; 67.8 s,6 6 7 6 6 attempts; 63.84 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.43.0,v1.44.0,write,minor,2026-05-27,failure,429_ra: attempts,6 6 7 6 6 attempts; 63.84 s,6 7 6 6 6 attempts; 60.38 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.43.0,v1.44.0,write,minor,2026-05-27,failure,stall: waiting limit,4 4 5 4 4 attempts; 65.45 s,4 4 4 4 4 attempts; 67.58 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.44.0,v1.45.0,write,minor,2026-08-03,failure,503: attempts,6 6 6 7 6 attempts; 69.83 s,7 6 7 6 7 attempts; 95.62 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.44.0,v1.45.0,write,minor,2026-08-03,failure,429_ra: attempts,6 7 6 6 6 attempts; 60.38 s,6 6 7 6 7 attempts; 61.8 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.45.0,v1.46.0,write,minor,2026-08-25,failure,503: attempts,7 6 7 6 7 attempts; 95.62 s,6 6 7 7 6 attempts; 65.4 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.45.0,v1.46.0,write,minor,2026-08-25,failure,stall: attempts,5 4 5 4 4 attempts; 81.17 s,4 5 4 4 4 attempts; 71.54 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.46.0,v1.47.0,write,minor,2026-10-02,failure,503: attempts,6 6 7 7 6 attempts; 65.4 s,6 6 7 6 6 attempts; 72.64 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.46.0,v1.47.0,write,minor,2026-10-02,failure,stall: attempts,4 5 4 4 4 attempts; 71.54 s,4 4 4 5 4 attempts; 65.34 s,not confirmed,failure,no
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,write,minor,2026-12-03,failure,503: attempts,6 6 7 6 6 attempts; 72.64 s,2 2 2 2 3 attempts; 10.0 s,confirmed,failure,yes
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,write,minor,2026-12-03,failure,429_ra: attempts,6 6 6 7 7 attempts; 63.78 s,2 3 2 2 2 attempts; 10.0 s,confirmed,failure,yes
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,write,minor,2026-12-03,failure,reset: attempts,1 1 1 1 1 attempts; -0.0 s,2 2 2 2 2 attempts; 10.01 s,confirmed,failure,yes
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,write,minor,2026-12-03,failure,stall: attempts,4 4 4 5 4 attempts; 65.34 s,1 1 1 1 1 attempts; 10.0 s,confirmed,failure,yes
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,write,minor,2026-12-03,failure,once_reset: outcome,1 1 1 1 1 attempts; -0.0 s,2 2 2 2 2 attempts; 4.78 s,confirmed,failure,yes
+google.golang.org/genai,v1.77.0,v1.78.0,read,minor,2026-11-18,request,0: path,/v1beta/models,/v1/models,confirmed,API version,no
+google.golang.org/genai,v1.77.0,v1.78.0,write,minor,2026-11-18,request,0: path,/v1beta/models/m:generateContent,/v1/models/m:generateContent,confirmed,API version,no
+k8s.io/client-go,v0.31.14,v0.32.13,read,minor,2026-02-27,request,0: header accept,"application/json, */*","application/vnd.kubernetes.protobuf,application/json",confirmed,substantive,yes
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: body bytes,"{""kind"":""Namespace"",""apiVersion"":""v1"",""metadata"":{""name"":""a"",""creationTimestamp"":null},""spec"":{},""status"":{}}
+","k8s 
+
+v1	Namespace
+
+a  "" * 2 8 B  
+  "" ",confirmed,bytes only,no
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: body meaning,None,"k8s 
+
+v1	Namespace
+
+a  "" * 2 8 B  
+  "" ",confirmed,substantive,yes
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: body meaning $.apiVersion,"""v1""",None,confirmed,substantive,yes
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: body meaning $.kind,"""Namespace""",None,confirmed,substantive,yes
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: body meaning $.metadata.creationTimestamp,null,None,confirmed,substantive,yes
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: body meaning $.metadata.name,"""a""",None,confirmed,substantive,yes
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: body meaning $.spec,{},None,confirmed,substantive,yes
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: body meaning $.status,{},None,confirmed,substantive,yes
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: header accept,"application/json, */*","application/vnd.kubernetes.protobuf,application/json",confirmed,substantive,yes
+k8s.io/client-go,v0.31.14,v0.32.13,write,minor,2026-02-27,request,0: header content-type,application/json,application/vnd.kubernetes.protobuf,confirmed,substantive,yes
+oras.land/oras-go,v2.5.0,v2.6.4,read,minor,2026-10-16,failure,reset: attempts,1 1 1 1 1 attempts; -0.0 s,6 6 6 6 6 attempts; 6.67 s,confirmed,failure,yes
+oras.land/oras-go,v2.5.0,v2.6.4,read,minor,2026-10-16,failure,once_reset: outcome,1 1 1 1 1 attempts; 0.0 s,2 2 2 2 2 attempts; 0.23 s,confirmed,failure,yes
+oras.land/oras-go,v2.5.0,v2.6.4,write,minor,2026-10-16,failure,reset: attempts,1 1 1 1 1 attempts; -0.0 s,6 6 6 6 6 attempts; 6.57 s,confirmed,failure,yes
+oras.land/oras-go,v2.5.0,v2.6.4,write,minor,2026-10-16,failure,once_reset: outcome,1 1 1 1 1 attempts; -0.0 s,2 2 2 2 2 attempts; 0.28 s,confirmed,failure,yes

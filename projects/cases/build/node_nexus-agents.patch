@@ -1,0 +1,16 @@
+diff --git a/packages/nexus-agents/src/adapters/gemini-adapter.ts b/packages/nexus-agents/src/adapters/gemini-adapter.ts
+index 25029ad7..b5a22a6e 100644
+--- a/packages/nexus-agents/src/adapters/gemini-adapter.ts
++++ b/packages/nexus-agents/src/adapters/gemini-adapter.ts
+@@ -132,7 +132,10 @@ export class GeminiAdapter extends BaseAdapter {
+     requireApiKey(config.apiKey, 'Google', config.modelId);
+ 
+     // Create Google GenAI client
+-    this.client = new GoogleGenAI({ apiKey: config.apiKey });
++    this.client = new GoogleGenAI({
++      apiKey: config.apiKey,
++      httpOptions: { timeout: 5_000, retryOptions: { attempts: 1 } },
++    });
+   }
+ 
+   /**

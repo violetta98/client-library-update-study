@@ -1,0 +1,711 @@
+library,old,new,level,date,operation,kind,what,before,after
+cloud.google.com/go/bigquery,v1.48.0,v1.49.0,minor,2023-03-16,read,failure,503: attempts,"43 attempts, >=660 s, censored","55 attempts, >=660 s, censored"
+cloud.google.com/go/bigquery,v1.50.0,v1.51.2,minor,2023-05-09,read,failure,503: attempts,"48 attempts, >=660 s, censored","36 attempts, >=660 s, censored"
+cloud.google.com/go/bigquery,v1.73.1,v1.74.0,minor,2026-02-25,read,failure,reset: attempts,"56 attempts, >=660 s, censored","43 attempts, >=660 s, censored"
+cloud.google.com/go/bigquery,v1.76.0,v1.77.0,minor,2026-05-04,read,failure,reset: attempts,"44 attempts, >=660 s, censored","57 attempts, >=660 s, censored"
+cloud.google.com/go/bigquery,v1.83.0,v1.84.0,minor,2026-09-17,read,failure,503: attempts,"50 attempts, >=660 s, censored","39 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.42.0,v1.43.0,minor,2024-07-03,read,failure,reset: attempts,"55 attempts, >=660 s, censored","42 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.43.0,v1.44.0,minor,2024-10-03,read,failure,reset: attempts,"42 attempts, >=660 s, censored","53 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.46.0,v1.47.0,minor,2024-11-14,read,failure,503: attempts,"60 attempts, >=660 s, censored","42 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.52.0,v1.53.0,minor,2025-05-02,read,failure,reset: attempts,"45 attempts, >=660 s, censored","59 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.66.0,v1.67.1,minor,2026-09-08,read,failure,429_ra: attempts,"45 attempts, >=660 s, censored","62 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.67.1,v1.68.0,minor,2026-09-17,read,failure,503: attempts,"41 attempts, >=660 s, censored","56 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.67.1,v1.68.0,minor,2026-09-17,read,failure,429_ra: attempts,"62 attempts, >=660 s, censored","46 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.69.0,v1.70.0,minor,2026-10-22,read,failure,429_ra: attempts,"56 attempts, >=660 s, censored","44 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.38.0,v1.39.1,minor,2024-03-11,write,failure,503: attempts,"47 attempts, >=660 s, censored","37 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.39.1,v1.40.0,minor,2024-03-29,write,failure,503: attempts,"37 attempts, >=660 s, censored","52 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.57.2,v1.58.0,minor,2025-12-05,write,failure,429_ra: attempts,"55 attempts, >=660 s, censored","43 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.57.2,v1.58.0,minor,2025-12-05,write,failure,reset: attempts,"43 attempts, >=660 s, censored","57 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.58.0,v1.59.3,minor,2026-05-14,write,failure,reset: attempts,"57 attempts, >=660 s, censored","43 attempts, >=660 s, censored"
+cloud.google.com/go/storage,v1.58.0,v1.60.0,minor,2026-02-10,write,failure,429_ra: attempts,"43 attempts, >=660 s, censored","55 attempts, >=660 s, censored"
+code.gitea.io/sdk/gitea,v0.20.0,v0.21.0,minor,2025-03-30,write,request,1: body bytes,"{""name"":""a"",""description"":"""",""private"":false,""issue_labels"":"""",""auto_init"":false,""template"":false,""gitignores"":"""",""license"":"""",""readme"":"""",""default_branch"":"""",""trust_model"":""""}","{""name"":""a"",""description"":"""",""private"":false,""issue_labels"":"""",""auto_init"":false,""template"":false,""gitignores"":"""",""license"":"""",""readme"":"""",""default_branch"":"""",""trust_model"":"""",""object_format_name"":""""}"
+code.gitea.io/sdk/gitea,v0.20.0,v0.21.0,minor,2025-03-30,write,request,1: body meaning $.object_format_name,None,""""""
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.2.0,v0.3.0,minor,2022-02-09,read,failure,429_ra: attempts,"1 attempts, -0.0 s, *azblob.InternalError: ===== INTERNAL ERROR =====
+===== INTE","4 attempts, 6.0 s, *azblob.InternalError: ===== INTERNAL ERROR =====
+===== INTE"
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.3.0,v0.4.1,minor,2022-05-13,read,request,0: header x-ms-version,2019-12-12,2020-10-02
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.1.0,v1.2.1,minor,2023-12-13,read,request,0: header x-ms-version,2020-10-02,2023-08-03
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.2.1,v1.3.2,minor,2024-04-08,read,request,0: header x-ms-version,2023-08-03,2023-11-03
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.3.2,v1.4.1,minor,2024-09-18,read,request,0: header x-ms-version,2023-11-03,2024-08-04
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.4.1,v1.5.0,minor,2024-11-13,read,request,0: header x-ms-version,2024-08-04,2024-11-04
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.5.0,v1.6.4,minor,2026-01-13,read,request,0: header x-ms-version,2024-11-04,2026-02-06
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.6.4,v1.7.0,minor,2026-05-14,read,request,0: header x-ms-version,2026-02-06,2026-04-06
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.7.0,v1.8.4,minor,2026-12-01,read,request,0: header accept,application/xml,None
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.7.0,v1.8.4,minor,2026-12-01,read,request,0: header x-ms-version,2026-04-06,2026-12-06
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.2.0,v0.3.0,minor,2022-02-09,write,failure,429_ra: attempts,"1 attempts, -0.0 s, *azblob.InternalError: ===== INTERNAL ERROR =====
+===== INTE","4 attempts, 6.01 s, *azblob.InternalError: ===== INTERNAL ERROR =====
+===== INTE"
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.3.0,v0.4.1,minor,2022-05-13,write,request,0: header x-ms-version,2019-12-12,2020-10-02
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.1.0,v1.2.1,minor,2023-12-13,write,request,0: header x-ms-version,2020-10-02,2023-08-03
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.2.1,v1.3.2,minor,2024-04-08,write,request,0: header x-ms-version,2023-08-03,2023-11-03
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.3.2,v1.4.1,minor,2024-09-18,write,request,0: header x-ms-version,2023-11-03,2024-08-04
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.4.1,v1.5.0,minor,2024-11-13,write,request,0: header x-ms-version,2024-08-04,2024-11-04
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.5.0,v1.6.4,minor,2026-01-13,write,request,0: header x-ms-version,2024-11-04,2026-02-06
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.6.4,v1.7.0,minor,2026-05-14,write,request,0: header x-ms-version,2026-02-06,2026-04-06
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.7.0,v1.8.4,minor,2026-12-01,write,request,0: header accept,application/xml,None
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v1.7.0,v1.8.4,minor,2026-12-01,write,request,0: header x-ms-version,2026-04-06,2026-12-06
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,major,2026-10-21,read,request,0: header anthropic-version,2023-06-01,2026-10-21
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,major,2026-10-21,read,request,0: header authorization,None,Bearer x
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,major,2026-10-21,read,request,0: header x-api-key,x,None
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,major,2026-10-21,write,request,0: header anthropic-version,2023-06-01,2026-10-21
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,major,2026-10-21,write,request,0: header authorization,None,Bearer x
+github.com/anthropics/anthropic-sdk-go,v1.84.0,v2.0.0,major,2026-10-21,write,request,0: header x-api-key,x,None
+github.com/aws/aws-sdk-go-v2/service/s3,v1.113.4,v1.114.10,minor,2026-11-10,read,failure,429_ra: attempts,"1 attempts, -0.0 s, *smithy.OperationError: operation error S3: HeadObject, http","3 attempts, 2.11 s, *smithy.OperationError: operation error S3: HeadObject, exce"
+github.com/aws/aws-sdk-go-v2/service/s3,v1.113.4,v1.114.10,minor,2026-11-10,write,failure,429_ra: attempts,"1 attempts, 0.0 s, *smithy.OperationError: operation error S3: PutObject, https","3 attempts, 1.26 s, *smithy.OperationError: operation error S3: PutObject, excee"
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,read,request,0: body bytes,Action=ListQueues&Version=2012-11-05,{}
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,read,request,0: body meaning $,None,{}
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,read,request,0: body meaning Action,ListQueues,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,read,request,0: body meaning Version,2012-11-05,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,read,request,0: header content-type,application/x-www-form-urlencoded,application/x-amz-json-1.0
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,read,request,0: header x-amz-target,None,AmazonSQS.ListQueues
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,read,request,0: body bytes,{},Action=ListQueues&Version=2012-11-05
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,read,request,0: body meaning $,{},None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,read,request,0: body meaning Action,None,ListQueues
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,read,request,0: body meaning Version,None,2012-11-05
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,read,request,0: header content-type,application/x-amz-json-1.0,application/x-www-form-urlencoded
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,read,request,0: header x-amz-target,AmazonSQS.ListQueues,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,read,request,0: body bytes,Action=ListQueues&Version=2012-11-05,{}
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,read,request,0: body meaning $,None,{}
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,read,request,0: body meaning Action,ListQueues,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,read,request,0: body meaning Version,2012-11-05,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,read,request,0: header content-type,application/x-www-form-urlencoded,application/x-amz-json-1.0
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,read,request,0: header x-amz-target,None,AmazonSQS.ListQueues
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.36.4,v1.37.15,minor,2025-02-18,read,request,0: header x-amzn-query-mode,None,true
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.52.11,v1.53.4,minor,2026-12-08,read,failure,429_ra: attempts,"1 attempts, -0.0 s, *smithy.OperationError: operation error SQS: ListQueues, htt","3 attempts, 1.66 s, *smithy.OperationError: operation error SQS: ListQueues, exc"
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,write,request,0: body meaning $.MessageBody,None,"""a"""
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,write,request,0: body meaning $.QueueUrl,None,"""http://HOST/q"""
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,write,request,0: body meaning Action,SendMessage,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,write,request,0: body meaning MessageBody,a,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,write,request,0: body meaning QueueUrl,http://HOST/q,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,write,request,0: body meaning Version,2012-11-05,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,write,request,0: header content-type,application/x-www-form-urlencoded,application/x-amz-json-1.0
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.20.9,v1.21.0,minor,2023-05-04,write,request,0: header x-amz-target,None,AmazonSQS.SendMessage
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,write,request,0: body meaning $.MessageBody,"""a""",None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,write,request,0: body meaning $.QueueUrl,"""http://HOST/q""",None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,write,request,0: body meaning Action,None,SendMessage
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,write,request,0: body meaning MessageBody,None,a
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,write,request,0: body meaning QueueUrl,None,http://HOST/q
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,write,request,0: body meaning Version,None,2012-11-05
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,write,request,0: header content-type,application/x-amz-json-1.0,application/x-www-form-urlencoded
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.21.0,v1.22.0,minor,2023-05-05,write,request,0: header x-amz-target,AmazonSQS.SendMessage,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,write,request,0: body meaning $.MessageBody,None,"""a"""
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,write,request,0: body meaning $.QueueUrl,None,"""http://HOST/q"""
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,write,request,0: body meaning Action,SendMessage,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,write,request,0: body meaning MessageBody,a,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,write,request,0: body meaning QueueUrl,http://HOST/q,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,write,request,0: body meaning Version,2012-11-05,None
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,write,request,0: header content-type,application/x-www-form-urlencoded,application/x-amz-json-1.0
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.26.0,v1.27.0,minor,2023-11-08,write,request,0: header x-amz-target,None,AmazonSQS.SendMessage
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.36.4,v1.37.15,minor,2025-02-18,write,request,0: header x-amzn-query-mode,None,true
+github.com/aws/aws-sdk-go-v2/service/sqs,v1.52.11,v1.53.4,minor,2026-12-08,write,failure,429_ra: attempts,"1 attempts, -0.0 s, *smithy.OperationError: operation error SQS: SendMessage, ht","3 attempts, 1.21 s, *smithy.OperationError: operation error SQS: SendMessage, ex"
+github.com/aws/aws-sdk-go-v2/service/sso,v1.38.5,v1.39.9,minor,2026-12-08,read,failure,429_ra: attempts,"1 attempts, 0.0 s, *smithy.OperationError: operation error SSO: ListAccounts, h","3 attempts, 2.16 s, *smithy.OperationError: operation error SSO: ListAccounts, e"
+github.com/aws/aws-sdk-go-v2/service/sso,v1.38.5,v1.39.9,minor,2026-12-08,write,failure,429_ra: attempts,"1 attempts, 0.0 s, *smithy.OperationError: operation error SSO: Logout, https r","3 attempts, 0.72 s, *smithy.OperationError: operation error SSO: Logout, exceede"
+github.com/aws/aws-sdk-go-v2/service/sts,v1.51.9,v1.52.0,minor,2026-11-10,read,failure,429_ra: attempts,"1 attempts, 0.0 s, *smithy.OperationError: operation error STS: GetCallerIdenti","3 attempts, 1.93 s, *smithy.OperationError: operation error STS: GetCallerIdenti"
+github.com/aws/aws-sdk-go-v2/service/sts,v1.51.9,v1.52.0,minor,2026-11-10,write,failure,429_ra: attempts,"1 attempts, -0.0 s, *smithy.OperationError: operation error STS: AssumeRole, htt","3 attempts, 0.41 s, *smithy.OperationError: operation error STS: AssumeRole, exc"
+github.com/bugsnag/bugsnag-go,v2.2.1,v2.3.1,minor,2024-03-18,write,request,0: body bytes,"{""apiKey"":""UUID"",""events"":[{""app"":{""releaseStage"":""""},""device"":{""hostname"":""CONTAINER"",""osName"":""linux"",""runtimeVersions"":{""go"":""go1.27.3""}},""exceptions"":[{""errorClass"":""*errors.errorString"",""message"":""a"",""stacktrace"":[{""method"":""call"",""file"":""/envs/github.com_bugsnag_bugsnag-go/vVERSION/adapter.go""","{""apiKey"":""UUID"",""events"":[{""app"":{""releaseStage"":""""},""device"":{""hostname"":""CONTAINER"",""osName"":""linux"",""runtimeVersions"":{""go"":""go1.27.3""}},""exceptions"":[{""errorClass"":""*errors.errorString"",""message"":""a"",""stacktrace"":[{""method"":""call"",""file"":""/envs/github.com_bugsnag_bugsnag-go/vVERSION/adapter.go"""
+github.com/bwmarrin/discordgo,v0.23.2,v0.24.2,minor,2024-01-10,write,request,0: body bytes,"{""content"":""a"",""tts"":false}","{""content"":""a"",""tts"":false,""components"":null}"
+github.com/bwmarrin/discordgo,v0.23.2,v0.24.2,minor,2024-01-10,write,request,0: body meaning $.components,None,null
+github.com/bwmarrin/discordgo,v0.23.2,v0.24.2,minor,2024-01-10,write,failure,429_ra: attempts,"203919 attempts, >=660 s, censored","780328 attempts, None s, al/go/src/runtime/mgc.go:1711 +0x17 fp=0x300e730697e0 sp=0x3"
+github.com/bwmarrin/discordgo,v0.24.2,v0.25.2,minor,2024-01-11,write,request,0: body bytes,"{""content"":""a"",""tts"":false,""components"":null}","{""content"":""a"",""embeds"":null,""tts"":false,""components"":null}"
+github.com/bwmarrin/discordgo,v0.24.2,v0.25.2,minor,2024-01-11,write,request,0: body meaning $.embeds,None,null
+github.com/bwmarrin/discordgo,v0.24.2,v0.25.2,minor,2024-01-11,write,failure,429_ra: attempts,"780328 attempts, None s, al/go/src/runtime/mgc.go:1711 +0x17 fp=0x300e730697e0 sp=0x3","163018 attempts, >=660 s, censored"
+github.com/bwmarrin/discordgo,v0.25.2,v0.26.3,minor,2024-01-11,write,failure,429_ra: attempts,"163018 attempts, >=660 s, censored","780328 attempts, None s, al/go/src/runtime/mgc.go:1711 +0x17 fp=0x265b08b75fe0 sp=0x2"
+github.com/bwmarrin/discordgo,v0.23.2,v0.27.1,minor,2023-03-09,write,request,0: body bytes,"{""content"":""a"",""tts"":false}","{""content"":""a"",""embeds"":null,""tts"":false,""components"":null}"
+github.com/bwmarrin/discordgo,v0.23.2,v0.27.1,minor,2023-03-09,write,request,0: body meaning $.components,None,null
+github.com/bwmarrin/discordgo,v0.23.2,v0.27.1,minor,2023-03-09,write,request,0: body meaning $.embeds,None,null
+github.com/bwmarrin/discordgo,v0.27.1,v0.28.1,minor,2024-04-01,write,request,0: body bytes,"{""content"":""a"",""embeds"":null,""tts"":false,""components"":null}","{""content"":""a"",""embeds"":null,""tts"":false,""components"":null,""sticker_ids"":null}"
+github.com/bwmarrin/discordgo,v0.27.1,v0.28.1,minor,2024-04-01,write,request,0: body meaning $.sticker_ids,None,null
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,minor,2026-01-16,read,failure,503: attempts,"3 attempts, 1.29 s, *apierror.Error: GET ""http://127.0.0.1:45597/zones"": 503 Ser","11 attempts, 175.38 s, *apierror.Error: GET ""http://127.0.0.1:40953/zones"": 503 Ser"
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,minor,2026-01-16,read,failure,429_ra: attempts,"3 attempts, 4.0 s, *apierror.Error: GET ""http://127.0.0.1:40583/zones"": 429 Too","11 attempts, 20.01 s, *apierror.Error: GET ""http://127.0.0.1:40255/zones"": 429 Too"
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,minor,2026-01-16,read,failure,reset: attempts,"3 attempts, 1.26 s, *url.Error: Get ""http://127.0.0.1:34183/zones"": read tcp 127","11 attempts, 193.87 s, *url.Error: Get ""http://127.0.0.1:41893/zones"": read tcp 127"
+github.com/cloudflare/cloudflare-go,v7.3.0,v7.4.0,minor,2026-05-29,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 600.1 s, *url.Error: Get ""http://127.0.0.1:33875/zones"": net/http: ti"
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,minor,2026-07-27,read,failure,503: attempts,"11 attempts, 182.23 s, *apierror.Error: GET ""http://127.0.0.1:36567/zones"": 503 Ser","3 attempts, 1.37 s, *apierror.Error: GET ""http://127.0.0.1:33627/zones"": 503 Ser"
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,minor,2026-07-27,read,failure,429_ra: attempts,"11 attempts, 20.02 s, *apierror.Error: GET ""http://127.0.0.1:33291/zones"": 429 Too","3 attempts, 4.0 s, *apierror.Error: GET ""http://127.0.0.1:36441/zones"": 429 Too"
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,minor,2026-07-27,read,failure,reset: attempts,"11 attempts, 180.48 s, *url.Error: Get ""http://127.0.0.1:37053/zones"": read tcp 127","3 attempts, 1.45 s, *url.Error: Get ""http://127.0.0.1:44775/zones"": read tcp 127"
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,minor,2026-07-27,read,failure,stall: attempts,"1 attempts, 600.1 s, *url.Error: Get ""http://127.0.0.1:33983/zones"": net/http: ti","2 attempts, >=660 s, censored"
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,minor,2026-01-16,write,failure,503: attempts,"3 attempts, 1.2 s, *apierror.Error: POST ""http://127.0.0.1:44985/zones"": 503 Se","11 attempts, 182.64 s, *apierror.Error: POST ""http://127.0.0.1:32805/zones"": 503 Se"
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,minor,2026-01-16,write,failure,429_ra: attempts,"3 attempts, 4.0 s, *apierror.Error: POST ""http://127.0.0.1:46795/zones"": 429 To","11 attempts, 20.02 s, *apierror.Error: POST ""http://127.0.0.1:36969/zones"": 429 To"
+github.com/cloudflare/cloudflare-go,v6.5.0,v6.6.0,minor,2026-01-16,write,failure,reset: attempts,"3 attempts, 1.38 s, *url.Error: Post ""http://127.0.0.1:42793/zones"": read tcp 12","11 attempts, 186.61 s, *url.Error: Post ""http://127.0.0.1:39337/zones"": read tcp 12"
+github.com/cloudflare/cloudflare-go,v7.3.0,v7.4.0,minor,2026-05-29,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 600.1 s, *url.Error: Post ""http://127.0.0.1:41837/zones"": net/http: t"
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,minor,2026-07-27,write,failure,503: attempts,"11 attempts, 173.95 s, *apierror.Error: POST ""http://127.0.0.1:37651/zones"": 503 Se","3 attempts, 1.32 s, *apierror.Error: POST ""http://127.0.0.1:41063/zones"": 503 Se"
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,minor,2026-07-27,write,failure,429_ra: attempts,"11 attempts, 20.01 s, *apierror.Error: POST ""http://127.0.0.1:39313/zones"": 429 To","3 attempts, 4.0 s, *apierror.Error: POST ""http://127.0.0.1:32879/zones"": 429 To"
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,minor,2026-07-27,write,failure,reset: attempts,"11 attempts, 184.19 s, *url.Error: Post ""http://127.0.0.1:38385/zones"": read tcp 12","3 attempts, 1.33 s, *url.Error: Post ""http://127.0.0.1:45335/zones"": read tcp 12"
+github.com/cloudflare/cloudflare-go,v7.7.0,v7.8.0,minor,2026-07-27,write,failure,stall: attempts,"1 attempts, 600.1 s, *url.Error: Post ""http://127.0.0.1:38081/zones"": net/http: t","2 attempts, >=660 s, censored"
+github.com/docker/docker,v20.10.27+incompatible,v23.0.18+incompatible,major,2025-05-08,read,request,0: path,/v1.41/info,/v1.42/info
+github.com/docker/docker,v20.10.27+incompatible,v24.0.9+incompatible,major,2024-02-01,read,request,0: path,/v1.41/info,/v1.43/info
+github.com/docker/docker,v24.0.9+incompatible,v25.0.18+incompatible,major,2026-08-25,read,request,0: path,/v1.43/info,/v1.44/info
+github.com/docker/docker,v24.0.9+incompatible,v26.0.2+incompatible,major,2024-04-18,read,request,0: path,/v1.43/info,/v1.45/info
+github.com/docker/docker,v26.0.2+incompatible,v27.0.3+incompatible,major,2024-06-28,read,request,0: path,/v1.45/info,/v1.46/info
+github.com/docker/docker,v27.1.2+incompatible,v27.2.1+incompatible,minor,2024-09-06,read,request,0: path,/v1.46/info,/v1.47/info
+github.com/docker/docker,v27.5.1+incompatible,v28.0.4+incompatible,major,2025-03-25,read,request,0: path,/v1.47/info,/v1.48/info
+github.com/docker/docker,v28.0.4+incompatible,v28.1.1+incompatible,minor,2025-04-18,read,request,0: path,/v1.48/info,/v1.49/info
+github.com/docker/docker,v28.1.1+incompatible,v28.2.2+incompatible,minor,2025-05-30,read,request,0: path,/v1.49/info,/v1.50/info
+github.com/docker/docker,v28.2.2+incompatible,v28.3.3+incompatible,minor,2025-07-25,read,request,0: path,/v1.50/info,/v1.51/info
+github.com/docker/docker,v20.10.27+incompatible,v23.0.18+incompatible,major,2025-05-08,write,request,0: path,/v1.41/images/a/tag,/v1.42/images/a/tag
+github.com/docker/docker,v20.10.27+incompatible,v24.0.9+incompatible,major,2024-02-01,write,request,0: path,/v1.41/images/a/tag,/v1.43/images/a/tag
+github.com/docker/docker,v24.0.9+incompatible,v25.0.18+incompatible,major,2026-08-25,write,request,0: header content-type,text/plain,None
+github.com/docker/docker,v24.0.9+incompatible,v25.0.18+incompatible,major,2026-08-25,write,request,0: path,/v1.43/images/a/tag,/v1.44/images/a/tag
+github.com/docker/docker,v24.0.9+incompatible,v26.0.2+incompatible,major,2024-04-18,write,request,0: header content-type,text/plain,None
+github.com/docker/docker,v24.0.9+incompatible,v26.0.2+incompatible,major,2024-04-18,write,request,0: path,/v1.43/images/a/tag,/v1.45/images/a/tag
+github.com/docker/docker,v26.0.2+incompatible,v27.0.3+incompatible,major,2024-06-28,write,request,0: path,/v1.45/images/a/tag,/v1.46/images/a/tag
+github.com/docker/docker,v27.1.2+incompatible,v27.2.1+incompatible,minor,2024-09-06,write,request,0: path,/v1.46/images/a/tag,/v1.47/images/a/tag
+github.com/docker/docker,v27.5.1+incompatible,v28.0.4+incompatible,major,2025-03-25,write,request,0: path,/v1.47/images/a/tag,/v1.48/images/a/tag
+github.com/docker/docker,v28.0.4+incompatible,v28.1.1+incompatible,minor,2025-04-18,write,request,0: path,/v1.48/images/a/tag,/v1.49/images/a/tag
+github.com/docker/docker,v28.0.4+incompatible,v28.1.1+incompatible,minor,2025-04-18,write,request,0: query bytes,repo=b&tag=c,repo=docker.io%2Flibrary%2Fb&tag=c
+github.com/docker/docker,v28.0.4+incompatible,v28.1.1+incompatible,minor,2025-04-18,write,request,0: query meaning repo,b,docker.io/library/b
+github.com/docker/docker,v28.1.1+incompatible,v28.2.2+incompatible,minor,2025-05-30,write,request,0: path,/v1.49/images/a/tag,/v1.50/images/a/tag
+github.com/docker/docker,v28.2.2+incompatible,v28.3.3+incompatible,minor,2025-07-25,write,request,0: path,/v1.50/images/a/tag,/v1.51/images/a/tag
+github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,minor,2021-03-23,read,failure,503: attempts,"3 attempts, 0.0 s, *errors.errorString: 503 Service Unavailable","4 attempts, 0.01 s, *errors.errorString: 503 Service Unavailable"
+github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,minor,2021-03-23,read,failure,reset: attempts,"3 attempts, 0.0 s, *net.OpError: read tcp 127.0.0.1:60588->127.0.0.1:46469: rea","4 attempts, 0.01 s, *net.OpError: read tcp 127.0.0.1:52280->127.0.0.1:44789: rea"
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,read,request,0: path,/a/_doc/1,/
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,read,request,1: body bytes,None,
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,read,request,1: body meaning,None,
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,read,request,1: header accept-encoding,None,gzip
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,read,request,1: method,None,GET
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,read,request,1: path,None,/a/_doc/1
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,read,request,1: query bytes,None,
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,read,request,number of requests,1,2
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,read,failure,reset: attempts,"4 attempts, 0.0 s, *net.OpError: read tcp 127.0.0.1:60056->127.0.0.1:42443: rea","5 attempts, 0.01 s, *net.OpError: read tcp 127.0.0.1:40894->127.0.0.1:37193: rea"
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,read,request,0: path,/,/a/_doc/1
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,read,request,1: body bytes,,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,read,request,1: body meaning,,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,read,request,1: header accept-encoding,gzip,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,read,request,1: method,GET,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,read,request,1: path,/a/_doc/1,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,read,request,1: query bytes,,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,read,request,number of requests,2,1
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,read,failure,reset: attempts,"5 attempts, 0.0 s, *net.OpError: read tcp 127.0.0.1:50710->127.0.0.1:34407: rea","4 attempts, 0.01 s, *net.OpError: read tcp 127.0.0.1:52260->127.0.0.1:37075: rea"
+github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,minor,2021-03-23,write,failure,503: attempts,"3 attempts, 0.0 s, *errors.errorString: 503 Service Unavailable","4 attempts, 0.0 s, *errors.errorString: 503 Service Unavailable"
+github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,minor,2021-03-23,write,failure,reset: attempts,"3 attempts, 0.02 s, *net.OpError: read tcp 127.0.0.1:49676->127.0.0.1:41379: rea","4 attempts, 0.0 s, *net.OpError: read tcp 127.0.0.1:47974->127.0.0.1:40543: rea"
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,0: body bytes,"{""a"":1}",
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,0: body meaning,None,
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,0: body meaning $.a,1,None
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,0: header content-type,application/json,None
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,0: method,POST,GET
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,0: path,/a/_doc,/
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,1: body bytes,None,"{""a"":1}"
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,1: body meaning $.a,None,1
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,1: header accept-encoding,None,gzip
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,1: header content-type,None,application/json
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,1: method,None,POST
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,1: path,None,/a/_doc
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,1: query bytes,None,
+github.com/elastic/go-elasticsearch,v7.13.1,v7.14.0,minor,2021-08-03,write,request,number of requests,1,2
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,0: body bytes,,"{""a"":1}"
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,0: body meaning,,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,0: body meaning $.a,None,1
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,0: header content-type,None,application/json
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,0: method,GET,POST
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,0: path,/,/a/_doc
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,1: body bytes,"{""a"":1}",None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,1: body meaning $.a,1,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,1: header accept-encoding,gzip,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,1: header content-type,application/json,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,1: method,POST,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,1: path,/a/_doc,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,1: query bytes,,None
+github.com/elastic/go-elasticsearch,v7.16.0,v8.0.0,major,2022-02-10,write,request,number of requests,2,1
+github.com/getsentry/sentry-go,v0.11.0,v0.12.0,minor,2021-12-22,write,request,0: body bytes,"{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C","{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C"
+github.com/getsentry/sentry-go,v0.13.0,v0.14.0,minor,2022-10-04,write,request,0: body bytes,"{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C","{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C"
+github.com/getsentry/sentry-go,v0.18.0,v0.19.0,minor,2023-03-05,write,request,0: body bytes,"{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C","{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C"
+github.com/getsentry/sentry-go,v0.19.0,v0.20.0,minor,2023-03-31,write,request,0: body bytes,"{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C","{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C"
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body bytes,"{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":""go1.27.3""}},""event_id"":""UUID"",""level"":""info"",""message"":""a"",""platform"":""go"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION"",""integrations"":[""C","{""event_id"":""UUID"",""sent_at"":""TIME"",""dsn"":""http://key@HOST/1"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION""}}
+{""type"":""event"",""length"":652}
+{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":"
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $.event_id,"""UUID""",None
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $.level,"""info""",None
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $.message,"""a""",None
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $.platform,"""go""",None
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $.server_name,"""CONTAINER""",None
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $.timestamp,"""TIME""",None
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $.user,{},None
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[0].dsn,None,"""http://key@HOST/1"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[0].event_id,None,"""UUID"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[0].sent_at,None,"""TIME"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[1].length,None,652
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[1].type,None,"""event"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[2].event_id,None,"""UUID"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[2].level,None,"""info"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[2].message,None,"""a"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[2].platform,None,"""go"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[2].server_name,None,"""CONTAINER"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[2].timestamp,None,"""TIME"""
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: body meaning $[2].user,None,{}
+github.com/getsentry/sentry-go,v0.20.0,v0.21.0,minor,2023-05-08,write,request,0: path,/api/1/store/,/api/1/envelope/
+github.com/getsentry/sentry-go,v0.23.0,v0.24.1,minor,2023-09-13,write,request,0: header content-type,application/json,application/x-sentry-envelope
+github.com/getsentry/sentry-go,v0.23.0,v0.24.1,minor,2023-09-13,write,request,0: header x-sentry-auth,"Sentry sentry_version=7, sentry_timestamp=TIME, sentry_client=sentry.go/VERSION, sentry_key=key","Sentry sentry_version=7, sentry_client=sentry.go/VERSION, sentry_key=key"
+github.com/getsentry/sentry-go,v0.27.0,v0.28.1,minor,2024-06-12,write,request,0: body bytes,"{""event_id"":""UUID"",""sent_at"":""TIME"",""dsn"":""http://key@HOST/1"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION""}}
+{""type"":""event"",""length"":686}
+{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":","{""event_id"":""UUID"",""sent_at"":""TIME"",""dsn"":""http://key@HOST/1"",""sdk"":{""name"":""sentry.go"",""version"":""VERSION""}}
+{""type"":""event"",""length"":688}
+{""contexts"":{""device"":{""arch"":""amd64"",""num_cpu"":8},""os"":{""name"":""linux""},""runtime"":{""go_maxprocs"":8,""go_numcgocalls"":0,""go_numroutines"":2,""name"":""go"",""version"":"
+github.com/getsentry/sentry-go,v0.27.0,v0.28.1,minor,2024-06-12,write,request,0: body meaning $[1].length,686,688
+github.com/getsentry/sentry-go,v0.28.1,v0.29.1,minor,2024-10-14,write,request,0: body meaning $[0].trace.public_key,None,"""key"""
+github.com/getsentry/sentry-go,v0.28.1,v0.29.1,minor,2024-10-14,write,request,0: body meaning $[0].trace.trace_id,None,"""UUID"""
+github.com/getsentry/sentry-go,v0.28.1,v0.29.1,minor,2024-10-14,write,request,0: body meaning $[1].length,688,773
+github.com/getsentry/sentry-go,v0.43.0,v0.44.1,minor,2026-03-24,write,failure,stall: attempts,"1 attempts, 30.02 s, ok","2 attempts, 60.05 s, ok"
+github.com/getsentry/sentry-go,v0.45.1,v0.46.2,minor,2026-05-04,write,request,0: body meaning $[1].length,773,763
+github.com/getsentry/sentry-go,v0.45.1,v0.46.2,minor,2026-05-04,write,request,0: body meaning $[2].user,{},None
+github.com/getsentry/sentry-go,v0.47.0,v0.48.0,minor,2026-07-14,write,failure,stall: attempts,"2 attempts, 59.99 s, ok","1 attempts, 29.99 s, ok"
+github.com/getsentry/sentry-go,v0.48.0,v0.49.0,minor,2026-08-26,write,failure,stall: attempts,"1 attempts, 29.99 s, ok","2 attempts, 60.0 s, ok"
+github.com/getsentry/sentry-go,v0.49.0,v0.50.1,minor,2026-12-10,write,failure,stall: attempts,"2 attempts, 60.0 s, ok","1 attempts, 30.0 s, ok"
+github.com/go-telegram/bot,v0.4.3,v0.5.1,minor,2023-02-10,read,request,0: header content-type,application/json,None
+github.com/go-telegram/bot,v1.16.0,v1.17.0,minor,2025-08-18,read,request,0: body meaning,,None
+github.com/go-telegram/bot,v1.16.0,v1.17.0,minor,2025-08-18,read,request,0: header content-type,None,multipart/form-data; boundary=B
+github.com/go-telegram/bot,v1.16.0,v1.17.0,minor,2025-08-18,read,request,0: header transfer-encoding,None,chunked
+github.com/go-telegram/bot,v1.16.0,v1.17.0,minor,2025-08-18,read,request,1: header transfer-encoding,None,chunked
+github.com/go-telegram/bot,v1.26.0,v1.27.0,minor,2026-09-11,read,request,0: body meaning,None,
+github.com/go-telegram/bot,v1.26.0,v1.27.0,minor,2026-09-11,read,request,0: header content-type,multipart/form-data; boundary=B,None
+github.com/go-telegram/bot,v1.26.0,v1.27.0,minor,2026-09-11,read,request,0: header transfer-encoding,chunked,None
+github.com/go-telegram/bot,v1.26.0,v1.27.0,minor,2026-09-11,read,request,1: header transfer-encoding,chunked,None
+github.com/go-telegram/bot,v0.4.3,v0.5.1,minor,2023-02-10,write,request,0: header content-type,application/json,None
+github.com/go-telegram/bot,v1.16.0,v1.17.0,minor,2025-08-18,write,request,0: body meaning,,None
+github.com/go-telegram/bot,v1.16.0,v1.17.0,minor,2025-08-18,write,request,0: header content-type,None,multipart/form-data; boundary=B
+github.com/go-telegram/bot,v1.16.0,v1.17.0,minor,2025-08-18,write,request,0: header transfer-encoding,None,chunked
+github.com/go-telegram/bot,v1.16.0,v1.17.0,minor,2025-08-18,write,request,1: header transfer-encoding,None,chunked
+github.com/go-telegram/bot,v1.26.0,v1.27.0,minor,2026-09-11,write,request,0: body meaning,None,
+github.com/go-telegram/bot,v1.26.0,v1.27.0,minor,2026-09-11,write,request,0: header content-type,multipart/form-data; boundary=B,None
+github.com/go-telegram/bot,v1.26.0,v1.27.0,minor,2026-09-11,write,request,0: header transfer-encoding,chunked,None
+github.com/go-telegram/bot,v1.26.0,v1.27.0,minor,2026-09-11,write,request,1: header transfer-encoding,chunked,None
+github.com/google/go-containerregistry,v0.12.1,v0.13.0,minor,2023-01-20,read,failure,503: attempts,"1 attempts, -0.0 s, *transport.Error: GET http://127.0.0.1:42803/v2/abc/manifest","3 attempts, 0.42 s, *transport.Error: GET http://127.0.0.1:44967/v2/abc/manifest"
+github.com/google/go-containerregistry,v0.12.1,v0.13.0,minor,2023-01-20,read,failure,reset: attempts,"2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:44461/v2/abc/manifests/lat","4 attempts, 0.43 s, *url.Error: Get ""http://127.0.0.1:43339/v2/abc/manifests/lat"
+github.com/google/go-containerregistry,v0.20.8,v0.21.9,minor,2026-08-05,read,failure,429_ra: attempts,"1 attempts, -0.0 s, *transport.Error: GET http://127.0.0.1:40975/v2/abc/manifest","3 attempts, 4.12 s, *transport.Error: GET http://127.0.0.1:36191/v2/abc/manifest"
+github.com/google/go-containerregistry,v0.5.1,v0.6.1,minor,2021-12-28,write,failure,503: attempts,"1 attempts, -0.0 s, *transport.Error: PUT http://127.0.0.1:45813/v2/abc/manifest","3 attempts, 4.09 s, *transport.Error: PUT http://127.0.0.1:43637/v2/abc/manifest"
+github.com/google/go-containerregistry,v0.5.1,v0.7.0,minor,2021-11-12,write,failure,503: attempts,"1 attempts, -0.0 s, *transport.Error: PUT http://127.0.0.1:45813/v2/abc/manifest","3 attempts, 4.19 s, *transport.Error: PUT http://127.0.0.1:35457/v2/abc/manifest"
+github.com/google/go-containerregistry,v0.11.0,v0.12.1,minor,2022-11-10,write,failure,reset: attempts,"1 attempts, -0.0 s, *url.Error: Put ""http://127.0.0.1:41049/v2/abc/manifests/lat","3 attempts, 4.08 s, *url.Error: Put ""http://127.0.0.1:44987/v2/abc/manifests/lat"
+github.com/google/go-containerregistry,v0.11.0,v0.12.1,minor,2022-11-10,write,failure,once_reset: outcome,"1 attempts, -0.0 s, *url.Error: Put ""http://127.0.0.1:38381/v2/abc/manifests/lat","2 attempts, 1.04 s, ok"
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: body bytes,"{""schemaVersion"":2,""mediaType"":""application/vnd.docker.distribution.manifest.v2+json"",""config"":{""mediaType"":""application/vnd.docker.container.image.v1+json"",""size"":115,""digest"":""sha256:UUIDUUID""},""layers"":[]}",
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: body meaning,None,
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: body meaning $.config.digest,"""sha256:UUIDUUID""",None
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: body meaning $.config.mediaType,"""application/vnd.docker.container.image.v1+json""",None
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: body meaning $.config.size,115,None
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: body meaning $.layers,[],None
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: body meaning $.mediaType,"""application/vnd.docker.distribution.manifest.v2+json""",None
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: body meaning $.schemaVersion,2,None
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: header accept,None,"application/vnd.docker.distribution.manifest.v1+json,application/vnd.docker.distribution.manifest.v1+prettyjws,application/vnd.docker.distribution.manifest.v2+json,application/vnd.oci.image.manifest.v1+json,application/vnd.docker.distribution.manifest.list.v2+json,application/vnd.oci.image.index.v1+"
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: header accept-encoding,gzip,None
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: header content-type,application/vnd.docker.distribution.manifest.v2+json,None
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,1: method,PUT,HEAD
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,2: body bytes,None,
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,2: body meaning,None,
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,2: method,None,HEAD
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,2: path,None,/v2/abc/blobs/sha256:UUIDUUID
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,2: query bytes,None,
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: body bytes,None,"{""schemaVersion"":2,""mediaType"":""application/vnd.docker.distribution.manifest.v2+json"",""config"":{""mediaType"":""application/vnd.docker.container.image.v1+json"",""size"":115,""digest"":""sha256:UUIDUUID""},""layers"":[]}"
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: body meaning $.config.digest,None,"""sha256:UUIDUUID"""
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: body meaning $.config.mediaType,None,"""application/vnd.docker.container.image.v1+json"""
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: body meaning $.config.size,None,115
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: body meaning $.layers,None,[]
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: body meaning $.mediaType,None,"""application/vnd.docker.distribution.manifest.v2+json"""
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: body meaning $.schemaVersion,None,2
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: header accept-encoding,None,gzip
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: header content-type,None,application/vnd.docker.distribution.manifest.v2+json
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: method,None,PUT
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: path,None,/v2/abc/manifests/latest
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,3: query bytes,None,
+github.com/google/go-containerregistry,v0.14.0,v0.15.2,minor,2023-05-16,write,request,number of requests,2,4
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: body bytes,,"{""schemaVersion"":2,""mediaType"":""application/vnd.docker.distribution.manifest.v2+json"",""config"":{""mediaType"":""application/vnd.docker.container.image.v1+json"",""size"":115,""digest"":""sha256:UUIDUUID""},""layers"":[]}"
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: body meaning,,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: body meaning $.config.digest,None,"""sha256:UUIDUUID"""
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: body meaning $.config.mediaType,None,"""application/vnd.docker.container.image.v1+json"""
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: body meaning $.config.size,None,115
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: body meaning $.layers,None,[]
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: body meaning $.mediaType,None,"""application/vnd.docker.distribution.manifest.v2+json"""
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: body meaning $.schemaVersion,None,2
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: header accept,"application/vnd.docker.distribution.manifest.v1+json,application/vnd.docker.distribution.manifest.v1+prettyjws,application/vnd.docker.distribution.manifest.v2+json,application/vnd.oci.image.manifest.v1+json,application/vnd.docker.distribution.manifest.list.v2+json,application/vnd.oci.image.index.v1+",None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: header accept-encoding,None,gzip
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: header content-type,None,application/vnd.docker.distribution.manifest.v2+json
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,1: method,HEAD,PUT
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,2: body bytes,,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,2: body meaning,,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,2: method,HEAD,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,2: path,/v2/abc/blobs/sha256:UUIDUUID,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,2: query bytes,,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: body bytes,"{""schemaVersion"":2,""mediaType"":""application/vnd.docker.distribution.manifest.v2+json"",""config"":{""mediaType"":""application/vnd.docker.container.image.v1+json"",""size"":115,""digest"":""sha256:UUIDUUID""},""layers"":[]}",None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: body meaning $.config.digest,"""sha256:UUIDUUID""",None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: body meaning $.config.mediaType,"""application/vnd.docker.container.image.v1+json""",None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: body meaning $.config.size,115,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: body meaning $.layers,[],None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: body meaning $.mediaType,"""application/vnd.docker.distribution.manifest.v2+json""",None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: body meaning $.schemaVersion,2,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: header accept-encoding,gzip,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: header content-type,application/vnd.docker.distribution.manifest.v2+json,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: method,PUT,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: path,/v2/abc/manifests/latest,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,3: query bytes,,None
+github.com/google/go-containerregistry,v0.19.2,v0.20.8,minor,2026-02-19,write,request,number of requests,4,2
+github.com/google/go-containerregistry,v0.20.8,v0.21.9,minor,2026-08-05,write,failure,429_ra: attempts,"1 attempts, -0.0 s, *transport.Error: PUT http://127.0.0.1:45547/v2/abc/manifest","3 attempts, 4.21 s, *transport.Error: PUT http://127.0.0.1:44797/v2/abc/manifest"
+github.com/hashicorp/consul/api,v1.30.0,v1.31.2,minor,2025-02-18,read,request,0: header content-type,None,application/json
+github.com/hashicorp/consul/api,v1.31.2,v1.32.4,minor,2025-09-26,read,request,0: header content-type,application/json,application/json; charset=utf-8
+github.com/hashicorp/consul/api,v1.8.1,v1.9.1,minor,2021-06-29,write,request,0: header content-type,None,application/octet-stream
+github.com/hashicorp/go-tfe,v1.91.1,v1.92.0,minor,2025-09-11,read,failure,reset: attempts,"2 attempts, 0.01 s, *url.Error: Get ""http://127.0.0.1:44733/api/v2/organizations","1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:46547/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.92.0,v1.93.0,minor,2025-09-23,read,failure,reset: attempts,"1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:46547/api/v2/organizations","2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:33253/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.94.0,v1.95.0,minor,2025-10-14,read,failure,reset: attempts,"2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:39351/api/v2/organizations","1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:39803/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.95.0,v1.96.0,minor,2025-11-19,read,failure,reset: attempts,"1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:39803/api/v2/organizations","2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:33809/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.95.0,v1.96.0,minor,2025-11-19,read,failure,once_reset: outcome,"2 attempts, 0.0 s, ok","1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:39673/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.96.0,v1.97.0,minor,2025-12-02,read,failure,reset: attempts,"2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:33809/api/v2/organizations","1 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:35445/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.96.0,v1.97.0,minor,2025-12-02,read,failure,once_reset: outcome,"1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:39673/api/v2/organizations","2 attempts, 0.0 s, ok"
+github.com/hashicorp/go-tfe,v1.97.0,v1.98.0,minor,2025-12-18,read,failure,reset: attempts,"1 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:35445/api/v2/organizations","2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:35895/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.101.0,v1.102.0,minor,2026-03-24,read,failure,once_reset: outcome,"2 attempts, 0.0 s, ok","1 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:34931/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.102.0,v1.103.0,minor,2026-03-27,read,failure,once_reset: outcome,"1 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:34931/api/v2/organizations","2 attempts, 0.0 s, ok"
+github.com/hashicorp/go-tfe,v1.104.0,v1.105.0,minor,2026-05-07,read,failure,reset: attempts,"2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:42937/api/v2/organizations","1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:45093/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.104.0,v1.105.0,minor,2026-05-07,read,failure,once_reset: outcome,"2 attempts, 0.0 s, ok","1 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:38979/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.105.0,v1.106.0,minor,2026-05-12,read,failure,reset: attempts,"1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:45093/api/v2/organizations","2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:45045/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.106.0,v1.107.0,minor,2026-05-26,read,failure,reset: attempts,"2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:45045/api/v2/organizations","3 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:32991/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.106.0,v1.107.0,minor,2026-05-26,read,failure,once_reset: outcome,"1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:46273/api/v2/organizations","2 attempts, 0.0 s, ok"
+github.com/hashicorp/go-tfe,v1.107.0,v1.108.0,minor,2026-06-03,read,failure,reset: attempts,"3 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:32991/api/v2/organizations","2 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:40701/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,0: path,/api/v2/ping,/api/v2/organizations/a
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,1: body bytes,,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,1: body meaning,,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,1: header accept,application/vnd.api+json,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,1: header accept-encoding,gzip,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,1: header authorization,Bearer x,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,1: method,GET,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,1: path,/api/v2/organizations/a,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,1: query bytes,,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,request,number of requests,2,1
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,failure,429_ra: attempts,"31 attempts, 7.45 s, *errors.errorString: 429 Too Many Requests","1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:32825/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,failure,reset: attempts,"2 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:35481/api/v2/organizations","1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:34597/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 100.07 s, *url.Error: Get ""http://127.0.0.1:35079/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,read,failure,once_reset: outcome,"2 attempts, 0.0 s, ok","1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:42209/api/v2/organizations"
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,0: body bytes,,"{""data"":{}}"
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,0: body meaning,,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,0: body meaning $.data,None,{}
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,0: header content-type,None,application/vnd.api+json
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,0: header transfer-encoding,None,chunked
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,0: method,GET,POST
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,0: path,/api/v2/ping,/api/v2/organizations
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: body bytes,"{""data"":{""type"":""organizations"",""attributes"":{""email"":""a@example.com"",""name"":""a""}}}
+",None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: body meaning $.data.attributes.email,"""a@example.com""",None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: body meaning $.data.attributes.name,"""a""",None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: body meaning $.data.type,"""organizations""",None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: header accept,application/vnd.api+json,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: header accept-encoding,gzip,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: header authorization,Bearer x,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: header content-type,application/vnd.api+json,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: method,POST,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: path,/api/v2/organizations,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,1: query bytes,,None
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,request,number of requests,2,1
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,failure,429_ra: attempts,"31 attempts, 7.43 s, *errors.errorString: 429 Too Many Requests","1 attempts, 0.0 s, *url.Error: Post ""http://127.0.0.1:43845/api/v2/organization"
+github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,major,2026-06-22,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 100.07 s, *url.Error: Post ""http://127.0.0.1:34343/api/v2/organization"
+github.com/hashicorp/vault/api,v1.13.0,v1.14.0,minor,2024-05-22,read,failure,429_ra: attempts,"1 attempts, -0.0 s, *api.ResponseError: Error making API request.
+
+URL: GET http","3 attempts, 3.99 s, *api.ResponseError: Error making API request.
+
+URL: GET http"
+github.com/hashicorp/vault/api,v1.13.0,v1.14.0,minor,2024-05-22,write,failure,429_ra: attempts,"1 attempts, -0.0 s, *api.ResponseError: Error making API request.
+
+URL: PUT http","3 attempts, 4.04 s, *api.ResponseError: Error making API request.
+
+URL: PUT http"
+github.com/hetznercloud/hcloud-go,v2.21.1,v2.22.0,minor,2025-07-11,read,request,0: header accept,None,application/json
+github.com/hetznercloud/hcloud-go,v2.21.1,v2.22.0,minor,2025-07-11,write,request,0: header accept,None,application/json
+github.com/ktrysmt/go-bitbucket,v0.8.1,v0.9.100,minor,2026-04-30,write,request,0: body bytes,{},"{""name"":""b""}"
+github.com/ktrysmt/go-bitbucket,v0.8.1,v0.9.100,minor,2026-04-30,write,request,0: body meaning $,{},None
+github.com/ktrysmt/go-bitbucket,v0.8.1,v0.9.100,minor,2026-04-30,write,request,0: body meaning $.name,None,"""b"""
+github.com/linode/linodego,v1.68.0,v2.0.0,major,2026-06-02,read,failure,503: attempts,"33 attempts, >=660 s, censored","1 attempts, -0.0 s, ok"
+github.com/linode/linodego,v1.68.0,v2.0.0,major,2026-06-02,read,failure,429_ra: attempts,"220 attempts, >=660 s, censored","1 attempts, 0.0 s, ok"
+github.com/linode/linodego,v1.68.0,v2.0.0,major,2026-06-02,write,failure,503: attempts,"33 attempts, >=660 s, censored","1 attempts, -0.0 s, ok"
+github.com/linode/linodego,v1.68.0,v2.0.0,major,2026-06-02,write,failure,429_ra: attempts,"220 attempts, >=660 s, censored","1 attempts, 0.0 s, ok"
+github.com/mailgun/mailgun-go,v4.23.0,v5.0.0,major,2025-03-15,read,request,0: path,/v3/domains/example.com,/v4/domains/example.com
+github.com/meilisearch/meilisearch-go,v0.16.2,v0.17.0,minor,2021-11-23,read,request,0: header content-type,application/json,None
+github.com/meilisearch/meilisearch-go,v0.17.0,v0.18.0,minor,2022-02-08,read,request,0: header authorization,None,Bearer x
+github.com/meilisearch/meilisearch-go,v0.17.0,v0.18.0,minor,2022-02-08,read,request,0: header x-meili-api-key,x,None
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,minor,2024-08-21,read,request,0: header accept-encoding,None,gzip
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,minor,2024-08-21,read,failure,reset: attempts,"5 attempts, 0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to ","1 attempts, -0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to "
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,minor,2024-08-21,read,failure,once_reset: outcome,"2 attempts, -0.0 s, ok","1 attempts, -0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to "
+github.com/meilisearch/meilisearch-go,v0.28.0,v0.29.0,minor,2024-10-28,read,failure,503: attempts,"1 attempts, 0.0 s, *meilisearch.Error: unaccepted status code found: 503 expect","4 attempts, 6.0 s, *meilisearch.Error: failed to request and max retries exceed"
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,minor,2024-08-21,write,request,0: header accept-encoding,None,gzip
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,minor,2024-08-21,write,failure,reset: attempts,"5 attempts, -0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to ","1 attempts, 0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to "
+github.com/meilisearch/meilisearch-go,v0.27.2,v0.28.0,minor,2024-08-21,write,failure,once_reset: outcome,"2 attempts, -0.0 s, ok","1 attempts, -0.0 s, *meilisearch.Error: MeilisearchCommunicationError unable to "
+github.com/meilisearch/meilisearch-go,v0.28.0,v0.29.0,minor,2024-10-28,write,failure,503: attempts,"1 attempts, 0.0 s, *meilisearch.Error: unaccepted status code found: 503 expect","4 attempts, 6.0 s, *meilisearch.Error: failed to request and max retries exceed"
+github.com/meilisearch/meilisearch-go,v0.32.0,v0.33.3,minor,2025-09-04,write,request,0: header transfer-encoding,None,chunked
+github.com/meilisearch/meilisearch-go,v0.36.3,v0.37.0,minor,2026-11-10,write,request,0: header transfer-encoding,chunked,None
+github.com/michaelklishin/rabbit-hole,v2.8.0,v2.9.0,minor,2021-06-02,write,request,0: body bytes,"{""tracing"":false}","{""description"":"""",""tags"":"""",""tracing"":false}"
+github.com/michaelklishin/rabbit-hole,v2.8.0,v2.9.0,minor,2021-06-02,write,request,0: body meaning $.description,None,""""""
+github.com/michaelklishin/rabbit-hole,v2.8.0,v2.9.0,minor,2021-06-02,write,request,0: body meaning $.tags,None,""""""
+github.com/minio/minio-go/v7,v7.2.1,v7.3.0,minor,2026-08-15,write,request,1: header content-encoding,None,aws-chunked
+github.com/mymmrac/telego,v0.30.2,v0.31.6,minor,2025-01-15,read,request,0: body bytes,"{""chat_id"":1}
+","{""chat_id"":1}"
+github.com/mymmrac/telego,v0.30.2,v0.31.6,minor,2025-01-15,read,failure,reset: attempts,"5 attempts, 0.0 s, *fmt.wrapError: telego: getChat(): internal execution: reque","1 attempts, -0.0 s, *fmt.wrapError: telego: getChat(): internal execution: reque"
+github.com/mymmrac/telego,v0.30.2,v0.31.6,minor,2025-01-15,read,failure,once_reset: outcome,"2 attempts, 0.0 s, ok","1 attempts, -0.0 s, *fmt.wrapError: telego: getChat(): internal execution: reque"
+github.com/mymmrac/telego,v0.30.2,v0.31.6,minor,2025-01-15,write,request,0: body bytes,"{""chat_id"":1,""text"":""a""}
+","{""chat_id"":1,""text"":""a""}"
+github.com/mymmrac/telego,v0.30.2,v0.31.6,minor,2025-01-15,write,failure,reset: attempts,"5 attempts, 0.0 s, *fmt.wrapError: telego: sendMessage(): internal execution: r","1 attempts, 0.0 s, *fmt.wrapError: telego: sendMessage(): internal execution: r"
+github.com/mymmrac/telego,v0.30.2,v0.31.6,minor,2025-01-15,write,failure,once_reset: outcome,"2 attempts, 0.0 s, ok","1 attempts, -0.0 s, *fmt.wrapError: telego: sendMessage(): internal execution: r"
+github.com/ollama/ollama,v0.4.7,v0.5.13,minor,2025-03-03,write,request,0: body bytes,"{""model"":""m"",""messages"":[{""role"":""user"",""content"":""a""}],""format"":"""",""options"":null}","{""model"":""m"",""messages"":[{""role"":""user"",""content"":""a""}],""options"":null}"
+github.com/ollama/ollama,v0.4.7,v0.5.13,minor,2025-03-03,write,request,0: body meaning $.format,"""""",None
+github.com/qiniu/go-sdk,v7.12.1,v7.13.0,minor,2022-06-08,read,request,0: header x-qiniu-date,None,TIME
+github.com/qiniu/go-sdk,v7.19.1,v7.20.2,minor,2024-05-17,read,request,0: method,POST,GET
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,minor,2024-09-03,read,failure,503: attempts,"1 attempts, 0.0 s, *client.ErrorInfo: {""error"":{""message"":""injected"",""type"":""in","4 attempts, 0.23 s, *errors.errorString: malicious response"
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,minor,2024-09-03,read,failure,429_ra: attempts,"1 attempts, 0.0 s, *client.ErrorInfo: {""error"":{""message"":""injected"",""type"":""in","4 attempts, 0.23 s, *errors.errorString: malicious response"
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,minor,2024-09-03,read,failure,reset: attempts,"1 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:38779/stat/Yjpr"": read tcp","4 attempts, 0.18 s, *url.Error: Get ""http://127.0.0.1:32921/stat/Yjpr"": read tcp"
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,minor,2024-09-03,read,failure,once_reset: outcome,"1 attempts, 0.0 s, *url.Error: Get ""http://127.0.0.1:33155/stat/Yjpr"": read tcp","2 attempts, 0.06 s, ok"
+github.com/qiniu/go-sdk,v7.22.0,v7.23.0,minor,2024-09-24,read,failure,reset: attempts,"4 attempts, 0.18 s, *url.Error: Get ""http://127.0.0.1:32921/stat/Yjpr"": read tcp","1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:40709/stat/Yjpr"": read tcp"
+github.com/qiniu/go-sdk,v7.22.0,v7.23.0,minor,2024-09-24,read,failure,once_reset: outcome,"2 attempts, 0.06 s, ok","1 attempts, -0.0 s, *url.Error: Get ""http://127.0.0.1:40583/stat/Yjpr"": read tcp"
+github.com/qiniu/go-sdk,v7.12.1,v7.13.0,minor,2022-06-08,write,request,0: header x-qiniu-date,None,TIME
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,minor,2024-09-03,write,failure,503: attempts,"1 attempts, 0.0 s, *client.ErrorInfo: {""error"":{""message"":""injected"",""type"":""in","4 attempts, 0.2 s, *errors.errorString: malicious response"
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,minor,2024-09-03,write,failure,429_ra: attempts,"1 attempts, 0.0 s, *client.ErrorInfo: {""error"":{""message"":""injected"",""type"":""in","4 attempts, 0.21 s, *errors.errorString: malicious response"
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,minor,2024-09-03,write,failure,reset: attempts,"1 attempts, 0.01 s, *url.Error: Post ""http://127.0.0.1:41171/delete/Yjpr"": read ","4 attempts, 0.17 s, *url.Error: Post ""http://127.0.0.1:45595/delete/Yjpr"": read "
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,minor,2024-09-03,write,failure,once_reset: outcome,"1 attempts, -0.0 s, *url.Error: Post ""http://127.0.0.1:33433/delete/Yjpr"": read ","2 attempts, 0.08 s, ok"
+github.com/qiniu/go-sdk,v7.22.0,v7.23.0,minor,2024-09-24,write,failure,reset: attempts,"4 attempts, 0.17 s, *url.Error: Post ""http://127.0.0.1:45595/delete/Yjpr"": read ","1 attempts, -0.0 s, *url.Error: Post ""http://127.0.0.1:40993/delete/Yjpr"": read "
+github.com/qiniu/go-sdk,v7.22.0,v7.23.0,minor,2024-09-24,write,failure,once_reset: outcome,"2 attempts, 0.08 s, ok","1 attempts, -0.0 s, *url.Error: Post ""http://127.0.0.1:41635/delete/Yjpr"": read "
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,read,request,1: body bytes,a,maint_notifications on moving-endpoint-type internal-ip
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,read,request,1: body meaning,a,maint_notifications on moving-endpoint-type internal-ip
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,read,request,1: method,GET,CLIENT
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,read,request,2: body bytes,None,a
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,read,request,2: body meaning,None,a
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,read,request,2: method,None,GET
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,read,request,2: path,None,
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,read,request,2: query bytes,None,
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,read,request,number of requests,2,3
+github.com/redis/go-redis/v9,v9.21.0,v9.22.0,minor,2026-08-03,read,failure,stall: waiting limit,"4 attempts, 12.08 s, *net.OpError: read tcp 127.0.0.1:35718->127.0.0.1:33435: i/o","4 attempts, 20.12 s, *net.OpError: read tcp 127.0.0.1:38480->127.0.0.1:45259: i/o"
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,write,request,1: body bytes,a,maint_notifications on moving-endpoint-type internal-ip
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,write,request,1: body meaning,a,maint_notifications on moving-endpoint-type internal-ip
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,write,request,1: method,INCR,CLIENT
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,write,request,2: body bytes,None,a
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,write,request,2: body meaning,None,a
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,write,request,2: method,None,INCR
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,write,request,2: path,None,
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,write,request,2: query bytes,None,
+github.com/redis/go-redis/v9,v9.13.0,v9.15.1,minor,2025-09-27,write,request,number of requests,2,3
+github.com/rollbar/rollbar-go,v1.3.0,v1.4.8,minor,2025-06-05,write,request,0: body bytes,"{""access_token"":""x"",""data"":{""body"":{""message"":{""body"":""a""}},""code_version"":""1"",""environment"":""test"",""language"":""go"",""level"":""error"",""notifier"":{""diagnostic"":{""configuredOptions"":{""captureIp"":0,""checkIgnore"":""github.com/rollbar/rollbar-go.createConfiguration.func1"",""codeVersion"":""1"",""endpoint"":""http:","{""data"":{""body"":{""message"":{""body"":""a""},""telemetry"":[]},""code_version"":""1"",""environment"":""test"",""language"":""go"",""level"":""error"",""notifier"":{""diagnostic"":{""configuredOptions"":{""captureIp"":0,""checkIgnore"":""github.com/rollbar/rollbar-go.createConfiguration.func1"",""codeVersion"":""1"",""endpoint"":""http://HO"
+github.com/rollbar/rollbar-go,v1.3.0,v1.4.8,minor,2025-06-05,write,request,0: body meaning $.access_token,"""x""",None
+github.com/rollbar/rollbar-go,v1.3.0,v1.4.8,minor,2025-06-05,write,request,0: body meaning $.data.body.telemetry,None,[]
+github.com/rollbar/rollbar-go,v1.3.0,v1.4.8,minor,2025-06-05,write,request,0: header x-rollbar-access-token,None,x
+github.com/sashabaranov/go-openai,v1.18.3,v1.19.4,minor,2024-02-16,read,request,0: header accept,application/json; charset=utf-8,application/json
+github.com/sashabaranov/go-openai,v1.18.3,v1.19.4,minor,2024-02-16,read,request,0: header content-type,application/json; charset=utf-8,application/json
+github.com/sashabaranov/go-openai,v1.18.3,v1.19.4,minor,2024-02-16,write,request,0: header accept,application/json; charset=utf-8,application/json
+github.com/sashabaranov/go-openai,v1.18.3,v1.19.4,minor,2024-02-16,write,request,0: header content-type,application/json; charset=utf-8,application/json
+github.com/sashabaranov/go-openai,v1.41.2,v1.42.1,minor,2026-09-11,write,request,0: body bytes,"{""model"":""gpt-3.5-turbo"",""messages"":[{""role"":""user"",""content"":""a""}]}","{""model"":""gpt-3.5-turbo"",""messages"":[{""role"":""user"",""content"":""a""}],""stream"":false}"
+github.com/sashabaranov/go-openai,v1.41.2,v1.42.1,minor,2026-09-11,write,request,0: body meaning $.stream,None,false
+github.com/slack-go/slack,v0.6.6,v0.7.4,minor,2020-12-11,read,request,0: body bytes,exclude_archived=&token=x,token=x
+github.com/slack-go/slack,v0.6.6,v0.7.4,minor,2020-12-11,read,request,0: body meaning exclude_archived,,None
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,minor,2021-04-27,read,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""1.4.2"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}"
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,minor,2021-04-27,read,failure,503: attempts,"13 attempts, >=660 s, censored","9 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,minor,2021-04-27,read,failure,429_ra: attempts,"20 attempts, >=660 s, censored","1 attempts, 0.0 s, *gosnowflake.SnowflakeError: 261000 (08006): failed to POST."
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,minor,2021-04-27,read,failure,reset: attempts,"12 attempts, >=660 s, censored","16 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,minor,2021-06-22,read,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""1.4.2"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}"
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,minor,2021-06-22,read,failure,503: attempts,"9 attempts, >=660 s, censored","15 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,minor,2021-06-22,read,failure,reset: attempts,"16 attempts, >=660 s, censored","10 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,read,request,1: body bytes,"{""sqlText"":""SELECT 1"",""asyncExec"":false,""sequenceId"":1,""isInternal"":false}","{""sqlText"":""SELECT 1"",""asyncExec"":false,""sequenceId"":1,""isInternal"":false,""queryContextDTO"":{}}"
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,read,request,1: body meaning $.queryContextDTO,None,{}
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,read,request,1: query bytes,clientStartTime=TIME&requestId=UUID&request_guid=UUID,requestId=UUID&request_guid=UUID
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,read,request,1: query meaning clientStartTime,TIME,None
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,read,failure,429_ra: attempts,"1 attempts, 0.02 s, *gosnowflake.SnowflakeError: 261000 (08006): failed to POST.","15 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.7.2,v1.8.0,minor,2024-02-20,read,failure,503: attempts,"13 attempts, >=660 s, censored","10 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.7.2,v1.8.0,minor,2024-02-20,read,failure,reset: attempts,"10 attempts, >=660 s, censored","15 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,minor,2024-03-28,read,failure,503: attempts,"10 attempts, >=660 s, censored","65 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,minor,2024-03-28,read,failure,429_ra: attempts,"14 attempts, >=660 s, censored","56 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,minor,2024-03-28,read,failure,reset: attempts,"15 attempts, >=660 s, censored","63 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.9.0,v1.10.1,minor,2024-05-29,read,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN"",""GO"
+github.com/snowflakedb/gosnowflake,v1.11.2,v1.12.1,minor,2024-12-05,read,failure,503: attempts,"53 attempts, >=660 s, censored","72 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.13.3,v1.14.1,minor,2025-05-28,read,failure,429_ra: attempts,"67 attempts, >=660 s, censored","53 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,minor,2025-08-14,read,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN"",""GO","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE"
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,minor,2025-08-14,read,failure,503: attempts,"68 attempts, >=660 s, censored","8 attempts, 48.43 s, *errors.errorString: timeout after 0s and 8 attempts. HTTP S"
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,minor,2025-08-14,read,failure,429_ra: attempts,"60 attempts, >=660 s, censored","8 attempts, 15.6 s, *errors.errorString: timeout after 0s and 8 attempts. HTTP S"
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,minor,2025-08-14,read,failure,reset: attempts,"54 attempts, >=660 s, censored","8 attempts, 79.02 s, *url.Error: Post ""http://127.0.0.1:38011/queries/v1/query-re"
+github.com/snowflakedb/gosnowflake,v1.17.1,v1.18.1,minor,2025-12-15,read,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE"
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,minor,2021-04-27,write,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""1.4.2"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}"
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,minor,2021-04-27,write,failure,503: attempts,"14 attempts, >=660 s, censored","23 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,minor,2021-04-27,write,failure,429_ra: attempts,"13 attempts, >=660 s, censored","1 attempts, -0.0 s, *gosnowflake.SnowflakeError: 261000 (08006): failed to POST."
+github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,minor,2021-04-27,write,failure,reset: attempts,"10 attempts, >=660 s, censored","13 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,minor,2021-06-22,write,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""1.4.2"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}"
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,minor,2021-06-22,write,failure,503: attempts,"23 attempts, >=660 s, censored","14 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.4.3,v1.5.1,minor,2021-06-22,write,failure,reset: attempts,"13 attempts, >=660 s, censored","20 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,write,request,1: body bytes,"{""sqlText"":""INSERT INTO a VALUES (1)"",""asyncExec"":false,""sequenceId"":1,""isInternal"":false}","{""sqlText"":""INSERT INTO a VALUES (1)"",""asyncExec"":false,""sequenceId"":1,""isInternal"":false,""queryContextDTO"":{}}"
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,write,request,1: body meaning $.queryContextDTO,None,{}
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,write,request,1: query bytes,clientStartTime=TIME&requestId=UUID&request_guid=UUID,requestId=UUID&request_guid=UUID
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,write,request,1: query meaning clientStartTime,TIME,None
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,write,failure,503: attempts,"14 attempts, >=660 s, censored","11 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,write,failure,429_ra: attempts,"1 attempts, 0.0 s, *gosnowflake.SnowflakeError: 261000 (08006): failed to POST.","11 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,minor,2023-09-26,write,failure,reset: attempts,"20 attempts, >=660 s, censored","12 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.6.25,v1.7.2,minor,2024-01-15,write,failure,503: attempts,"11 attempts, >=660 s, censored","15 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.6.25,v1.7.2,minor,2024-01-15,write,failure,429_ra: attempts,"11 attempts, >=660 s, censored","14 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.7.2,v1.8.0,minor,2024-02-20,write,failure,429_ra: attempts,"14 attempts, >=660 s, censored","11 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.7.2,v1.8.0,minor,2024-02-20,write,failure,reset: attempts,"11 attempts, >=660 s, censored","23 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,minor,2024-03-28,write,failure,503: attempts,"14 attempts, >=660 s, censored","68 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,minor,2024-03-28,write,failure,429_ra: attempts,"11 attempts, >=660 s, censored","69 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.8.0,v1.9.0,minor,2024-03-28,write,failure,reset: attempts,"23 attempts, >=660 s, censored","67 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.9.0,v1.10.1,minor,2024-05-29,write,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN""}}}","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN"",""GO"
+github.com/snowflakedb/gosnowflake,v1.10.1,v1.11.2,minor,2024-10-03,write,failure,503: attempts,"55 attempts, >=660 s, censored","73 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.10.1,v1.11.2,minor,2024-10-03,write,failure,429_ra: attempts,"73 attempts, >=660 s, censored","57 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.11.2,v1.12.1,minor,2024-12-05,write,failure,503: attempts,"73 attempts, >=660 s, censored","56 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.13.3,v1.14.1,minor,2025-05-28,write,failure,429_ra: attempts,"61 attempts, >=660 s, censored","84 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.14.1,v1.15.0,minor,2025-07-01,write,failure,429_ra: attempts,"84 attempts, >=660 s, censored","60 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.14.1,v1.15.0,minor,2025-07-01,write,failure,reset: attempts,"57 attempts, >=660 s, censored","75 attempts, >=660 s, censored"
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,minor,2025-08-14,write,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""OS"":""linux"",""OS_VERSION"":""gc-amd64"",""OCSP_MODE"":""FAIL_OPEN"",""GO","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE"
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,minor,2025-08-14,write,failure,503: attempts,"71 attempts, >=660 s, censored","8 attempts, 34.75 s, *errors.errorString: timeout after 0s and 8 attempts. HTTP S"
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,minor,2025-08-14,write,failure,429_ra: attempts,"60 attempts, >=660 s, censored","8 attempts, 49.07 s, *errors.errorString: timeout after 0s and 8 attempts. HTTP S"
+github.com/snowflakedb/gosnowflake,v1.15.0,v1.16.0,minor,2025-08-14,write,failure,reset: attempts,"75 attempts, >=660 s, censored","8 attempts, 39.86 s, *url.Error: Post ""http://127.0.0.1:43549/queries/v1/query-re"
+github.com/snowflakedb/gosnowflake,v1.17.1,v1.18.1,minor,2025-12-15,write,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE"
+github.com/snowflakedb/gosnowflake,v1.18.1,v1.19.1,minor,2026-04-08,write,request,0: body bytes,"{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE","{""data"":{""CLIENT_APP_ID"":""Go"",""CLIENT_APP_VERSION"":""VERSION"",""SVN_REVISION"":"""",""ACCOUNT_NAME"":""a"",""LOGIN_NAME"":""u"",""PASSWORD"":""p"",""SESSION_PARAMETERS"":{""CLIENT_VALIDATE_DEFAULT_PARAMETERS"":true},""CLIENT_ENVIRONMENT"":{""APPLICATION"":""Go"",""APPLICATION_PATH"":""/envs/github.com_snowflakedb_gosnowflake/vVE"
+github.com/stripe/stripe-go,v79.12.0,v80.0.0,major,2024-10-01,read,request,0: header stripe-version,2024-06-20,2024-09-30.acacia
+github.com/stripe/stripe-go,v80.2.1,v81.0.0,major,2024-10-29,read,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia
+github.com/stripe/stripe-go,v81.0.0,v81.1.1,minor,2024-12-05,read,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia
+github.com/stripe/stripe-go,v81.1.1,v81.2.0,minor,2024-12-18,read,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia
+github.com/stripe/stripe-go,v81.2.0,v81.3.1,minor,2025-02-03,read,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia
+github.com/stripe/stripe-go,v81.3.1,v81.4.0,minor,2025-02-24,read,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia
+github.com/stripe/stripe-go,v81.4.0,v82.0.0,major,2025-04-01,read,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil
+github.com/stripe/stripe-go,v82.0.0,v82.1.0,minor,2025-04-30,read,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil
+github.com/stripe/stripe-go,v82.0.0,v82.1.0,minor,2025-04-30,read,failure,503: attempts,"3 attempts, 1.33 s, *stripe.Error: {""status"":503,""message"":""injected"",""type"":""in","1 attempts, 0.0 s, *stripe.Error: {""status"":503,""message"":""injected"",""type"":""in"
+github.com/stripe/stripe-go,v82.1.0,v82.2.1,minor,2025-06-04,read,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil
+github.com/stripe/stripe-go,v82.2.1,v82.3.0,minor,2025-07-01,read,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil
+github.com/stripe/stripe-go,v82.3.0,v82.4.1,minor,2025-08-11,read,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil
+github.com/stripe/stripe-go,v82.4.1,v82.5.1,minor,2025-09-17,read,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil
+github.com/stripe/stripe-go,v82.5.1,v83.0.2,major,2025-10-21,read,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover
+github.com/stripe/stripe-go,v83.0.2,v83.1.1,minor,2025-11-04,read,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover
+github.com/stripe/stripe-go,v83.2.1,v84.0.0,major,2025-11-18,read,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover
+github.com/stripe/stripe-go,v84.0.0,v84.1.0,minor,2025-12-16,read,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover
+github.com/stripe/stripe-go,v84.2.0,v84.3.0,minor,2026-01-28,read,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover
+github.com/stripe/stripe-go,v84.3.0,v84.4.1,minor,2026-03-06,read,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover
+github.com/stripe/stripe-go,v84.4.1,v85.0.1,major,2026-04-07,read,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia
+github.com/stripe/stripe-go,v85.0.1,v85.1.0,minor,2026-04-24,read,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia
+github.com/stripe/stripe-go,v85.1.0,v85.2.0,minor,2026-05-27,read,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia
+github.com/stripe/stripe-go,v86.0.0,v86.1.1,minor,2026-07-16,read,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia
+github.com/stripe/stripe-go,v86.1.1,v86.2.0,minor,2026-07-29,read,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia
+github.com/stripe/stripe-go,v86.3.0,v86.4.2,minor,2026-09-09,read,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia
+github.com/stripe/stripe-go,v86.4.2,v87.0.0,major,2026-10-01,read,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive
+github.com/stripe/stripe-go,v87.0.0,v87.1.0,minor,2026-10-29,read,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive
+github.com/stripe/stripe-go,v87.0.0,v87.1.0,minor,2026-10-29,read,failure,503: attempts,"1 attempts, 0.0 s, *stripe.Error: {""message"":""injected"",""type"":""injected"",""stat","3 attempts, 1.35 s, *stripe.Error: {""message"":""injected"",""type"":""injected"",""stat"
+github.com/stripe/stripe-go,v87.1.0,v87.2.0,minor,2026-11-19,read,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive
+github.com/stripe/stripe-go,v87.2.0,v87.3.0,minor,2026-12-17,read,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive
+github.com/stripe/stripe-go,v79.12.0,v80.0.0,major,2024-10-01,write,request,0: header stripe-version,2024-06-20,2024-09-30.acacia
+github.com/stripe/stripe-go,v80.2.1,v81.0.0,major,2024-10-29,write,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia
+github.com/stripe/stripe-go,v81.0.0,v81.1.1,minor,2024-12-05,write,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia
+github.com/stripe/stripe-go,v81.1.1,v81.2.0,minor,2024-12-18,write,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia
+github.com/stripe/stripe-go,v81.2.0,v81.3.1,minor,2025-02-03,write,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia
+github.com/stripe/stripe-go,v81.3.1,v81.4.0,minor,2025-02-24,write,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia
+github.com/stripe/stripe-go,v81.4.0,v82.0.0,major,2025-04-01,write,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil
+github.com/stripe/stripe-go,v82.0.0,v82.1.0,minor,2025-04-30,write,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil
+github.com/stripe/stripe-go,v82.0.0,v82.1.0,minor,2025-04-30,write,failure,503: attempts,"3 attempts, 1.44 s, *stripe.Error: {""status"":503,""message"":""injected"",""type"":""in","1 attempts, -0.0 s, *stripe.Error: {""status"":503,""message"":""injected"",""type"":""in"
+github.com/stripe/stripe-go,v82.1.0,v82.2.1,minor,2025-06-04,write,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil
+github.com/stripe/stripe-go,v82.2.1,v82.3.0,minor,2025-07-01,write,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil
+github.com/stripe/stripe-go,v82.3.0,v82.4.1,minor,2025-08-11,write,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil
+github.com/stripe/stripe-go,v82.4.1,v82.5.1,minor,2025-09-17,write,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil
+github.com/stripe/stripe-go,v82.5.1,v83.0.2,major,2025-10-21,write,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover
+github.com/stripe/stripe-go,v83.0.2,v83.1.1,minor,2025-11-04,write,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover
+github.com/stripe/stripe-go,v83.2.1,v84.0.0,major,2025-11-18,write,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover
+github.com/stripe/stripe-go,v84.0.0,v84.1.0,minor,2025-12-16,write,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover
+github.com/stripe/stripe-go,v84.2.0,v84.3.0,minor,2026-01-28,write,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover
+github.com/stripe/stripe-go,v84.3.0,v84.4.1,minor,2026-03-06,write,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover
+github.com/stripe/stripe-go,v84.4.1,v85.0.1,major,2026-04-07,write,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia
+github.com/stripe/stripe-go,v85.0.1,v85.1.0,minor,2026-04-24,write,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia
+github.com/stripe/stripe-go,v85.1.0,v85.2.0,minor,2026-05-27,write,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia
+github.com/stripe/stripe-go,v86.0.0,v86.1.1,minor,2026-07-16,write,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia
+github.com/stripe/stripe-go,v86.1.1,v86.2.0,minor,2026-07-29,write,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia
+github.com/stripe/stripe-go,v86.3.0,v86.4.2,minor,2026-09-09,write,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia
+github.com/stripe/stripe-go,v86.4.2,v87.0.0,major,2026-10-01,write,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive
+github.com/stripe/stripe-go,v87.0.0,v87.1.0,minor,2026-10-29,write,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive
+github.com/stripe/stripe-go,v87.0.0,v87.1.0,minor,2026-10-29,write,failure,503: attempts,"1 attempts, 0.0 s, *stripe.Error: {""message"":""injected"",""type"":""injected"",""stat","3 attempts, 1.38 s, *stripe.Error: {""message"":""injected"",""type"":""injected"",""stat"
+github.com/stripe/stripe-go,v87.1.0,v87.2.0,minor,2026-11-19,write,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive
+github.com/stripe/stripe-go,v87.2.0,v87.3.0,minor,2026-12-17,write,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive
+github.com/svix/svix-webhooks,v2.8.0,v2.9.1,minor,2026-10-26,read,failure,stall: waiting limit,"4 attempts, 240.25 s, *url.Error: Get ""http://127.0.0.1:38771/api/v1/app"": context","4 attempts, 60.41 s, *url.Error: Get ""http://127.0.0.1:44753/api/v1/app"": context"
+github.com/svix/svix-webhooks,v1.67.0,v1.68.0,minor,2025-06-25,write,request,0: header idempotency-key,None,auto_UUID
+github.com/svix/svix-webhooks,v1.69.0,v1.70.1,minor,2025-08-06,write,failure,503: attempts,"1 attempts, 0.0 s, *url.Error: Post ""http://127.0.0.1:33215/api/v1/app?get_if_e","4 attempts, 0.0 s, *internal.Error: status code 503 Service Unavailable"
+github.com/svix/svix-webhooks,v1.69.0,v1.70.1,minor,2025-08-06,write,failure,reset: attempts,"1 attempts, 0.0 s, *url.Error: Post ""http://127.0.0.1:45379/api/v1/app?get_if_e","4 attempts, 0.0 s, *url.Error: Post ""http://127.0.0.1:40523/api/v1/app?get_if_e"
+github.com/svix/svix-webhooks,v1.69.0,v1.70.1,minor,2025-08-06,write,failure,stall: attempts,"1 attempts, 60.06 s, *url.Error: Post ""http://127.0.0.1:40387/api/v1/app?get_if_e","4 attempts, 240.2 s, *url.Error: Post ""http://127.0.0.1:44387/api/v1/app?get_if_e"
+github.com/svix/svix-webhooks,v1.69.0,v1.70.1,minor,2025-08-06,write,failure,once_reset: outcome,"1 attempts, 0.0 s, *url.Error: Post ""http://127.0.0.1:44817/api/v1/app?get_if_e","2 attempts, 0.0 s, ok"
+github.com/svix/svix-webhooks,v2.8.0,v2.9.1,minor,2026-10-26,write,failure,stall: waiting limit,"4 attempts, 240.23 s, *url.Error: Post ""http://127.0.0.1:44359/api/v1/app?get_if_e","4 attempts, 60.41 s, *url.Error: Post ""http://127.0.0.1:43253/api/v1/app?get_if_e"
+github.com/valyala/fasthttp,v1.55.0,v1.56.0,minor,2024-09-22,write,failure,reset: attempts,"5 attempts, 0.0 s, *errors.errorString: the server closed connection before ret","1 attempts, -0.0 s, *errors.errorString: the server closed connection before ret"
+github.com/valyala/fasthttp,v1.55.0,v1.56.0,minor,2024-09-22,write,failure,once_reset: outcome,"2 attempts, -0.0 s, ok","1 attempts, 0.0 s, *errors.errorString: the server closed connection before ret"
+github.com/vultr/govultr,v2.17.2,v3.0.3,major,2023-06-07,read,failure,stall: attempts,"1 attempts, >=660 s, censored","4 attempts, 21.35 s, *errors.errorString: gave up after 4 attempts, last error : "
+github.com/vultr/govultr,v3.17.0,v3.18.0,minor,2025-03-28,read,failure,stall: waiting limit,"4 attempts, 21.35 s, *errors.errorString: gave up after 4 attempts, last error : ","4 attempts, 241.52 s, *errors.errorString: gave up after 4 attempts, last error : "
+github.com/vultr/govultr,v2.17.2,v3.0.3,major,2023-06-07,write,failure,stall: attempts,"1 attempts, >=660 s, censored","4 attempts, 21.35 s, *errors.errorString: gave up after 4 attempts, last error : "
+github.com/vultr/govultr,v3.17.0,v3.18.0,minor,2025-03-28,write,failure,stall: waiting limit,"4 attempts, 21.35 s, *errors.errorString: gave up after 4 attempts, last error : ","4 attempts, 241.57 s, *errors.errorString: gave up after 4 attempts, last error : "
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.9.0,v1.10.0,minor,2022-09-12,write,failure,429_ra: attempts,"5 attempts, 50.53 s, *fmt.wrapError: max retry time elapsed: retry-able request f","6 attempts, 58.54 s, *fmt.wrapError: max retry time elapsed: retry-able request f"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.10.0,v1.11.2,minor,2022-12-05,write,failure,429_ra: attempts,"6 attempts, 58.54 s, *fmt.wrapError: max retry time elapsed: retry-able request f","5 attempts, 32.8 s, *fmt.wrapError: max retry time elapsed: retry-able request f"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.14.0,v1.15.1,minor,2023-05-02,write,failure,429_ra: attempts,"5 attempts, 42.25 s, internal.wrappedExportError: traces export: max retry time e","6 attempts, 54.15 s, internal.wrappedExportError: traces export: max retry time e"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.15.1,v1.16.0,minor,2023-05-22,write,failure,503: attempts,"5 attempts, 34.13 s, internal.wrappedExportError: traces export: max retry time e","6 attempts, 54.48 s, internal.wrappedExportError: traces export: max retry time e"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.15.1,v1.16.0,minor,2023-05-22,write,failure,429_ra: attempts,"6 attempts, 54.15 s, internal.wrappedExportError: traces export: max retry time e","5 attempts, 45.38 s, internal.wrappedExportError: traces export: max retry time e"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.16.0,v1.17.0,minor,2023-08-28,write,failure,503: attempts,"6 attempts, 54.48 s, internal.wrappedExportError: traces export: max retry time e","5 attempts, 30.01 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.17.0,v1.18.0,minor,2023-09-12,write,failure,503: attempts,"5 attempts, 30.01 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 41.05 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.17.0,v1.18.0,minor,2023-09-12,write,failure,429_ra: attempts,"5 attempts, 47.11 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 53.84 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.18.0,v1.19.0,minor,2023-09-28,write,failure,503: attempts,"6 attempts, 41.05 s, *fmt.wrapError: traces export: max retry time elapsed: retry","5 attempts, 39.5 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.18.0,v1.19.0,minor,2023-09-28,write,failure,429_ra: attempts,"6 attempts, 53.84 s, *fmt.wrapError: traces export: max retry time elapsed: retry","5 attempts, 51.37 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.19.0,v1.20.0,minor,2023-11-10,write,failure,stall: attempts,"1 attempts, 10.01 s, *fmt.wrapError: traces export: Post ""http://127.0.0.1:44471/","4 attempts, 66.75 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.20.0,v1.21.0,minor,2023-11-16,write,failure,429_ra: attempts,"5 attempts, 48.73 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 51.69 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.22.0,v1.23.1,minor,2024-02-07,write,failure,503: attempts,"5 attempts, 37.34 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 58.33 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.22.0,v1.23.1,minor,2024-02-07,write,failure,429_ra: attempts,"6 attempts, 56.89 s, *fmt.wrapError: traces export: max retry time elapsed: retry","5 attempts, 43.23 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.23.1,v1.24.0,minor,2024-02-23,write,failure,503: attempts,"6 attempts, 58.33 s, *fmt.wrapError: traces export: max retry time elapsed: retry","5 attempts, 32.16 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.23.1,v1.24.0,minor,2024-02-23,write,failure,stall: waiting limit,"4 attempts, 61.05 s, *fmt.wrapError: traces export: max retry time elapsed: retry","4 attempts, 65.06 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.25.0,v1.26.0,minor,2024-04-24,write,request,0: body bytes,"
+753
+                        *a9  =ë²¡A  =ë²¡z ","
+=;9
+                        *a9  =ë²¡A  =ë²¡z    "
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.25.0,v1.26.0,minor,2024-04-24,write,request,0: body meaning,"
+753
+                        *a9  =ë²¡A  =ë²¡z ","
+=;9
+                        *a9  =ë²¡A  =ë²¡z    "
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.25.0,v1.26.0,minor,2024-04-24,write,failure,stall: attempts,"4 attempts, 67.47 s, *fmt.wrapError: traces export: max retry time elapsed: retry","3 attempts, 47.19 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.26.0,v1.27.0,minor,2024-05-21,write,failure,429_ra: attempts,"5 attempts, 37.85 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 58.38 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.26.0,v1.27.0,minor,2024-05-21,write,failure,stall: attempts,"3 attempts, 47.19 s, *fmt.wrapError: traces export: max retry time elapsed: retry","4 attempts, 62.43 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.27.0,v1.28.0,minor,2024-07-02,write,failure,429_ra: attempts,"6 attempts, 58.38 s, *fmt.wrapError: traces export: max retry time elapsed: retry","5 attempts, 39.44 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.30.0,v1.31.0,minor,2024-10-11,write,request,0: body bytes,"
+=;9
+                        *a9  =ë²¡A  =ë²¡z    ","
++)'
+                        *az    "
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.30.0,v1.31.0,minor,2024-10-11,write,request,0: body meaning,"
+=;9
+                        *a9  =ë²¡A  =ë²¡z    ","
++)'
+                        *az    "
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.31.0,v1.32.0,minor,2024-11-08,write,failure,429_ra: attempts,"5 attempts, 49.76 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 52.2 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.32.0,v1.33.0,minor,2024-12-12,write,failure,429_ra: attempts,"6 attempts, 52.2 s, *fmt.wrapError: traces export: max retry time elapsed: retry","5 attempts, 41.6 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.32.0,v1.33.0,minor,2024-12-12,write,failure,stall: waiting limit,"4 attempts, 67.95 s, *fmt.wrapError: traces export: max retry time elapsed: retry","4 attempts, 67.49 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.33.0,v1.34.0,minor,2025-01-17,write,failure,503: attempts,"5 attempts, 46.07 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 52.99 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.34.0,v1.35.0,minor,2025-03-05,write,failure,503: attempts,"6 attempts, 52.99 s, *fmt.wrapError: traces export: max retry time elapsed: retry","5 attempts, 46.83 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.35.0,v1.36.0,minor,2025-05-21,write,failure,503: attempts,"5 attempts, 46.83 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 71.71 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.35.0,v1.36.0,minor,2025-05-21,write,failure,429_ra: attempts,"5 attempts, 47.21 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 62.81 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.39.0,v1.40.0,minor,2026-02-02,write,failure,503: attempts,"6 attempts, 79.19 s, *fmt.wrapError: traces export: max retry time elapsed: retry","7 attempts, 82.31 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.40.0,v1.41.0,minor,2026-03-02,write,failure,stall: attempts,"4 attempts, 63.48 s, *fmt.wrapError: traces export: max retry time elapsed: retry","5 attempts, 88.23 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.41.0,v1.42.0,minor,2026-03-06,write,failure,503: attempts,"7 attempts, 72.39 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 62.57 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.41.0,v1.42.0,minor,2026-03-06,write,failure,429_ra: attempts,"6 attempts, 66.42 s, *fmt.wrapError: traces export: max retry time elapsed: retry","7 attempts, 70.96 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.41.0,v1.42.0,minor,2026-03-06,write,failure,stall: attempts,"5 attempts, 88.23 s, *fmt.wrapError: traces export: max retry time elapsed: retry","4 attempts, 68.87 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.42.0,v1.43.0,minor,2026-04-03,write,failure,429_ra: attempts,"7 attempts, 70.96 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 63.76 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.43.0,v1.44.0,minor,2026-05-27,write,failure,429_ra: attempts,"6 attempts, 63.76 s, *fmt.wrapError: traces export: max retry time elapsed: retry","7 attempts, 69.97 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.43.0,v1.44.0,minor,2026-05-27,write,failure,stall: waiting limit,"4 attempts, 60.49 s, *fmt.wrapError: traces export: max retry time elapsed: retry","4 attempts, 68.67 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.44.0,v1.45.0,minor,2026-08-03,write,failure,503: attempts,"6 attempts, 63.11 s, *fmt.wrapError: traces export: max retry time elapsed: retry","7 attempts, 78.61 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.44.0,v1.45.0,minor,2026-08-03,write,failure,429_ra: attempts,"7 attempts, 69.97 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 83.82 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.45.0,v1.46.0,minor,2026-08-25,write,failure,503: attempts,"7 attempts, 78.61 s, *fmt.wrapError: traces export: max retry time elapsed: retry","6 attempts, 62.39 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.45.0,v1.46.0,minor,2026-08-25,write,failure,stall: attempts,"4 attempts, 64.32 s, *fmt.wrapError: traces export: max retry time elapsed: retry","5 attempts, 80.38 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.46.0,v1.47.0,minor,2026-10-02,write,failure,503: attempts,"6 attempts, 62.39 s, *fmt.wrapError: traces export: max retry time elapsed: retry","7 attempts, 77.25 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.46.0,v1.47.0,minor,2026-10-02,write,failure,stall: attempts,"5 attempts, 80.38 s, *fmt.wrapError: traces export: max retry time elapsed: retry","4 attempts, 64.04 s, *fmt.wrapError: traces export: max retry time elapsed: retry"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,minor,2026-12-03,write,failure,503: attempts,"7 attempts, 77.25 s, *fmt.wrapError: traces export: max retry time elapsed: retry","3 attempts, 10.0 s, *fmt.wrapError: traces export: exporter export timeout: retr"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,minor,2026-12-03,write,failure,429_ra: attempts,"6 attempts, 72.39 s, *fmt.wrapError: traces export: max retry time elapsed: retry","2 attempts, 10.0 s, *fmt.wrapError: traces export: exporter export timeout: retr"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,minor,2026-12-03,write,failure,reset: attempts,"1 attempts, -0.0 s, *fmt.wrapError: traces export: Post ""http://127.0.0.1:35809/","3 attempts, 10.0 s, *fmt.wrapError: traces export: exporter export timeout: retr"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,minor,2026-12-03,write,failure,stall: attempts,"4 attempts, 64.04 s, *fmt.wrapError: traces export: max retry time elapsed: retry","1 attempts, 9.99 s, *fmt.wrapError: traces export: Post ""http://127.0.0.1:44959/"
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,minor,2026-12-03,write,failure,once_reset: outcome,"1 attempts, 0.0 s, *fmt.wrapError: traces export: Post ""http://127.0.0.1:39725/","2 attempts, 5.65 s, ok"
+google.golang.org/genai,v1.77.0,v1.78.0,minor,2026-11-18,read,request,0: path,/v1beta/models,/v1/models
+google.golang.org/genai,v1.77.0,v1.78.0,minor,2026-11-18,write,request,0: path,/v1beta/models/m:generateContent,/v1/models/m:generateContent
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,read,request,0: header accept,"application/json, */*","application/vnd.kubernetes.protobuf,application/json"
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: body bytes,"{""kind"":""Namespace"",""apiVersion"":""v1"",""metadata"":{""name"":""a"",""creationTimestamp"":null},""spec"":{},""status"":{}}
+","k8s 
+
+v1	Namespace
+
+a  "" * 2 8 B  
+  "" "
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: body meaning,None,"k8s 
+
+v1	Namespace
+
+a  "" * 2 8 B  
+  "" "
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: body meaning $.apiVersion,"""v1""",None
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: body meaning $.kind,"""Namespace""",None
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: body meaning $.metadata.creationTimestamp,null,None
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: body meaning $.metadata.name,"""a""",None
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: body meaning $.spec,{},None
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: body meaning $.status,{},None
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: header accept,"application/json, */*","application/vnd.kubernetes.protobuf,application/json"
+k8s.io/client-go,v0.31.14,v0.32.13,minor,2026-02-27,write,request,0: header content-type,application/json,application/vnd.kubernetes.protobuf
+oras.land/oras-go,v2.5.0,v2.6.4,minor,2026-10-16,read,failure,reset: attempts,"1 attempts, -0.0 s, *url.Error: Head ""http://127.0.0.1:44079/v2/a/manifests/late","6 attempts, 6.66 s, *url.Error: Head ""http://127.0.0.1:35811/v2/a/manifests/late"
+oras.land/oras-go,v2.5.0,v2.6.4,minor,2026-10-16,read,failure,once_reset: outcome,"1 attempts, 0.0 s, *url.Error: Head ""http://127.0.0.1:37947/v2/a/manifests/late","2 attempts, 0.27 s, ok"
+oras.land/oras-go,v2.5.0,v2.6.4,minor,2026-10-16,write,failure,reset: attempts,"1 attempts, 0.0 s, *url.Error: Put ""http://127.0.0.1:35955/v2/a/manifests/lates","6 attempts, 6.76 s, *url.Error: Put ""http://127.0.0.1:36805/v2/a/manifests/lates"
+oras.land/oras-go,v2.5.0,v2.6.4,minor,2026-10-16,write,failure,once_reset: outcome,"1 attempts, -0.0 s, *url.Error: Put ""http://127.0.0.1:45069/v2/a/manifests/lates","2 attempts, 0.25 s, ok"

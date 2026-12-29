@@ -1,0 +1,125 @@
+id,notes,commits,real,quote
+java-001,none,clear,yes,Compatibility header
+java-002,none,none,yes,"only client metadata and user agent headers are mentioned, not the compatibility version"
+java-122,hint,none,,Updated apache [httpclient5]
+java-123,none,none,yes,only dependency and build lines; nothing on the version in Accept or Content-Type
+java-124,hint,none,,Updated apache [httpclient5]
+java-125,hint,hint,yes,"Otherwise to keep using the old builder and the legacy RestClient, the elasticsearch-rest-client dependency has to be added to the project:"
+java-126,hint,none,,Updated apache [httpclient5]
+java-006,no notes,no notes,,nothing published
+java-007,no notes,no notes,,nothing published
+java-008,clear,none,yes,This release enables customers to call SQS using AWS JSON-1.0 protocol.
+java-009,hint,hint,yes,add support for new API version 2026-10-21
+java-010,hint,none,,**HTTP client** upgraded to **OkHttp 5.2.1**
+java-011,hint,none,yes,Complete rewrite of the Management API client using Fern code generation.
+java-012,clear,hint,,Changed default timeouts from infinite to 60 seconds.
+java-013,hint,none,,Upgraded Reactor Netty from `1.0.6` to `1.0.7`.
+java-014,none,hint,yes,Migrated blobs to the new generator (#18907)
+java-015,none,none,,retry is mentioned only for quick query and for flaky tests
+java-016,hint,none,,Upgraded `azure-core-http-netty` from `1.12.7` to version `1.12.8`.
+java-017,none,none,,"per-retry pipeline policies are an option for users, nothing on retrying after a timeout"
+java-018,hint,hint,,New transport layer implementation is used by default.
+java-019,clear,clear,yes,Implemented HTTP Basic authentication and made it a default auth method for HTTP interface.
+java-020,hint,hint,,Adjusting retry mechanism
+java-021,clear,none,,Socket timeout is unlimited by default.
+java-022,hint,none,yes,to default to using the new (`jdbc-v2`) implementation of the JDBC driver
+java-023,clear,hint,,HTTP `503 Service Unavailable` responses are now surfaced as a connection-style failure (
+java-024,none,hint,,Bumped version for http client
+java-025,clear,hint,yes,The driver no longer hardcodes the server settings `async_insert=0` and `wait_end_of_query=0` on every JDBC
+java-026,hint,hint,yes,Bump httpclient5 5.3.1 -> 5.6.4
+java-027,none,hint,,perf: speed up when startup meet timeout (#64)
+java-028,none,none,,no line on retries or the HTTP client
+java-029,hint,hint,,修复调用微信接口异常重试逻辑问题
+java-030,no notes,no notes,,reason: nothing published and no commit titles
+java-031,none,clear,yes,fix: do not hard-code content-encoding on writes (#519)
+java-032,hint,hint,,split connection timeout from request timeout
+java-033,no notes,hint,,Add read timeout
+java-034,no notes,clear,,Revert to previous default timeout of 8 seconds
+java-035,no notes,hint,,updates to OkHttpClient
+java-036,hint,none,,Apache HttpClient has been replaced with `java.net.http.HttpClient`.
+java-037,clear,clear,,retried once by default; pass `.maxRetries(0)` to restore the prior
+java-038,clear,clear,yes,add request header: X-Qiniu-Date
+java-039,clear,clear,,form support retry between hosts
+java-040,none,none,,no line on upload retries
+java-041,hint,hint,,"notes and commits announce MORE retry (BucketManager, Uc multi host retry), the change is fewer"
+java-042,none,none,yes,no line on the X-Qiniu-Date header
+java-043,none,none,,no line on retries
+java-044,none,none,,no line on retries
+java-045,clear,clear,yes,storage auth: qbox to qiniu
+java-046,hint,hint,,Default web request handling migrated from `HttpURLConnection` to Java `HttpClient`
+java-047,clear,none,,- max retries: `0` -> `2`
+java-048,hint,hint,artefact,"only the letter case of the role changed (USER => user); ""Ollama: migrate to Jackson"" is the hint"
+java-049,hint,hint,yes,Made ChatRequestParameters.toolSpecifications() and stopSequences() non-nullable
+java-050,clear,clear,,increased default timeouts to 60 seconds
+java-051,clear,hint,yes,Removed default values for `modelName` (`gpt-3.5-turbo`) and `temperature` (`0.7`)
+java-052,hint,hint,,Switched default HTTP client from OkHttp to Vert.x
+java-053,hint,hint,yes,Switched default HTTP client from OkHttp to Vert.x
+java-054,clear,hint,,default HttpClient retry logic to 10 attempts
+java-055,hint,none,,Ensuring that previous requests are closed before retry
+java-056,hint,hint,,fix #5095: moving the enforcement to requestTimeout
+java-057,none,none,,no line on retrying 429 or on Retry-After
+java-058,no notes,none,yes,"commits only bump annotation libraries, no line on metadata fields or content-type"
+java-059,none,none,yes,no line on finalizers or ownerReferences
+java-127,hint,clear,yes,Add handshake to fallback to RESP2 if HELLO command is unknown #964
+java-128,hint,hint,yes,**Maintenance events support** for graceful maintenance handling
+java-062,none,none,yes,"no line on multipart upload, content-md5 or signing"
+java-063,none,none,yes,argument builder for putObject says nothing on the end of multipart upload
+java-064,hint,hint,,Move to okhttp v3.14.9 (#959)
+java-065,hint,hint,yes,Improve put object performance by sending sha256sum always.
+java-066,none,none,yes,"""Refactor entire code"" and ""Sync APIs with S3 specification"" do not point to checksums"
+java-067,clear,clear,,Add retry support for HTTP execution failure
+java-068,clear,clear,,Enable retry by default for OTLP exporters
+java-069,clear,clear,,Expand OkHttp default retry exception predicate with SocketException (#7057)
+java-070,clear,clear,,Do not retry the request when the headers/body were sent.
+java-071,none,none,unsure,"the shown part of the body is the same before and after, the difference is cut off"
+java-072,none,clear,,Retry http status code 429 (#1220)
+java-073,none,none,unsure,"the shown part of the body is the same before and after, the difference is cut off"
+java-129,none,no notes,,Please Refer to Release Notes at https://community.snowflake.com/s/article/JDBC-Driver-Release-Notes
+java-075,none,hint,,Snow 1915351 network problems retrying(#2153)
+java-076,clear,clear,yes,emit client_connection_identifier_shape in-band telemetry (#2641)
+java-130,hint,hint,,"HTTP/2 support, new HttpClient based conduit for client side"
+java-131,none,none,,"reason: HttpClient conduit lines concern a thread leak, a hang and early release; nothing on retries or resending"
+java-078,none,none,,no line on retries or the HTTP client
+java-079,none,hint,,update asynchttpclient verison (#7087)
+java-132,hint,hint,,Upgrade async-http-client to 3.0.10
+java-081,hint,none,yes,HttpJdkSolrClient & HttpJettySolrClient now send headers that enable Solr's rate limiting to work.
+java-082,no notes,no notes,yes,nothing published
+java-083,hint,hint,,The deprecated SolrClient implementations based on Apache HttpClient are removed from Solrj
+java-084,hint,hint,yes,"The builder will check if Jetty `HttpClient` is available and use that, otherwise fallback on a JDK based `HttpClient`."
+java-085,hint,hint,,"The builder will check if Jetty `HttpClient` is available and use that, otherwise fallback on a JDK based `HttpClient`."
+java-133,none,none,,reason: many connection pool and HTTP/2 lines; none on retrying or replaying a request after a reset
+java-087,none,none,yes,no line on an extra request to / before the first call
+java-088,none,none,yes,no line on client offline session fields
+java-089,hint,hint,yes,KEYCLOAK-14846 Default roles processing
+java-090,none,none,yes,no line on reusable OTP codes
+java-091,clear,hint,yes,WebAuthn policy now includes a new field: <code>Extra Origins</code>.
+java-092,hint,hint,yes,"Ability to declare a default ""First broker login flow"" per Realm"
+java-093,hint,hint,yes,Add CRUD for organizations to admin client
+java-094,hint,none,yes,Not possible to import realm with newest Java admin-client against Keycloak 24
+java-095,none,hint,yes,WebAuthn: Improve usability (#6710)
+java-096,no notes,none,yes,no line on client session idle timeout or lifespan
+java-097,hint,hint,,Make HttpClientGitHubConnector the default for Java 11+
+java-098,clear,hint,yes,Set Accept header to reasonable default
+java-099,clear,none,yes,Remove preview and switch to latest accept headers
+java-100,hint,hint,,Accept 429 response codes as an indication of the secondary rate limit being exceeded
+java-101,hint,hint,,`retryDelay` and `reconnectionDelay` [settings]
+java-102,none,none,,no line on command retries or timeouts
+java-103,none,none,yes,no line on MGET
+java-104,none,none,yes,no line on MGET being replaced with a script
+java-105,none,none,yes,no line on the script or its arguments
+java-134,hint,hint,yes,Upgrade to Spring Framework 5.2 GA
+java-135,hint,hint,yes,Add support for `RestClient`
+java-108,clear,clear,yes,Send a parameter offered in both query and body in the body
+java-109,hint,hint,,"Migrate To ""httpclient5-cache"""
+java-110,none,none,,no line on timeouts or the HTTP client
+java-111,clear,clear,,Disabling automatic retry when Spotify returns 429
+java-112,none,none,yes,"long migration guide, but no line on empty bodies or Content-Type"
+java-113,none,none,yes,no line on signing or the content hash header
+java-114,clear,hint,,"Retry behavior 2.1 retries sooner, uses fewer attempts"
+java-115,clear,clear,yes,new default integrity protections for S3 requests
+java-116,clear,hint,,"Retry behavior 2.1 retries sooner, uses fewer attempts"
+java-117,hint,hint,yes,Activating SRA auth for remaining service APIs (#4967)
+java-118,clear,none,,"Retry behavior 2.1 retries sooner, uses fewer attempts"
+java-119,hint,hint,yes,Activating SRA auth for remaining service APIs (#4967)
+java-120,none,none,yes,no line on the query mode header
+java-121,clear,none,,"Retry behavior 2.1 retries sooner, uses fewer attempts"

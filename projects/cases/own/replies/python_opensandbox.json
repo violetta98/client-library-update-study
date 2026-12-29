@@ -1,0 +1,1 @@
+{"body": [["", {"apiVersion": "sandbox.opensandbox.io/v1alpha1", "kind": "BatchSandbox", "metadata": {"name": "a", "uid": "1"}}]], "write_status": 201}

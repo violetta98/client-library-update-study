@@ -1,0 +1,97 @@
+library,version,operation,fault,status
+co.elastic.clients:elasticsearch-java,7.17.1,read,once_reset,no run with our server
+co.elastic.clients:elasticsearch-java,7.17.1,read,reset,no run with our server
+co.elastic.clients:elasticsearch-java,7.17.1,read,stall,no run with our server
+co.elastic.clients:elasticsearch-java,7.17.1,write,once_reset,no run with our server
+co.elastic.clients:elasticsearch-java,7.17.1,write,reset,no run with our server
+co.elastic.clients:elasticsearch-java,7.17.1,write,stall,no run with our server
+co.elastic.clients:elasticsearch-java,8.0.0,read,once_reset,no run with our server
+co.elastic.clients:elasticsearch-java,8.0.0,read,reset,no run with our server
+co.elastic.clients:elasticsearch-java,8.0.0,read,stall,no run with our server
+co.elastic.clients:elasticsearch-java,8.0.0,write,once_reset,no run with our server
+co.elastic.clients:elasticsearch-java,8.0.0,write,reset,no run with our server
+co.elastic.clients:elasticsearch-java,8.0.0,write,stall,no run with our server
+co.elastic.clients:elasticsearch-java,8.19.12,read,once_reset,same
+co.elastic.clients:elasticsearch-java,8.19.12,read,reset,same
+co.elastic.clients:elasticsearch-java,8.19.12,read,stall,same
+co.elastic.clients:elasticsearch-java,8.19.12,write,once_reset,no run with our server
+co.elastic.clients:elasticsearch-java,8.19.12,write,reset,no run with our server
+co.elastic.clients:elasticsearch-java,8.19.12,write,stall,same
+co.elastic.clients:elasticsearch-java,9.0.8,read,once_reset,different
+co.elastic.clients:elasticsearch-java,9.0.8,read,reset,same
+co.elastic.clients:elasticsearch-java,9.0.8,read,stall,same
+co.elastic.clients:elasticsearch-java,9.0.8,write,once_reset,no run with our server
+co.elastic.clients:elasticsearch-java,9.0.8,write,reset,no run with our server
+co.elastic.clients:elasticsearch-java,9.0.8,write,stall,same
+io.minio:minio,7.0.2,read,once_reset,same
+io.minio:minio,7.0.2,read,reset,same
+io.minio:minio,7.0.2,read,stall,same
+io.minio:minio,7.0.2,write,once_reset,same
+io.minio:minio,7.0.2,write,reset,same
+io.minio:minio,7.0.2,write,stall,same
+io.minio:minio,7.1.0,read,once_reset,no run with our server
+io.minio:minio,7.1.0,read,reset,no run with our server
+io.minio:minio,7.1.0,read,stall,same
+io.minio:minio,7.1.0,write,once_reset,no run with our server
+io.minio:minio,7.1.0,write,reset,no run with our server
+io.minio:minio,7.1.0,write,stall,same
+io.minio:minio,9.0.0,read,once_reset,no run with our server
+io.minio:minio,9.0.0,read,reset,no run with our server
+io.minio:minio,9.0.0,read,stall,no run with our server
+io.minio:minio,9.0.0,write,once_reset,no run with our server
+io.minio:minio,9.0.0,write,reset,no run with our server
+io.minio:minio,9.0.0,write,stall,no run with our server
+io.minio:minio,9.0.1,read,once_reset,no run with our server
+io.minio:minio,9.0.1,read,reset,no run with our server
+io.minio:minio,9.0.1,read,stall,no run with our server
+io.minio:minio,9.0.1,write,once_reset,no run with our server
+io.minio:minio,9.0.1,write,reset,no run with our server
+io.minio:minio,9.0.1,write,stall,no run with our server
+org.redisson:redisson,3.47.0,read,once_reset,same
+org.redisson:redisson,3.47.0,read,reset,same
+org.redisson:redisson,3.47.0,read,stall,same
+org.redisson:redisson,3.47.0,write,once_reset,same
+org.redisson:redisson,3.47.0,write,reset,same
+org.redisson:redisson,3.47.0,write,stall,same
+org.redisson:redisson,3.48.0,read,once_reset,same
+org.redisson:redisson,3.48.0,read,reset,same
+org.redisson:redisson,3.48.0,read,stall,same
+org.redisson:redisson,3.48.0,write,once_reset,same
+org.redisson:redisson,3.48.0,write,reset,same
+org.redisson:redisson,3.48.0,write,stall,same
+org.redisson:redisson,3.52.0,read,once_reset,same
+org.redisson:redisson,3.52.0,read,reset,same
+org.redisson:redisson,3.52.0,read,stall,same
+org.redisson:redisson,3.52.0,write,once_reset,same
+org.redisson:redisson,3.52.0,write,reset,same
+org.redisson:redisson,3.52.0,write,stall,same
+org.redisson:redisson,4.0.0,read,once_reset,same
+org.redisson:redisson,4.0.0,read,reset,same
+org.redisson:redisson,4.0.0,read,stall,same
+org.redisson:redisson,4.0.0,write,once_reset,same
+org.redisson:redisson,4.0.0,write,reset,same
+org.redisson:redisson,4.0.0,write,stall,same
+software.amazon.awssdk:s3,2.29.52,read,once_reset,same
+software.amazon.awssdk:s3,2.29.52,read,reset,same
+software.amazon.awssdk:s3,2.29.52,read,stall,same
+software.amazon.awssdk:s3,2.29.52,write,once_reset,same
+software.amazon.awssdk:s3,2.29.52,write,reset,same
+software.amazon.awssdk:s3,2.29.52,write,stall,same
+software.amazon.awssdk:s3,2.30.0,read,once_reset,no run with our server
+software.amazon.awssdk:s3,2.30.0,read,reset,no run with our server
+software.amazon.awssdk:s3,2.30.0,read,stall,no run with our server
+software.amazon.awssdk:s3,2.30.0,write,once_reset,no run with our server
+software.amazon.awssdk:s3,2.30.0,write,reset,no run with our server
+software.amazon.awssdk:s3,2.30.0,write,stall,no run with our server
+software.amazon.awssdk:s3,2.57.13,read,once_reset,same
+software.amazon.awssdk:s3,2.57.13,read,reset,same
+software.amazon.awssdk:s3,2.57.13,read,stall,same
+software.amazon.awssdk:s3,2.57.13,write,once_reset,same
+software.amazon.awssdk:s3,2.57.13,write,reset,same
+software.amazon.awssdk:s3,2.57.13,write,stall,same
+software.amazon.awssdk:s3,2.58.0,read,once_reset,same
+software.amazon.awssdk:s3,2.58.0,read,reset,same
+software.amazon.awssdk:s3,2.58.0,read,stall,same
+software.amazon.awssdk:s3,2.58.0,write,once_reset,same
+software.amazon.awssdk:s3,2.58.0,write,reset,same
+software.amazon.awssdk:s3,2.58.0,write,stall,same

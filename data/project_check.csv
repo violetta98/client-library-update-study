@@ -1,0 +1,24 @@
+language,repository,library,RQ3,part,comparison
+python,justintime50/github-archive,pygithub,changed,failure,differs
+python,ictnlp/flexrag,voyageai,changed,request,differs
+python,opensandbox-group/OpenSandbox,kubernetes,changed,request,differs
+python,vinci1it2000/schedula,stripe,changed,both,differs
+python,NPC-Worldwide/npcpy,exa-py,same,,no difference
+python,neo4j-labs/create-context-graph,slack-sdk,same,,no difference
+python,UKGovernmentBEIS/inspect_ai,groq,same,,no difference
+node,nestjs/azure-database,@azure/cosmos,changed,request,differs
+node,Prism-Shadow/agenthub,@google/genai,same,,no difference
+node,skrun-dev/skrun,@upstash/redis,changed,request,differs
+node,nexus-substrate/nexus-agents,@google/genai,changed,failure,no difference
+node,apify/apify-mcp-server,algoliasearch,changed,failure,differs
+node,arabold/docs-mcp-server,@trpc/client,changed,request,differs
+java,opensearch-project/data-prepper,software.amazon.awssdk:dynamodb,changed,request,differs
+java,ontop/ontop,net.snowflake:snowflake-jdbc,changed,failure,differs
+java,WebFuzzing/evomaster,io.lettuce:lettuce-core,changed,request,differs
+java,adorsys/keycloak-config-cli,org.keycloak:keycloak-admin-client,changed,request,differs
+go,k8sgpt-ai/k8sgpt,github.com/sashabaranov/go-openai,changed,request,differs
+go,hetznercloud/cli,github.com/hetznercloud/hcloud-go,changed,request,differs
+go,strelov1/freehire,github.com/aws/aws-sdk-go-v2/service/sqs,changed,failure,differs
+go,blackrock/axis,github.com/slack-go/slack,left out,,differs
+go,thomaspoignant/go-feature-flag,github.com/aws/aws-sdk-go-v2/service/sqs,changed,request,differs
+go,kyverno/kyverno,github.com/google/go-containerregistry,changed,failure,differs

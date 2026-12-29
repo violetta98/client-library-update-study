@@ -1,0 +1,17 @@
+# Copy to .github/workflows/. It runs for every pull request, also for those of Dependabot and Renovate.
+# Install your locked dependencies, and replace the command after "--" with a program that makes one call of yours.
+name: service rules
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  payments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tool/contract.py rules contract.json --attempts 3 --limit 20 --once -- python track.py

@@ -1,0 +1,20 @@
+{
+ "body": [
+  [
+   "queries",
+   {
+    "results": [
+     {
+      "hits": [
+       {
+        "url_without_anchor": "https://docs.apify.com/a",
+        "anchor": "b"
+       }
+      ],
+      "nbHits": 1
+     }
+    ]
+   }
+  ]
+ ]
+}

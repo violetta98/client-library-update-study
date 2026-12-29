@@ -1,0 +1,992 @@
+library,old,new,level,date,operation,kind,what,before,after
+ably,1.1.25,1.2.50,minor,2024-03-21,read,request,0: header accept-encoding,None,"br, deflate, gzip"
+ably,1.1.25,1.2.50,minor,2024-03-21,read,request,0: header x-ably-version,1.1,2
+ably,1.2.50,2.0.4,major,2024-05-03,read,request,0: header x-ably-version,2,3
+ably,1.2.50,2.0.4,major,2024-05-03,read,failure,stall: waiting limit,"1 attempts, 15.0 s, TimeoutError: Timeout awaiting 'request' for 15000ms","1 attempts, 10.0 s, TimeoutError: Timeout awaiting 'request' for 10000ms"
+ably,2.12.0,2.13.0,minor,2025-09-19,read,request,0: header x-ably-version,3,4
+ably,2.16.0,2.17.1,minor,2026-01-30,read,request,0: header x-ably-version,4,5
+ably,2.19.0,2.20.0,minor,2026-03-13,read,request,0: header x-ably-version,5,6
+ably,1.1.25,1.2.50,minor,2024-03-21,write,request,0: body meaning $[0].id,None,(varies)
+ably,1.1.25,1.2.50,minor,2024-03-21,write,request,0: header accept-encoding,None,"br, deflate, gzip"
+ably,1.1.25,1.2.50,minor,2024-03-21,write,request,0: header x-ably-version,1.1,2
+ably,1.2.50,2.0.4,major,2024-05-03,write,request,0: header x-ably-version,2,3
+ably,1.2.50,2.0.4,major,2024-05-03,write,failure,stall: waiting limit,"1 attempts, 14.99 s, TimeoutError: Timeout awaiting 'request' for 15000ms","1 attempts, 10.0 s, TimeoutError: Timeout awaiting 'request' for 10000ms"
+ably,2.5.0,2.6.5,minor,2025-03-24,write,request,0: body meaning $[0].action,None,0
+ably,2.5.0,2.6.5,minor,2025-03-24,write,request,0: body meaning $[0].size,None,2
+ably,2.12.0,2.13.0,minor,2025-09-19,write,request,0: header x-ably-version,3,4
+ably,2.16.0,2.17.1,minor,2026-01-30,write,request,0: header x-ably-version,4,5
+ably,2.19.0,2.20.0,minor,2026-03-13,write,request,0: header x-ably-version,5,6
+algoliasearch,5.49.2,5.50.2,minor,2026-04-14,read,request,0: header accept-encoding,None,gzip
+algoliasearch,5.57.0,5.59.0,minor,2026-09-09,read,failure,429_ra: attempts,"1 attempts, 0.0 s, DetailedApiError: ","4 attempts, 6.01 s, DetailedApiError: "
+algoliasearch,5.49.2,5.50.2,minor,2026-04-14,write,request,0: header accept-encoding,None,gzip
+algoliasearch,5.57.0,5.59.0,minor,2026-09-09,write,failure,429_ra: attempts,"1 attempts, 0.0 s, DetailedApiError: ","4 attempts, 6.01 s, DetailedApiError: "
+@amplitude/analytics-node,1.1.7,1.2.2,minor,2023-06-14,write,failure,once_reset: outcome,"1 attempts, >=660 s, censored","1 attempts, 0.0 s, ok"
+@amplitude/analytics-node,1.3.9,1.4.2,minor,2025-07-29,write,request,0: body bytes,"{""api_key"":""x"",""events"":[{""time"":TIME,""insert_id"":""UUID"",""event_type"":""a"",""user_id"":""user-1"",""event_properties"":{},""event_id"":0,""library"":""amplitude-node-ts/VERSION""}],""options"":{}}","{""api_key"":""x"",""events"":[{""time"":TIME,""insert_id"":""UUID"",""event_type"":""a"",""user_id"":""user-1"",""event_properties"":{},""event_id"":0,""library"":""amplitude-node-ts/VERSION""}],""options"":{},""client_upload_time"":""TIME""}"
+@amplitude/analytics-node,1.3.9,1.4.2,minor,2025-07-29,write,request,0: body meaning $.client_upload_time,None,"""TIME"""
+@amplitude/analytics-node,1.4.2,1.5.88,minor,2026-12-01,write,failure,stall: attempts,"1 attempts, >=660 s, censored","12 attempts, 185.0 s, Error: code 500 Event rejected due to exceeded retry count"
+@anthropic-ai/sdk,0.137.0,1.0.0,major,2026-10-21,read,request,0: header anthropic-version,2023-06-01,2026-10-21
+@anthropic-ai/sdk,0.137.0,1.0.0,major,2026-10-21,read,request,0: header authorization,None,Bearer x
+@anthropic-ai/sdk,0.137.0,1.0.0,major,2026-10-21,read,request,0: header x-api-key,x,None
+@anthropic-ai/sdk,0.137.0,1.0.0,major,2026-10-21,write,request,0: header anthropic-version,2023-06-01,2026-10-21
+@anthropic-ai/sdk,0.137.0,1.0.0,major,2026-10-21,write,request,0: header authorization,None,Bearer x
+@anthropic-ai/sdk,0.137.0,1.0.0,major,2026-10-21,write,request,0: header x-api-key,x,None
+@apollo/client,3.3.21,3.4.17,minor,2021-11-08,read,request,0: body bytes,"{""variables"":{},""query"":""{\n  a\n}\n""}","{""variables"":{},""query"":""{\n  a\n}""}"
+@apollo/client,3.3.21,3.4.17,minor,2021-11-08,read,request,0: body meaning $.query,"""{\n  a\n}\n""","""{\n  a\n}"""
+@apollo/client,3.13.9,4.0.13,major,2026-01-13,read,request,0: body bytes,"{""variables"":{},""query"":""{\n  a\n}""}","{""variables"":{},""extensions"":{""clientLibrary"":{""name"":""@apollo/client"",""version"":""VERSION""}},""query"":""{\n  a\n}""}"
+@apollo/client,3.13.9,4.0.13,major,2026-01-13,read,request,0: header accept,*/*,"application/graphql-response+json,application/json;q=0.9"
+@apollo/client,3.3.21,3.4.17,minor,2021-11-08,write,request,0: body bytes,"{""variables"":{},""query"":""mutation {\n  a\n}\n""}","{""variables"":{},""query"":""mutation {\n  a\n}""}"
+@apollo/client,3.3.21,3.4.17,minor,2021-11-08,write,request,0: body meaning $.query,"""mutation {\n  a\n}\n""","""mutation {\n  a\n}"""
+@apollo/client,3.13.9,4.0.13,major,2026-01-13,write,request,0: body bytes,"{""variables"":{},""query"":""mutation {\n  a\n}""}","{""variables"":{},""extensions"":{""clientLibrary"":{""name"":""@apollo/client"",""version"":""VERSION""}},""query"":""mutation {\n  a\n}""}"
+@apollo/client,3.13.9,4.0.13,major,2026-01-13,write,request,0: header accept,*/*,"application/graphql-response+json,application/json;q=0.9"
+@aws-sdk/client-dynamodb,3.1164.0,3.1165.0,minor,2026-11-09,read,failure,503: attempts,"3 attempts, 0.19 s, DynamoDBServiceException: UnknownError","4 attempts, 0.13 s, DynamoDBServiceException: UnknownError"
+@aws-sdk/client-dynamodb,3.1164.0,3.1165.0,minor,2026-11-09,read,failure,429_ra: attempts,"3 attempts, 4.01 s, DynamoDBServiceException: UnknownError","4 attempts, 6.01 s, DynamoDBServiceException: UnknownError"
+@aws-sdk/client-dynamodb,3.1164.0,3.1165.0,minor,2026-11-09,read,failure,reset: attempts,"3 attempts, 0.2 s, Error: read ECONNRESET","4 attempts, 0.06 s, Error: read ECONNRESET"
+@aws-sdk/client-dynamodb,3.1164.0,3.1165.0,minor,2026-11-09,write,failure,503: attempts,"3 attempts, 0.25 s, DynamoDBServiceException: UnknownError","4 attempts, 0.12 s, DynamoDBServiceException: UnknownError"
+@aws-sdk/client-dynamodb,3.1164.0,3.1165.0,minor,2026-11-09,write,failure,429_ra: attempts,"3 attempts, 4.01 s, DynamoDBServiceException: UnknownError","4 attempts, 6.74 s, DynamoDBServiceException: UnknownError"
+@aws-sdk/client-dynamodb,3.1164.0,3.1165.0,minor,2026-11-09,write,failure,reset: attempts,"3 attempts, 0.14 s, Error: read ECONNRESET","4 attempts, 0.12 s, Error: read ECONNRESET"
+axios,0.27.2,1.0.0,major,2022-10-04,read,request,0: header accept-encoding,None,"br, deflate, gzip"
+axios,1.1.3,1.2.6,minor,2023-01-28,read,request,0: header accept-encoding,"br, deflate, gzip","br, compress, deflate, gzip"
+axios,0.27.2,1.0.0,major,2022-10-04,write,request,0: header accept-encoding,None,"br, deflate, gzip"
+axios,1.1.3,1.2.6,minor,2023-01-28,write,request,0: header accept-encoding,"br, deflate, gzip","br, compress, deflate, gzip"
+@azure/core-rest-pipeline,1.0.4,1.1.1,minor,2021-07-14,read,failure,429_ra: attempts,"2 attempts, 2.0 s, Error: HTTP 429","4 attempts, 6.01 s, Error: HTTP 429"
+@azure/core-rest-pipeline,1.2.0,1.3.2,minor,2021-11-04,read,failure,reset: attempts,"1 attempts, 0.0 s, RestError: read ECONNRESET","11 attempts, 286.45 s, RestError: read ECONNRESET"
+@azure/core-rest-pipeline,1.2.0,1.3.2,minor,2021-11-04,read,failure,once_reset: outcome,"1 attempts, 0.0 s, RestError: read ECONNRESET","2 attempts, 1.08 s, ok"
+@azure/core-rest-pipeline,1.3.2,1.4.0,minor,2022-01-06,read,failure,429_ra: attempts,"4 attempts, 6.0 s, Error: HTTP 429","11 attempts, 20.02 s, Error: HTTP 429"
+@azure/core-rest-pipeline,1.6.0,1.7.0,minor,2022-03-21,read,failure,503: attempts,"11 attempts, 308.15 s, Error: HTTP 503","4 attempts, 3.08 s, Error: HTTP 503"
+@azure/core-rest-pipeline,1.6.0,1.7.0,minor,2022-03-21,read,failure,429_ra: attempts,"11 attempts, 20.02 s, Error: HTTP 429","4 attempts, 6.0 s, Error: HTTP 429"
+@azure/core-rest-pipeline,1.6.0,1.7.0,minor,2022-03-21,read,failure,reset: attempts,"11 attempts, 285.95 s, RestError: read ECONNRESET","4 attempts, 4.99 s, RestError: read ECONNRESET"
+@azure/core-rest-pipeline,1.0.4,1.1.1,minor,2021-07-14,write,failure,429_ra: attempts,"2 attempts, 2.0 s, Error: HTTP 429","4 attempts, 6.01 s, Error: HTTP 429"
+@azure/core-rest-pipeline,1.2.0,1.3.2,minor,2021-11-04,write,failure,reset: attempts,"1 attempts, 0.0 s, RestError: read ECONNRESET","11 attempts, 310.63 s, RestError: read ECONNRESET"
+@azure/core-rest-pipeline,1.2.0,1.3.2,minor,2021-11-04,write,failure,once_reset: outcome,"1 attempts, 0.0 s, RestError: read ECONNRESET","2 attempts, 1.66 s, ok"
+@azure/core-rest-pipeline,1.3.2,1.4.0,minor,2022-01-06,write,failure,429_ra: attempts,"4 attempts, 6.01 s, Error: HTTP 429","11 attempts, 20.02 s, Error: HTTP 429"
+@azure/core-rest-pipeline,1.6.0,1.7.0,minor,2022-03-21,write,failure,503: attempts,"11 attempts, 316.27 s, Error: HTTP 503","4 attempts, 4.51 s, Error: HTTP 503"
+@azure/core-rest-pipeline,1.6.0,1.7.0,minor,2022-03-21,write,failure,429_ra: attempts,"11 attempts, 20.02 s, Error: HTTP 429","4 attempts, 6.0 s, Error: HTTP 429"
+@azure/core-rest-pipeline,1.6.0,1.7.0,minor,2022-03-21,write,failure,reset: attempts,"11 attempts, 307.07 s, RestError: read ECONNRESET","4 attempts, 7.65 s, RestError: read ECONNRESET"
+@azure/cosmos,3.7.4,3.8.1,minor,2020-08-12,read,request,0: header authorization,type%3Dmaster%26ver%3D1.0%26sig%3Dmkbly0C5pLzXKZqJXz5RLXITAdTQ8KoaHKdzwTvhRuU%3D,type%3Dmaster%26ver%3D1.0%26sig%3DnxApog1sv5FQ0g7wW3NbSJj762rg1rV3T7DulJbWoDg%3D
+@azure/cosmos,3.10.6,4.2.0,major,2024-11-19,read,request,0: header accept-encoding,"deflate, gzip",None
+@azure/cosmos,3.10.6,4.2.0,major,2024-11-19,read,request,0: header x-ms-version,2018-12-31,2020-07-15
+@azure/cosmos,3.10.6,4.2.0,major,2024-11-19,read,failure,stall: attempts,"11 attempts, >=660 s, censored","1 attempts, 59.91 s, TimeoutError: Timeout Error! Request took more than 60000 ms"
+@azure/cosmos,4.2.0,4.3.0,minor,2025-03-18,read,request,0: header x-ms-cosmos-sdk-supportedcapabilities,None,1
+@azure/cosmos,3.10.6,4.2.0,major,2024-11-19,write,request,0: header accept-encoding,"deflate, gzip",None
+@azure/cosmos,3.10.6,4.2.0,major,2024-11-19,write,request,0: header x-ms-version,2018-12-31,2020-07-15
+@azure/cosmos,4.2.0,4.3.0,minor,2025-03-18,write,request,0: header x-ms-cosmos-sdk-supportedcapabilities,None,1
+@azure/storage-blob,12.0.2,12.1.2,minor,2020-05-21,read,request,0: header x-ms-version,2019-02-02,2019-07-07
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,read,request,0: header accept-encoding,"deflate, gzip",None
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,read,request,0: header sec-fetch-mode,cors,None
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,read,request,0: header x-ms-version,2019-07-07,2019-12-12
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,read,failure,reset: attempts,"1 attempts, 0.0 s, TypeError: fetch failed","4 attempts, 16.01 s, FetchError: request to http://127.0.0.1:45709/acc/c?restype="
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,read,failure,stall: limit appeared or disappeared,"1 attempts, 300.67 s, TypeError: fetch failed","1 attempts, >=660 s, censored"
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,read,failure,once_reset: outcome,"1 attempts, 0.0 s, TypeError: fetch failed","2 attempts, 0.01 s, ok"
+@azure/storage-blob,12.2.1,12.3.0,minor,2020-11-11,read,request,0: header x-ms-version,2019-12-12,2020-02-10
+@azure/storage-blob,12.3.0,12.4.1,minor,2021-02-04,read,request,0: header x-ms-version,2020-02-10,2020-04-08
+@azure/storage-blob,12.4.1,12.5.0,minor,2021-03-10,read,request,0: header x-ms-version,2020-04-08,2020-06-12
+@azure/storage-blob,12.5.0,12.6.0,minor,2021-06-09,read,request,0: header accept,*/*,application/xml
+@azure/storage-blob,12.5.0,12.6.0,minor,2021-06-09,read,request,0: header x-ms-version,2020-06-12,2020-08-04
+@azure/storage-blob,12.7.0,12.8.0,minor,2021-09-10,read,request,0: header x-ms-version,2020-08-04,2020-10-02
+@azure/storage-blob,12.8.0,12.9.0,minor,2022-03-11,read,request,0: header x-ms-version,2020-10-02,2021-04-10
+@azure/storage-blob,12.9.0,12.10.0,minor,2022-05-13,read,request,0: header x-ms-version,2021-04-10,2021-06-08
+@azure/storage-blob,12.10.0,12.11.0,minor,2022-07-08,read,request,0: header x-ms-version,2021-06-08,2021-08-06
+@azure/storage-blob,12.11.0,12.12.0,minor,2022-10-18,read,request,0: header x-ms-version,2021-08-06,2021-10-04
+@azure/storage-blob,12.12.0,12.13.0,minor,2023-02-24,read,request,0: header cookie,,None
+@azure/storage-blob,12.12.0,12.13.0,minor,2023-02-24,read,request,0: header x-ms-version,2021-10-04,2021-12-02
+@azure/storage-blob,12.13.0,12.14.0,minor,2023-04-14,read,request,0: header x-ms-version,2021-12-02,2022-11-02
+@azure/storage-blob,12.14.0,12.15.0,minor,2023-07-14,read,request,0: header x-ms-version,2022-11-02,2023-01-03
+@azure/storage-blob,12.15.0,12.16.0,minor,2023-09-14,read,request,0: header x-ms-version,2023-01-03,2023-08-03
+@azure/storage-blob,12.16.0,12.17.0,minor,2023-11-10,read,request,0: header x-ms-version,2023-08-03,2023-11-03
+@azure/storage-blob,12.17.0,12.18.0,minor,2024-05-13,read,request,0: header x-ms-version,2023-11-03,2024-05-04
+@azure/storage-blob,12.23.0,12.24.0,minor,2024-07-23,read,request,0: header x-ms-version,2024-05-04,2024-08-04
+@azure/storage-blob,12.24.0,12.25.0,minor,2024-09-24,read,request,0: header x-ms-version,2024-08-04,2024-11-04
+@azure/storage-blob,12.25.0,12.26.0,minor,2024-11-20,read,request,0: header x-ms-version,2024-11-04,2025-01-05
+@azure/storage-blob,12.26.0,12.27.0,minor,2025-03-19,read,request,0: header x-ms-version,2025-01-05,2025-05-05
+@azure/storage-blob,12.27.0,12.28.0,minor,2025-07-24,read,request,0: header x-ms-version,2025-05-05,2025-07-05
+@azure/storage-blob,12.28.0,12.29.1,minor,2025-10-17,read,request,0: header x-ms-version,2025-07-05,2025-11-05
+@azure/storage-blob,12.29.1,12.30.0,minor,2026-01-16,read,request,0: header x-ms-version,2025-11-05,2026-02-06
+@azure/storage-blob,12.31.0,12.32.0,minor,2026-06-05,read,request,0: header x-ms-version,2026-02-06,2026-04-06
+@azure/storage-blob,12.32.0,12.33.0,minor,2026-06-24,read,request,0: header x-ms-version,2026-04-06,2026-06-06
+@azure/storage-blob,12.33.0,12.34.0,minor,2026-09-24,read,request,0: header x-ms-version,2026-06-06,2026-10-06
+@azure/storage-blob,12.0.2,12.1.2,minor,2020-05-21,write,request,0: header x-ms-version,2019-02-02,2019-07-07
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,write,request,0: header accept-encoding,"deflate, gzip",None
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,write,request,0: header sec-fetch-mode,cors,None
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,write,request,0: header x-ms-version,2019-07-07,2019-12-12
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,write,failure,reset: attempts,"1 attempts, 0.0 s, TypeError: fetch failed","4 attempts, 16.01 s, FetchError: request to http://127.0.0.1:38653/acc/c/b failed"
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,write,failure,stall: limit appeared or disappeared,"1 attempts, 300.69 s, TypeError: fetch failed","1 attempts, >=660 s, censored"
+@azure/storage-blob,12.1.2,12.2.1,minor,2020-09-18,write,failure,once_reset: outcome,"1 attempts, 0.0 s, TypeError: fetch failed","2 attempts, 0.01 s, ok"
+@azure/storage-blob,12.2.1,12.3.0,minor,2020-11-11,write,request,0: header x-ms-version,2019-12-12,2020-02-10
+@azure/storage-blob,12.3.0,12.4.1,minor,2021-02-04,write,request,0: header x-ms-version,2020-02-10,2020-04-08
+@azure/storage-blob,12.4.1,12.5.0,minor,2021-03-10,write,request,0: header x-ms-version,2020-04-08,2020-06-12
+@azure/storage-blob,12.5.0,12.6.0,minor,2021-06-09,write,request,0: header accept,*/*,application/xml
+@azure/storage-blob,12.5.0,12.6.0,minor,2021-06-09,write,request,0: header x-ms-encryption-algorithm,None,AES256
+@azure/storage-blob,12.5.0,12.6.0,minor,2021-06-09,write,request,0: header x-ms-version,2020-06-12,2020-08-04
+@azure/storage-blob,12.7.0,12.8.0,minor,2021-09-10,write,request,0: header x-ms-version,2020-08-04,2020-10-02
+@azure/storage-blob,12.8.0,12.9.0,minor,2022-03-11,write,request,0: header x-ms-encryption-algorithm,AES256,None
+@azure/storage-blob,12.8.0,12.9.0,minor,2022-03-11,write,request,0: header x-ms-version,2020-10-02,2021-04-10
+@azure/storage-blob,12.9.0,12.10.0,minor,2022-05-13,write,request,0: header x-ms-version,2021-04-10,2021-06-08
+@azure/storage-blob,12.10.0,12.11.0,minor,2022-07-08,write,request,0: header x-ms-version,2021-06-08,2021-08-06
+@azure/storage-blob,12.11.0,12.12.0,minor,2022-10-18,write,request,0: header x-ms-version,2021-08-06,2021-10-04
+@azure/storage-blob,12.12.0,12.13.0,minor,2023-02-24,write,request,0: header cookie,,None
+@azure/storage-blob,12.12.0,12.13.0,minor,2023-02-24,write,request,0: header x-ms-version,2021-10-04,2021-12-02
+@azure/storage-blob,12.13.0,12.14.0,minor,2023-04-14,write,request,0: header x-ms-version,2021-12-02,2022-11-02
+@azure/storage-blob,12.14.0,12.15.0,minor,2023-07-14,write,request,0: header x-ms-version,2022-11-02,2023-01-03
+@azure/storage-blob,12.15.0,12.16.0,minor,2023-09-14,write,request,0: header x-ms-version,2023-01-03,2023-08-03
+@azure/storage-blob,12.16.0,12.17.0,minor,2023-11-10,write,request,0: header x-ms-version,2023-08-03,2023-11-03
+@azure/storage-blob,12.17.0,12.18.0,minor,2024-05-13,write,request,0: header x-ms-version,2023-11-03,2024-05-04
+@azure/storage-blob,12.23.0,12.24.0,minor,2024-07-23,write,request,0: header x-ms-version,2024-05-04,2024-08-04
+@azure/storage-blob,12.24.0,12.25.0,minor,2024-09-24,write,request,0: header x-ms-version,2024-08-04,2024-11-04
+@azure/storage-blob,12.25.0,12.26.0,minor,2024-11-20,write,request,0: header x-ms-version,2024-11-04,2025-01-05
+@azure/storage-blob,12.26.0,12.27.0,minor,2025-03-19,write,request,0: header x-ms-version,2025-01-05,2025-05-05
+@azure/storage-blob,12.27.0,12.28.0,minor,2025-07-24,write,request,0: header x-ms-version,2025-05-05,2025-07-05
+@azure/storage-blob,12.28.0,12.29.1,minor,2025-10-17,write,request,0: header x-ms-version,2025-07-05,2025-11-05
+@azure/storage-blob,12.29.1,12.30.0,minor,2026-01-16,write,request,0: header x-ms-version,2025-11-05,2026-02-06
+@azure/storage-blob,12.31.0,12.32.0,minor,2026-06-05,write,request,0: header x-ms-version,2026-02-06,2026-04-06
+@azure/storage-blob,12.32.0,12.33.0,minor,2026-06-24,write,request,0: header x-ms-version,2026-04-06,2026-06-06
+@azure/storage-blob,12.33.0,12.34.0,minor,2026-09-24,write,request,0: header x-ms-version,2026-06-06,2026-10-06
+@browserbasehq/sdk,2.6.0,2.7.0,minor,2026-02-26,read,request,0: header content-type,application/json,None
+@browserbasehq/sdk,2.13.0,2.14.1,minor,2026-06-18,read,request,0: header sec-fetch-mode,None,cors
+@browserbasehq/sdk,1.5.0,2.0.0,major,2024-10-29,write,request,0: body bytes,"{""projectId"":""p""}","{
+  ""projectId"": ""p""
+}"
+@browserbasehq/sdk,1.5.0,2.0.0,major,2024-10-29,write,request,0: header accept,*/*,application/json
+@browserbasehq/sdk,1.5.0,2.0.0,major,2024-10-29,write,request,0: header sec-fetch-mode,cors,None
+@browserbasehq/sdk,1.5.0,2.0.0,major,2024-10-29,write,failure,503: attempts,"1 attempts, 0.01 s, ok","3 attempts, 1.37 s, InternalServerError: 503 {""error"":{""message"":""injected"",""typ"
+@browserbasehq/sdk,1.5.0,2.0.0,major,2024-10-29,write,failure,429_ra: attempts,"1 attempts, 0.08 s, ok","3 attempts, 4.01 s, RateLimitError: 429 {""error"":{""message"":""injected"",""type"":""i"
+@browserbasehq/sdk,1.5.0,2.0.0,major,2024-10-29,write,failure,reset: attempts,"1 attempts, 0.0 s, TypeError: fetch failed","3 attempts, 1.17 s, APIConnectionError: Connection error."
+@browserbasehq/sdk,1.5.0,2.0.0,major,2024-10-29,write,failure,stall: attempts,"1 attempts, 300.65 s, TypeError: fetch failed","3 attempts, 181.3 s, APIConnectionTimeoutError: Request timed out."
+@browserbasehq/sdk,1.5.0,2.0.0,major,2024-10-29,write,failure,once_reset: outcome,"1 attempts, 0.01 s, TypeError: fetch failed","2 attempts, 0.45 s, ok"
+@browserbasehq/sdk,2.13.0,2.14.1,minor,2026-06-18,write,request,0: header sec-fetch-mode,None,cors
+@bugsnag/node,7.15.1,7.16.7,minor,2022-06-01,write,request,0: body meaning $.events[0].featureFlags,None,[]
+@bugsnag/node,8.6.0,8.8.0,minor,2026-01-20,write,request,0: body meaning $.events[0].response,None,{}
+@clickhouse/client,0.2.10,0.3.1,minor,2024-03-26,read,request,0: query bytes,enable_http_compression=1&query_id=UUID,query_id=UUID&enable_http_compression=1
+@clickhouse/client,0.2.10,0.3.1,minor,2024-03-26,read,failure,stall: waiting limit,"1 attempts, 300.0 s, Error: Timeout error.","1 attempts, 30.0 s, Error: Timeout error."
+@clickhouse/client,0.3.1,0.4.0,minor,2026-01-09,read,request,0: header accept-encoding,gzip,None
+@clickhouse/client,0.3.1,0.4.0,minor,2026-01-09,read,request,0: query bytes,query_id=UUID&enable_http_compression=1,query_id=UUID
+@clickhouse/client,0.3.1,0.4.0,minor,2026-01-09,read,request,0: query meaning enable_http_compression,1,None
+@clickhouse/client,0.3.1,1.0.2,major,2024-05-20,read,request,0: header accept-encoding,gzip,None
+@clickhouse/client,0.3.1,1.0.2,major,2024-05-20,read,request,0: query bytes,query_id=UUID&enable_http_compression=1,query_id=UUID
+@clickhouse/client,0.3.1,1.0.2,major,2024-05-20,read,request,0: query meaning enable_http_compression,1,None
+@clickhouse/client,1.24.1,1.25.0,minor,2026-11-04,read,request,0: body bytes,"SELECT 1 
+FORMAT JSON",SELECT 1
+@clickhouse/client,1.24.1,1.25.0,minor,2026-11-04,read,request,0: body meaning,"SELECT 1 
+FORMAT JSON",SELECT 1
+@clickhouse/client,1.24.1,1.25.0,minor,2026-11-04,read,request,0: query bytes,query_id=UUID,query_id=UUID&default_format=JSON
+@clickhouse/client,1.24.1,1.25.0,minor,2026-11-04,read,request,0: query meaning default_format,None,JSON
+@clickhouse/client,0.2.10,0.3.1,minor,2024-03-26,write,request,0: query bytes,query=INSERT+INTO+a+FORMAT+JSONEachRow&query_id=UUID,query_id=UUID&query=INSERT+INTO+a+FORMAT+JSONEachRow
+@clickhouse/client,0.2.10,0.3.1,minor,2024-03-26,write,failure,stall: waiting limit,"1 attempts, 300.0 s, Error: Timeout error.","1 attempts, 30.0 s, Error: Timeout error."
+cloudflare,4.2.0,4.3.0,minor,2025-05-21,read,request,0: header api-version,None,2026-12-27
+cloudflare,4.4.1,4.5.0,minor,2025-07-16,read,request,0: header content-type,application/json,None
+cloudflare,6.5.0,7.0.0,major,2026-07-09,read,request,0: header sec-fetch-mode,None,cors
+cloudflare,4.2.0,4.3.0,minor,2025-05-21,write,request,0: header api-version,None,2026-12-27
+cloudflare,6.5.0,7.0.0,major,2026-07-09,write,request,0: body bytes,"{
+  ""account"": {
+    ""id"": ""a""
+  },
+  ""name"": ""example.com""
+}","{""account"":{""id"":""a""},""name"":""example.com""}"
+cloudflare,6.5.0,7.0.0,major,2026-07-09,write,request,0: header sec-fetch-mode,None,cors
+contentful,9.0.3,9.1.34,minor,2022-08-10,read,failure,503: attempts,"1 attempts, 0.0 s, Error: {
+  ""status"": 503,
+  ""statusText"": ""Service Unavailab","6 attempts, 18.92 s, Error: {
+  ""status"": 503,
+  ""statusText"": ""Service Unavailab"
+contentful,9.0.3,9.1.34,minor,2022-08-10,read,failure,429_ra: attempts,"1098 attempts, >=660 s, censored","6 attempts, 18.79 s, Error: {
+  ""status"": 429,
+  ""statusText"": ""Too Many Requests"
+contentful,9.1.34,9.2.20,minor,2023-01-25,read,request,0: header accept-encoding,gzip,None
+contentful,9.2.20,9.3.7,minor,2024-08-14,read,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+contentful,10.3.7,10.4.2,minor,2023-08-09,read,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+@datadog/datadog-api-client,1.58.0,1.59.0,minor,2026-06-17,write,request,0: body bytes,"{""title"":""a"",""text"":""b""}","{""text"":""b"",""title"":""a""}"
+@deepgram/sdk,4.11.3,5.0.0,major,2026-03-04,read,request,0: header content-type,application/json,None
+@deepgram/sdk,4.11.3,5.0.0,major,2026-03-04,read,failure,503: attempts,"1 attempts, 0.01 s, DeepgramApiError: [object Object]","3 attempts, 2.74 s, DeepgramError: Status code: 503
+Body: {
+  ""error"": {
+    ""me"
+@deepgram/sdk,4.11.3,5.0.0,major,2026-03-04,read,failure,429_ra: attempts,"1 attempts, 0.01 s, DeepgramApiError: [object Object]","3 attempts, 4.02 s, DeepgramError: Status code: 429
+Body: {
+  ""error"": {
+    ""me"
+@deepgram/sdk,4.11.3,5.0.0,major,2026-03-04,read,failure,stall: waiting limit,"1 attempts, 300.71 s, DeepgramUnknownError: fetch failed","1 attempts, 59.98 s, DeepgramError: ""timeout"""
+@deepgram/sdk,4.11.3,5.0.0,major,2026-03-04,write,failure,503: attempts,"1 attempts, 0.02 s, DeepgramApiError: [object Object]","3 attempts, 3.14 s, DeepgramError: Status code: 503
+Body: {
+  ""error"": {
+    ""me"
+@deepgram/sdk,4.11.3,5.0.0,major,2026-03-04,write,failure,429_ra: attempts,"1 attempts, 0.01 s, DeepgramApiError: [object Object]","3 attempts, 4.01 s, DeepgramError: Status code: 429
+Body: {
+  ""error"": {
+    ""me"
+@deepgram/sdk,4.11.3,5.0.0,major,2026-03-04,write,failure,stall: waiting limit,"1 attempts, 300.72 s, DeepgramUnknownError: fetch failed","1 attempts, 59.99 s, DeepgramError: ""timeout"""
+@discordjs/rest,0.4.1,0.5.0,minor,2022-06-04,read,request,0: header accept,*/*,None
+@discordjs/rest,0.4.1,0.5.0,minor,2022-06-04,read,request,0: header accept-encoding,"deflate, gzip",None
+@discordjs/rest,1.3.0,1.4.0,minor,2022-11-28,read,failure,reset: attempts,"1 attempts, 0.0 s, Error: read ECONNRESET","4 attempts, 0.01 s, Error: read ECONNRESET"
+@discordjs/rest,1.3.0,1.4.0,minor,2022-11-28,read,failure,once_reset: outcome,"1 attempts, 0.0 s, Error: read ECONNRESET","2 attempts, 0.01 s, ok"
+@discordjs/rest,0.4.1,0.5.0,minor,2022-06-04,write,request,0: header accept,*/*,None
+@discordjs/rest,0.4.1,0.5.0,minor,2022-06-04,write,request,0: header accept-encoding,"deflate, gzip",None
+@discordjs/rest,1.3.0,1.4.0,minor,2022-11-28,write,failure,reset: attempts,"1 attempts, 0.0 s, Error: read ECONNRESET","4 attempts, 0.0 s, Error: read ECONNRESET"
+@discordjs/rest,1.3.0,1.4.0,minor,2022-11-28,write,failure,once_reset: outcome,"1 attempts, 0.0 s, Error: read ECONNRESET","2 attempts, 0.01 s, ok"
+e2b,2.48.0,2.49.1,minor,2026-09-10,read,failure,429_ra: attempts,"1 attempts, 0.01 s, RateLimitError: Rate limit exceeded, please try again later ","4 attempts, 6.1 s, RateLimitError: Rate limit exceeded, please try again later "
+e2b,2.48.0,2.49.1,minor,2026-09-10,read,failure,stall: waiting limit,"1 attempts, 59.96 s, DOMException: The operation was aborted due to timeout","1 attempts, 300.71 s, TypeError: fetch failed"
+e2b,2.51.0,2.52.1,minor,2026-10-05,read,failure,503: attempts,"1 attempts, 0.02 s, ServiceBusyError: Service temporarily unavailable, please re","4 attempts, 0.67 s, ServiceBusyError: Service temporarily unavailable, please re"
+e2b,2.51.0,2.52.1,minor,2026-10-05,read,failure,reset: attempts,"1 attempts, 0.01 s, TypeError: fetch failed","4 attempts, 0.52 s, TypeError: fetch failed"
+e2b,2.51.0,2.52.1,minor,2026-10-05,read,failure,once_reset: outcome,"1 attempts, 0.0 s, TypeError: fetch failed","2 attempts, 0.09 s, ok"
+e2b,2.59.0,2.60.0,minor,2026-10-26,read,failure,reset: attempts,"4 attempts, 0.64 s, TypeError: fetch failed","1 attempts, 0.01 s, TypeError: fetch failed"
+e2b,2.59.0,2.60.0,minor,2026-10-26,read,failure,once_reset: outcome,"2 attempts, 0.11 s, ok","1 attempts, 0.0 s, TypeError: fetch failed"
+e2b,2.41.0,2.42.0,minor,2026-08-19,write,request,0: body bytes,"{""templateID"":""base"",""timeout"":300,""secure"":true,""allow_internet_access"":true,""autoPause"":false,""autoResume"":{""enabled"":false}}","{""templateID"":""base"",""timeout"":300,""secure"":true,""allow_internet_access"":true}"
+e2b,2.41.0,2.42.0,minor,2026-08-19,write,request,0: body meaning $.autoPause,false,None
+e2b,2.41.0,2.42.0,minor,2026-08-19,write,request,0: body meaning $.autoResume.enabled,false,None
+e2b,2.48.0,2.49.1,minor,2026-09-10,write,failure,429_ra: attempts,"1 attempts, 0.01 s, RateLimitError: Rate limit exceeded, please try again later ","4 attempts, 6.02 s, RateLimitError: Rate limit exceeded, please try again later "
+e2b,2.48.0,2.49.1,minor,2026-09-10,write,failure,stall: waiting limit,"1 attempts, 59.83 s, DOMException: The operation was aborted due to timeout","1 attempts, 300.68 s, TypeError: fetch failed"
+e2b,2.50.0,2.51.0,minor,2026-09-18,write,request,0: body bytes,"{""templateID"":""base"",""timeout"":300,""secure"":true,""allow_internet_access"":true}","{""templateID"":""base""}"
+e2b,2.50.0,2.51.0,minor,2026-09-18,write,request,0: body meaning $.allow_internet_access,true,None
+e2b,2.50.0,2.51.0,minor,2026-09-18,write,request,0: body meaning $.secure,true,None
+e2b,2.50.0,2.51.0,minor,2026-09-18,write,request,0: body meaning $.timeout,300,None
+e2b,2.50.0,2.51.0,minor,2026-09-18,write,request,0: path,/sandboxes,/v2/sandboxes
+e2b,2.51.0,2.52.1,minor,2026-10-05,write,failure,503: attempts,"1 attempts, 0.02 s, ServiceBusyError: Service temporarily unavailable, please re","4 attempts, 0.55 s, ServiceBusyError: Service temporarily unavailable, please re"
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,read,request,0: path,/a/_doc/1,/
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,read,request,1: body bytes,None,
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,read,request,1: body meaning,None,
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,read,request,1: method,None,GET
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,read,request,1: path,None,/a/_doc/1
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,read,request,1: query bytes,None,
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,read,request,number of requests,1,2
+@elastic/elasticsearch,7.16.0,7.17.14,minor,2024-07-02,read,failure,stall: attempts,"4 attempts, 120.0 s, TimeoutError: Request timed out","1 attempts, 30.0 s, TimeoutError: Request timed out"
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,read,request,0: header accept,None,"application/vnd.elasticsearch+json; compatible-with=8,text/plain"
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,read,request,0: path,/,/a/_doc/1
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,read,request,1: body bytes,,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,read,request,1: body meaning,,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,read,request,1: method,GET,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,read,request,1: path,/a/_doc/1,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,read,request,1: query bytes,,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,read,request,number of requests,2,1
+@elastic/elasticsearch,8.13.1,8.14.1,minor,2024-08-12,read,failure,stall: attempts,"4 attempts, 124.06 s, TimeoutError: Request timed out","1 attempts, 30.47 s, TimeoutError: Request timed out"
+@elastic/elasticsearch,8.18.2,8.19.2,minor,2026-07-07,read,failure,stall: waiting limit,"1 attempts, 30.46 s, TimeoutError: Request timed out","1 attempts, 600.92 s, TimeoutError: Request timed out"
+@elastic/elasticsearch,8.18.2,9.0.4,major,2025-08-08,read,request,0: header accept,"application/vnd.elasticsearch+json; compatible-with=8,text/plain","application/vnd.elasticsearch+json; compatible-with=9,text/plain"
+@elastic/elasticsearch,8.18.2,9.0.4,major,2025-08-08,read,failure,stall: limit appeared or disappeared,"1 attempts, 30.46 s, TimeoutError: Request timed out","1 attempts, >=660 s, censored"
+@elastic/elasticsearch,9.1.1,9.2.1,minor,2026-01-27,read,request,0: header content-type,None,application/json
+@elastic/elasticsearch,9.3.4,9.4.3,minor,2026-07-30,read,request,0: header content-type,application/json,application/vnd.elasticsearch+json; compatible-with=9
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,0: body bytes,"{""a"":1}",
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,0: body meaning,None,
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,0: body meaning $.a,1,None
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,0: header content-type,application/json,None
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,0: method,POST,GET
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,0: path,/a/_doc,/
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,0: query bytes,document=,
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,0: query meaning document,,None
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,1: body bytes,None,"{""a"":1}"
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,1: body meaning $.a,None,1
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,1: header content-type,None,application/json
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,1: method,None,POST
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,1: path,None,/a/_doc
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,1: query bytes,None,document=
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,1: query meaning document,None,
+@elastic/elasticsearch,7.13.0,7.14.1,minor,2021-08-30,write,request,number of requests,1,2
+@elastic/elasticsearch,7.16.0,7.17.14,minor,2024-07-02,write,failure,stall: attempts,"4 attempts, 120.0 s, TimeoutError: Request timed out","1 attempts, 30.0 s, TimeoutError: Request timed out"
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,0: body bytes,,"{""a"":1}"
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,0: body meaning,,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,0: body meaning $.a,None,1
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,0: header accept,None,application/vnd.elasticsearch+json; compatible-with=8
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,0: header content-type,None,application/vnd.elasticsearch+json; compatible-with=8
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,0: method,GET,POST
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,0: path,/,/a/_doc
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,1: body bytes,"{""a"":1}",None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,1: body meaning $.a,1,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,1: header content-type,application/json,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,1: method,POST,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,1: path,/a/_doc,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,1: query bytes,document=,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,1: query meaning document,,None
+@elastic/elasticsearch,7.16.0,8.0.0,major,2022-02-11,write,request,number of requests,2,1
+@elastic/elasticsearch,8.13.1,8.14.1,minor,2024-08-12,write,failure,stall: attempts,"4 attempts, 124.07 s, TimeoutError: Request timed out","1 attempts, 30.46 s, TimeoutError: Request timed out"
+@elastic/elasticsearch,8.18.2,8.19.2,minor,2026-07-07,write,failure,stall: waiting limit,"1 attempts, 30.46 s, TimeoutError: Request timed out","1 attempts, 600.92 s, TimeoutError: Request timed out"
+@elastic/elasticsearch,8.18.2,9.0.4,major,2025-08-08,write,request,0: header accept,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9
+@elastic/elasticsearch,8.18.2,9.0.4,major,2025-08-08,write,request,0: header content-type,application/vnd.elasticsearch+json; compatible-with=8,application/vnd.elasticsearch+json; compatible-with=9
+@elastic/elasticsearch,8.18.2,9.0.4,major,2025-08-08,write,failure,stall: limit appeared or disappeared,"1 attempts, 30.46 s, TimeoutError: Request timed out","1 attempts, >=660 s, censored"
+@elevenlabs/elevenlabs-js,2.52.0,2.53.1,minor,2026-06-18,write,request,0: header cache-control,None,no-cache
+@elevenlabs/elevenlabs-js,2.52.0,2.53.1,minor,2026-06-18,write,request,0: header pragma,None,no-cache
+ethers,5.7.2,6.0.8,major,2023-02-23,read,request,0: body bytes,"{""method"":""eth_blockNumber"",""params"":[],""id"":42,""jsonrpc"":""2.0""}","{""method"":""eth_blockNumber"",""params"":[],""id"":1,""jsonrpc"":""2.0""}"
+ethers,5.7.2,6.0.8,major,2023-02-23,read,request,0: body meaning $.id,42,1
+ethers,5.7.2,6.0.8,major,2023-02-23,read,request,0: header accept-encoding,None,gzip
+ethers,5.7.2,6.0.8,major,2023-02-23,read,failure,stall: limit appeared or disappeared,"1 attempts, 119.99 s, Error: timeout (requestBody=""{\""method\"":\""eth_blockNumber\""","1 attempts, >=660 s, censored"
+ethers,6.12.2,6.13.7,minor,2025-04-26,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.0 s, Error: request timeout (code=TIMEOUT, version=6.13.7)"
+ethers,5.7.2,6.0.8,major,2023-02-23,write,request,0: body bytes,"{""method"":""eth_sendRawTransaction"",""params"":[""0x1""],""id"":42,""jsonrpc"":""2.0""}","{""method"":""eth_sendRawTransaction"",""params"":[""0x1""],""id"":1,""jsonrpc"":""2.0""}"
+ethers,5.7.2,6.0.8,major,2023-02-23,write,request,0: body meaning $.id,42,1
+ethers,5.7.2,6.0.8,major,2023-02-23,write,request,0: header accept-encoding,None,gzip
+ethers,5.7.2,6.0.8,major,2023-02-23,write,failure,stall: limit appeared or disappeared,"1 attempts, 119.99 s, Error: timeout (requestBody=""{\""method\"":\""eth_sendRawTransa","1 attempts, >=660 s, censored"
+ethers,6.12.2,6.13.7,minor,2025-04-26,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.0 s, Error: request timeout (code=TIMEOUT, version=6.13.7)"
+exa-js,1.3.5,1.4.10,minor,2025-02-06,write,request,0: header sec-fetch-mode,None,cors
+exa-js,1.3.5,1.4.10,minor,2025-02-06,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.68 s, TypeError: fetch failed"
+exa-js,1.9.3,2.0.12,major,2025-12-19,write,request,0: body bytes,"{""query"":""a""}","{""query"":""a"",""contents"":{""text"":{""maxCharacters"":10000}}}"
+exa-js,1.9.3,2.0.12,major,2025-12-19,write,request,0: body meaning $.contents.text.maxCharacters,None,10000
+gaxios,5.1.3,6.0.4,major,2023-08-03,read,request,0: header accept,application/json,*/*
+gaxios,6.7.1,7.0.0,major,2025-06-10,read,request,0: header accept-encoding,"deflate, gzip","br, deflate, gzip"
+gaxios,5.1.3,6.0.4,major,2023-08-03,write,request,0: header accept,application/json,*/*
+gaxios,6.7.1,7.0.0,major,2025-06-10,write,request,0: header accept-encoding,"deflate, gzip","br, deflate, gzip"
+@google-cloud/bigquery,5.8.0,5.9.3,minor,2021-12-13,read,failure,reset: attempts,"3 attempts, 6.55 s, FetchError: request to http://127.0.0.1:34167/bigquery/v2/pr","4 attempts, 14.86 s, FetchError: request to http://127.0.0.1:39623/bigquery/v2/pr"
+@google-cloud/bigquery,5.8.0,5.9.3,minor,2021-12-13,read,failure,stall: attempts,"3 attempts, 186.84 s, FetchError: network timeout at: http://127.0.0.1:42785/bigqu","4 attempts, 254.95 s, FetchError: network timeout at: http://127.0.0.1:34775/bigqu"
+@google-cloud/bigquery,7.9.4,8.0.0,major,2025-04-29,read,request,0: header accept-encoding,"deflate, gzip","br, deflate, gzip"
+@google-cloud/bigquery,7.9.4,8.0.0,major,2025-04-29,read,failure,stall: attempts,"4 attempts, 256.64 s, FetchError: network timeout at: http://127.0.0.1:35077/bigqu","1 attempts, >=660 s, censored"
+@google-cloud/bigquery,5.8.0,5.9.3,minor,2021-12-13,write,failure,reset: attempts,"3 attempts, 7.2 s, FetchError: request to http://127.0.0.1:46541/bigquery/v2/pr","4 attempts, 16.05 s, FetchError: request to http://127.0.0.1:37579/bigquery/v2/pr"
+@google-cloud/bigquery,5.8.0,5.9.3,minor,2021-12-13,write,failure,stall: attempts,"3 attempts, 187.64 s, FetchError: network timeout at: http://127.0.0.1:42133/bigqu","4 attempts, 256.1 s, FetchError: network timeout at: http://127.0.0.1:33109/bigqu"
+@google-cloud/bigquery,7.9.4,8.0.0,major,2025-04-29,write,request,0: header accept-encoding,"deflate, gzip","br, deflate, gzip"
+@google-cloud/bigquery,7.9.4,8.0.0,major,2025-04-29,write,failure,stall: attempts,"4 attempts, 255.92 s, FetchError: network timeout at: http://127.0.0.1:44751/bigqu","1 attempts, >=660 s, censored"
+@google-cloud/storage,6.12.0,7.0.1,major,2023-08-07,read,failure,stall: attempts,"4 attempts, 255.12 s, FetchError: network timeout at: http://127.0.0.1:33593/stora","1 attempts, >=660 s, censored"
+@google-cloud/storage,7.22.0,8.0.1,major,2026-08-18,read,request,0: header accept-encoding,"deflate, gzip","br, deflate, gzip"
+@google-cloud/storage,8.0.1,8.1.0,minor,2026-09-08,read,request,0: header x-goog-gcs-idempotency-token,None,UUID
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,read,request,0: header accept,*/*,application/json
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,read,request,0: header authorization,None,Bearer x
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,read,failure,503: attempts,"4 attempts, 15.01 s, ApiError: injected","122605 attempts, >=660 s, censored"
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,read,failure,429_ra: attempts,"4 attempts, 15.58 s, ApiError: injected","121343 attempts, >=660 s, censored"
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,read,failure,reset: attempts,"4 attempts, 16.18 s, FetchError: request to http://127.0.0.1:35483/storage/v1/b/b","112003 attempts, >=660 s, censored"
+@google-cloud/storage,6.12.0,7.0.1,major,2023-08-07,write,failure,stall: attempts,"4 attempts, 256.21 s, FetchError: network timeout at: http://127.0.0.1:33025/stora","1 attempts, >=660 s, censored"
+@google-cloud/storage,7.22.0,8.0.1,major,2026-08-18,write,request,0: header accept-encoding,"deflate, gzip","br, deflate, gzip"
+@google-cloud/storage,8.0.1,8.1.0,minor,2026-09-08,write,request,0: header x-goog-gcs-idempotency-token,None,UUID
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,write,request,0: header accept,*/*,application/json
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,write,request,0: header authorization,None,Bearer x
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,write,failure,503: attempts,"4 attempts, 14.56 s, ApiError: injected","119892 attempts, >=660 s, censored"
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,write,failure,429_ra: attempts,"4 attempts, 15.45 s, ApiError: injected","139971 attempts, >=660 s, censored"
+@google-cloud/storage,8.4.0,9.0.0,major,2026-11-12,write,failure,reset: attempts,"4 attempts, 15.74 s, FetchError: request to http://127.0.0.1:36835/storage/v1/b?p","135188 attempts, >=660 s, censored"
+@google/genai,2.28.0,2.29.1,minor,2026-10-13,read,failure,stall: limit appeared or disappeared,"1 attempts, 300.7 s, TypeError: fetch failed","1 attempts, >=660 s, censored"
+@google/genai,2.32.0,3.0.0,major,2026-11-06,read,request,0: path,/v1beta/models,/v1/models
+@google/genai,2.28.0,2.29.1,minor,2026-10-13,write,failure,stall: limit appeared or disappeared,"1 attempts, 300.71 s, TypeError: fetch failed","1 attempts, >=660 s, censored"
+@google/genai,2.32.0,3.0.0,major,2026-11-06,write,request,0: path,/v1beta/models/m:generateContent,/v1/models/m:generateContent
+got,14.5.0,14.6.6,minor,2025-12-30,read,request,0: header accept-encoding,"br, deflate, gzip","br, deflate, gzip, zstd"
+got,14.5.0,14.6.6,minor,2025-12-30,write,request,0: header accept-encoding,"br, deflate, gzip","br, deflate, gzip, zstd"
+graphql-request,2.0.0,3.0.0,major,2020-08-05,read,request,0: header sec-fetch-mode,cors,None
+graphql-request,2.0.0,3.0.0,major,2020-08-05,read,failure,stall: limit appeared or disappeared,"1 attempts, 300.71 s, TypeError: fetch failed","1 attempts, >=660 s, censored"
+graphql-request,6.1.0,7.0.1,major,2024-05-11,read,request,0: header accept,*/*,"application/graphql-response+json, application/json"
+graphql-request,6.1.0,7.0.1,major,2024-05-11,read,request,0: header sec-fetch-mode,None,cors
+graphql-request,6.1.0,7.0.1,major,2024-05-11,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.68 s, TypeError: fetch failed"
+graphql-request,2.0.0,3.0.0,major,2020-08-05,write,request,0: header sec-fetch-mode,cors,None
+graphql-request,2.0.0,3.0.0,major,2020-08-05,write,failure,stall: limit appeared or disappeared,"1 attempts, 300.7 s, TypeError: fetch failed","1 attempts, >=660 s, censored"
+graphql-request,6.1.0,7.0.1,major,2024-05-11,write,request,0: header accept,*/*,"application/graphql-response+json, application/json"
+graphql-request,6.1.0,7.0.1,major,2024-05-11,write,request,0: header sec-fetch-mode,None,cors
+graphql-request,6.1.0,7.0.1,major,2024-05-11,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.71 s, TypeError: fetch failed"
+groq-sdk,0.26.0,0.27.0,minor,2025-07-11,read,request,0: header content-type,application/json,None
+groq-sdk,0.37.0,1.0.0,major,2026-03-11,read,request,0: header sec-fetch-mode,None,cors
+groq-sdk,0.37.0,1.0.0,major,2026-03-11,write,request,0: body bytes,"{
+  ""model"": ""m"",
+  ""messages"": [
+    {
+      ""role"": ""user"",
+      ""content"": ""a""
+    }
+  ]
+}","{""model"":""m"",""messages"":[{""role"":""user"",""content"":""a""}]}"
+groq-sdk,0.37.0,1.0.0,major,2026-03-11,write,request,0: header sec-fetch-mode,None,cors
+@hubspot/api-client,5.0.0,6.0.1,major,2022-05-12,read,request,0: header accept,application/json,"application/json, */*;q=0.8"
+@hubspot/api-client,5.0.0,6.0.1,major,2022-05-12,read,request,0: header accept-encoding,None,"deflate, gzip"
+@hubspot/api-client,13.5.0,14.0.1,major,2026-07-01,read,request,0: header sec-fetch-mode,None,cors
+@hubspot/api-client,13.5.0,14.0.1,major,2026-07-01,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.69 s, TypeError: fetch failed"
+@hubspot/api-client,5.0.0,6.0.1,major,2022-05-12,write,request,0: header accept,application/json,"application/json, */*;q=0.8"
+@hubspot/api-client,5.0.0,6.0.1,major,2022-05-12,write,request,0: header accept-encoding,None,"deflate, gzip"
+@hubspot/api-client,8.9.0,9.0.1,major,2023-07-26,write,request,0: body bytes,"{""properties"":{}}","{""properties"":{},""associations"":[]}"
+@hubspot/api-client,8.9.0,9.0.1,major,2023-07-26,write,request,0: body meaning $.associations,None,[]
+@hubspot/api-client,10.1.0,11.0.0,major,2024-02-13,write,request,0: body bytes,"{""properties"":{},""associations"":[]}","{""associations"":[],""properties"":{}}"
+@hubspot/api-client,13.5.0,14.0.1,major,2026-07-01,write,request,0: header sec-fetch-mode,None,cors
+@hubspot/api-client,13.5.0,14.0.1,major,2026-07-01,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.67 s, TypeError: fetch failed"
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,0: body bytes,,3
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,0: body meaning,,None
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,0: body meaning $,None,3
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,0: method,INFO,HELLO
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,1: body bytes,a,
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,1: body meaning,a,
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,1: method,GET,INFO
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,2: body bytes,None,a
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,2: body meaning,None,a
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,2: method,None,GET
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,2: path,None,
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,2: query bytes,None,
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,request,number of requests,2,3
+ioredis,5.11.1,6.0.0,major,2026-07-31,read,failure,reset: attempts,"12666 attempts, >=660 s, censored","4313 attempts, >=660 s, censored"
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,1: body bytes,,MAINT_NOTIFICATIONS ON moving-endpoint-type internal-ip
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,1: body meaning,,MAINT_NOTIFICATIONS ON moving-endpoint-type internal-ip
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,1: method,INFO,CLIENT
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,2: body bytes,a,
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,2: body meaning,a,
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,2: method,GET,INFO
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,3: body bytes,None,a
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,3: body meaning,None,a
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,3: method,None,GET
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,3: path,None,
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,3: query bytes,None,
+ioredis,6.0.0,6.1.1,minor,2026-12-02,read,request,number of requests,3,4
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,0: body bytes,,3
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,0: body meaning,,None
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,0: body meaning $,None,3
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,0: method,INFO,HELLO
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,1: body bytes,a,
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,1: body meaning,a,
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,1: method,INCR,INFO
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,2: body bytes,None,a
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,2: body meaning,None,a
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,2: method,None,INCR
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,2: path,None,
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,2: query bytes,None,
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,request,number of requests,2,3
+ioredis,5.11.1,6.0.0,major,2026-07-31,write,failure,reset: attempts,"12672 attempts, >=660 s, censored","4342 attempts, >=660 s, censored"
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,1: body bytes,,MAINT_NOTIFICATIONS ON moving-endpoint-type internal-ip
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,1: body meaning,,MAINT_NOTIFICATIONS ON moving-endpoint-type internal-ip
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,1: method,INFO,CLIENT
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,2: body bytes,a,
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,2: body meaning,a,
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,2: method,INCR,INFO
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,3: body bytes,None,a
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,3: body meaning,None,a
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,3: method,None,INCR
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,3: path,None,
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,3: query bytes,None,
+ioredis,6.0.0,6.1.1,minor,2026-12-02,write,request,number of requests,3,4
+jsforce,1.11.1,3.1.0,major,2024-04-09,read,request,0: header accept,None,*/*
+jsforce,1.11.1,3.1.0,major,2024-04-09,read,request,0: header accept-encoding,None,"deflate, gzip"
+jsforce,1.11.1,3.1.0,major,2024-04-09,read,request,0: path,/services/data/v42.0/query,/services/data/v50.0/query
+jsforce,1.11.1,3.1.0,major,2024-04-09,read,failure,reset: attempts,"1 attempts, 0.0 s, Error: read ECONNRESET","6 attempts, 0.01 s, FetchError: request to http://127.0.0.1:34971/services/data/"
+jsforce,1.11.1,3.1.0,major,2024-04-09,read,failure,once_reset: outcome,"1 attempts, 0.0 s, Error: read ECONNRESET","2 attempts, 0.01 s, ok"
+jsforce,3.1.0,3.2.4,minor,2024-07-17,read,failure,503: attempts,"1 attempts, 0.0 s, HttpApiError: {""error"":{""message"":""injected"",""type"":""injecte","6 attempts, 15.52 s, Error: Request failed"
+jsforce,3.1.0,3.2.4,minor,2024-07-17,read,failure,429_ra: attempts,"1 attempts, 0.0 s, HttpApiError: {""error"":{""message"":""injected"",""type"":""injecte","6 attempts, 15.52 s, Error: Request failed"
+jsforce,3.8.2,3.9.5,minor,2025-07-28,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 60.0 s, AbortError: The user aborted a request."
+jsforce,3.9.5,3.10.29,minor,2026-10-08,read,request,0: header sec-fetch-mode,None,cors
+jsforce,3.9.5,3.10.29,minor,2026-10-08,read,failure,stall: waiting limit,"1 attempts, 60.0 s, AbortError: The user aborted a request.","1 attempts, 300.7 s, TypeError: fetch failed"
+jsforce,1.11.1,3.1.0,major,2024-04-09,write,request,0: header accept,None,*/*
+jsforce,1.11.1,3.1.0,major,2024-04-09,write,request,0: header accept-encoding,None,"deflate, gzip"
+jsforce,1.11.1,3.1.0,major,2024-04-09,write,request,0: path,/services/data/v42.0/sobjects/A,/services/data/v50.0/sobjects/A
+jsforce,3.8.2,3.9.5,minor,2025-07-28,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 59.99 s, AbortError: The user aborted a request."
+jsforce,3.9.5,3.10.29,minor,2026-10-08,write,request,0: header sec-fetch-mode,None,cors
+jsforce,3.9.5,3.10.29,minor,2026-10-08,write,failure,stall: waiting limit,"1 attempts, 59.99 s, AbortError: The user aborted a request.","1 attempts, 300.65 s, TypeError: fetch failed"
+@kubernetes/client-node,0.22.3,1.1.3,major,2025-12-14,read,request,0: header accept,application/json,"application/json, */*;q=0.8"
+@kubernetes/client-node,0.22.3,1.1.3,major,2025-12-14,read,request,0: header accept-encoding,None,"deflate, gzip"
+@kubernetes/client-node,0.22.3,1.3.0,major,2025-05-28,read,request,0: header accept,application/json,"application/json, */*;q=0.8"
+@kubernetes/client-node,0.22.3,1.3.0,major,2025-05-28,read,request,0: header accept-encoding,None,"deflate, gzip"
+@kubernetes/client-node,1.4.0,2.0.3,major,2026-12-15,read,request,0: header sec-fetch-mode,None,cors
+@kubernetes/client-node,1.4.0,2.0.3,major,2026-12-15,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.67 s, TypeError: fetch failed"
+@kubernetes/client-node,0.22.3,1.1.3,major,2025-12-14,write,request,0: header accept,application/json,"application/json, */*;q=0.8"
+@kubernetes/client-node,0.22.3,1.1.3,major,2025-12-14,write,request,0: header accept-encoding,None,"deflate, gzip"
+@kubernetes/client-node,0.22.3,1.3.0,major,2025-05-28,write,request,0: header accept,application/json,"application/json, */*;q=0.8"
+@kubernetes/client-node,0.22.3,1.3.0,major,2025-05-28,write,request,0: header accept-encoding,None,"deflate, gzip"
+@kubernetes/client-node,1.4.0,2.0.3,major,2026-12-15,write,request,0: header sec-fetch-mode,None,cors
+@kubernetes/client-node,1.4.0,2.0.3,major,2026-12-15,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.65 s, TypeError: fetch failed"
+ky,1.1.3,1.2.4,minor,2024-04-22,read,failure,503: attempts,"2 attempts, 0.31 s, HTTPError: Request failed with status code 503 Service Unava","3 attempts, 0.91 s, HTTPError: Request failed with status code 503 Service Unava"
+ky,1.1.3,1.2.4,minor,2024-04-22,read,failure,429_ra: attempts,"2 attempts, 2.01 s, HTTPError: Request failed with status code 429 Too Many Requ","3 attempts, 4.01 s, HTTPError: Request failed with status code 429 Too Many Requ"
+ky,1.1.3,1.2.4,minor,2024-04-22,read,failure,reset: attempts,"2 attempts, 0.3 s, TypeError: fetch failed","3 attempts, 0.91 s, TypeError: fetch failed"
+langfuse,3.17.0,3.18.0,minor,2024-08-08,write,request,0: body bytes,"{""batch"":[{""id"":""UUID"",""type"":""trace-create"",""timestamp"":""TIME"",""body"":{""id"":""UUID"",""name"":""a""}}],""metadata"":{""batch_size"":1,""sdk_integration"":""DEFAULT"",""sdk_version"":""VERSION"",""sdk_variant"":""langfuse"",""public_key"":""x"",""sdk_name"":""langfuse-js""}}","{""batch"":[{""id"":""UUID"",""type"":""trace-create"",""timestamp"":""TIME"",""body"":{""id"":""UUID"",""timestamp"":""TIME"",""name"":""a""}}],""metadata"":{""batch_size"":1,""sdk_integration"":""DEFAULT"",""sdk_version"":""VERSION"",""sdk_variant"":""langfuse"",""public_key"":""x"",""sdk_name"":""langfuse-js""}}"
+langfuse,3.17.0,3.18.0,minor,2024-08-08,write,request,0: body meaning $.batch[0].body.timestamp,None,"""TIME"""
+langfuse,3.36.0,3.37.6,minor,2025-06-26,write,failure,stall: waiting limit,"4 attempts, 48.98 s, ok","4 attempts, 28.98 s, ok"
+langsmith,0.1.68,0.2.15,minor,2025-01-08,read,failure,stall: waiting limit,"1 attempts, 114.32 s, DOMException: The operation was aborted due to timeout","1 attempts, 202.17 s, DOMException: The operation was aborted due to timeout"
+langsmith,0.2.15,0.3.87,minor,2025-12-12,read,failure,503: attempts,"1 attempts, 0.0 s, Error: Failed to Failed to fetch /datasets. Received status ","5 attempts, 25.88 s, Error: Failed to fetch /datasets. Received status [503]: Ser"
+langsmith,0.2.15,0.3.87,minor,2025-12-12,read,failure,429_ra: attempts,"1 attempts, 0.0 s, Error: Failed to Failed to fetch /datasets. Received status ","5 attempts, 22.94 s, Error: Failed to fetch /datasets. Received status [429]: Too"
+langsmith,0.2.15,0.3.87,minor,2025-12-12,read,failure,reset: attempts,"1 attempts, 0.0 s, TypeError: fetch failed","5 attempts, 23.85 s, TypeError: fetch failed"
+langsmith,0.2.15,0.3.87,minor,2025-12-12,read,failure,stall: waiting limit,"1 attempts, 202.17 s, DOMException: The operation was aborted due to timeout","1 attempts, 89.98 s, DOMException: The operation was aborted due to timeout"
+langsmith,0.2.15,0.3.87,minor,2025-12-12,read,failure,once_reset: outcome,"1 attempts, 0.0 s, TypeError: fetch failed","2 attempts, 1.91 s, ok"
+langsmith,0.1.68,0.2.15,minor,2025-01-08,write,failure,stall: waiting limit,"1 attempts, 107.1 s, DOMException: The operation was aborted due to timeout","1 attempts, 182.13 s, DOMException: The operation was aborted due to timeout"
+langsmith,0.2.15,0.3.87,minor,2025-12-12,write,failure,503: attempts,"1 attempts, 0.01 s, Error: Failed to create dataset. Received status [503]: Serv","5 attempts, 22.49 s, Error: Failed to create dataset. Received status [503]: Serv"
+langsmith,0.2.15,0.3.87,minor,2025-12-12,write,failure,429_ra: attempts,"1 attempts, 0.01 s, Error: Failed to create dataset. Received status [429]: Too ","5 attempts, 22.07 s, Error: Failed to create dataset. Received status [429]: Too "
+langsmith,0.2.15,0.3.87,minor,2025-12-12,write,failure,reset: attempts,"1 attempts, 0.0 s, TypeError: fetch failed","5 attempts, 24.08 s, TypeError: fetch failed"
+langsmith,0.2.15,0.3.87,minor,2025-12-12,write,failure,stall: waiting limit,"1 attempts, 182.13 s, DOMException: The operation was aborted due to timeout","1 attempts, 89.98 s, DOMException: The operation was aborted due to timeout"
+langsmith,0.2.15,0.3.87,minor,2025-12-12,write,failure,once_reset: outcome,"1 attempts, 0.0 s, TypeError: fetch failed","2 attempts, 1.36 s, ok"
+langsmith,0.4.12,0.5.26,minor,2026-04-29,write,request,0: body bytes,"{""name"":""a""}","{""name"":""a"",""extra"":{""source"":""sdk""}}"
+langsmith,0.4.12,0.5.26,minor,2026-04-29,write,request,0: body meaning $.extra.source,None,"""sdk"""
+@libsql/client,0.2.2,0.3.6,minor,2023-10-20,read,request,0: body bytes,"{""baton"":null,""requests"":[{""type"":""execute"",""stmt"":{""sql"":""SELECT 1"",""args"":[],""named_args"":[],""want_rows"":true}},{""type"":""close""}]}","{""requests"":[{""type"":""execute"",""stmt"":{""sql"":""SELECT 1"",""args"":[],""named_args"":[],""want_rows"":true}},{""type"":""close""}]}"
+@libsql/client,0.2.2,0.3.6,minor,2023-10-20,read,request,0: body meaning $.baton,null,None
+@libsql/client,0.2.2,0.3.6,minor,2023-10-20,read,request,0: header content-type,text/plain;charset=UTF-8,application/json
+@libsql/client,0.5.6,0.6.2,minor,2024-06-01,read,request,0: header sec-fetch-mode,None,cors
+@libsql/client,0.5.6,0.6.2,minor,2024-06-01,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.72 s, TypeError: fetch failed"
+@libsql/client,0.12.0,0.13.0,minor,2024-09-19,read,request,0: header sec-fetch-mode,cors,None
+@libsql/client,0.12.0,0.13.0,minor,2024-09-19,read,failure,stall: limit appeared or disappeared,"1 attempts, 300.7 s, TypeError: fetch failed","1 attempts, >=660 s, censored"
+@libsql/client,0.13.0,0.14.0,minor,2024-09-20,read,request,0: header sec-fetch-mode,None,cors
+@libsql/client,0.13.0,0.14.0,minor,2024-09-20,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.71 s, TypeError: fetch failed"
+@libsql/client,0.2.2,0.3.6,minor,2023-10-20,write,request,0: body bytes,"{""baton"":null,""requests"":[{""type"":""execute"",""stmt"":{""sql"":""INSERT INTO a VALUES (1)"",""args"":[],""named_args"":[],""want_rows"":true}},{""type"":""close""}]}","{""requests"":[{""type"":""execute"",""stmt"":{""sql"":""INSERT INTO a VALUES (1)"",""args"":[],""named_args"":[],""want_rows"":true}},{""type"":""close""}]}"
+@libsql/client,0.2.2,0.3.6,minor,2023-10-20,write,request,0: body meaning $.baton,null,None
+@libsql/client,0.2.2,0.3.6,minor,2023-10-20,write,request,0: header content-type,text/plain;charset=UTF-8,application/json
+@libsql/client,0.5.6,0.6.2,minor,2024-06-01,write,request,0: header sec-fetch-mode,None,cors
+@libsql/client,0.5.6,0.6.2,minor,2024-06-01,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.72 s, TypeError: fetch failed"
+@libsql/client,0.12.0,0.13.0,minor,2024-09-19,write,request,0: header sec-fetch-mode,cors,None
+@libsql/client,0.12.0,0.13.0,minor,2024-09-19,write,failure,stall: limit appeared or disappeared,"1 attempts, 300.73 s, TypeError: fetch failed","1 attempts, >=660 s, censored"
+@libsql/client,0.13.0,0.14.0,minor,2024-09-20,write,request,0: header sec-fetch-mode,None,cors
+@libsql/client,0.13.0,0.14.0,minor,2024-09-20,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.74 s, TypeError: fetch failed"
+livekit-server-sdk,0.4.10,0.5.10,minor,2022-03-29,read,request,0: body bytes,{},"{""names"":[]}"
+livekit-server-sdk,0.4.10,0.5.10,minor,2022-03-29,read,request,0: body meaning $,{},None
+livekit-server-sdk,0.4.10,0.5.10,minor,2022-03-29,read,request,0: body meaning $.names,None,[]
+livekit-server-sdk,0.4.10,0.5.10,minor,2022-03-29,read,request,0: header content-type,application/json;charset=utf-8,application/json
+livekit-server-sdk,1.1.4,1.2.7,minor,2023-10-20,read,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,read,request,0: body bytes,"{""names"":[]}",{}
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,read,request,0: body meaning $,None,{}
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,read,request,0: body meaning $.names,[],None
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,read,request,0: header accept,"application/json, text/plain, */*",*/*
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,read,request,0: header accept-encoding,"br, compress, deflate, gzip","deflate, gzip"
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,read,request,0: header authorization,Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2aWRlbyI6eyJyb29tTGlzdCI6dHJ1ZX0sImlhdCI6MTc5ODQxMzU1OCwibmJmIjoxNzk4NDEzNTU4LCJleHAiOjE3OTg0MTQxNTgsImlzcyI6ImtleSJ9.iA4bNWdVEPZH4U96IbE3zffPzzRIUc2YBMZscD4pwwo,Bearer eyJhbGciOiJIUzI1NiJ9.eyJ2aWRlbyI6eyJyb29tTGlzdCI6dHJ1ZX0sImlzcyI6ImtleSIsImV4cCI6MTc5ODQxNDE1OSwibmJmIjowfQ.uCctRaqKJ4f6kGMARlTMCaStcZcd5FsqWNIQvngheKY
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,read,request,0: header content-type,application/json,application/json;charset=UTF-8
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,read,request,0: header sec-fetch-mode,None,cors
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.7 s, TypeError: fetch failed"
+livekit-server-sdk,2.0.4,2.1.2,minor,2024-03-21,read,request,0: header authorization,Bearer eyJhbGciOiJIUzI1NiJ9.eyJ2aWRlbyI6eyJyb29tTGlzdCI6dHJ1ZX0sImlzcyI6ImtleSIsImV4cCI6MTc5ODQxNDE1OSwibmJmIjowfQ.uCctRaqKJ4f6kGMARlTMCaStcZcd5FsqWNIQvngheKY,Bearer eyJhbGciOiJIUzI1NiJ9.eyJ2aWRlbyI6eyJyb29tTGlzdCI6dHJ1ZX0sImlzcyI6ImtleSIsImV4cCI6MTc5ODQxNDE1OCwibmJmIjowfQ.PebzwnCbpSuCGJL7moynGtkOMX1MDiQVer2JKLmOms4
+livekit-server-sdk,2.10.2,2.11.0,minor,2025-04-01,read,request,0: header authorization,Bearer eyJhbGciOiJIUzI1NiJ9.eyJ2aWRlbyI6eyJyb29tTGlzdCI6dHJ1ZX0sImlzcyI6ImtleSIsImV4cCI6MTc5ODQxMDAwOCwibmJmIjowfQ.MlEbEObe5-ndYdxRDK6_7i8zkFP8XnEQd_fhptNPF00,Bearer eyJhbGciOiJIUzI1NiJ9.eyJ2aWRlbyI6eyJyb29tTGlzdCI6dHJ1ZX0sImlzcyI6ImtleSIsImV4cCI6MTc5ODQxMjU5NywibmJmIjowfQ.DRxdxpBiCM5XS0o6HdvRHMm3MeF-vvNa0QFz5GL_RoA
+livekit-server-sdk,2.12.0,2.13.3,minor,2025-08-28,read,failure,stall: waiting limit,"1 attempts, 300.69 s, TypeError: fetch failed","1 attempts, 59.92 s, DOMException: The operation was aborted due to timeout"
+livekit-server-sdk,2.16.0,2.17.0,minor,2026-07-08,read,failure,stall: waiting limit,"1 attempts, 59.98 s, DOMException: The operation was aborted due to timeout","1 attempts, 9.96 s, DOMException: The operation was aborted due to timeout"
+livekit-server-sdk,0.4.10,0.5.10,minor,2022-03-29,write,request,0: body bytes,"{""name"":""a"",""emptyTimeout"":0,""maxParticipants"":0,""nodeId"":""""}","{""name"":""a"",""emptyTimeout"":0,""maxParticipants"":0,""nodeId"":"""",""metadata"":""""}"
+livekit-server-sdk,0.4.10,0.5.10,minor,2022-03-29,write,request,0: body meaning $.metadata,None,""""""
+livekit-server-sdk,0.4.10,0.5.10,minor,2022-03-29,write,request,0: header content-type,application/json;charset=utf-8,application/json
+livekit-server-sdk,1.1.4,1.2.7,minor,2023-10-20,write,request,0: body bytes,"{""name"":""a"",""emptyTimeout"":0,""maxParticipants"":0,""nodeId"":"""",""metadata"":""""}","{""name"":""a"",""emptyTimeout"":0,""maxParticipants"":0,""nodeId"":"""",""metadata"":"""",""minPlayoutDelay"":0,""maxPlayoutDelay"":0,""syncStreams"":false}"
+livekit-server-sdk,1.1.4,1.2.7,minor,2023-10-20,write,request,0: body meaning $.maxPlayoutDelay,None,0
+livekit-server-sdk,1.1.4,1.2.7,minor,2023-10-20,write,request,0: body meaning $.minPlayoutDelay,None,0
+livekit-server-sdk,1.1.4,1.2.7,minor,2023-10-20,write,request,0: body meaning $.syncStreams,None,false
+livekit-server-sdk,1.1.4,1.2.7,minor,2023-10-20,write,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: body bytes,"{""name"":""a"",""emptyTimeout"":0,""maxParticipants"":0,""nodeId"":"""",""metadata"":"""",""minPlayoutDelay"":0,""maxPlayoutDelay"":0,""syncStreams"":false}","{""name"":""a""}"
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: body meaning $.emptyTimeout,0,None
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: body meaning $.maxParticipants,0,None
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: body meaning $.maxPlayoutDelay,0,None
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: body meaning $.metadata,"""""",None
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: body meaning $.minPlayoutDelay,0,None
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: body meaning $.nodeId,"""""",None
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: body meaning $.syncStreams,false,None
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: header accept,"application/json, text/plain, */*",*/*
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: header accept-encoding,"br, compress, deflate, gzip","deflate, gzip"
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: header content-type,application/json,application/json;charset=UTF-8
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,request,0: header sec-fetch-mode,None,cors
+livekit-server-sdk,1.2.7,2.0.4,major,2024-02-25,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.71 s, TypeError: fetch failed"
+livekit-server-sdk,2.12.0,2.13.3,minor,2025-08-28,write,failure,stall: waiting limit,"1 attempts, 300.7 s, TypeError: fetch failed","1 attempts, 59.96 s, DOMException: The operation was aborted due to timeout"
+livekit-server-sdk,2.16.0,2.17.0,minor,2026-07-08,write,failure,stall: waiting limit,"1 attempts, 59.93 s, DOMException: The operation was aborted due to timeout","1 attempts, 9.98 s, DOMException: The operation was aborted due to timeout"
+mailgun.js,3.7.3,4.0.1,major,2021-11-25,read,request,0: path,/v2/domains,/v3/domains
+mailgun.js,6.0.1,7.0.4,major,2022-07-07,read,request,0: header accept,*/*,"application/json, text/plain, */*"
+mailgun.js,6.0.1,7.0.4,major,2022-07-07,read,request,0: header accept-encoding,"deflate, gzip",None
+mailgun.js,6.0.1,7.0.4,major,2022-07-07,read,request,0: header sec-fetch-mode,cors,None
+mailgun.js,6.0.1,7.0.4,major,2022-07-07,read,failure,reset: attempts,"2 attempts, 0.31 s, Error: Error","1 attempts, 0.0 s, Error: ECONNRESET"
+mailgun.js,6.0.1,7.0.4,major,2022-07-07,read,failure,stall: limit appeared or disappeared,"1 attempts, 9.99 s, Error: Error","1 attempts, >=660 s, censored"
+mailgun.js,6.0.1,7.0.4,major,2022-07-07,read,failure,once_reset: outcome,"2 attempts, 0.31 s, ok","1 attempts, 0.01 s, Error: ECONNRESET"
+mailgun.js,8.0.6,8.1.0,minor,2023-02-23,read,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+mailgun.js,10.4.0,11.0.0,major,2025-01-09,read,request,0: path,/v3/domains,/v4/domains
+mailgun.js,11.1.0,12.0.3,major,2025-06-20,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 60.0 s, Error: ECONNABORTED"
+mailgun.js,12.0.3,12.1.1,minor,2025-10-10,read,request,0: header content-type,None,application/x-www-form-urlencoded
+mailgun.js,12.0.3,12.1.1,minor,2025-10-10,read,failure,stall: limit appeared or disappeared,"1 attempts, 60.0 s, Error: ECONNABORTED","1 attempts, >=660 s, censored"
+mailgun.js,6.0.1,8.1.0,major,2023-02-23,write,request,0: header accept,*/*,"application/json, text/plain, */*"
+mailgun.js,6.0.1,8.1.0,major,2023-02-23,write,request,0: header accept-encoding,"deflate, gzip","br, compress, deflate, gzip"
+mailgun.js,6.0.1,8.1.0,major,2023-02-23,write,request,0: header sec-fetch-mode,cors,None
+mailgun.js,6.0.1,8.1.0,major,2023-02-23,write,failure,stall: limit appeared or disappeared,"1 attempts, 9.99 s, TimeoutError: Request timed out","1 attempts, >=660 s, censored"
+mailgun.js,11.1.0,12.0.3,major,2025-06-20,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 60.0 s, Error: ECONNABORTED"
+mailgun.js,12.0.3,12.1.1,minor,2025-10-10,write,failure,stall: limit appeared or disappeared,"1 attempts, 60.0 s, Error: ECONNABORTED","1 attempts, >=660 s, censored"
+@microsoft/microsoft-graph-client,2.2.1,3.0.7,major,2023-09-19,read,request,0: header authorization,Bearer x,None
+@microsoft/microsoft-graph-client,2.2.1,3.0.7,major,2023-09-19,write,request,0: header authorization,Bearer x,None
+minio,7.1.4,8.0.7,major,2026-02-27,read,failure,503: attempts,"1 attempts, 0.0 s, S3Error: 503","2 attempts, 0.39 s, Error: Request failed after 1 retries: Error: Retryable HTTP"
+minio,7.1.4,8.0.7,major,2026-02-27,read,failure,429_ra: attempts,"1 attempts, 0.0 s, S3Error: 429","2 attempts, 0.32 s, Error: Request failed after 1 retries: Error: Retryable HTTP"
+minio,7.1.4,8.0.7,major,2026-02-27,write,failure,503: attempts,"1 attempts, 0.0 s, S3Error: ","2 attempts, 0.42 s, Error: Request failed after 1 retries: Error: Retryable HTTP"
+minio,7.1.4,8.0.7,major,2026-02-27,write,failure,429_ra: attempts,"1 attempts, 0.0 s, S3Error: ","2 attempts, 0.28 s, Error: Request failed after 1 retries: Error: Retryable HTTP"
+@mistralai/mistralai,0.1.3,0.2.0,minor,2024-05-08,read,failure,stall: attempts,"4 attempts, >=660 s, censored","1 attempts, 134.98 s, DOMException: The operation was aborted due to timeout"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,read,request,0: header content-type,application/json,None
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,read,request,0: header cookie,None,
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,read,failure,503: attempts,"5 attempts, 31.02 s, Error: Max retries reached","1 attempts, 0.01 s, SDKError: API error occurred: Status 503. Body: {""error"":{""m"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,read,failure,429_ra: attempts,"5 attempts, 31.02 s, Error: Max retries reached","1 attempts, 0.01 s, SDKError: API error occurred: Status 429. Body: {""error"":{""m"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,read,failure,reset: attempts,"5 attempts, 15.01 s, TypeError: fetch failed","1 attempts, 0.0 s, ConnectionError: Unable to make request: TypeError: fetch fa"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,read,failure,stall: waiting limit,"1 attempts, 134.98 s, DOMException: The operation was aborted due to timeout","1 attempts, 300.7 s, ConnectionError: Unable to make request: TypeError: fetch fa"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,read,failure,once_reset: outcome,"2 attempts, 1.01 s, ok","1 attempts, 0.0 s, ConnectionError: Unable to make request: TypeError: fetch fa"
+@mistralai/mistralai,0.1.3,0.2.0,minor,2024-05-08,write,failure,stall: attempts,"4 attempts, >=660 s, censored","1 attempts, 134.98 s, DOMException: The operation was aborted due to timeout"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,write,request,0: body bytes,"{""model"":""m"",""messages"":[{""role"":""user"",""content"":""a""}],""stream"":false}","{""model"":""m"",""stream"":false,""messages"":[{""content"":""a"",""role"":""user""}]}"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,write,request,0: header cookie,None,
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,write,failure,503: attempts,"5 attempts, 31.02 s, Error: Max retries reached","1 attempts, 0.0 s, SDKError: API error occurred: Status 503. Body: {""error"":{""m"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,write,failure,429_ra: attempts,"5 attempts, 31.03 s, Error: Max retries reached","1 attempts, 0.0 s, SDKError: API error occurred: Status 429. Body: {""error"":{""m"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,write,failure,reset: attempts,"5 attempts, 15.02 s, TypeError: fetch failed","1 attempts, 0.0 s, ConnectionError: Unable to make request: TypeError: fetch fa"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,write,failure,stall: waiting limit,"1 attempts, 134.98 s, DOMException: The operation was aborted due to timeout","1 attempts, 300.7 s, ConnectionError: Unable to make request: TypeError: fetch fa"
+@mistralai/mistralai,0.5.0,1.10.0,major,2025-09-02,write,failure,once_reset: outcome,"2 attempts, 1.01 s, ok","1 attempts, 0.0 s, ConnectionError: Unable to make request: TypeError: fetch fa"
+@mistralai/mistralai,1.13.0,1.14.1,minor,2026-02-25,write,request,0: body bytes,"{""model"":""m"",""stream"":false,""messages"":[{""content"":""a"",""role"":""user""}]}","{""model"":""m"",""stream"":false,""messages"":[{""role"":""user"",""content"":""a""}]}"
+mixpanel,0.15.0,0.16.0,minor,2022-06-02,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjE2LjAifX0%3D
+mixpanel,0.16.0,0.17.0,minor,2022-08-11,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjE2LjAifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjE3LjAifX0%3D
+mixpanel,0.17.0,0.18.1,minor,2025-03-12,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjE3LjAifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjE4LjEifX0%3D
+mixpanel,0.18.1,0.19.1,minor,2025-11-14,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjE4LjEifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjE5LjEifX0%3D
+mixpanel,0.19.1,0.20.0,minor,2026-01-13,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjE5LjEifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjIwLjAifX0%3D
+mixpanel,0.20.0,0.21.0,minor,2026-04-10,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjIwLjAifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjIxLjAifX0%3D
+mixpanel,0.21.0,0.22.0,minor,2026-05-04,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjIxLjAifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjIyLjAifX0%3D
+mixpanel,0.22.0,0.23.0,minor,2026-07-29,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjIyLjAifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjIzLjAifX0%3D
+mixpanel,0.23.0,0.24.0,minor,2026-09-02,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjIzLjAifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjI0LjAifX0%3D
+mixpanel,0.24.0,0.25.0,minor,2026-11-23,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjI0LjAifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjI1LjAifX0%3D
+mixpanel,0.25.0,0.26.0,minor,2026-12-03,write,request,0: query bytes,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjI1LjAifX0%3D,ip=0&verbose=0&data=eyJldmVudCI6ImEiLCJwcm9wZXJ0aWVzIjp7ImRpc3RpbmN0X2lkIjoiYiIsInRva2VuIjoieCIsIm1wX2xpYiI6Im5vZGUiLCIkbGliX3ZlcnNpb24iOiIwLjI2LjAifX0%3D
+@neondatabase/serverless,0.5.7,0.6.1,minor,2023-12-19,read,request,0: header cache-control,no-cache,None
+@neondatabase/serverless,0.5.7,0.6.1,minor,2023-12-19,read,request,0: header pragma,no-cache,None
+@neondatabase/serverless,0.5.7,0.6.1,minor,2023-12-19,write,request,0: header cache-control,no-cache,None
+@neondatabase/serverless,0.5.7,0.6.1,minor,2023-12-19,write,request,0: header pragma,no-cache,None
+@netlify/blobs,6.5.0,7.0.1,major,2024-03-08,read,request,0: path,/x/s/k,/x/site:s/k
+@netlify/blobs,6.5.0,7.0.1,major,2024-03-08,write,request,0: path,/x/s/k,/x/site:s/k
+notifications-node-client,4.9.0,5.0.2,major,2020-11-30,read,request,0: header accept,application/json,"application/json, text/plain, */*"
+notifications-node-client,6.0.0,7.0.6,major,2023-11-13,read,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+notifications-node-client,8.4.0,8.5.0,minor,2026-09-08,read,request,0: header authorization,Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJpYXQiOjE3OTg0MTM5MTB9.zAXK4w7Rsutlqjh_fPr5WmM3yLN8shJLx0s7a7p8FxA,Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJpYXQiOjE3OTg0MTM5MDl9.VRnN26219EmEfrNv3UcYTnwXCX_vEG7F4Di6_nUR2XI
+notifications-node-client,4.9.0,5.0.2,major,2020-11-30,write,request,0: header accept,application/json,"application/json, text/plain, */*"
+notifications-node-client,4.9.0,5.0.2,major,2020-11-30,write,request,0: header content-type,application/json,application/json;charset=utf-8
+notifications-node-client,5.0.2,5.1.2,minor,2022-09-29,write,request,0: header content-type,application/json;charset=utf-8,application/json
+notifications-node-client,6.0.0,7.0.6,major,2023-11-13,write,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+@notionhq/client,2.3.0,3.0.1,major,2025-05-07,read,request,0: header sec-fetch-mode,None,cors
+@notionhq/client,4.0.2,5.0.0,major,2025-09-03,read,request,0: header notion-version,2022-06-28,2025-09-03
+@notionhq/client,2.3.0,3.0.1,major,2025-05-07,write,request,0: header sec-fetch-mode,None,cors
+@notionhq/client,4.0.2,5.0.0,major,2025-09-03,write,request,0: header notion-version,2022-06-28,2025-09-03
+@octokit/rest,18.12.0,19.0.13,major,2023-06-16,read,request,0: header sec-fetch-mode,None,cors
+@octokit/rest,18.12.0,19.0.13,major,2023-06-16,read,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.69 s, RequestError: fetch failed"
+@octokit/rest,18.12.0,19.0.13,major,2023-06-16,write,request,0: header sec-fetch-mode,None,cors
+@octokit/rest,18.12.0,19.0.13,major,2023-06-16,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.69 s, RequestError: fetch failed"
+ofetch,1.0.1,1.1.1,minor,2023-06-20,read,failure,once_reset: outcome,"2 attempts, 0.01 s, TypeError: Body is unusable: Body has already been read","2 attempts, 0.01 s, ok"
+openapi-fetch,0.11.3,0.12.5,minor,2024-10-25,read,request,0: header content-type,application/json,None
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,read,request,0: header accept,"application/json, text/plain, */*",application/json
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,read,failure,503: attempts,"1 attempts, 0.0 s, FgaApiInternalError: Request failed with status code 503","4 attempts, 2.58 s, FgaApiInternalError: Request failed with status code 503"
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,read,failure,429_ra: attempts,"1 attempts, 0.0 s, FgaApiRateLimitExceededError: FGA API Rate Limit Error for g","4 attempts, 6.01 s, FgaApiRateLimitExceededError: FGA API Rate Limit Error for g"
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,read,failure,reset: attempts,"1 attempts, 0.01 s, FgaApiError: FGA Error: read ECONNRESET","4 attempts, 2.06 s, FgaError: FGA Error: read ECONNRESET"
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,read,failure,stall: attempts,"1 attempts, 10.0 s, FgaApiError: FGA Error: timeout of 10000ms exceeded","4 attempts, 41.98 s, FgaError: FGA Error: timeout of 10000ms exceeded"
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,read,failure,once_reset: outcome,"1 attempts, 0.0 s, FgaApiError: FGA Error: read ECONNRESET","2 attempts, 0.39 s, ok"
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,write,request,0: header accept,"application/json, text/plain, */*",application/json
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,write,failure,503: attempts,"1 attempts, 0.01 s, FgaApiInternalError: Request failed with status code 503","4 attempts, 1.88 s, FgaApiInternalError: Request failed with status code 503"
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,write,failure,429_ra: attempts,"1 attempts, 0.01 s, FgaApiRateLimitExceededError: FGA API Rate Limit Error for p","4 attempts, 6.02 s, FgaApiRateLimitExceededError: FGA API Rate Limit Error for p"
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,write,failure,reset: attempts,"1 attempts, 0.0 s, FgaApiError: FGA Error: read ECONNRESET","4 attempts, 2.25 s, FgaError: FGA Error: read ECONNRESET"
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,write,failure,stall: attempts,"1 attempts, 10.0 s, FgaApiError: FGA Error: timeout of 10000ms exceeded","4 attempts, 42.24 s, FgaError: FGA Error: timeout of 10000ms exceeded"
+@openfga/sdk,0.8.1,0.9.8,minor,2026-11-12,write,failure,once_reset: outcome,"1 attempts, 0.0 s, FgaApiError: FGA Error: read ECONNRESET","2 attempts, 0.34 s, ok"
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,read,failure,503: attempts,"1 attempts, 0.01 s, OpenRouterDefaultError: API error occurred: Status 503. Body","26 attempts, >=660 s, censored"
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,read,failure,reset: attempts,"1 attempts, 0.01 s, ConnectionError: Unable to make request: TypeError: fetch fa","26 attempts, >=660 s, censored"
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,read,failure,stall: attempts,"1 attempts, 300.7 s, ConnectionError: Unable to make request: TypeError: fetch fa","3 attempts, >=660 s, censored"
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,read,failure,once_reset: outcome,"1 attempts, 0.0 s, ConnectionError: Unable to make request: TypeError: fetch fa","2 attempts, 0.03 s, ok"
+@openrouter/sdk,0.8.0,0.9.11,minor,2026-02-23,write,request,0: body bytes,"{""messages"":[{""role"":""user"",""content"":""a""}],""model"":""m"",""stream"":false}","{""messages"":[{""role"":""user"",""content"":""a""}],""model"":""m"",""stream"":false,""temperature"":1,""top_p"":1}"
+@openrouter/sdk,0.8.0,0.9.11,minor,2026-02-23,write,request,0: body meaning $.temperature,None,1
+@openrouter/sdk,0.8.0,0.9.11,minor,2026-02-23,write,request,0: body meaning $.top_p,None,1
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,write,request,0: body bytes,"{""messages"":[{""role"":""user"",""content"":""a""}],""model"":""m"",""stream"":false,""temperature"":1,""top_p"":1}","{""messages"":[{""content"":""a"",""role"":""user""}],""model"":""m"",""stream"":false}"
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,write,request,0: body meaning $.temperature,1,None
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,write,request,0: body meaning $.top_p,1,None
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,write,failure,503: attempts,"1 attempts, 0.02 s, ResponseValidationError: Response validation failed","26 attempts, >=660 s, censored"
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,write,failure,reset: attempts,"1 attempts, 0.0 s, ConnectionError: Unable to make request: TypeError: fetch fa","26 attempts, >=660 s, censored"
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,write,failure,stall: attempts,"1 attempts, 300.64 s, ConnectionError: Unable to make request: TypeError: fetch fa","3 attempts, >=660 s, censored"
+@openrouter/sdk,0.11.2,0.12.79,minor,2026-05-29,write,failure,once_reset: outcome,"1 attempts, 0.0 s, ConnectionError: Unable to make request: TypeError: fetch fa","2 attempts, 0.19 s, ok"
+@opentelemetry/exporter-metrics-otlp-http,0.46.0,0.47.0,minor,2024-01-15,write,failure,503: attempts,"3 attempts, 9.99 s, OTLPExporterError: Request Timeout","4 attempts, 9.98 s, OTLPExporterError: Request Timeout"
+@opentelemetry/exporter-metrics-otlp-http,0.47.0,0.48.0,minor,2024-01-26,write,failure,503: attempts,"4 attempts, 9.98 s, OTLPExporterError: Request Timeout","3 attempts, 10.0 s, OTLPExporterError: Request Timeout"
+@opentelemetry/exporter-metrics-otlp-http,0.50.0,0.51.1,minor,2024-05-07,write,failure,503: attempts,"3 attempts, 9.99 s, OTLPExporterError: Request Timeout","4 attempts, 9.99 s, OTLPExporterError: Request Timeout"
+@opentelemetry/exporter-metrics-otlp-http,0.51.1,0.52.1,minor,2024-06-20,write,failure,503: attempts,"4 attempts, 9.99 s, OTLPExporterError: Request Timeout","3 attempts, 9.99 s, OTLPExporterError: Request Timeout"
+@opentelemetry/exporter-metrics-otlp-http,0.52.1,0.53.0,minor,2024-08-28,write,request,0: header transfer-encoding,None,chunked
+@opentelemetry/exporter-metrics-otlp-http,0.52.1,0.53.0,minor,2024-08-28,write,failure,503: attempts,"3 attempts, 9.99 s, OTLPExporterError: Request Timeout","5 attempts, 8.13 s, OTLPExporterError: Export failed with retryable status"
+@opentelemetry/exporter-metrics-otlp-http,0.208.0,0.209.0,minor,2026-01-08,write,failure,reset: attempts,"1 attempts, 0.01 s, Error: read ECONNRESET","5 attempts, 7.97 s, Error: read ECONNRESET"
+@opentelemetry/exporter-metrics-otlp-http,0.208.0,0.209.0,minor,2026-01-08,write,failure,once_reset: outcome,"1 attempts, 0.0 s, Error: read ECONNRESET","2 attempts, 1.09 s, ok"
+@opentelemetry/exporter-metrics-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body bytes,"{""resourceMetrics"":[{""resource"":{""attributes"":[],""droppedAttributesCount"":0},""scopeMetrics"":[]}]}","{""resourceMetrics"":[{""resource"":{""attributes"":[]},""scopeMetrics"":[]}]}"
+@opentelemetry/exporter-metrics-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body meaning $.resourceMetrics[0].resource.droppedAttributesCount,0,None
+@opentelemetry/exporter-trace-otlp-http,0.50.0,0.51.1,minor,2024-05-07,write,failure,503: attempts,"3 attempts, 9.99 s, OTLPExporterError: Request Timeout","4 attempts, 10.0 s, OTLPExporterError: Request Timeout"
+@opentelemetry/exporter-trace-otlp-http,0.52.1,0.53.0,minor,2024-08-28,write,request,0: header transfer-encoding,None,chunked
+@opentelemetry/exporter-trace-otlp-http,0.52.1,0.53.0,minor,2024-08-28,write,failure,503: attempts,"4 attempts, 10.0 s, OTLPExporterError: Request Timeout","5 attempts, 8.13 s, OTLPExporterError: Export failed with retryable status"
+@opentelemetry/exporter-trace-otlp-http,0.205.0,0.206.0,minor,2025-10-06,write,request,0: body meaning $.resourceSpans[0].scopeSpans[0].spans[0].flags,None,257
+@opentelemetry/exporter-trace-otlp-http,0.208.0,0.209.0,minor,2026-01-08,write,failure,reset: attempts,"1 attempts, 0.0 s, Error: read ECONNRESET","5 attempts, 8.62 s, Error: read ECONNRESET"
+@opentelemetry/exporter-trace-otlp-http,0.208.0,0.209.0,minor,2026-01-08,write,failure,once_reset: outcome,"1 attempts, 0.0 s, Error: read ECONNRESET","2 attempts, 1.12 s, ok"
+@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body meaning $.resourceSpans[0].resource.droppedAttributesCount,0,None
+@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body meaning $.resourceSpans[0].scopeSpans[0].spans[0].droppedAttributesCount,0,None
+@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body meaning $.resourceSpans[0].scopeSpans[0].spans[0].droppedEventsCount,0,None
+@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body meaning $.resourceSpans[0].scopeSpans[0].spans[0].droppedLinksCount,0,None
+@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body meaning $.resourceSpans[0].scopeSpans[0].spans[0].events,[],None
+@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body meaning $.resourceSpans[0].scopeSpans[0].spans[0].links,[],None
+@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body meaning $.resourceSpans[0].scopeSpans[0].spans[0].status,None,{}
+@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,minor,2026-12-02,write,request,0: body meaning $.resourceSpans[0].scopeSpans[0].spans[0].status.code,0,None
+@pinecone-database/pinecone,2.2.2,3.0.3,major,2024-09-11,read,request,0: header x-pinecone-api-version,None,2024-07
+@pinecone-database/pinecone,3.0.3,4.0.0,major,2024-10-23,read,request,0: header x-pinecone-api-version,2024-07,2024-10
+@pinecone-database/pinecone,4.1.0,5.0.2,major,2025-02-20,read,request,0: header x-pinecone-api-version,2024-10,2025-01
+@pinecone-database/pinecone,5.1.2,6.0.1,major,2025-05-20,read,request,0: header x-pinecone-api-version,2025-01,2025-04
+@pinecone-database/pinecone,6.1.4,7.0.0,major,2026-01-31,read,request,0: header x-pinecone-api-version,2025-04,2025-10
+@pinecone-database/pinecone,6.1.4,7.0.0,major,2026-01-31,read,failure,503: attempts,"1 attempts, 0.01 s, PineconeUnavailableError: The Pinecone service (http://127.0","4 attempts, 1.5 s, PineconeMaxRetriesExceededError: You have exceeded the max c"
+@pinecone-database/pinecone,7.2.0,8.0.0,major,2026-06-16,read,request,0: header x-pinecone-api-version,2025-10,2026-04
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,read,request,0: header x-pinecone-api-version,2026-04,2026-07
+@pinecone-database/pinecone,9.0.0,9.1.0,minor,2026-10-20,read,failure,stall: attempts,"1 attempts, 300.68 s, PineconeConnectionError: Request failed to reach Pinecone. T","3 attempts, >=660 s, censored"
+@pinecone-database/pinecone,9.2.0,10.0.0,major,2026-12-11,read,request,0: header x-pinecone-api-version,2026-07,2026-10
+@pinecone-database/pinecone,2.2.2,3.0.3,major,2024-09-11,write,request,0: header x-pinecone-api-version,None,2024-07
+@pinecone-database/pinecone,3.0.3,4.0.0,major,2024-10-23,write,request,0: header x-pinecone-api-version,2024-07,2024-10
+@pinecone-database/pinecone,4.1.0,5.0.2,major,2025-02-20,write,request,0: header x-pinecone-api-version,2024-10,2025-01
+@pinecone-database/pinecone,5.1.2,6.0.1,major,2025-05-20,write,request,0: header x-pinecone-api-version,2025-01,2025-04
+@pinecone-database/pinecone,6.1.4,7.0.0,major,2026-01-31,write,request,0: header x-pinecone-api-version,2025-04,2025-10
+@pinecone-database/pinecone,6.1.4,7.0.0,major,2026-01-31,write,failure,503: attempts,"1 attempts, 0.01 s, PineconeUnavailableError: The Pinecone service (http://127.0","4 attempts, 1.46 s, PineconeMaxRetriesExceededError: You have exceeded the max c"
+@pinecone-database/pinecone,7.2.0,8.0.0,major,2026-06-16,write,request,0: header x-pinecone-api-version,2025-10,2026-04
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body bytes,"{""name"":""a"",""dimension"":2,""metric"":""cosine"",""spec"":{""serverless"":{""cloud"":""aws"",""region"":""us-east-1""}}}","{""name"":""a"",""deployment"":{""deployment_type"":""managed"",""cloud"":""aws"",""region"":""us-east-1""},""schema"":{""fields"":{""_values"":{""type"":""dense_vector"",""dimension"":2,""metric"":""cosine""}}}}"
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.deployment.cloud,None,"""aws"""
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.deployment.deployment_type,None,"""managed"""
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.deployment.region,None,"""us-east-1"""
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.dimension,2,None
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.metric,"""cosine""",None
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.schema.fields._values.dimension,None,2
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.schema.fields._values.metric,None,"""cosine"""
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.schema.fields._values.type,None,"""dense_vector"""
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.spec.serverless.cloud,"""aws""",None
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: body meaning $.spec.serverless.region,"""us-east-1""",None
+@pinecone-database/pinecone,8.2.0,9.0.0,major,2026-09-09,write,request,0: header x-pinecone-api-version,2026-04,2026-07
+@pinecone-database/pinecone,9.0.0,9.1.0,minor,2026-10-20,write,failure,stall: attempts,"1 attempts, 300.7 s, PineconeConnectionError: Request failed to reach Pinecone. T","3 attempts, >=660 s, censored"
+@pinecone-database/pinecone,9.2.0,10.0.0,major,2026-12-11,write,request,0: header x-pinecone-api-version,2026-07,2026-10
+posthog-node,5.51.8,5.52.6,minor,2026-09-23,read,request,0: body bytes,"{""token"":""x"",""distinct_id"":""a"",""groups"":{},""person_properties"":{},""group_properties"":{},""geoip_disable"":true}","{""token"":""x"",""distinct_id"":""a"",""groups"":{},""person_properties"":{},""group_properties"":{},""geoip_disable"":true,""evaluation_runtime"":""server""}"
+posthog-node,5.51.8,5.52.6,minor,2026-09-23,read,request,0: body meaning $.evaluation_runtime,None,"""server"""
+posthog-node,5.72.0,5.73.1,minor,2026-11-14,read,request,0: query bytes,v=2,v=4
+posthog-node,5.72.0,5.73.1,minor,2026-11-14,read,request,0: query meaning v,2,4
+posthog-node,5.74.0,6.0.6,major,2026-11-23,write,request,0: body bytes,"{""api_key"":""x"",""batch"":[{""event"":""b"",""properties"":{""$lib"":""posthog-node"",""$lib_version"":""VERSION"",""$is_server"":true,""$geoip_disable"":true},""timestamp"":""TIME"",""uuid"":""UUID"",""distinct_id"":""a""}],""sent_at"":""TIME""}","{""created_at"":""TIME"",""batch"":[{""event"":""b"",""uuid"":""UUID"",""distinct_id"":""a"",""timestamp"":""TIME"",""options"":{},""properties"":{""$is_server"":true,""$geoip_disable"":true,""$lib"":""posthog-node"",""$lib_version"":""VERSION""}}]}"
+posthog-node,5.74.0,6.0.6,major,2026-11-23,write,request,0: body meaning $.api_key,"""x""",None
+posthog-node,5.74.0,6.0.6,major,2026-11-23,write,request,0: body meaning $.batch[0].options,None,{}
+posthog-node,5.74.0,6.0.6,major,2026-11-23,write,request,0: body meaning $.created_at,None,"""TIME"""
+posthog-node,5.74.0,6.0.6,major,2026-11-23,write,request,0: body meaning $.sent_at,"""TIME""",None
+posthog-node,5.74.0,6.0.6,major,2026-11-23,write,request,0: header authorization,None,Bearer x
+posthog-node,5.74.0,6.0.6,major,2026-11-23,write,request,0: path,/batch/,/i/v1/analytics/events
+posthog-node,5.74.0,6.0.6,major,2026-11-23,write,failure,reset: attempts,"4 attempts, 9.02 s, ok","8 attempts, 1.6 s, ok"
+posthog-node,5.74.0,6.0.6,major,2026-11-23,write,failure,stall: waiting limit,"3 attempts, 29.98 s, ok","3 attempts, 29.98 s, ok"
+postmark,2.3.5,2.5.6,minor,2020-09-23,read,request,0: body bytes,null,
+postmark,2.3.5,2.5.6,minor,2020-09-23,read,request,0: body meaning,None,
+postmark,2.3.5,2.5.6,minor,2020-09-23,read,request,0: body meaning $,null,None
+postmark,2.3.5,2.5.6,minor,2020-09-23,read,request,0: header accept-encoding,"deflate, gzip",None
+postmark,2.3.5,2.5.6,minor,2020-09-23,read,request,0: header content-type,application/json,None
+postmark,2.3.5,2.5.6,minor,2020-09-23,read,failure,stall: waiting limit,"1 attempts, 30.0 s, PostmarkError: ESOCKETTIMEDOUT","1 attempts, 60.0 s, PostmarkError: timeout of 60000ms exceeded"
+postmark,2.6.1,2.7.9,minor,2021-12-21,read,failure,stall: waiting limit,"1 attempts, 60.0 s, PostmarkError: timeout of 60000ms exceeded","1 attempts, 180.0 s, PostmarkError: timeout of 180000ms exceeded"
+postmark,3.0.20,3.1.2,minor,2023-11-02,read,request,0: body bytes,,null
+postmark,3.0.20,3.1.2,minor,2023-11-02,read,request,0: body meaning,,None
+postmark,3.0.20,3.1.2,minor,2023-11-02,read,request,0: body meaning $,None,null
+postmark,3.0.20,3.1.2,minor,2023-11-02,read,request,0: header content-type,None,application/json
+postmark,3.11.0,4.0.7,major,2026-02-18,read,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+postmark,4.0.7,5.0.0,major,2026-07-08,read,request,0: body bytes,null,
+postmark,4.0.7,5.0.0,major,2026-07-08,read,request,0: body meaning,None,
+postmark,4.0.7,5.0.0,major,2026-07-08,read,request,0: body meaning $,null,None
+postmark,4.0.7,5.0.0,major,2026-07-08,read,request,0: header accept-encoding,"br, compress, deflate, gzip","deflate, gzip"
+postmark,4.0.7,5.0.0,major,2026-07-08,read,request,0: header sec-fetch-mode,None,cors
+postmark,2.3.5,2.5.6,minor,2020-09-23,write,request,0: header accept-encoding,"deflate, gzip",None
+postmark,2.3.5,2.5.6,minor,2020-09-23,write,request,0: header content-type,application/json,application/json;charset=utf-8
+postmark,2.3.5,2.5.6,minor,2020-09-23,write,failure,stall: waiting limit,"1 attempts, 30.0 s, PostmarkError: ESOCKETTIMEDOUT","1 attempts, 60.0 s, PostmarkError: timeout of 60000ms exceeded"
+postmark,2.6.1,2.7.9,minor,2021-12-21,write,request,0: header content-type,application/json;charset=utf-8,application/json
+postmark,2.6.1,2.7.9,minor,2021-12-21,write,failure,stall: waiting limit,"1 attempts, 60.0 s, PostmarkError: timeout of 60000ms exceeded","1 attempts, 180.0 s, PostmarkError: timeout of 180000ms exceeded"
+postmark,3.11.0,4.0.7,major,2026-02-18,write,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+postmark,4.0.7,5.0.0,major,2026-07-08,write,request,0: header accept-encoding,"br, compress, deflate, gzip","deflate, gzip"
+postmark,4.0.7,5.0.0,major,2026-07-08,write,request,0: header sec-fetch-mode,None,cors
+redis,3.1.2,4.0.6,major,2022-03-31,read,request,0: body bytes,,a
+redis,3.1.2,4.0.6,major,2022-03-31,read,request,0: body meaning,,a
+redis,3.1.2,4.0.6,major,2022-03-31,read,request,0: method,INFO,GET
+redis,3.1.2,4.0.6,major,2022-03-31,read,request,1: body bytes,a,None
+redis,3.1.2,4.0.6,major,2022-03-31,read,request,1: body meaning,a,None
+redis,3.1.2,4.0.6,major,2022-03-31,read,request,1: method,GET,None
+redis,3.1.2,4.0.6,major,2022-03-31,read,request,1: path,,None
+redis,3.1.2,4.0.6,major,2022-03-31,read,request,1: query bytes,,None
+redis,3.1.2,4.0.6,major,2022-03-31,read,request,number of requests,2,1
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,0: body bytes,a,3
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,0: body meaning,a,None
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,0: body meaning $,None,3
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,0: method,GET,HELLO
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,1: body bytes,None,MAINT_NOTIFICATIONS ON moving-endpoint-type external-ip
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,1: body meaning,None,MAINT_NOTIFICATIONS ON moving-endpoint-type external-ip
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,1: method,None,CLIENT
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,1: path,None,
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,1: query bytes,None,
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,2: body bytes,None,a
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,2: body meaning,None,a
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,2: method,None,GET
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,2: path,None,
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,2: query bytes,None,
+redis,5.11.0,6.0.1,major,2026-06-24,read,request,number of requests,1,3
+redis,3.1.2,4.0.6,major,2022-03-31,write,request,0: body bytes,,a
+redis,3.1.2,4.0.6,major,2022-03-31,write,request,0: body meaning,,a
+redis,3.1.2,4.0.6,major,2022-03-31,write,request,0: method,INFO,INCR
+redis,3.1.2,4.0.6,major,2022-03-31,write,request,1: body bytes,a,None
+redis,3.1.2,4.0.6,major,2022-03-31,write,request,1: body meaning,a,None
+redis,3.1.2,4.0.6,major,2022-03-31,write,request,1: method,INCR,None
+redis,3.1.2,4.0.6,major,2022-03-31,write,request,1: path,,None
+redis,3.1.2,4.0.6,major,2022-03-31,write,request,1: query bytes,,None
+redis,3.1.2,4.0.6,major,2022-03-31,write,request,number of requests,2,1
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,0: body bytes,a,3
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,0: body meaning,a,None
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,0: body meaning $,None,3
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,0: method,INCR,HELLO
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,1: body bytes,None,MAINT_NOTIFICATIONS ON moving-endpoint-type external-ip
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,1: body meaning,None,MAINT_NOTIFICATIONS ON moving-endpoint-type external-ip
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,1: method,None,CLIENT
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,1: path,None,
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,1: query bytes,None,
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,2: body bytes,None,a
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,2: body meaning,None,a
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,2: method,None,INCR
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,2: path,None,
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,2: query bytes,None,
+redis,5.11.0,6.0.1,major,2026-06-24,write,request,number of requests,1,3
+@sanity/client,7.26.2,8.0.0,major,2026-08-12,read,request,0: header accept,application/json,*/*
+@sanity/client,7.26.2,8.0.0,major,2026-08-12,read,request,0: header accept-encoding,"br, deflate, gzip","deflate, gzip"
+@sanity/client,7.26.2,8.0.0,major,2026-08-12,read,request,0: header sec-fetch-mode,None,cors
+@sanity/client,7.26.2,8.0.0,major,2026-08-12,read,failure,stall: attempts,"3 attempts, >=660 s, censored","1 attempts, 299.99 s, DOMException: The operation was aborted due to timeout"
+@sanity/client,7.26.2,8.0.0,major,2026-08-12,write,request,0: header accept,application/json,*/*
+@sanity/client,7.26.2,8.0.0,major,2026-08-12,write,request,0: header accept-encoding,"br, deflate, gzip","deflate, gzip"
+@sanity/client,7.26.2,8.0.0,major,2026-08-12,write,request,0: header sec-fetch-mode,None,cors
+@segment/analytics-node,1.0.0,1.1.4,minor,2023-11-29,write,request,0: body bytes,"{""batch"":[{""timestamp"":""TIME"",""integrations"":{},""event"":""b"",""type"":""track"",""properties"":{},""context"":{""library"":{""name"":""@segment/analytics-node"",""version"":""VERSION""}},""userId"":""a"",""messageId"":""node-next-TIME-UUID"",""_metadata"":{""nodeVersion"":""v22.24.0"",""jsRuntime"":""node""}}]}","{""batch"":[{""timestamp"":""TIME"",""integrations"":{},""event"":""b"",""type"":""track"",""properties"":{},""context"":{""library"":{""name"":""@segment/analytics-node"",""version"":""VERSION""}},""userId"":""a"",""messageId"":""node-next-TIME-UUID"",""_metadata"":{""nodeVersion"":""v22.24.0"",""jsRuntime"":""node""}}],""sentAt"":""TIME""}"
+@segment/analytics-node,1.0.0,1.1.4,minor,2023-11-29,write,request,0: body meaning $.sentAt,None,"""TIME"""
+@segment/analytics-node,1.3.0,2.0.0,major,2024-01-29,write,request,0: body bytes,"{""batch"":[{""timestamp"":""TIME"",""integrations"":{},""event"":""b"",""type"":""track"",""properties"":{},""context"":{""library"":{""name"":""@segment/analytics-node"",""version"":""VERSION""}},""userId"":""a"",""messageId"":""node-next-TIME-UUID"",""_metadata"":{""nodeVersion"":""v22.24.0"",""jsRuntime"":""node""}}],""sentAt"":""TIME""}","{""batch"":[{""timestamp"":""TIME"",""integrations"":{},""event"":""b"",""type"":""track"",""properties"":{},""context"":{""library"":{""name"":""@segment/analytics-node"",""version"":""VERSION""}},""userId"":""a"",""messageId"":""node-next-TIME-UUID"",""_metadata"":{""nodeVersion"":""v22.24.0"",""jsRuntime"":""node""}}],""writeKey"":""x"",""sentAt"":"""
+@segment/analytics-node,1.3.0,2.0.0,major,2024-01-29,write,request,0: body meaning $.writeKey,None,"""x"""
+@segment/analytics-node,1.3.0,2.0.0,major,2024-01-29,write,request,0: header authorization,Basic eDo=,None
+@segment/analytics-node,3.0.0,3.1.0,minor,2026-04-29,write,request,0: header authorization,None,Basic eDo=
+@segment/analytics-node,3.0.0,3.1.0,minor,2026-04-29,write,failure,503: attempts,"4 attempts, 0.57 s, Error: {""code"":""delivery_failure"",""reason"":{},""ctx"":{""id"":""a","11 attempts, 335.89 s, Error: {""code"":""delivery_failure"",""reason"":{},""ctx"":{""id"":""5"
+@segment/analytics-node,3.0.0,3.1.0,minor,2026-04-29,write,failure,429_ra: attempts,"4 attempts, 0.61 s, Error: {""code"":""delivery_failure"",""reason"":{},""ctx"":{""id"":""1","31 attempts, 60.07 s, Error: {""code"":""delivery_failure"",""reason"":{},""ctx"":{""id"":""d"
+@segment/analytics-node,3.0.0,3.1.0,minor,2026-04-29,write,failure,reset: attempts,"4 attempts, 0.64 s, Error: {""code"":""delivery_failure"",""reason"":{},""ctx"":{""id"":""a","11 attempts, 346.55 s, Error: {""code"":""delivery_failure"",""reason"":{},""ctx"":{""id"":""b"
+@segment/analytics-node,3.0.0,3.1.0,minor,2026-04-29,write,failure,stall: attempts,"4 attempts, 40.43 s, Error: {""code"":""delivery_failure"",""reason"":{},""ctx"":{""id"":""6","11 attempts, 436.16 s, Error: {""code"":""delivery_failure"",""reason"":{},""ctx"":{""id"":""6"
+@sendgrid/mail,7.7.0,8.0.0,major,2023-12-05,write,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+@sentry/node,10.74.0,11.0.0,major,2026-09-23,write,request,0: body meaning $[2].exception.values[0].mechanism.handled,None,true
+@sentry/node,10.74.0,11.0.0,major,2026-09-23,write,request,0: body meaning $[2].exception.values[0].mechanism.synthetic,None,true
+@sentry/node,10.74.0,11.0.0,major,2026-09-23,write,request,0: body meaning $[2].exception.values[0].mechanism.type,None,"""generic"""
+@sentry/node,10.74.0,11.0.0,major,2026-09-23,write,request,0: body meaning $[2].exception.values[0].value,None,"""a"""
+@slack/web-api,6.8.1,6.9.1,minor,2023-10-30,read,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+@slack/web-api,7.19.0,8.0.0,major,2026-07-14,read,request,0: header accept,"application/json, text/plain, */*",application/json
+@slack/web-api,7.19.0,8.0.0,major,2026-07-14,read,request,0: header accept-encoding,"br, compress, deflate, gzip","deflate, gzip"
+@slack/web-api,7.19.0,8.0.0,major,2026-07-14,read,request,0: header sec-fetch-mode,None,cors
+@slack/web-api,7.19.0,8.0.0,major,2026-07-14,read,failure,stall: attempts,"1 attempts, >=660 s, censored","3 attempts, >=660 s, censored"
+@slack/web-api,6.8.1,6.9.1,minor,2023-10-30,write,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+@slack/web-api,7.19.0,8.0.0,major,2026-07-14,write,request,0: header accept,"application/json, text/plain, */*",application/json
+@slack/web-api,7.19.0,8.0.0,major,2026-07-14,write,request,0: header accept-encoding,"br, compress, deflate, gzip","deflate, gzip"
+@slack/web-api,7.19.0,8.0.0,major,2026-07-14,write,request,0: header sec-fetch-mode,None,cors
+@slack/web-api,7.19.0,8.0.0,major,2026-07-14,write,failure,stall: attempts,"1 attempts, >=660 s, censored","3 attempts, >=660 s, censored"
+@slack/webhook,6.0.0,6.1.0,minor,2022-01-12,write,request,0: body bytes,"{""text"":""a""}","{""timeout"":0,""text"":""a""}"
+@slack/webhook,6.0.0,6.1.0,minor,2022-01-12,write,request,0: body meaning $.timeout,None,0
+@slack/webhook,6.0.0,6.1.0,minor,2022-01-12,write,request,0: header content-type,application/json;charset=utf-8,application/json
+@slack/webhook,6.1.0,7.0.9,major,2026-04-13,write,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+@slack/webhook,7.2.0,8.0.2,major,2026-08-27,write,request,0: body bytes,"{""timeout"":0,""text"":""a""}","{""text"":""a""}"
+@slack/webhook,7.2.0,8.0.2,major,2026-08-27,write,request,0: body meaning $.timeout,0,None
+@slack/webhook,7.2.0,8.0.2,major,2026-08-27,write,request,0: header accept,"application/json, text/plain, */*",*/*
+@slack/webhook,7.2.0,8.0.2,major,2026-08-27,write,request,0: header accept-encoding,"br, compress, deflate, gzip","deflate, gzip"
+@slack/webhook,7.2.0,8.0.2,major,2026-08-27,write,request,0: header sec-fetch-mode,None,cors
+@slack/webhook,7.2.0,8.0.2,major,2026-08-27,write,failure,stall: limit appeared or disappeared,"1 attempts, >=660 s, censored","1 attempts, 300.64 s, IncomingWebhookRequestError: A request error occurred: fetch"
+stripe,16.12.0,17.0.0,major,2024-10-01,read,request,0: header stripe-version,2024-06-20,2024-09-30.acacia
+stripe,16.12.0,17.0.0,major,2024-10-01,read,failure,503: attempts,"2 attempts, 0.5 s, StripeUnknownError: injected","3 attempts, 1.0 s, StripeUnknownError: injected"
+stripe,16.12.0,17.0.0,major,2024-10-01,read,failure,reset: attempts,"2 attempts, 0.5 s, StripeConnectionError: An error occurred with our connection","3 attempts, 1.0 s, StripeConnectionError: An error occurred with our connection"
+stripe,16.12.0,17.0.0,major,2024-10-01,read,failure,stall: attempts,"2 attempts, 160.5 s, StripeConnectionError: Request aborted due to timeout being ","3 attempts, 241.01 s, StripeConnectionError: Request aborted due to timeout being "
+stripe,17.2.1,17.3.1,minor,2024-11-01,read,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia
+stripe,17.3.1,17.4.0,minor,2024-11-20,read,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia
+stripe,17.4.0,17.5.0,minor,2024-12-18,read,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia
+stripe,17.5.0,17.6.0,minor,2025-01-27,read,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia
+stripe,17.6.0,17.7.0,minor,2025-02-24,read,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia
+stripe,17.7.0,18.0.0,major,2025-04-01,read,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil
+stripe,18.0.0,18.1.1,minor,2025-05-19,read,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil
+stripe,18.1.1,18.2.1,minor,2025-06-02,read,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil
+stripe,18.2.1,18.3.0,minor,2025-07-01,read,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil
+stripe,18.3.0,18.4.0,minor,2025-07-30,read,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil
+stripe,18.4.0,18.5.0,minor,2025-08-27,read,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil
+stripe,18.5.0,19.0.0,major,2025-09-30,read,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover
+stripe,19.1.0,19.2.1,minor,2025-11-04,read,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover
+stripe,19.3.1,20.0.0,major,2025-11-18,read,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover
+stripe,20.0.0,20.1.2,minor,2026-01-07,read,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover
+stripe,20.2.0,20.3.1,minor,2026-02-05,read,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover
+stripe,20.3.1,20.4.1,minor,2026-03-06,read,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover
+stripe,20.4.1,21.0.1,major,2026-03-26,read,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia
+stripe,22.0.2,22.1.1,minor,2026-05-06,read,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia
+stripe,22.1.1,22.2.3,minor,2026-06-22,read,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia
+stripe,22.2.3,22.3.2,minor,2026-07-16,read,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia
+stripe,22.3.2,22.4.0,minor,2026-07-29,read,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia
+stripe,22.5.0,22.6.2,minor,2026-09-09,read,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia
+stripe,22.6.2,23.0.1,major,2026-10-22,read,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive
+stripe,23.0.1,23.1.0,minor,2026-10-29,read,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive
+stripe,23.1.0,23.2.0,minor,2026-11-19,read,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive
+stripe,23.3.0,23.4.0,minor,2026-12-17,read,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive
+stripe,16.12.0,17.0.0,major,2024-10-01,write,request,0: header stripe-version,2024-06-20,2024-09-30.acacia
+stripe,16.12.0,17.0.0,major,2024-10-01,write,failure,503: attempts,"2 attempts, 0.5 s, StripeUnknownError: injected","3 attempts, 1.01 s, StripeUnknownError: injected"
+stripe,16.12.0,17.0.0,major,2024-10-01,write,failure,reset: attempts,"2 attempts, 0.5 s, StripeConnectionError: An error occurred with our connection","3 attempts, 1.0 s, StripeConnectionError: An error occurred with our connection"
+stripe,16.12.0,17.0.0,major,2024-10-01,write,failure,stall: attempts,"2 attempts, 160.5 s, StripeConnectionError: Request aborted due to timeout being ","3 attempts, 241.02 s, StripeConnectionError: Request aborted due to timeout being "
+stripe,17.2.1,17.3.1,minor,2024-11-01,write,request,0: header stripe-version,2024-09-30.acacia,2024-10-28.acacia
+stripe,17.3.1,17.4.0,minor,2024-11-20,write,request,0: header stripe-version,2024-10-28.acacia,2024-11-20.acacia
+stripe,17.4.0,17.5.0,minor,2024-12-18,write,request,0: header stripe-version,2024-11-20.acacia,2024-12-18.acacia
+stripe,17.5.0,17.6.0,minor,2025-01-27,write,request,0: header stripe-version,2024-12-18.acacia,2025-01-27.acacia
+stripe,17.6.0,17.7.0,minor,2025-02-24,write,request,0: header stripe-version,2025-01-27.acacia,2025-02-24.acacia
+stripe,17.7.0,18.0.0,major,2025-04-01,write,request,0: header stripe-version,2025-02-24.acacia,2025-03-31.basil
+stripe,18.0.0,18.1.1,minor,2025-05-19,write,request,0: header stripe-version,2025-03-31.basil,2025-04-30.basil
+stripe,18.1.1,18.2.1,minor,2025-06-02,write,request,0: header stripe-version,2025-04-30.basil,2025-05-28.basil
+stripe,18.2.1,18.3.0,minor,2025-07-01,write,request,0: header stripe-version,2025-05-28.basil,2025-06-30.basil
+stripe,18.3.0,18.4.0,minor,2025-07-30,write,request,0: header stripe-version,2025-06-30.basil,2025-07-30.basil
+stripe,18.4.0,18.5.0,minor,2025-08-27,write,request,0: header stripe-version,2025-07-30.basil,2025-08-27.basil
+stripe,18.5.0,19.0.0,major,2025-09-30,write,request,0: header stripe-version,2025-08-27.basil,2025-09-30.clover
+stripe,19.1.0,19.2.1,minor,2025-11-04,write,request,0: header stripe-version,2025-09-30.clover,2025-10-29.clover
+stripe,19.3.1,20.0.0,major,2025-11-18,write,request,0: header stripe-version,2025-10-29.clover,2025-11-17.clover
+stripe,20.0.0,20.1.2,minor,2026-01-07,write,request,0: header stripe-version,2025-11-17.clover,2025-12-15.clover
+stripe,20.2.0,20.3.1,minor,2026-02-05,write,request,0: header stripe-version,2025-12-15.clover,2026-01-28.clover
+stripe,20.3.1,20.4.1,minor,2026-03-06,write,request,0: header stripe-version,2026-01-28.clover,2026-02-25.clover
+stripe,20.4.1,21.0.1,major,2026-03-26,write,request,0: header stripe-version,2026-02-25.clover,2026-03-25.dahlia
+stripe,22.0.2,22.1.1,minor,2026-05-06,write,request,0: header stripe-version,2026-03-25.dahlia,2026-04-22.dahlia
+stripe,22.1.1,22.2.3,minor,2026-06-22,write,request,0: header stripe-version,2026-04-22.dahlia,2026-05-27.dahlia
+stripe,22.2.3,22.3.2,minor,2026-07-16,write,request,0: header stripe-version,2026-05-27.dahlia,2026-06-24.dahlia
+stripe,22.3.2,22.4.0,minor,2026-07-29,write,request,0: header stripe-version,2026-06-24.dahlia,2026-07-29.dahlia
+stripe,22.5.0,22.6.2,minor,2026-09-09,write,request,0: header stripe-version,2026-07-29.dahlia,2026-08-26.dahlia
+stripe,22.6.2,23.0.1,major,2026-10-22,write,request,0: header stripe-version,2026-08-26.dahlia,2026-09-30.endive
+stripe,23.0.1,23.1.0,minor,2026-10-29,write,request,0: header stripe-version,2026-09-30.endive,2026-10-28.endive
+stripe,23.1.0,23.2.0,minor,2026-11-19,write,request,0: header stripe-version,2026-10-28.endive,2026-11-18.endive
+stripe,23.3.0,23.4.0,minor,2026-12-17,write,request,0: header stripe-version,2026-11-18.endive,2026-12-16.endive
+@supabase/supabase-js,2.101.1,2.102.1,minor,2026-04-07,read,failure,503: attempts,"1 attempts, 0.0 s, Error: {""error"":{""message"":""injected"",""type"":""injected""}}","4 attempts, 7.02 s, Error: {""error"":{""message"":""injected"",""type"":""injected""}}"
+@supabase/supabase-js,2.101.1,2.102.1,minor,2026-04-07,read,failure,reset: attempts,"1 attempts, 0.0 s, Error: {""message"":""TypeError: fetch failed"",""details"":""TypeE","4 attempts, 7.01 s, Error: {""message"":""TypeError: fetch failed"",""details"":""TypeE"
+@supabase/supabase-js,2.101.1,2.102.1,minor,2026-04-07,read,failure,stall: attempts,"1 attempts, 300.71 s, Error: {""message"":""TypeError: fetch failed"",""details"":""TypeE","3 attempts, >=660 s, censored"
+@supabase/supabase-js,2.101.1,2.102.1,minor,2026-04-07,read,failure,once_reset: outcome,"1 attempts, 0.0 s, Error: {""message"":""TypeError: fetch failed"",""details"":""TypeE","2 attempts, 1.01 s, ok"
+svix,2.8.0,2.9.1,minor,2026-10-26,read,failure,stall: limit appeared or disappeared,"3 attempts, >=660 s, censored","3 attempts, 45.15 s, DOMException: The operation was aborted due to timeout"
+svix,2.8.0,2.9.1,minor,2026-10-26,write,failure,stall: limit appeared or disappeared,"3 attempts, >=660 s, censored","3 attempts, 45.14 s, DOMException: The operation was aborted due to timeout"
+teeny-request,9.0.0,10.0.0,major,2025-02-18,read,request,0: header accept-encoding,"deflate, gzip","br, deflate, gzip"
+teeny-request,9.0.0,10.0.0,major,2025-02-18,write,request,0: header accept-encoding,"deflate, gzip","br, deflate, gzip"
+@trpc/client,11.4.4,11.5.1,minor,2025-09-05,read,request,0: header content-type,application/json,None
+typesense,0.5.2,0.6.2,minor,2020-08-28,read,failure,stall: waiting limit,"2 attempts, 20.2 s, Error: timeout of 10000ms exceeded","2 attempts, 10.2 s, Error: timeout of 10000ms exceeded"
+typesense,0.7.1,0.8.0,minor,2020-10-25,read,request,0: body bytes,{},
+typesense,0.7.1,0.8.0,minor,2020-10-25,read,request,0: body meaning,None,
+typesense,0.7.1,0.8.0,minor,2020-10-25,read,request,0: body meaning $,{},None
+typesense,0.11.2,0.12.1,minor,2021-04-30,read,failure,stall: waiting limit,"2 attempts, 10.2 s, Error: timeout of 10000ms exceeded","2 attempts, 20.2 s, Error: timeout of 10000ms exceeded"
+typesense,1.3.0,1.4.6,minor,2023-01-26,read,failure,stall: waiting limit,"2 attempts, 20.2 s, Error: timeout of 10000ms exceeded","2 attempts, 10.2 s, Error: timeout of 5000ms exceeded"
+typesense,1.7.2,1.8.2,minor,2024-04-09,read,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+typesense,0.5.2,0.6.2,minor,2020-08-28,write,failure,stall: waiting limit,"2 attempts, 20.2 s, Error: timeout of 10000ms exceeded","2 attempts, 10.2 s, Error: timeout of 10000ms exceeded"
+typesense,0.11.2,0.12.1,minor,2021-04-30,write,failure,stall: waiting limit,"2 attempts, 10.2 s, Error: timeout of 10000ms exceeded","2 attempts, 20.2 s, Error: timeout of 10000ms exceeded"
+typesense,1.3.0,1.4.6,minor,2023-01-26,write,failure,stall: waiting limit,"2 attempts, 20.2 s, Error: timeout of 10000ms exceeded","2 attempts, 10.2 s, Error: timeout of 5000ms exceeded"
+typesense,1.7.2,1.8.2,minor,2024-04-09,write,request,0: header accept-encoding,None,"br, compress, deflate, gzip"
+@upstash/redis,1.5.0,1.6.1,minor,2022-06-01,read,failure,reset: attempts,"1 attempts, 0.0 s, TypeError: fetch failed","6 attempts, 11.72 s, TypeError: fetch failed"
+@upstash/redis,1.5.0,1.6.1,minor,2022-06-01,read,failure,stall: attempts,"1 attempts, 300.75 s, TypeError: fetch failed","3 attempts, >=660 s, censored"
+@upstash/redis,1.5.0,1.6.1,minor,2022-06-01,read,failure,once_reset: outcome,"1 attempts, 0.0 s, TypeError: fetch failed","2 attempts, 0.06 s, ok"
+@upstash/redis,1.13.1,1.14.0,minor,2022-10-10,read,request,0: header upstash-encoding,None,base64
+@upstash/redis,1.19.3,1.20.6,minor,2023-05-04,read,request,0: header cache-control,None,no-cache
+@upstash/redis,1.19.3,1.20.6,minor,2023-05-04,read,request,0: header pragma,None,no-cache
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,read,request,0: body bytes,"[""get"",""a""]","[[""get"",""a""]]"
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,read,request,0: body meaning $[0],"""get""",None
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,read,request,0: body meaning $[0][0],None,"""get"""
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,read,request,0: body meaning $[0][1],None,"""a"""
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,read,request,0: body meaning $[1],"""a""",None
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,read,request,0: path,/,/pipeline
+@upstash/redis,1.37.0,1.38.4,minor,2026-09-04,read,request,0: header upstash-sync-token,None,
+@upstash/redis,1.39.0,1.40.0,minor,2026-10-26,read,request,0: header upstash-encoding,base64,None
+@upstash/redis,1.5.0,1.6.1,minor,2022-06-01,write,failure,reset: attempts,"1 attempts, 0.0 s, TypeError: fetch failed","6 attempts, 11.72 s, TypeError: fetch failed"
+@upstash/redis,1.5.0,1.6.1,minor,2022-06-01,write,failure,stall: attempts,"1 attempts, 300.73 s, TypeError: fetch failed","3 attempts, >=660 s, censored"
+@upstash/redis,1.5.0,1.6.1,minor,2022-06-01,write,failure,once_reset: outcome,"1 attempts, 0.0 s, TypeError: fetch failed","2 attempts, 0.06 s, ok"
+@upstash/redis,1.13.1,1.14.0,minor,2022-10-10,write,request,0: header upstash-encoding,None,base64
+@upstash/redis,1.19.3,1.20.6,minor,2023-05-04,write,request,0: header cache-control,None,no-cache
+@upstash/redis,1.19.3,1.20.6,minor,2023-05-04,write,request,0: header pragma,None,no-cache
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,write,request,0: body bytes,"[""incr"",""a""]","[[""incr"",""a""]]"
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,write,request,0: body meaning $[0],"""incr""",None
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,write,request,0: body meaning $[0][0],None,"""incr"""
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,write,request,0: body meaning $[0][1],None,"""a"""
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,write,request,0: body meaning $[1],"""a""",None
+@upstash/redis,1.32.0,1.33.0,minor,2024-07-16,write,request,0: path,/,/pipeline
+@upstash/redis,1.37.0,1.38.4,minor,2026-09-04,write,request,0: header upstash-sync-token,None,
+@upstash/redis,1.39.0,1.40.0,minor,2026-10-26,write,request,0: header upstash-encoding,base64,None
+@urql/core,2.2.0,2.3.6,minor,2021-12-09,read,request,0: body bytes,"{""query"":""{\n  a\n}\n"",""variables"":{}}","{""query"":""{\n  a\n}"",""variables"":{}}"
+@urql/core,2.2.0,2.3.6,minor,2021-12-09,read,request,0: body meaning $.query,"""{\n  a\n}\n""","""{\n  a\n}"""
+@urql/core,2.4.4,2.5.0,minor,2022-05-24,read,request,0: header accept,*/*,"application/graphql+json, application/json"
+@urql/core,3.1.1,3.2.2,minor,2023-03-10,read,request,0: header accept,"application/graphql+json, application/json","multipart/mixed, application/graphql-response+json, application/graphql+json, application/json"
+@urql/core,3.2.2,4.0.11,major,2023-07-12,read,request,0: header accept,"multipart/mixed, application/graphql-response+json, application/graphql+json, application/json","application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed"
+@urql/core,2.2.0,2.3.6,minor,2021-12-09,write,request,0: body bytes,"{""query"":""mutation {\n  a\n}\n"",""variables"":{}}","{""query"":""mutation {\n  a\n}"",""variables"":{}}"
+@urql/core,2.2.0,2.3.6,minor,2021-12-09,write,request,0: body meaning $.query,"""mutation {\n  a\n}\n""","""mutation {\n  a\n}"""
+@urql/core,2.4.4,2.5.0,minor,2022-05-24,write,request,0: header accept,*/*,"application/graphql+json, application/json"
+@urql/core,3.1.1,3.2.2,minor,2023-03-10,write,request,0: header accept,"application/graphql+json, application/json","multipart/mixed, application/graphql-response+json, application/graphql+json, application/json"
+@urql/core,3.2.2,4.0.11,major,2023-07-12,write,request,0: header accept,"multipart/mixed, application/graphql-response+json, application/graphql+json, application/json","application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed"
+@vercel/blob,0.9.3,0.10.0,minor,2023-07-19,read,request,0: header x-api-version,None,2
+@vercel/blob,0.11.0,0.12.5,minor,2023-09-21,read,request,0: header x-api-version,2,4
+@vercel/blob,0.14.1,0.15.1,minor,2023-11-14,read,request,0: header x-api-version,4,5
+@vercel/blob,0.17.1,0.18.0,minor,2024-01-15,read,request,0: header x-api-version,5,6
+@vercel/blob,0.18.0,0.19.0,minor,2024-01-18,read,failure,reset: attempts,"1 attempts, 0.01 s, TypeError: fetch failed","9 attempts, >=660 s, censored"
+@vercel/blob,0.18.0,0.19.0,minor,2024-01-18,read,failure,stall: attempts,"1 attempts, 301.07 s, TypeError: fetch failed","3 attempts, >=660 s, censored"
+@vercel/blob,0.18.0,0.19.0,minor,2024-01-18,read,failure,once_reset: outcome,"1 attempts, 0.0 s, TypeError: fetch failed","2 attempts, 1.53 s, ok"
+@vercel/blob,0.19.0,0.20.0,minor,2024-01-30,read,request,0: header x-api-version,6,7
+@vercel/blob,0.21.0,0.22.3,minor,2024-04-08,read,failure,503: attempts,"1 attempts, 0.01 s, BlobUnknownError: Vercel Blob: Unknown error, please visit h","9 attempts, >=660 s, censored"
+@vercel/blob,0.21.0,0.22.3,minor,2024-04-08,read,failure,429_ra: attempts,"1 attempts, 0.03 s, BlobUnknownError: Vercel Blob: Unknown error, please visit h","9 attempts, >=660 s, censored"
+@vercel/blob,0.26.0,0.27.3,minor,2025-03-13,read,request,0: header x-api-version,7,9
+@vercel/blob,0.27.3,1.0.2,major,2025-05-19,read,request,0: header x-api-version,9,11
+@vercel/blob,2.0.1,2.1.0,minor,2026-02-04,read,request,0: header x-api-version,11,12
+@vercel/blob,2.3.3,2.4.1,minor,2026-06-18,read,request,0: header x-vercel-blob-store-id,None,x
+@vercel/blob,2.7.0,2.8.2,minor,2026-10-14,read,request,0: header x-api-version,12,13
+@vercel/blob,0.9.3,0.10.0,minor,2023-07-19,write,request,0: header x-api-version,None,2
+@vercel/blob,0.11.0,0.12.5,minor,2023-09-21,write,request,0: header x-api-version,2,4
+@vercel/blob,0.14.1,0.15.1,minor,2023-11-14,write,request,0: header x-api-version,4,5
+@vercel/blob,0.17.1,0.18.0,minor,2024-01-15,write,request,0: header x-api-version,5,6
+@vercel/blob,0.18.0,0.19.0,minor,2024-01-18,write,failure,reset: attempts,"1 attempts, 0.0 s, TypeError: fetch failed","9 attempts, >=660 s, censored"
+@vercel/blob,0.18.0,0.19.0,minor,2024-01-18,write,failure,stall: attempts,"1 attempts, 301.14 s, TypeError: fetch failed","3 attempts, >=660 s, censored"
+@vercel/blob,0.18.0,0.19.0,minor,2024-01-18,write,failure,once_reset: outcome,"1 attempts, 0.0 s, TypeError: fetch failed","2 attempts, 1.2 s, ok"
+@vercel/blob,0.19.0,0.20.0,minor,2024-01-30,write,request,0: header x-api-version,6,7
+@vercel/blob,0.21.0,0.22.3,minor,2024-04-08,write,failure,503: attempts,"1 attempts, 0.01 s, BlobUnknownError: Vercel Blob: Unknown error, please visit h","9 attempts, >=660 s, censored"
+@vercel/blob,0.21.0,0.22.3,minor,2024-04-08,write,failure,429_ra: attempts,"1 attempts, 0.02 s, BlobUnknownError: Vercel Blob: Unknown error, please visit h","9 attempts, >=660 s, censored"
+@vercel/blob,0.26.0,0.27.3,minor,2025-03-13,write,request,0: header x-api-version,7,9
+@vercel/blob,0.26.0,0.27.3,minor,2025-03-13,write,request,0: path,/a.txt,/
+@vercel/blob,0.26.0,0.27.3,minor,2025-03-13,write,request,0: query bytes,,pathname=a.txt
+@vercel/blob,0.26.0,0.27.3,minor,2025-03-13,write,request,0: query meaning pathname,None,a.txt
+@vercel/blob,0.27.3,1.0.2,major,2025-05-19,write,request,0: header x-api-version,9,11
+@vercel/blob,2.0.1,2.1.0,minor,2026-02-04,write,request,0: header x-api-version,11,12
+@vercel/blob,2.2.0,2.3.3,minor,2026-04-02,write,request,0: header x-vercel-blob-access,None,public
+@vercel/blob,2.3.3,2.4.1,minor,2026-06-18,write,request,0: header x-vercel-blob-store-id,None,x
+@vercel/blob,2.7.0,2.8.2,minor,2026-10-14,write,request,0: header x-api-version,12,13
+@vercel/edge-config,0.3.0,0.4.1,minor,2023-09-19,read,request,0: header cache-control,no-cache,stale-if-error=604800
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,read,failure,503: attempts,"1 attempts, 0.0 s, OauthException: Error: [object Object]","4 attempts, 4.77 s, OauthException: Error: [object Object]"
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,read,failure,429_ra: attempts,"1 attempts, 0.0 s, RateLimitExceededException: The request could not be complet","4 attempts, 6.01 s, RateLimitExceededException: The request could not be complet"
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,read,failure,reset: attempts,"1 attempts, 0.0 s, Error: Unexpected error: TypeError: fetch failed","4 attempts, 5.1 s, Error: Unexpected error: TypeError: fetch failed"
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,read,failure,stall: attempts,"1 attempts, 59.98 s, OauthException: Error: Request timeout","4 attempts, 247.31 s, OauthException: Error: Request timeout"
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,read,failure,once_reset: outcome,"1 attempts, 0.0 s, Error: Unexpected error: TypeError: fetch failed","2 attempts, 0.64 s, ok"
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,write,request,0: header idempotency-key,None,retry-UUID
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,write,failure,503: attempts,"1 attempts, 0.01 s, OauthException: Error: [object Object]","4 attempts, 5.43 s, OauthException: Error: [object Object]"
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,write,failure,429_ra: attempts,"1 attempts, 0.01 s, RateLimitExceededException: The request could not be complet","4 attempts, 6.01 s, RateLimitExceededException: The request could not be complet"
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,write,failure,reset: attempts,"1 attempts, 0.0 s, Error: Unexpected error: TypeError: fetch failed","4 attempts, 4.75 s, Error: Unexpected error: TypeError: fetch failed"
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,write,failure,stall: attempts,"1 attempts, 59.98 s, OauthException: Error: Request timeout","4 attempts, 245.93 s, OauthException: Error: Request timeout"
+@workos-inc/node,10.7.0,10.8.0,minor,2026-07-17,write,failure,once_reset: outcome,"1 attempts, 0.0 s, Error: Unexpected error: TypeError: fetch failed","2 attempts, 1.56 s, ok"

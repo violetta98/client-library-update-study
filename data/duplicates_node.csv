@@ -1,0 +1,13 @@
+library,old,new,level,change,method,sent_old,sent_new,same_key
+@amplitude/analytics-node,1.1.7,1.2.2,minor,other,POST,1,1,body:insert_id
+@azure/core-rest-pipeline,1.2.0,1.3.2,minor,repeats now,POST,1,2,
+@azure/storage-blob,12.1.2,12.2.1,minor,repeats now,PUT,1,2,
+@discordjs/rest,1.3.0,1.4.0,minor,repeats now,POST,1,2,
+langsmith,0.2.15,0.3.87,minor,repeats now,POST,1,2,
+@openfga/sdk,0.8.1,0.9.8,minor,repeats now,POST,1,2,
+@openrouter/sdk,0.11.2,0.12.79,minor,repeats now,POST,1,2,
+@opentelemetry/exporter-metrics-otlp-http,0.208.0,0.209.0,minor,repeats now,POST,1,2,
+@opentelemetry/exporter-trace-otlp-http,0.208.0,0.209.0,minor,repeats now,POST,1,2,
+@upstash/redis,1.5.0,1.6.1,minor,repeats now,POST,1,2,
+@vercel/blob,0.18.0,0.19.0,minor,repeats now,PUT,1,2,
+@workos-inc/node,10.7.0,10.8.0,minor,repeats now,POST,1,2,idempotency-key

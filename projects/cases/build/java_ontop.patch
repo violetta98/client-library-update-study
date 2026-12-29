@@ -1,0 +1,11 @@
+--- a/engine/system/sql/core/src/main/java/it/unibz/inf/ontop/answering/connection/pool/impl/TomcatConnectionPool.java
++++ b/engine/system/sql/core/src/main/java/it/unibz/inf/ontop/answering/connection/pool/impl/TomcatConnectionPool.java
+@@ -30,6 +30,8 @@
+         settings.getJdbcPassword()
+                 .ifPresent(poolProperties::setPassword);
+         poolProperties.setJmxEnabled(true);
++        if (settings.getJdbcDriver().contains("snowflake"))
++            poolProperties.setConnectionProperties("networkTimeout=5000;queryTimeout=5");
+ 
+         // TEST connection before using it
+         boolean keepAlive = settings.isKeepAliveEnabled();

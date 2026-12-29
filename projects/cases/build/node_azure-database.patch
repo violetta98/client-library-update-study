@@ -1,0 +1,35 @@
+diff --git a/lib/cosmos-db/cosmos-db-core.module.ts b/lib/cosmos-db/cosmos-db-core.module.ts
+index a9d1f6d..3d0ab67 100644
+--- a/lib/cosmos-db/cosmos-db-core.module.ts
++++ b/lib/cosmos-db/cosmos-db-core.module.ts
+@@ -9,6 +9,12 @@ import {
+ } from './cosmos-db.interface';
+ import { getConnectionToken, getuserAgentSuffix, handleRetry } from './cosmos-db.utils';
+ 
++/** Limits of one request to the database. The retry options only apply to "too many requests" (429). */
++const connectionPolicy = {
++  requestTimeout: 5000,
++  retryOptions: { maxRetryAttemptCount: 2, fixedRetryIntervalInMilliseconds: 0, maxWaitTimeInSeconds: 30 },
++};
++
+ @Global()
+ @Module({})
+ export class AzureCosmosDbCoreModule {
+@@ -22,7 +28,7 @@ export class AzureCosmosDbCoreModule {
+       useFactory: async (): Promise<any> =>
+         await defer(async () => {
+           cosmosDbOptions.userAgentSuffix = await getuserAgentSuffix();
+-          const client = new CosmosClient(cosmosDbOptions);
++          const client = new CosmosClient({ connectionPolicy, ...cosmosDbOptions });
+           const dbResponse = await client.databases.createIfNotExists({
+             id: dbName,
+           });
+@@ -51,7 +57,7 @@ export class AzureCosmosDbCoreModule {
+ 
+         return await defer(async () => {
+           cosmosOptions.userAgentSuffix = await getuserAgentSuffix();
+-          const client = new CosmosClient(cosmosOptions);
++          const client = new CosmosClient({ connectionPolicy, ...cosmosOptions });
+           const dbResponse = await client.databases.createIfNotExists({
+             id: dbName,
+           });

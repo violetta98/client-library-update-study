@@ -1,0 +1,12 @@
+project,library,author,reading before the check,final
+elastic/elasticsearch-js-mock,@elastic/elasticsearch,side effect,communication,communication
+apache/flink-connector-aws,software.amazon.awssdk:dynamodb,communication,communication,communication
+Prism-Shadow/agenthub,@google/genai,side effect,side effect,side effect
+polakowo/vectorbt,python-telegram-bot,interface,interface,interface
+safe-global/safe-eth-py,web3,interface,interface,interface
+hussein-awala/spark-on-k8s,kubernetes,side effect,interface,side effect
+Atmosphere/nettosphere,org.asynchttpclient:async-http-client,side effect,interface,interface
+fluxcd/go-git-providers,code.gitea.io/sdk/gitea,interface,interface,interface
+kopia/kopia,github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,interface,interface,interface
+theopenlane/core,github.com/cloudflare/cloudflare-go,interface,interface,interface
+kluctl/kluctl,github.com/google/go-containerregistry,interface,interface,interface

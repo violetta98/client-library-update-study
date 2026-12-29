@@ -1,0 +1,8 @@
+[PrefixDeclaration]
+:	http://example.org/
+
+[MappingDeclaration] @collection [[
+mappingId	books
+target	:book/{id} a :Book .
+source	SELECT id FROM books
+]]

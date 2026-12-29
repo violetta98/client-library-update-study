@@ -1,0 +1,35 @@
+language,library,updates,dependent repositories,dependent packages,downloads,period
+python,google-cloud-storage,2.19.0>3.0.0,72374,2083,171054283,last-month
+python,jira,3.0.1>3.1.1,6875,293,15228348,last-month
+python,mixpanel,4.6.0>4.7.0,1066,74,7927390,last-month
+python,opentelemetry-exporter-otlp-proto-http,1.32.1>1.33.1,34884,1881,239119298,last-month
+python,pinecone,6.0.2>7.0.2,9339,315,5277815,last-month
+python,portkey-ai,1.1.7>1.10.5,252,48,4346710,last-month
+python,pygithub,1.59.1>2.1.1,10556,1545,41176876,last-month
+python,redis,5.2.1>6.0.0,264694,8755,273138995,last-month
+python,stripe,10.11.0>11.0.0,33920,510,50820168,last-month
+python,svix,2.8.0>2.9.1,448,26,10618109,last-month
+python,workos,5.46.0>6.0.8,116,17,9476256,last-month
+node,@azure/core-rest-pipeline,1.2.0>1.3.2,71304,583,143384696,last-month
+node,@azure/storage-blob,12.1.2>12.2.1,29140,1315,70666366,last-month
+node,@discordjs/rest,1.3.0>1.4.0,59953,564,11141671,last-month
+node,@openfga/sdk,0.8.1>0.9.8,174,25,5495878,last-month
+node,@openrouter/sdk,0.11.2>0.12.79,1158,190,6576807,last-month
+node,@opentelemetry/exporter-metrics-otlp-http,0.208.0>0.209.0,22395,1079,186335712,last-month
+node,@opentelemetry/exporter-trace-otlp-http,0.208.0>0.209.0,58135,2476,240624377,last-month
+node,@upstash/redis,1.5.0>1.6.1,40623,759,34201117,last-month
+node,@vercel/blob,0.18.0>0.19.0,35619,444,45885048,last-month
+node,@workos-inc/node,10.7.0>10.8.0,874,104,25335626,last-month
+node,langsmith,0.2.15>0.3.87,32147,267,44453815,last-month
+java,com.github.binarywang:weixin-java-mp,3.9.0>4.0.0,2694,93,,
+java,com.qiniu:qiniu-java-sdk,7.11.0>7.12.1 7.15.1>7.16.0,12280,220,,
+java,io.fabric8:kubernetes-client,6.5.1>6.6.2,4975,591,,
+java,io.opentelemetry:opentelemetry-exporter-otlp,1.46.0>1.47.0,3530,469,,
+java,org.apache.pulsar:pulsar-client-admin,2.5.2>2.6.4,663,89,,
+java,org.asynchttpclient:async-http-client,2.16.1>3.0.15,3512,678,,
+java,se.michaelthelin.spotify:spotify-web-api-java,4.3.0>5.0.4,968,2,,
+go,github.com/google/go-containerregistry,v0.11.0>v0.12.1,23436,9650,,
+go,github.com/qiniu/go-sdk,v7.21.1>v7.22.0,0,1,,
+go,github.com/svix/svix-webhooks,v1.69.0>v1.70.1,70,48,,
+go,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0>v1.48.0,27322,19971,,
+go,oras.land/oras-go,v2.5.0>v2.6.4,5084,2941,,

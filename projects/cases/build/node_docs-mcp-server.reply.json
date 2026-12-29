@@ -1,0 +1,13 @@
+[
+ {
+  "result": {
+   "data": [
+    {
+     "url": "https://example.com/a",
+     "content": "a",
+     "score": 1
+    }
+   ]
+  }
+ }
+]

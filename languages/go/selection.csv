@@ -1,0 +1,394 @@
+package,rank,rule,decision,reason,dependent_repos,stars
+google.golang.org/api,73,A,include,,227379,4501
+cloud.google.com/go/storage,115,A,include,,184770,4559
+cloud.google.com/go/bigquery,123,A,include,,179840,4559
+github.com/aws/aws-sdk-go,195,A,include,,121421,8652
+github.com/hashicorp/consul/api,223,A,include,,112050,30163
+k8s.io/client-go,257,A,include,,92875,9912
+github.com/docker/docker,276,A,include,,85752,72383
+github.com/Azure/go-autorest/autorest,307,A,include,,75085,213
+github.com/hashicorp/go-retryablehttp,330,A,include,,67453,2366
+github.com/valyala/fasthttp,333,A,include,,66064,23535
+github.com/aws/aws-sdk-go-v2/service/sts,435,A,include,,46398,3702
+github.com/aws/aws-sdk-go-v2/service/sso,444,A,include,,45925,3702
+github.com/gomodule/redigo,528,A,include,,37641,9835
+github.com/gophercloud/gophercloud,533,A,include,,37246,1022
+github.com/google/go-github,610,A,include,,31914,11364
+github.com/redis/go-redis/v9,611,A,include,,31903,22303
+github.com/bugsnag/bugsnag-go,657,A,include,,27652,200
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,661,A,include,,27322,6643
+github.com/Azure/azure-sdk-for-go/sdk/azcore,718,A,include,,23911,1861
+github.com/google/go-containerregistry,727,A,include,,23436,4198
+github.com/aws/aws-sdk-go-v2/service/s3,747,A,include,,22436,3702
+github.com/go-resty/resty/v2,795,A,include,,19846,11836
+github.com/cloudflare/cloudflare-go,931,A,include,,16614,2133
+github.com/hashicorp/vault/api,943,A,include,,16348,36727
+github.com/vmware/govmomi,955,A,include,,15988,2580
+github.com/getsentry/sentry-go,981,A,include,,15281,1110
+github.com/minio/minio-go/v7,1106,A,include,,12922,3027
+github.com/aliyun/alibaba-cloud-sdk-go,1141,A,include,,12202,1182
+github.com/digitalocean/godo,1342,A,include,,9837,1547
+github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,1349,A,include,,9686,1861
+github.com/linode/linodego,1358,A,include,,9523,167
+github.com/fsouza/go-dockerclient,1387,A,include,,9115,2248
+github.com/bwmarrin/discordgo,1423,A,include,,8571,6002
+github.com/snowflakedb/gosnowflake,1457,A,include,,8134,370
+github.com/oracle/oci-go-sdk,1487,A,include,,7822,219
+cloud.google.com/go/translate,1495,A,include,,7709,4559
+code.gitea.io/sdk/gitea,1562,A,include,,7420,63
+github.com/ovh/go-ovh,1728,A,include,,6111,150
+github.com/slack-go/slack,1800,A,include,,5771,4981
+github.com/ktrysmt/go-bitbucket,1860,A,include,,5371,199
+oras.land/oras-go,1916,A,include,,5084,308
+github.com/aws/aws-sdk-go-v2/service/sqs,1945,A,include,,4942,3702
+github.com/hetznercloud/hcloud-go,1951,A,include,,4871,519
+go.opentelemetry.io/otel/exporters/zipkin,1981,A,include,,4665,6643
+github.com/sashabaranov/go-openai,,B,include,,4553,10814
+github.com/vultr/govultr,,B,include,,3961,259
+github.com/tencentcloud/tencentcloud-sdk-go,,B,include,,2962,750
+github.com/elastic/go-elasticsearch,,B,include,,2880,6066
+github.com/hashicorp/go-tfe,,B,include,,2672,246
+github.com/sendgrid/sendgrid-go,,B,include,,2641,1064
+github.com/anthropics/anthropic-sdk-go,,B,include,,2354,1280
+google.golang.org/genai,,B,include,,2093,1217
+github.com/rollbar/rollbar-go,,B,include,,1926,105
+github.com/andygrunwald/go-jira,,B,include,,1642,1618
+github.com/openai/openai-go,,B,include,,1493,3571
+github.com/qiniu/go-sdk,,B,include,,1420,160
+github.com/imroc/req,,B,include,,1227,4884
+github.com/twilio/twilio-go,,B,include,,975,382
+github.com/go-telegram/bot,,B,include,,912,1910
+github.com/larksuite/oapi-sdk-go,,B,include,,848,629
+github.com/stripe/stripe-go,,B,include,,827,2664
+github.com/michaelklishin/rabbit-hole,,B,include,,821,436
+github.com/mailgun/mailgun-go,,B,include,,692,743
+github.com/ollama/ollama,,B,include,,683,191564
+gitlab.com/gitlab-org/api/client-go,,B,include,,673,112
+github.com/meilisearch/meilisearch-go,,B,include,,657,684
+github.com/mymmrac/telego,,B,include,,583,1087
+github.com/hasura/go-graphql-client,,B,include,,568,473
+github.com/svix/svix-webhooks,,B,include,,70,3543
+golang.org/x/oauth2,35,A,exclude,helper that only obtains credentials for other clients,331009,
+github.com/prometheus/client_golang,79,A,exclude,not a client of a separate service: mainly publishes metrics,220775,
+github.com/go-sql-driver/mysql,81,A,exclude,other protocol than HTTP or Redis,220037,
+github.com/googleapis/gax-go/v2,84,A,exclude,"runtime of generated clients and servers, not a client in its own right",216182,
+github.com/lib/pq,96,A,exclude,other protocol than HTTP or Redis,200238,
+cloud.google.com/go/datastore,124,A,exclude,gRPC by default,179817,
+cloud.google.com/go/pubsub,125,A,exclude,gRPC by default,179045,
+gopkg.in/resty.v1,225,A,exclude,no release since 2025,111434,
+github.com/pkg/sftp,237,A,exclude,other protocol than HTTP or Redis,102722,
+cloud.google.com/go/firestore,245,A,exclude,gRPC by default,96368,
+github.com/armon/consul-api,264,A,exclude,no release since 2025,91221,
+go.mongodb.org/mongo-driver,280,A,exclude,other protocol than HTTP or Redis,82453,
+github.com/jackc/pgx/v5,292,A,exclude,other protocol than HTTP or Redis,79302,
+github.com/Azure/go-autorest/autorest/adal,300,A,exclude,helper that only obtains credentials for other clients,76586,
+github.com/aws/aws-sdk-go-v2,306,A,exclude,shared core without service calls,75418,
+go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp,337,A,exclude,built on another selected library,65863,
+github.com/docker/distribution,358,A,exclude,no release since 2025,62480,
+github.com/Shopify/sarama,363,A,exclude,other protocol than HTTP or Redis,61439,
+go.etcd.io/etcd/client/v2,365,A,exclude,"one minor line since 2020, so there is no update to compare",61393,
+github.com/apache/thrift,373,A,exclude,"runtime of generated clients and servers, not a client in its own right",59153,
+github.com/nats-io/nats.go,392,A,exclude,other protocol than HTTP or Redis,54550,6837
+github.com/aws/smithy-go,403,A,exclude,"runtime of generated clients and servers, not a client in its own right",51380,
+github.com/Azure/azure-sdk-for-go,404,A,exclude,no release since 2025,51355,
+github.com/coreos/go-oidc,421,A,exclude,no release since 2025,48144,
+github.com/aws/aws-sdk-go-v2/credentials,426,A,exclude,helper that only obtains credentials for other clients,47701,
+github.com/containerd/containerd,431,A,exclude,mainly a server or node; its client package is a side feature,47084,
+cloud.google.com/go/compute/metadata,433,A,exclude,not a client of a separate service: reads settings of the own machine,46783,
+github.com/aws/aws-sdk-go-v2/feature/ec2/imds,439,A,exclude,not a client of a separate service: reads settings of the own machine,46277,
+github.com/aws/aws-sdk-go-v2/config,440,A,exclude,built on another selected library,46228,
+cloud.google.com/go/compute,446,A,exclude,"REST only, but built from the same generator as other Google clients; vendor limit",45528,
+k8s.io/apiextensions-apiserver,453,A,exclude,built on another selected library,44018,
+go.etcd.io/etcd/client/v3,476,A,exclude,gRPC only,41288,
+github.com/influxdata/influxdb1-client,508,A,exclude,no release since 2025,38788,
+cloud.google.com/go/iam,521,A,exclude,gRPC by default,37923,
+github.com/lightstep/lightstep-tracer-go,561,A,exclude,no release since 2025,34619,
+sigs.k8s.io/controller-runtime,570,A,exclude,built on another selected library,33922,
+github.com/go-redis/redis/v8,571,A,exclude,no release since 2025,33900,
+github.com/docker/cli,572,A,exclude,built on another selected library,33839,
+k8s.io/kubernetes,583,A,exclude,mainly a server or node; its client package is a side feature,33254,
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc,591,A,exclude,gRPC only,32785,
+github.com/go-redis/redis,605,A,exclude,no release since 2025,32069,
+github.com/go-openapi/runtime,613,A,exclude,"runtime of generated clients and servers, not a client in its own right",31760,
+github.com/docker/docker-credential-helpers,621,A,exclude,helper that only obtains credentials for other clients,30742,
+github.com/go-git/go-git/v5,646,A,exclude,HTTP is one of several transports of a tool with another purpose,28369,
+github.com/getsentry/raven-go,656,A,exclude,no release since 2025,27704,
+github.com/Azure/azure-storage-blob-go,667,A,exclude,no release since 2025,26673,
+github.com/aws/aws-sdk-go-v2/service/ssooidc,689,A,exclude,helper that only obtains credentials for other clients,25339,
+github.com/ncw/swift,690,A,exclude,no release since 2025,25190,
+cloud.google.com/go/longrunning,712,A,exclude,gRPC by default,24020,
+github.com/uber/jaeger-client-go,726,A,exclude,no release since 2025,23490,
+github.com/btcsuite/btcd,774,A,exclude,mainly a server or node; its client package is a side feature,20773,
+cloud.google.com/go/spanner,780,A,exclude,gRPC by default,20511,
+k8s.io/cli-runtime,782,A,exclude,built on another selected library,20484,
+github.com/Azure/azure-sdk-for-go/sdk/azidentity,792,A,exclude,HTTPS only,19971,
+github.com/influxdata/influxdb,833,A,exclude,mainly a server or node; its client package is a side feature,18862,
+github.com/eclipse/paho.mqtt.golang,851,A,exclude,other protocol than HTTP or Redis,18770,
+github.com/ethereum/go-ethereum,865,A,exclude,mainly a server or node; its client package is a side feature,18550,
+k8s.io/kubectl,873,A,exclude,built on another selected library,18370,
+github.com/segmentio/kafka-go,880,A,exclude,other protocol than HTTP or Redis,18117,
+github.com/xanzy/go-gitlab,892,A,exclude,no release since 2025,17618,
+github.com/bradfitz/gomemcache,909,A,exclude,other protocol than HTTP or Redis,17052,
+k8s.io/metrics,917,A,exclude,built on another selected library,16894,
+cloud.google.com/go/kms,932,A,exclude,gRPC by default,16607,
+cloud.google.com/go/monitoring,944,A,exclude,gRPC by default,16346,
+cloud.google.com/go/auth,954,A,exclude,helper that only obtains credentials for other clients,16003,
+github.com/google/certificate-transparency-go,976,A,exclude,mainly a server or node; its client package is a side feature,15405,
+cloud.google.com/go/secretmanager,977,A,exclude,gRPC by default,15361,
+cloud.google.com/go/trace,993,A,exclude,gRPC by default,14988,
+github.com/AzureAD/microsoft-authentication-library-for-go,1009,A,exclude,HTTPS only,14681,
+github.com/hashicorp/go-getter,1012,A,exclude,HTTP is one of several transports of a tool with another purpose,14520,
+cloud.google.com/go/auth/oauth2adapt,1014,A,exclude,helper that only obtains credentials for other clients,14488,
+cloud.google.com/go/logging,1049,A,exclude,gRPC by default,13672,
+github.com/aws/aws-sdk-go-v2/feature/s3/manager,1114,A,exclude,built on another selected library,12811,
+cloud.google.com/go/datacatalog,1126,A,exclude,gRPC by default,12651,
+cloud.google.com/go/security,1129,A,exclude,gRPC by default,12595,
+github.com/aliyun/aliyun-oss-go-sdk,1132,A,exclude,no release since 2025,12444,
+cloud.google.com/go/functions,1157,A,exclude,gRPC by default,11961,
+cloud.google.com/go/aiplatform,1158,A,exclude,gRPC by default,11910,
+github.com/testcontainers/testcontainers-go,1159,A,exclude,built on another selected library,11879,
+github.com/go-ldap/ldap/v3,1164,A,exclude,other protocol than HTTP or Redis,11795,
+cloud.google.com/go/cloudtasks,1165,A,exclude,gRPC by default,11740,
+cloud.google.com/go/asset,1171,A,exclude,gRPC by default,11669,
+cloud.google.com/go/speech,1175,A,exclude,gRPC by default,11612,
+cloud.google.com/go/automl,1178,A,exclude,gRPC by default,11585,
+cloud.google.com/go/vision/v2,1181,A,exclude,gRPC by default,11565,
+cloud.google.com/go/redis,1182,A,exclude,gRPC by default,11549,
+cloud.google.com/go/artifactregistry,1183,A,exclude,gRPC by default,11545,
+cloud.google.com/go/scheduler,1186,A,exclude,gRPC by default,11535,
+cloud.google.com/go/securitycenter,1187,A,exclude,gRPC by default,11534,
+cloud.google.com/go/language,1188,A,exclude,gRPC by default,11533,
+cloud.google.com/go/osconfig,1189,A,exclude,gRPC by default,11533,
+cloud.google.com/go/billing,1190,A,exclude,gRPC by default,11530,
+cloud.google.com/go/dialogflow,1193,A,exclude,gRPC by default,11527,
+k8s.io/kube-aggregator,1194,A,exclude,built on another selected library,11526,
+cloud.google.com/go/containeranalysis,1195,A,exclude,gRPC by default,11523,
+cloud.google.com/go/domains,1196,A,exclude,gRPC by default,11518,
+cloud.google.com/go/workflows,1197,A,exclude,gRPC by default,11518,
+cloud.google.com/go/videointelligence,1198,A,exclude,gRPC by default,11509,
+cloud.google.com/go/servicedirectory,1199,A,exclude,gRPC by default,11508,
+cloud.google.com/go/documentai,1200,A,exclude,gRPC by default,11504,
+cloud.google.com/go/binaryauthorization,1201,A,exclude,gRPC by default,11498,
+cloud.google.com/go/recommender,1202,A,exclude,gRPC by default,11498,
+cloud.google.com/go/dataflow,1203,A,exclude,gRPC by default,11497,
+cloud.google.com/go/talent,1204,A,exclude,gRPC by default,11494,
+cloud.google.com/go/datastream,1206,A,exclude,gRPC by default,11485,
+cloud.google.com/go/oslogin,1207,A,exclude,gRPC by default,11484,
+cloud.google.com/go/recaptchaenterprise/v2,1208,A,exclude,gRPC by default,11483,
+cloud.google.com/go/memcache,1209,A,exclude,gRPC by default,11480,
+cloud.google.com/go/gkehub,1210,A,exclude,gRPC by default,11480,
+cloud.google.com/go/networkconnectivity,1211,A,exclude,gRPC by default,11479,
+cloud.google.com/go/retail,1213,A,exclude,gRPC by default,11478,
+cloud.google.com/go/notebooks,1214,A,exclude,gRPC by default,11478,
+cloud.google.com/go/networksecurity,1215,A,exclude,gRPC by default,11478,
+cloud.google.com/go/metastore,1216,A,exclude,gRPC by default,11477,
+cloud.google.com/go/datalabeling,1217,A,exclude,gRPC by default,11476,
+cloud.google.com/go/recommendationengine,1218,A,exclude,gRPC by default,11476,
+cloud.google.com/go/webrisk,1219,A,exclude,gRPC by default,11476,
+cloud.google.com/go/phishingprotection,1220,A,exclude,gRPC by default,11476,
+cloud.google.com/go/gkeconnect,1221,A,exclude,gRPC by default,11476,
+cloud.google.com/go/mediatranslation,1222,A,exclude,gRPC by default,11476,
+cloud.google.com/go/lifesciences,1223,A,exclude,gRPC by default,11476,
+cloud.google.com/go/privatecatalog,1224,A,exclude,gRPC by default,11476,
+cloud.google.com/go/assuredworkloads,1225,A,exclude,gRPC by default,11475,
+cloud.google.com/go/dataqna,1226,A,exclude,gRPC by default,11475,
+cloud.google.com/go/analytics,1227,A,exclude,gRPC by default,11474,
+cloud.google.com/go/area120,1228,A,exclude,gRPC by default,11474,
+cloud.google.com/go/dataform,1230,A,exclude,gRPC by default,11470,
+cloud.google.com/go/edgecontainer,1231,A,exclude,gRPC by default,11467,
+cloud.google.com/go/gaming,1234,A,exclude,gRPC by default,11369,
+cloud.google.com/go/vision,1239,A,exclude,gRPC by default,11324,
+cloud.google.com/go/grafeas,1246,A,exclude,gRPC by default,11243,
+cloud.google.com/go/recaptchaenterprise,1250,A,exclude,gRPC by default,11192,
+cloud.google.com/go/bigtable,1251,A,exclude,gRPC by default,11158,
+github.com/GoogleCloudPlatform/k8s-cloud-provider,1258,A,exclude,built on another selected library,11089,
+github.com/rabbitmq/amqp091-go,1268,A,exclude,other protocol than HTTP or Redis,10885,
+github.com/prometheus/prometheus,1274,A,exclude,mainly a server or node; its client package is a side feature,10837,
+github.com/influxdata/influxdb-client-go/v2,1277,A,exclude,no release since 2025,10804,
+github.com/coder/websocket,1278,A,exclude,other protocol than HTTP or Redis,10786,
+gocloud.dev,1295,A,exclude,built on another selected library,10473,
+github.com/coreos/go-oidc/v3,1326,A,exclude,helper that only obtains credentials for other clients,10019,
+github.com/mediocregopher/radix/v3,1347,A,exclude,no release since 2025,9711,
+github.com/ClickHouse/clickhouse-go,1377,A,exclude,the default protocol is binary TCP; HTTP needs a non-default setting,9294,3370
+helm.sh/helm/v3,1385,A,exclude,HTTP is one of several transports of a tool with another purpose,9122,
+github.com/google/trillian,1388,A,exclude,gRPC only,9113,
+go.mongodb.org/mongo-driver/v2,1391,A,exclude,other protocol than HTTP or Redis,9099,
+github.com/aws/aws-sdk-go-v2/service/route53,1426,A,exclude,vendor limit of four clients,8531,
+github.com/microsoft/go-mssqldb,1458,A,exclude,other protocol than HTTP or Redis,8130,
+cloud.google.com/go/container,1463,A,exclude,gRPC by default,8077,
+github.com/aws/aws-sdk-go-v2/service/signin,1472,A,exclude,helper that only obtains credentials for other clients,8010,
+github.com/chromedp/chromedp,1488,A,exclude,other protocol than HTTP or Redis,7807,
+cloud.google.com/go/cloudbuild,1493,A,exclude,gRPC by default,7733,
+cloud.google.com/go/texttospeech,1500,A,exclude,gRPC by default,7665,
+cloud.google.com/go/run,1505,A,exclude,gRPC by default,7617,
+cloud.google.com/go/resourcemanager,1506,A,exclude,gRPC by default,7605,
+go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc,1509,A,exclude,gRPC only,7562,
+cloud.google.com/go/video,1511,A,exclude,gRPC by default,7546,
+cloud.google.com/go/accesscontextmanager,1512,A,exclude,gRPC by default,7544,
+cloud.google.com/go/orgpolicy,1514,A,exclude,gRPC by default,7539,
+cloud.google.com/go/appengine,1517,A,exclude,gRPC by default,7534,
+cloud.google.com/go/certificatemanager,1518,A,exclude,gRPC by default,7531,
+cloud.google.com/go/apigateway,1520,A,exclude,gRPC by default,7523,
+cloud.google.com/go/batch,1521,A,exclude,gRPC by default,7523,
+cloud.google.com/go/deploy,1522,A,exclude,gRPC by default,7521,
+cloud.google.com/go/dlp,1523,A,exclude,gRPC by default,7520,
+cloud.google.com/go/websecurityscanner,1524,A,exclude,gRPC by default,7517,
+cloud.google.com/go/vpcaccess,1525,A,exclude,gRPC by default,7517,
+cloud.google.com/go/iot,1526,A,exclude,gRPC by default,7516,
+cloud.google.com/go/vmmigration,1527,A,exclude,gRPC by default,7516,
+cloud.google.com/go/policytroubleshooter,1529,A,exclude,gRPC by default,7509,
+cloud.google.com/go/storagetransfer,1530,A,exclude,gRPC by default,7507,
+cloud.google.com/go/baremetalsolution,1532,A,exclude,gRPC by default,7506,
+cloud.google.com/go/beyondcorp,1533,A,exclude,gRPC by default,7506,
+cloud.google.com/go/eventarc,1536,A,exclude,gRPC by default,7502,
+cloud.google.com/go/accessapproval,1537,A,exclude,gRPC by default,7497,
+cloud.google.com/go/iap,1538,A,exclude,gRPC by default,7497,
+cloud.google.com/go/networkmanagement,1539,A,exclude,gRPC by default,7497,
+cloud.google.com/go/filestore,1540,A,exclude,gRPC by default,7497,
+cloud.google.com/go/clouddms,1541,A,exclude,gRPC by default,7495,
+cloud.google.com/go/essentialcontacts,1542,A,exclude,gRPC by default,7495,
+cloud.google.com/go/tpu,1543,A,exclude,gRPC by default,7495,
+cloud.google.com/go/ids,1544,A,exclude,gRPC by default,7495,
+cloud.google.com/go/channel,1545,A,exclude,gRPC by default,7494,
+cloud.google.com/go/gsuiteaddons,1546,A,exclude,gRPC by default,7494,
+cloud.google.com/go/managedidentities,1547,A,exclude,gRPC by default,7494,
+cloud.google.com/go/shell,1548,A,exclude,gRPC by default,7494,
+cloud.google.com/go/apigeeconnect,1549,A,exclude,gRPC by default,7493,
+cloud.google.com/go/datafusion,1550,A,exclude,gRPC by default,7493,
+cloud.google.com/go/resourcesettings,1551,A,exclude,gRPC by default,7493,
+cloud.google.com/go/orchestration,1552,A,exclude,gRPC by default,7493,
+cloud.google.com/go/contactcenterinsights,1553,A,exclude,gRPC by default,7492,
+cloud.google.com/go/dataplex,1554,A,exclude,gRPC by default,7492,
+cloud.google.com/go/optimization,1555,A,exclude,gRPC by default,7490,
+cloud.google.com/go/gkemulticloud,1556,A,exclude,gRPC by default,7489,
+cloud.google.com/go/gkebackup,1557,A,exclude,gRPC by default,7488,
+cloud.google.com/go/dataproc,1565,A,exclude,gRPC by default,7400,
+cloud.google.com/go/serviceusage,1578,A,exclude,gRPC by default,7283,
+cloud.google.com/go/servicemanagement,1582,A,exclude,gRPC by default,7224,
+cloud.google.com/go/servicecontrol,1583,A,exclude,gRPC by default,7224,
+github.com/prometheus/alertmanager,1593,A,exclude,mainly a server or node; its client package is a side feature,7150,
+github.com/google/cadvisor,1607,A,exclude,mainly a server or node; its client package is a side feature,7025,
+cloud.google.com/go/errorreporting,1610,A,exclude,gRPC by default,7005,
+github.com/godror/godror,1611,A,exclude,other protocol than HTTP or Redis,6998,
+github.com/modelcontextprotocol/go-sdk,1612,A,exclude,"server and client framework; answers must repeat the request id, which the fixed answers cannot",6992,
+github.com/Azure/go-amqp,1615,A,exclude,other protocol than HTTP or Redis,6962,
+github.com/Shopify/toxiproxy/v2,1617,A,exclude,mainly a server or node; its client package is a side feature,6937,
+github.com/aws/aws-sdk-go-v2/service/kms,1634,A,exclude,vendor limit of four clients,6754,
+github.com/distribution/distribution/v3,1642,A,exclude,mainly a server or node; its client package is a side feature,6710,
+cloud.google.com/go/pubsublite,1648,A,exclude,gRPC by default,6666,
+github.com/go-redis/redis/v7,1658,A,exclude,no release since 2025,6592,
+github.com/ory/dockertest/v3,1664,A,exclude,built on another selected library,6562,
+cloud.google.com/go/maps,1670,A,exclude,gRPC by default,6504,
+cloud.google.com/go/vmwareengine,1674,A,exclude,gRPC by default,6490,
+github.com/gruntwork-io/terratest,1707,A,exclude,HTTP is one of several transports of a tool with another purpose,6236,
+github.com/scaleway/scaleway-sdk-go,1708,A,exclude,fewer than 10 final releases since 2020,6233,
+github.com/hashicorp/hc-install,1739,A,exclude,"installer of binaries, not a client of an API",6054,
+github.com/cloudflare/cfssl,1764,A,exclude,mainly a server or node; its client package is a side feature,5913,
+github.com/aws/aws-sdk-go-v2/service/cloudwatch,1766,A,exclude,vendor limit of four clients,5908,
+github.com/gocolly/colly,1773,A,exclude,fewer than 10 final releases since 2020,5868,25623
+github.com/aws/aws-sdk-go-v2/service/ssm,1794,A,exclude,vendor limit of four clients,5790,
+github.com/go-telegram-bot-api/telegram-bot-api/v5,1808,A,exclude,no release since 2025,5727,
+go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp,1815,A,exclude,sibling of the selected trace exporter with the same transport,5644,
+github.com/storageos/go-api,1827,A,exclude,no release since 2025,5617,
+github.com/shurcooL/graphql,1883,A,exclude,no release since 2025,5230,
+github.com/aws/aws-sdk-go-v2/service/secretsmanager,1884,A,exclude,vendor limit of four clients,5230,
+github.com/moby/moby/client,1905,A,exclude,"continues github.com/docker/docker/client, which is selected",5122,
+cloud.google.com/go/apigeeregistry,1936,A,exclude,gRPC by default,4985,
+github.com/deislabs/oras,1943,A,exclude,built on another selected library,4944,
+github.com/hashicorp/consul,1957,A,exclude,mainly a server or node; its client package is a side feature,4774,
+cloud.google.com/go/apikeys,1967,A,exclude,gRPC by default,4736,
+github.com/shurcooL/githubv4,1974,A,exclude,no tagged releases since 2020,4681,
+github.com/cloudevents/sdk-go,,B,exclude,"event format and transport toolkit, not a client of one service",4428,965
+github.com/hashicorp/nomad/api,,B,exclude,no tagged releases since 2020,4391,17190
+github.com/akamai/AkamaiOPEN-edgegrid-golang,,B,exclude,few GitHub stars; dependent count comes from indirect use,4265,96
+github.com/olivere/elastic,,B,exclude,no release since 2025,4210,7436
+github.com/exoscale/egoscale,,B,exclude,few GitHub stars; dependent count comes from indirect use,4208,40
+github.com/dnsimple/dnsimple-go,,B,exclude,few GitHub stars; dependent count comes from indirect use,3912,79
+github.com/aws/aws-sdk-go-v2/service/dynamodb,,B,exclude,vendor limit of four clients,3791,3702
+github.com/tencentyun/cos-go-sdk-v5,,B,exclude,"one minor line since 2020, so there is no update to compare",3707,252
+gopkg.in/telebot.v3,,B,exclude,no release since 2025,3486,86
+github.com/dghubble/sling,,B,exclude,no release since 2025,3106,1720
+github.com/ionos-cloud/sdk-go,,B,exclude,few GitHub stars; dependent count comes from indirect use,2782,8
+github.com/transip/gotransip,,B,exclude,few GitHub stars; dependent count comes from indirect use,2413,30
+github.com/honeycombio/libhoney-go,,B,exclude,few GitHub stars; dependent count comes from indirect use,2036,58
+github.com/apache/pulsar-client-go,,B,exclude,other protocol than HTTP or Redis,1723,743
+github.com/segmentio/analytics-go,,B,exclude,fewer than 10 final releases since 2020,1191,148
+github.com/ipfs/go-ipfs-api,,B,exclude,no release since 2025,1083,452
+github.com/okta/okta-sdk-golang,,B,exclude,requires HTTPS unless a test option is set,939,213
+github.com/PagerDuty/go-pagerduty,,B,exclude,no release since 2025,751,310
+github.com/huaweicloud/huaweicloud-sdk-go-v3,,B,exclude,not added: the list was closed before it was examined,704,130
+github.com/xanzy/go-cloudstack,,B,exclude,no release since 2025,638,41
+github.com/opsgenie/opsgenie-go-sdk-v2,,B,exclude,few GitHub stars; dependent count comes from indirect use,608,38
+github.com/levigross/grequests,,B,exclude,no tagged releases since 2020,517,2175
+github.com/posthog/posthog-go,,B,exclude,below the popularity floor,442,60
+github.com/zmb3/spotify,,B,exclude,below the popularity floor,437,1585
+github.com/line/line-bot-sdk-go,,B,exclude,below the popularity floor,425,958
+github.com/Azure/azure-sdk-for-go/sdk/data/aztables,,B,exclude,below the popularity floor,411,1861
+github.com/arangodb/go-driver,,B,exclude,below the popularity floor,409,352
+github.com/resend/resend-go,,B,exclude,below the popularity floor,406,287
+github.com/DataDog/datadog-api-client-go,,B,exclude,below the popularity floor,400,164
+github.com/go-kivik/kivik,,B,exclude,below the popularity floor,399,348
+github.com/opensearch-project/opensearch-go,,B,exclude,below the popularity floor,397,323
+github.com/microsoft/kiota-http-go,,B,exclude,below the popularity floor,371,21
+github.com/grafana/grafana-openapi-client-go,,B,exclude,below the popularity floor,363,90
+github.com/mattermost/mattermost/server/public,,B,exclude,shared types and plugin interface; the client is one part,320,39961
+github.com/supabase-community/supabase-go,,B,exclude,below the popularity floor,319,518
+github.com/Azure/azure-sdk-for-go/sdk/data/azcosmos,,B,exclude,below the popularity floor,303,1861
+github.com/bndr/gojenkins,,B,exclude,below the popularity floor,294,906
+github.com/pusher/pusher-http-go,,B,exclude,below the popularity floor,286,217
+github.com/volcengine/volcengine-go-sdk,,B,exclude,below the popularity floor,275,144
+github.com/spotinst/spotinst-sdk-go,,B,exclude,below the popularity floor,272,17
+github.com/mrz1836/postmark,,B,exclude,below the popularity floor,256,72
+github.com/newrelic/newrelic-client-go,,B,exclude,below the popularity floor,237,81
+github.com/razorpay/razorpay-go,,B,exclude,below the popularity floor,221,61
+github.com/aliyun/alibabacloud-oss-go-sdk-v2,,B,exclude,below the popularity floor,217,70
+github.com/trinodb/trino-go-client,,B,exclude,below the popularity floor,205,186
+github.com/weaviate/weaviate-go-client,,B,exclude,below the popularity floor,197,61
+github.com/mailjet/mailjet-apiv3-go,,B,exclude,below the popularity floor,195,94
+github.com/livekit/server-sdk-go,,B,exclude,below the popularity floor,182,403
+github.com/heroku/heroku-go,,B,exclude,below the popularity floor,180,38
+github.com/algolia/algoliasearch-client-go,,B,exclude,below the popularity floor,172,201
+github.com/henrybear327/Proton-API-Bridge,,B,exclude,below the popularity floor,130,166
+github.com/ory/client-go,,B,exclude,below the popularity floor,121,34
+github.com/openfga/go-sdk,,B,exclude,below the popularity floor,107,133
+github.com/plaid/plaid-go,,B,exclude,below the popularity floor,106,234
+github.com/Unleash/unleash-client-go,,B,exclude,below the popularity floor,98,150
+github.com/apache/cloudstack-go,,B,exclude,below the popularity floor,92,39
+github.com/honeybadger-io/honeybadger-go,,B,exclude,below the popularity floor,85,35
+github.com/pinecone-io/go-pinecone,,B,exclude,below the popularity floor,82,68
+github.com/amikos-tech/chroma-go,,B,exclude,below the popularity floor,81,214
+github.com/tucnak/telebot,,B,exclude,no release since 2025,78,4657
+github.com/TykTechnologies/tyk,,B,exclude,mainly a server or node; its client package is a side feature,76,10919
+github.com/auth0/go-auth0,,B,exclude,below the popularity floor,67,198
+github.com/typesense/typesense-go,,B,exclude,below the popularity floor,64,326
+github.com/apache/iceberg-go,,B,exclude,below the popularity floor,62,491
+github.com/nukosuke/go-zendesk,,B,exclude,below the popularity floor,55,65
+github.com/configcat/go-sdk,,B,exclude,below the popularity floor,55,25
+github.com/buildkite/go-buildkite,,B,exclude,below the popularity floor,52,72
+github.com/cohere-ai/cohere-go,,B,exclude,below the popularity floor,50,70
+github.com/databricks/databricks-sdk-go,,B,exclude,below the popularity floor,49,86
+github.com/plutov/paypal,,B,exclude,below the popularity floor,48,778
+github.com/goharbor/go-client,,B,exclude,below the popularity floor,40,52
+github.com/InfluxCommunity/influxdb3-go,,B,exclude,below the popularity floor,39,62
+github.com/launchdarkly/go-server-sdk,,B,exclude,below the popularity floor,37,50
+github.com/tailscale/tailscale-client-go,,B,exclude,below the popularity floor,37,80
+github.com/amplitude/analytics-go,,B,exclude,below the popularity floor,35,13
+github.com/fastly/go-fastly,,B,exclude,below the popularity floor,25,172
+github.com/mixpanel/mixpanel-go,,B,exclude,below the popularity floor,20,17
+github.com/ctreminiom/go-atlassian,,B,exclude,below the popularity floor,17,218
+github.com/UpCloudLtd/upcloud-go-api,,B,exclude,below the popularity floor,15,51
+github.com/bold-commerce/go-shopify,,B,exclude,below the popularity floor,15,395
+github.com/workos/workos-go,,B,exclude,below the popularity floor,12,107
+github.com/looker-open-source/sdk-codegen/go,,B,exclude,below the popularity floor,12,272
+github.com/smartystreets/smartystreets-go-sdk,,B,exclude,below the popularity floor,11,21
+github.com/Flagsmith/flagsmith-go-client,,B,exclude,below the popularity floor,7,18
+github.com/langchain-ai/langsmith-go,,B,exclude,below the popularity floor,6,35
+github.com/statsig-io/go-sdk,,B,exclude,below the popularity floor,6,17
+github.com/h2non/gentleman,,B,exclude,below the popularity floor,3,1138
+github.com/transloadit/go-sdk,,B,exclude,below the popularity floor,2,20
+github.com/artifacthub/hub,,B,exclude,mainly a server or node; its client package is a side feature,,2129
+github.com/qdrant/go-client,,B,exclude,gRPC only,,
+github.com/Kong/go-kong,,B,exclude,below the popularity floor,,101
+github.com/paypal/paypal-checkout-sdk,,B,exclude,below the popularity floor,,
+github.com/zendesk/go-sdk,,B,exclude,below the popularity floor,,
+github.com/victoriametrics/metricsql,,B,exclude,below the popularity floor,,254

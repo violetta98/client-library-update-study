@@ -1,0 +1,350 @@
+language,library,old,new,counted,measured,recorded before,known change found,alarms
+python,azure-appconfiguration,1.8.1,1.9.0,1,1,1,1,request: API version; request: bytes only; request: substantive
+python,elasticsearch,9.5.1,9.6.2,1,1,1,1,failure: stall
+python,pinecone,6.0.2,7.0.2,1,1,1,1,failure: 503; failure: once_reset; request: API version
+python,datadog,0.44.0,0.45.0,1,1,1,1,request: bytes only; request: substantive
+python,workos,5.46.0,6.0.8,1,1,1,1,failure: 503; failure: once_reset; failure: stall; request: bytes only; request: substantive
+python,portkey-ai,1.14.4,1.15.1,1,1,1,1,request: substantive
+python,azure-cosmos,4.9.0,4.14.7,1,1,1,1,failure: 503; failure: stall; request: API version; request: HTTP library; request: bytes only; request: substantive
+python,msgraph-core,0.1.2,0.2.2,1,1,1,1,request: substantive
+python,cohere,4.55,4.56,1,1,1,1,request: bytes only; request: substantive
+python,chromadb,0.6.3,1.0.21,1,1,1,1,request: substantive
+python,portkey-ai,1.5.1,1.7.2,1,1,1,1,failure: 503; failure: once_reset; request: HTTP library; request: bytes only; request: substantive
+python,opentelemetry-exporter-otlp-proto-http,1.13.0,1.14.0,1,1,1,1,failure: 503
+python,storage3,0.4.0,0.5.4,1,1,1,1,failure: stall; request: bytes only; request: substantive
+python,sentry-sdk,2.77.0,3.0.2,1,1,1,1,request: substantive
+python,chromadb,1.1.1,1.2.2,1,1,1,1,request: bytes only; request: substantive
+python,turbopuffer,2.1.0,2.2.0,1,1,1,1,request: substantive
+python,mlflow-skinny,2.19.0,2.20.4,1,1,1,0,
+python,redis,7.4.1,8.0.1,1,1,1,1,failure: stall; request: HTTP library; request: bytes only; request: substantive
+python,voyageai,0.2.4,0.3.7,1,1,1,1,request: bytes only; request: substantive
+python,voyageai,0.5.0,0.6.1,1,1,1,1,request: substantive
+python,e2b,2.51.0,2.52.1,1,1,1,1,failure: 503; failure: once_reset
+python,elasticsearch,8.19.3,9.2.1,1,1,1,1,request: substantive
+python,cohere,4.54,4.55,1,1,1,1,request: bytes only; request: substantive
+python,cohere,5.6.2,5.8.1,1,1,1,1,request: substantive
+python,postgrest,2.21.1,2.22.4,1,1,1,0,
+python,e2b,2.27.1,2.28.2,1,1,1,1,failure: stall
+python,cohere,4.53,4.54,1,1,1,1,request: bytes only; request: substantive
+python,microsoft-kiota-http,1.5.0,1.6.8,1,1,1,1,failure: 503
+python,gradio-client,0.14.0,0.15.1,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+python,datadog,0.36.0,0.37.1,0,1,0,0,
+python,google-cloud-bigquery,3.14.1,3.15.0,0,1,0,0,failure: 503
+python,openai,3.59.0,3.60.0,0,1,0,0,
+python,python-gitlab,5.2.0,5.3.1,0,1,0,0,
+python,httplib2,0.20.4,0.21.0,0,1,0,0,
+python,influxdb-client,1.31.0,1.32.0,0,1,0,0,
+python,google-cloud-bigquery,3.26.0,3.27.0,0,1,1,0,failure: 503
+python,google-cloud-translate,3.17.0,3.18.0,0,1,0,0,
+python,reductoai,0.4.0,0.5.0,0,1,0,0,
+python,sentry-sdk,2.48.0,2.49.0,0,1,0,0,
+python,pinecone,7.3.0,8.0.1,0,1,1,0,request: API version; request: bytes only
+python,qdrant-client,1.1.7,1.2.0,0,1,0,0,
+python,databricks-sdk,0.151.0,0.152.0,0,1,0,0,
+python,anthropic,2.23.0,2.24.0,0,1,0,0,
+python,atlassian-python-api,3.33.0,3.34.0,0,1,0,0,
+python,livekit-api,0.4.4,0.5.1,0,1,0,0,
+python,groq,0.28.0,0.29.0,0,1,0,0,
+python,redis,5.2.1,5.3.1,0,1,0,0,
+python,httpx,0.15.5,0.16.1,0,1,0,0,
+python,anthropic,2.7.0,2.8.0,0,1,0,0,
+python,redis,4.2.2,4.3.6,0,1,0,0,
+python,svix,1.72.0,1.73.0,0,1,0,0,
+python,mistralai,1.12.4,2.0.5,0,1,0,0,
+python,databricks-sdk,0.170.0,0.171.0,0,1,0,0,
+python,azure-storage-file-datalake,12.11.0,12.12.0,0,1,1,0,request: API version
+python,reductoai,0.17.0,0.19.0,0,1,0,0,
+python,azure-storage-blob,12.17.0,12.18.3,0,1,1,0,request: API version
+python,exa-py,2.23.0,2.24.0,0,1,0,0,
+python,google-genai,2.25.0,2.26.0,0,1,0,0,
+python,gradio-client,1.4.3,1.5.4,0,1,0,0,
+python,elasticsearch,7.8.1,7.9.1,0,1,0,0,
+python,stripe,11.0.0,11.1.1,0,1,0,0,
+python,mlflow-skinny,2.18.0,2.19.0,0,1,0,0,
+python,supabase-functions,2.21.1,2.22.4,0,1,0,0,
+python,gradio-client,1.2.0,1.3.0,0,1,0,0,
+python,anthropic,1.9.0,1.10.0,0,1,0,0,
+python,google-api-python-client,2.182.0,2.183.0,0,1,0,0,
+python,botocore,1.17.63,1.18.18,0,1,0,0,
+python,mlflow-skinny,2.12.2,2.13.3,0,1,0,0,
+python,tritonclient,2.70.0,2.71.0,0,1,0,0,
+python,turbopuffer,2.0.0,2.1.0,0,1,0,0,
+python,anthropic,1.10.0,1.11.0,0,1,0,0,
+python,mlflow-skinny,3.11.1,3.14.0,0,1,0,0,
+python,stripe,11.3.0,11.4.1,0,1,1,0,request: API version
+python,botocore,1.26.10,1.27.96,0,1,0,0,
+python,svix,1.89.0,1.90.0,0,1,0,0,
+python,python-gitlab,7.0.0,7.1.0,0,1,0,0,
+python,google-cloud-translate,3.24.0,3.25.0,0,1,0,0,
+python,postgrest,2.31.0,2.32.0,0,1,0,0,
+python,livekit-api,1.1.1,1.2.3,0,1,0,0,
+python,azure-storage-file-datalake,12.22.0,12.23.0,0,1,1,0,request: API version
+python,gcsfs,2026.2.0,2026.3.0,0,1,0,0,
+python,elevenlabs,2.77.0,2.78.0,0,1,0,0,
+python,svix,1.92.2,1.93.0,0,1,0,0,
+python,opentelemetry-exporter-otlp-proto-http,1.27.0,1.28.2,0,1,0,0,
+python,google-api-python-client,2.184.0,2.185.0,0,1,0,0,
+python,hubspot-api-client,3.4.2,3.5.1,0,1,0,0,
+node,notifications-node-client,5.0.2,5.1.2,1,1,1,1,request: substantive
+node,@elastic/elasticsearch,7.13.0,7.14.1,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+node,@openrouter/sdk,0.11.2,0.12.79,1,1,1,1,failure: 503; failure: once_reset; request: bytes only; request: substantive
+node,livekit-server-sdk,1.1.4,1.2.7,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+node,@elastic/elasticsearch,9.1.1,9.2.1,1,1,1,1,request: substantive
+node,e2b,2.48.0,2.49.1,1,1,1,1,failure: stall
+node,@bugsnag/node,7.15.1,7.16.7,1,1,1,1,request: substantive
+node,@openrouter/sdk,0.8.0,0.9.11,1,1,1,1,request: bytes only; request: substantive
+node,@azure/storage-blob,12.8.0,12.9.0,1,1,1,1,request: API version; request: substantive
+node,@elastic/elasticsearch,8.18.2,9.0.4,1,1,1,1,failure: stall; request: substantive
+node,@supabase/supabase-js,2.101.1,2.102.1,1,1,1,1,failure: 503; failure: once_reset
+node,@google-cloud/storage,8.0.1,8.1.0,1,1,1,1,request: substantive
+node,@opentelemetry/exporter-trace-otlp-http,0.301.2,0.302.0,1,1,1,1,request: substantive
+node,postmark,3.0.20,3.1.2,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+node,langfuse,3.17.0,3.18.0,1,1,1,1,request: bytes only; request: substantive
+node,@google/genai,2.28.0,2.29.1,1,1,1,0,
+node,notifications-node-client,4.9.0,5.0.2,1,1,1,1,request: substantive
+node,posthog-node,5.74.0,6.0.6,1,1,1,1,failure: stall; request: bytes only; request: substantive
+node,@upstash/redis,1.32.0,1.33.0,1,1,1,1,request: bytes only; request: substantive
+node,graphql-request,2.0.0,3.0.0,1,1,1,0,request: HTTP library
+node,@libsql/client,0.12.0,0.13.0,1,1,1,0,request: HTTP library
+node,@netlify/blobs,6.5.0,7.0.1,1,1,1,1,request: substantive
+node,ioredis,6.0.0,6.1.1,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+node,@azure/core-rest-pipeline,1.6.0,1.7.0,1,1,1,1,failure: 503
+node,stripe,16.12.0,17.0.0,1,1,1,1,failure: 503; request: API version
+node,ioredis,5.11.1,6.0.0,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+node,@pinecone-database/pinecone,8.2.0,9.0.0,1,1,1,1,request: API version; request: bytes only; request: substantive
+node,@amplitude/analytics-node,1.3.9,1.4.2,1,1,1,1,request: bytes only; request: substantive
+node,posthog-node,5.51.8,5.52.6,1,1,1,1,request: bytes only; request: substantive
+node,graphql-request,5.2.0,6.0.0,0,1,0,0,
+node,@aws-sdk/client-s3,3.1191.0,3.1192.0,0,1,0,0,
+node,graphql-request,3.2.0,3.3.0,0,1,0,0,
+node,livekit-server-sdk,2.18.0,2.19.3,0,1,0,0,
+node,@anthropic-ai/sdk,1.10.0,1.11.0,0,1,0,0,
+node,@opentelemetry/exporter-trace-otlp-http,0.53.0,0.54.2,0,1,0,0,
+node,viem,2.41.2,2.42.1,0,1,0,0,
+node,@gitbeaker/rest,41.3.0,42.0.2,0,1,0,0,
+node,@sentry/node,10.74.0,10.75.3,0,1,0,0,
+node,needle,3.1.0,3.2.0,0,1,0,0,
+node,@netlify/blobs,6.2.0,6.3.1,0,1,0,0,
+node,@browserbasehq/sdk,2.25.0,2.26.0,0,1,0,0,
+node,@openfga/sdk,0.6.3,0.7.0,0,1,0,0,
+node,contentful-management,11.62.1,11.63.1,0,1,0,0,
+node,viem,2.56.9,2.57.20,0,1,0,0,
+node,@apollo/client,3.5.10,3.6.10,0,1,0,0,
+node,axios,1.20.0,1.21.1,0,1,0,0,
+node,langfuse,3.0.2,3.1.0,0,1,0,0,
+node,contentful-management,11.66.0,11.67.2,0,1,0,0,
+node,googleapis,165.0.0,166.0.0,0,1,0,0,
+node,@slack/web-api,7.18.0,7.19.0,0,1,0,0,
+node,@libsql/client,0.11.0,0.12.0,0,1,0,0,
+node,@browserbasehq/sdk,2.23.0,2.24.0,0,1,0,0,
+node,ably,2.1.0,2.2.1,0,1,0,0,
+node,@google-cloud/bigquery,7.3.0,7.4.0,0,1,0,0,
+node,@aws-sdk/client-dynamodb,3.1167.0,3.1168.0,0,1,0,0,
+node,@kubernetes/client-node,0.14.3,0.15.1,0,1,0,0,
+node,@deepgram/sdk,4.11.3,5.0.0,0,1,1,0,failure: 503; failure: stall; request: substantive
+node,make-fetch-happen,10.1.8,10.2.1,0,1,0,0,
+node,ably,2.26.0,2.27.0,0,1,0,0,
+node,viem,2.46.3,2.47.19,0,1,0,0,
+node,@notionhq/client,5.19.0,5.20.0,0,1,0,0,
+node,resend,6.37.0,6.38.1,0,1,0,0,
+node,@deepgram/sdk,5.20.1,5.21.1,0,1,0,0,
+node,@elevenlabs/elevenlabs-js,2.83.0,2.84.0,0,1,0,0,
+node,@linear/sdk,83.0.0,84.0.0,0,1,0,0,
+node,mailgun.js,9.3.0,9.4.1,0,1,0,0,
+node,@aws-sdk/client-sqs,3.1167.0,3.1168.0,0,1,0,0,
+node,posthog-node,5.57.2,5.58.0,0,1,0,0,
+node,googleapis,174.0.1,175.0.0,0,1,0,0,
+node,@vercel/edge-config,0.3.0,0.4.1,0,1,1,0,request: HTTP library
+node,@libsql/client,0.15.15,0.17.4,0,1,0,0,
+node,@aws-sdk/client-s3,3.1189.0,3.1190.0,0,1,0,0,
+node,cross-fetch,3.1.8,4.0.0,0,1,0,0,
+node,teeny-request,7.2.0,8.0.3,0,1,0,0,
+node,meilisearch,0.50.0,0.51.0,0,1,0,0,
+node,@gitbeaker/rest,41.0.0,41.1.2,0,1,0,0,
+node,inngest,3.48.1,3.49.3,0,1,0,0,
+node,mixpanel,0.25.0,0.26.0,0,1,1,0,request: bytes only
+node,openai,7.59.0,7.60.0,0,1,0,0,
+node,@octokit/rest,18.0.15,18.1.1,0,1,0,0,
+node,@elevenlabs/elevenlabs-js,2.69.0,2.70.0,0,1,0,0,
+node,mailgun.js,9.2.1,9.3.0,0,1,0,0,
+node,got,15.0.7,15.1.0,0,1,0,0,
+node,inngest,4.11.0,4.12.1,0,1,0,0,
+node,viem,2.43.5,2.44.4,0,1,0,0,
+java,com.amazonaws:aws-java-sdk-sqs,1.11.1034,1.12.797,1,1,1,1,request: bytes only; request: substantive
+java,com.mailjet:mailjet-client,4.4.0,4.5.0,1,1,1,1,failure: stall
+java,org.keycloak:keycloak-admin-client,25.0.6,26.0.13,1,1,1,1,request: bytes only; request: substantive
+java,io.lettuce:lettuce-core,5.3.7.RELEASE,6.0.9.RELEASE,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+java,org.keycloak:keycloak-admin-client,12.0.4,13.0.1,1,1,1,1,request: bytes only; request: substantive
+java,org.asynchttpclient:async-http-client,2.16.1,3.0.15,1,1,1,1,failure: once_reset
+java,dev.langchain4j:langchain4j-open-ai,0.23.0,0.24.0,1,1,1,1,failure: stall; request: bytes only
+java,io.minio:minio,8.6.0,9.0.4,1,1,1,1,failure: 503; request: substantive
+java,com.azure:azure-storage-blob,12.11.1,12.12.0,1,1,1,0,request: API version
+java,com.clickhouse:clickhouse-jdbc,0.8.6,0.10.0,1,1,1,1,failure: 503; request: HTTP library; request: bytes only; request: substantive
+java,com.clickhouse:clickhouse-jdbc,0.7.2,0.8.6,1,1,1,1,failure: 503; failure: stall; request: HTTP library; request: bytes only; request: substantive
+java,com.azure:azure-storage-blob,12.8.0,12.9.0,1,1,1,0,request: API version
+java,org.kohsuke:github-api,1.322,1.323,1,1,1,1,request: API version; request: substantive
+java,com.konghq:unirest-java-core,4.3.2,4.4.12,1,1,1,1,failure: stall
+java,org.elasticsearch.client:elasticsearch-rest-high-level-client,7.13.4,7.14.2,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+java,dev.langchain4j:langchain4j-ollama,0.32.0,0.33.0,1,1,1,1,request: bytes only; request: substantive
+java,net.snowflake:snowflake-jdbc,3.13.34,3.14.5,1,1,1,1,failure: 503; request: bytes only
+java,io.fabric8:kubernetes-client,6.4.1,6.5.1,1,1,1,1,failure: 503
+java,org.redisson:redisson,4.2.0,4.3.1,1,1,1,1,request: bytes only; request: substantive
+java,io.minio:minio,7.0.2,7.1.4,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+java,org.apache.pulsar:pulsar-client-admin,4.2.6,5.0.2,1,1,1,0,
+java,org.apache.solr:solr-solrj,10.0.0,10.1.0,1,1,1,1,request: substantive
+java,dev.langchain4j:langchain4j-ollama,0.36.2,1.2.1,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+java,org.apache.cxf:cxf-rt-rs-client,4.0.11,4.1.10,1,1,1,1,failure: stall
+java,software.amazon.awssdk:s3,2.57.13,2.58.0,1,1,1,1,failure: 503
+java,org.apache.cxf:cxf-rt-rs-client,4.0.11,4.2.5,1,1,1,1,failure: stall
+java,com.alibaba:dashscope-sdk-java,2.9.2,2.10.1,1,1,1,1,failure: stall
+java,org.keycloak:keycloak-admin-client,24.0.5,25.0.6,1,1,1,1,request: bytes only; request: substantive
+java,se.michaelthelin.spotify:spotify-web-api-java,6.3.0,6.4.1,1,1,1,0,
+java,org.springframework.vault:spring-vault-core,3.2.1,4.1.2,1,1,1,1,request: substantive
+java,com.alibaba:dashscope-sdk-java,2.16.10,2.17.1,0,1,0,0,
+java,com.anthropic:anthropic-java,3.17.0,3.18.0,0,1,0,0,
+java,org.redisson:redisson,3.48.0,3.49.0,0,1,1,0,failure: once_reset
+java,com.google.genai:google-genai,2.2.0,2.3.0,0,1,0,0,
+java,io.ktor:ktor-client-cio-jvm,3.1.3,3.3.5,0,1,0,0,
+java,io.sentry:sentry,8.44.1,8.45.0,0,1,0,0,
+java,redis.clients:jedis,3.9.0,3.10.0,0,1,0,0,
+java,ca.uhn.hapi.fhir:hapi-fhir-client,8.4.3,8.6.8,0,1,0,0,
+java,org.jboss.resteasy:resteasy-client,3.14.0.Final,4.4.3.Final,0,1,0,0,
+java,io.zipkin.reporter2:zipkin-sender-okhttp3,3.2.1,3.3.0,0,1,0,0,
+java,com.google.genai:google-genai,1.56.0,1.57.0,0,1,0,0,
+java,io.sentry:sentry,8.37.1,8.38.0,0,1,0,0,
+java,org.elasticsearch.client:elasticsearch-rest-client,8.17.10,8.18.8,0,1,0,0,
+java,com.slack.api:slack-api-client,1.52.0,1.53.0,0,1,0,0,
+java,redis.clients:jedis,8.0.2,8.1.0,0,1,0,0,
+java,com.azure:azure-storage-blob,12.17.1,12.18.0,0,1,1,0,request: API version
+java,com.microsoft.graph:microsoft-graph,6.64.0,6.65.0,0,1,0,0,
+java,io.micronaut:micronaut-http-client,3.3.4,3.4.4,0,1,0,0,
+java,org.apache.cxf:cxf-rt-rs-client,3.2.14,3.3.13,0,1,0,0,
+java,software.amazon.awssdk:dynamodb,2.56.0,2.57.13,0,1,0,0,
+java,io.micronaut:micronaut-http-client,4.4.10,4.5.4,0,1,0,0,
+java,com.github.pengrad:java-telegram-bot-api,4.8.0,4.9.0,0,1,0,0,
+java,co.elastic.clients:elasticsearch-java,8.6.2,8.7.1,0,1,0,0,
+java,com.google.http-client:google-http-client,1.45.3,1.46.3,0,1,0,0,
+java,com.aliyun:dysmsapi20170525,4.5.1,4.6.0,0,1,0,0,
+java,com.openai:openai-java,4.119.0,5.0.1,0,1,0,0,
+java,com.google.cloud:google-cloud-bigquery,2.76.0,2.77.0,0,1,0,0,
+java,com.azure:azure-core-http-netty,1.4.0,1.5.4,0,1,0,0,
+java,com.openai:openai-java,4.107.0,4.108.0,0,1,0,0,
+java,dev.langchain4j:langchain4j-ollama,1.3.0,1.4.0,0,1,0,0,
+java,org.redisson:redisson,3.39.0,3.40.2,0,1,0,0,
+java,io.github.openfeign:feign-core,11.8,11.9.1,0,1,0,0,
+java,org.kohsuke:github-api,1.326,1.327,0,1,0,0,
+java,com.google.http-client:google-http-client,1.38.1,1.39.2,0,1,0,0,
+java,org.redisson:redisson,3.45.1,3.46.0,0,1,0,0,
+java,net.snowflake:snowflake-jdbc,3.16.1,3.18.1,0,1,0,0,
+java,org.keycloak:keycloak-admin-client,13.0.1,14.0.0,0,1,1,0,request: bytes only
+java,org.keycloak:keycloak-admin-client,11.0.3,12.0.4,0,1,0,0,
+java,com.influxdb:influxdb-client-java,5.0.0,6.0.0,0,1,0,0,
+java,io.lettuce:lettuce-core,6.1.10.RELEASE,6.2.7.RELEASE,0,1,0,0,
+java,software.amazon.awssdk:dynamodb,2.49.6,2.50.3,0,1,0,0,
+java,com.stripe:stripe-java,29.4.0,29.5.0,0,1,1,0,request: API version
+java,com.slack.api:slack-api-client,1.47.0,1.48.1,0,1,0,0,
+java,com.google.http-client:google-http-client,1.43.3,1.44.2,0,1,0,0,
+java,org.kohsuke:github-api,1.305,1.306,0,1,0,0,
+java,dev.langchain4j:langchain4j-open-ai,1.8.0,1.9.1,0,1,0,0,
+java,com.restfb:restfb,2025.13.0,2025.14.0,0,1,0,0,
+java,com.squareup.okhttp3:okhttp,5.1.0,5.2.3,0,1,0,0,
+java,org.elasticsearch.client:elasticsearch-rest-client,8.18.8,9.0.8,0,1,0,0,
+java,com.auth0:auth0,5.1.0,5.2.0,0,1,0,0,
+java,org.springframework:spring-web,5.1.20.RELEASE,5.2.25.RELEASE,0,1,1,0,request: HTTP library
+java,org.telegram:telegrambots-client,9.5.0,9.6.0,0,1,0,0,
+java,org.apache.solr:solr-solrj,9.0.0,9.1.1,0,1,0,0,
+java,com.google.cloud:google-cloud-storage,2.66.0,2.67.0,0,1,0,0,
+java,com.konghq:unirest-java-core,4.4.12,4.5.1,0,1,0,0,
+java,co.elastic.clients:elasticsearch-java,8.3.3,8.4.3,0,1,0,0,
+java,com.auth0:auth0,2.10.1,2.11.0,0,1,0,0,
+java,io.micronaut:micronaut-http-client,1.3.7,2.0.3,0,1,0,0,
+java,com.maxmind.geoip2:geoip2,2.15.0,2.16.1,0,1,0,0,
+java,dev.langchain4j:langchain4j-open-ai,0.26.1,0.27.1,0,1,0,0,
+go,github.com/mymmrac/telego,v0.30.2,v0.31.6,1,1,1,1,failure: once_reset; request: bytes only
+go,github.com/qiniu/go-sdk,v7.12.1,v7.13.0,1,1,1,1,request: substantive
+go,oras.land/oras-go,v2.5.0,v2.6.4,1,1,1,1,failure: once_reset
+go,github.com/rollbar/rollbar-go,v1.3.0,v1.4.8,1,1,1,1,request: bytes only; request: substantive
+go,github.com/aws/aws-sdk-go-v2/service/s3,v1.113.4,v1.114.10,1,1,1,0,
+go,github.com/snowflakedb/gosnowflake,v1.3.13,v1.4.3,1,1,1,0,request: bytes only
+go,k8s.io/client-go,v0.31.14,v0.32.13,1,1,1,1,request: bytes only; request: substantive
+go,github.com/ktrysmt/go-bitbucket,v0.8.1,v0.9.100,1,1,1,1,request: bytes only; request: substantive
+go,github.com/meilisearch/meilisearch-go,v0.17.0,v0.18.0,1,1,1,1,request: substantive
+go,github.com/hashicorp/consul/api,v1.31.2,v1.32.4,1,1,1,1,request: substantive
+go,github.com/bwmarrin/discordgo,v0.24.2,v0.25.2,1,1,1,1,request: bytes only; request: substantive
+go,github.com/hashicorp/go-tfe,v1.109.0,v2.0.0,1,1,1,1,failure: once_reset; request: HTTP library; request: bytes only; request: substantive
+go,code.gitea.io/sdk/gitea,v0.20.0,v0.21.0,1,1,1,1,request: bytes only; request: substantive
+go,github.com/snowflakedb/gosnowflake,v1.5.1,v1.6.25,1,1,1,1,failure: 503; request: bytes only; request: substantive
+go,github.com/google/go-containerregistry,v0.12.1,v0.13.0,1,1,1,1,failure: 503
+go,github.com/svix/svix-webhooks,v1.69.0,v1.70.1,1,1,1,1,failure: 503; failure: once_reset; failure: stall
+go,github.com/vultr/govultr,v3.17.0,v3.18.0,1,1,1,1,failure: stall
+go,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.19.0,v1.20.0,1,1,1,1,failure: stall
+go,github.com/michaelklishin/rabbit-hole,v2.8.0,v2.9.0,1,1,1,1,request: bytes only; request: substantive
+go,github.com/bwmarrin/discordgo,v0.23.2,v0.24.2,1,1,1,1,request: bytes only; request: substantive
+go,github.com/redis/go-redis/v9,v9.13.0,v9.15.1,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+go,github.com/aws/aws-sdk-go-v2/service/sqs,v1.52.11,v1.53.4,1,1,1,0,
+go,github.com/go-telegram/bot,v0.4.3,v0.5.1,1,1,1,1,request: substantive
+go,github.com/elastic/go-elasticsearch,v7.11.0,v7.12.0,1,1,1,1,failure: 503
+go,github.com/google/go-containerregistry,v0.14.0,v0.15.2,1,1,1,1,request: HTTP library; request: bytes only; request: substantive
+go,github.com/docker/docker,v28.0.4+incompatible,v28.1.1+incompatible,1,1,1,1,request: API version; request: bytes only; request: substantive
+go,github.com/sashabaranov/go-openai,v1.41.2,v1.42.1,1,1,1,1,request: bytes only; request: substantive
+go,github.com/getsentry/sentry-go,v0.23.0,v0.24.1,1,1,1,1,request: substantive
+go,github.com/ollama/ollama,v0.4.7,v0.5.13,1,1,1,1,request: bytes only; request: substantive
+go,github.com/oracle/oci-go-sdk,v65.99.2,v65.100.1,0,1,0,0,
+go,github.com/svix/svix-webhooks,v1.75.1,v1.76.1,0,1,0,0,
+go,github.com/digitalocean/godo,v1.220.0,v1.221.0,0,1,0,0,
+go,github.com/gophercloud/gophercloud,v2.0.0,v2.1.1,0,1,0,0,
+go,github.com/ollama/ollama,v0.35.1,v0.40.26,0,1,0,0,
+go,go.opentelemetry.io/otel/exporters/zipkin,v1.47.0,v1.48.0,0,1,0,0,
+go,github.com/aws/aws-sdk-go-v2/service/sts,v1.31.4,v1.32.4,0,1,0,0,
+go,github.com/larksuite/oapi-sdk-go,v3.12.2,v3.13.0,0,1,0,0,
+go,github.com/ovh/go-ovh,v1.5.1,v1.6.0,0,1,0,0,
+go,github.com/getsentry/sentry-go,v0.39.0,v0.40.0,0,1,0,0,
+go,github.com/hasura/go-graphql-client,v0.7.2,v0.8.1,0,1,0,0,
+go,google.golang.org/genai,v1.62.0,v1.63.0,0,1,0,0,
+go,github.com/getsentry/sentry-go,v0.31.1,v0.32.0,0,1,0,0,
+go,github.com/aws/aws-sdk-go-v2/service/sso,v1.27.0,v1.28.3,0,1,0,0,
+go,github.com/aws/aws-sdk-go-v2/service/sts,v1.33.21,v1.34.1,0,1,0,0,
+go,github.com/svix/svix-webhooks,v1.99.1,v2.6.2,0,1,0,0,
+go,github.com/mailgun/mailgun-go,v4.15.2,v4.16.0,0,1,0,0,
+go,github.com/google/go-containerregistry,v0.17.0,v0.18.0,0,1,0,0,
+go,github.com/aws/aws-sdk-go-v2/service/sqs,v1.45.1,v1.46.8,0,1,0,0,
+go,github.com/hetznercloud/hcloud-go,v2.40.0,v2.41.2,0,1,0,0,
+go,github.com/redis/go-redis/v9,v9.2.1,v9.3.1,0,1,0,0,
+go,github.com/vultr/govultr,v3.24.0,v3.25.0,0,1,0,0,
+go,github.com/linode/linodego,v1.58.0,v1.59.0,0,1,0,0,
+go,github.com/oracle/oci-go-sdk,v65.110.0,v65.111.0,0,1,0,0,
+go,github.com/google/go-github,v58.0.0,v59.0.0,0,1,0,0,
+go,github.com/google/go-github,v83.0.0,v84.0.0,0,1,0,0,
+go,cloud.google.com/go/bigquery,v1.70.0,v1.71.0,0,1,0,0,
+go,github.com/gophercloud/gophercloud,v0.21.0,v0.22.0,0,1,0,0,
+go,github.com/mailgun/mailgun-go,v5.7.0,v5.8.1,0,1,0,0,
+go,github.com/slack-go/slack,v0.32.0,v0.33.0,0,1,0,0,
+go,gitlab.com/gitlab-org/api/client-go,v3.47.0,v3.48.0,0,1,0,0,
+go,github.com/elastic/go-elasticsearch,v8.5.0,v8.6.0,0,1,0,0,
+go,github.com/valyala/fasthttp,v1.69.0,v1.70.0,0,1,0,0,
+go,github.com/imroc/req,v3.44.0,v3.45.0,0,1,0,0,
+go,github.com/valyala/fasthttp,v1.80.0,v1.81.0,0,1,0,0,
+go,github.com/go-telegram/bot,v0.6.0,v0.7.15,0,1,0,0,
+go,github.com/slack-go/slack,v0.29.0,v0.30.1,0,1,0,0,
+go,github.com/cloudflare/cloudflare-go,v7.4.0,v7.5.0,0,1,0,0,
+go,github.com/hashicorp/go-tfe,v1.91.1,v1.92.0,0,1,1,0,
+go,github.com/hashicorp/go-tfe,v1.102.0,v1.103.0,0,1,1,0,
+go,github.com/oracle/oci-go-sdk,v65.127.0,v65.128.0,0,1,0,0,
+go,github.com/linode/linodego,v1.51.0,v1.52.2,0,1,0,0,
+go,github.com/Azure/azure-sdk-for-go/sdk/storage/azblob,v0.3.0,v0.4.1,0,1,1,0,request: API version
+go,code.gitea.io/sdk/gitea,v0.17.1,v0.18.0,0,1,0,0,
+go,github.com/elastic/go-elasticsearch,v9.1.2,v9.2.6,0,1,0,0,
+go,github.com/aws/aws-sdk-go-v2/service/sso,v1.26.1,v1.27.0,0,1,0,0,
+go,github.com/michaelklishin/rabbit-hole,v2.5.0,v2.6.0,0,1,0,0,
+go,github.com/vmware/govmomi,v0.36.3,v0.37.3,0,1,0,0,
+go,github.com/valyala/fasthttp,v1.61.0,v1.62.0,0,1,0,0,
+go,github.com/cloudflare/cloudflare-go,v6.0.1,v6.1.0,0,1,0,0,
+go,github.com/hasura/go-graphql-client,v0.15.1,v0.16.2,0,1,0,0,
+go,github.com/sashabaranov/go-openai,v1.11.3,v1.12.0,0,1,0,0,
+go,github.com/ollama/ollama,v0.34.4,v0.35.1,0,1,0,0,
+go,github.com/hashicorp/go-tfe,v2.5.0,v2.6.0,0,1,0,0,
+go,github.com/stripe/stripe-go,v81.0.0,v81.1.1,0,1,1,0,request: API version
+go,github.com/openai/openai-go,v4.2.0,v4.3.0,0,1,0,0,
+go,github.com/aws/aws-sdk-go-v2/service/sts,v1.43.5,v1.44.1,0,1,0,0,
+go,github.com/gophercloud/gophercloud,v1.8.0,v1.9.0,0,1,0,0,
+go,github.com/cloudflare/cloudflare-go,v4.0.0,v4.1.0,0,1,0,0,

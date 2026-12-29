@@ -1,0 +1,38 @@
+--- a/pkg/registryclient/client.go
++++ b/pkg/registryclient/client.go
+@@ -16,6 +16,7 @@
+ 	"github.com/google/go-containerregistry/pkg/name"
+ 	"github.com/google/go-containerregistry/pkg/v1/google"
+ 	gcrremote "github.com/google/go-containerregistry/pkg/v1/remote"
++	"github.com/google/go-containerregistry/pkg/v1/remote/transport"
+ 	"github.com/kyverno/kyverno/pkg/tracing"
+ 	"github.com/sigstore/cosign/pkg/oci/remote"
+ 	"go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp"
+@@ -44,6 +45,7 @@
+ 		IdleConnTimeout:       90 * time.Second,
+ 		TLSHandshakeTimeout:   10 * time.Second,
+ 		ExpectContinueTimeout: 1 * time.Second,
++		ResponseHeaderTimeout: 5 * time.Second,
+ 	}
+ )
+ 
+@@ -172,7 +174,18 @@
+ 	if err != nil {
+ 		return nil, fmt.Errorf("failed to parse image reference: %s, error: %v", imageRef, err)
+ 	}
+-	desc, err := gcrremote.Get(parsedRef, gcrremote.WithAuthFromKeychain(c.keychain), gcrremote.WithContext(ctx))
++	repo := parsedRef.Context()
++	auth, err := c.keychain.Resolve(repo)
++	if err != nil {
++		return nil, fmt.Errorf("failed to resolve credentials for: %s, error: %v", imageRef, err)
++	}
++	retrying := transport.NewRetry(c.transport,
++		transport.WithRetryBackoff(transport.Backoff{Duration: 100 * time.Millisecond, Factor: 3, Jitter: 0.1, Steps: 3}))
++	roundTripper, err := transport.NewWithContext(ctx, repo.Registry, auth, retrying, []string{repo.Scope(transport.PullScope)})
++	if err != nil {
++		return nil, fmt.Errorf("failed to connect to the registry of: %s, error: %v", imageRef, err)
++	}
++	desc, err := gcrremote.Get(parsedRef, gcrremote.WithTransport(roundTripper), gcrremote.WithContext(ctx))
+ 	if err != nil {
+ 		return nil, fmt.Errorf("failed to fetch image reference: %s, error: %v", imageRef, err)
+ 	}

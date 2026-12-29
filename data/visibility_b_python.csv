@@ -1,0 +1,186 @@
+id,notes,commits,real,quote
+python-001,clear,hint,,- Added a feature to retry closed connections automatically for idempotent methods.
+python-002,none,none,yes,only a new API version and a migration guide are named; nothing on Authorization or x-api-key
+python-003,clear,clear,,Support HTTP 429 Retry-After
+python-004,clear,clear,,* [Infrastructure] Support HTTP 429 Retry-After
+python-005,hint,hint,,[Rest] Clamp non-finite Retry-After values
+python-006,none,hint,yes,App Config to TypeSpec (#47178)
+python-007,none,hint,yes,Health Check  (#43339)
+python-008,clear,clear,yes,Default consistency level for the sync and async clients is no longer `Session`
+python-009,clear,hint,,Added cross regional retries for Service Unavailable/Request Timeouts for read/Query Plan operations.
+python-010,none,none,,no line on retries or 503
+python-011,hint,hint,,SDK will now retry all ServiceRequestErrors (failing outgoing requests) before failing.
+python-012,clear,hint,,Fixed bug where writes were being retried for 5xx status codes for patch and replace.
+python-013,none,none,yes,capabilities and thinclient headers are not named; the client id header is another header
+python-014,clear,hint,,Changed default read timeout to be 65 seconds.
+python-015,clear,hint,,Fixed bug where writes were being retried for 5xx status codes for patch and replace.
+python-016,hint,hint,,Updated exception catching of `azure.storage.blob.StorageStreamDownloader`'s retry mechanism.
+python-017,hint,none,,Changed the default value for `read_timeout` to 60 seconds for all clients.
+python-018,hint,hint,yes,Migrated generated code to use the new TypeSpec generator.
+python-019,none,none,,no line on retries or timeouts
+python-020,hint,hint,yes,Migrated generated code to use the new TypeSpec generator.
+python-021,hint,hint,,Changed the default value for `read_timeout` to 60 seconds for all clients.
+python-022,clear,none,yes,S3 client behavior is updated to always calculate a CRC32 checksum by default
+python-023,clear,hint,,The standard retry mode is now the default. It uses 3 attempts
+python-024,clear,clear,yes,* [ENH]: default content-type to application/json if not provided
+python-025,none,clear,yes,[ENH] Add python client changes to support schema (#5544)
+python-026,no notes,no notes,,nothing published
+python-027,no notes,no notes,yes,nothing published
+python-028,no notes,no notes,yes,nothing published
+python-029,no notes,no notes,yes,nothing published
+python-030,no notes,no notes,yes,nothing published
+python-031,no notes,no notes,yes,nothing published
+python-032,hint,no notes,,Fern alpha!
+python-033,hint,no notes,yes,Fern alpha!
+python-034,hint,hint,,":herb: Fern Regeneration -- March 25, 2024"
+python-035,hint,hint,,":herb: Fern Regeneration -- February 11, 2026"
+python-036,hint,hint,yes,"* :herb: Fern Regeneration -- July 23, 2024"
+python-037,clear,none,,`POST` requests are no longer retried after a read timeout
+python-038,clear,clear,yes,Use header for credentials everywhere.
+python-039,none,none,,no line on retries or connections
+python-040,clear,hint,,`request_timeout` is now applied to control-plane (E2B API) requests; previously the underlying httpx client was built with no timeout at all.
+python-041,clear,clear,yes,Omit `autoPause` from the create-sandbox request when no timeout lifecycle is configured
+python-042,none,none,,only body buffering in the retrying transports; no line on the timeout
+python-043,clear,clear,,Retry control-plane HTTP requests up to three times after `429` responses
+python-044,clear,clear,yes,Sandbox create and connect now use the v2 API endpoints (`POST /v2/sandboxes`
+python-045,clear,clear,,"Retry control-plane HTTP requests after `502` and `503` responses, in addition to `429`"
+python-046,clear,hint,,Post-send network errors are no longer retried; connection failures still are
+python-047,hint,hint,,Upgrade pyqwest to 0.15.
+python-048,clear,clear,yes,- Added check that client is connected to an Elasticsearch cluster.
+python-049,none,clear,yes,Fix compatibility mode by setting 'Accept' and 'Content-Type' properly
+python-050,hint,hint,,Changed the transport layer to use the `elastic-transport` package
+python-051,clear,hint,yes,Changed the default mimetypes (`application/json`) to instead use compatibility mimetypes (`application/vnd.elasticsearch+json`)
+python-189,hint,none,yes,Using elasticsearch-py 9.0.0 on an Elasticsearch 8 server will fail.
+python-054,none,none,,notes only link to a change log; no line on the timeout
+python-055,hint,hint,,SDK regeneration
+python-056,no notes,no notes,yes,nothing published
+python-057,hint,hint,,"stream and connect timeouts, query encoding, and AsyncExa typing and lifecycle"
+python-058,none,none,,no line on retries or connections
+python-059,hint,hint,yes,allow passing extra options to mkdir (#610)
+python-060,no notes,no notes,,nothing published
+python-190,clear,hint,,so stalled requests fail and retry automatically instead of hanging.
+python-191,none,none,yes,"REASON: bucket type check and telemetry are described, but no additional object listing requests"
+python-061,hint,hint,,* **401 Invalid Credentials responses are now retried in single-request** ``get_file()`` **downloads.**
+python-063,clear,clear,,retry client side requests timeout
+python-064,none,none,yes,no line on accept or x-upload-content-type
+python-065,clear,clear,,"* Retries are now enabled by default for uploads, blob deletes and blob metadata updates"
+python-072,hint,hint,yes,Cache view_api info in server and python client.
+python-073,none,none,yes,"no line on all_endpoints; ""Fix api recorder"" does not point to it"
+python-074,hint,hint,yes,- The `serialize` argument of the `Client` class was removed. Has no effect.
+python-075,none,none,yes,(nothing on the extra call to /info; only 'Remove serializes')
+python-076,none,none,,no line on timeouts
+python-077,hint,hint,yes,Optimize client view_api method
+python-078,clear,none,yes,don't send Content-Type header on GET requests
+python-079,clear,clear,yes,Send X-HF-Download-Counter header on download calls
+python-080,clear,clear,,No timeout by default when using httpx
+python-081,hint,hint,yes,Ask the Hub for Xet file info to support browser/Pyodide downloads
+python-082,clear,clear,,[Download] Retry on ReadError in http_get
+python-083,clear,clear,yes,Add X-Vault-Request header to all requests by default.
+python-084,clear,clear,,Pass configured timeout to HTTP client
+python-085,clear,clear,yes,The `Config-Encoding: identity` header will no longer be set by the `write_api` calls
+python-086,none,none,,REASON: nothing on retries; ResilientSession lines are about logging only
+python-087,clear,clear,yes,"* lazy load `_fields`, (now called `_fields_cache` for clarity) (#1205) @adehad"
+python-088,hint,hint,yes,- tidy ResilientSession implementation (#1366) @adehad
+python-089,clear,clear,yes,Avoid always passing on an empty body even if not given (#1471)
+python-090,hint,hint,,"KeyError: ""X-RateLimit-FillRate"" fix (#1593)"
+python-091,none,clear,yes,Fix #1774 by updating the Accept headers value to be valid (#1778)
+python-092,hint,hint,yes,# Breaking Change from upgrading OpenAPI Generator to v7.24.0
+python-093,none,hint,,regenerate client for release 30.3.0 (#324)
+python-094,clear,hint,,"Previously it was treated as 5 min, now it's forever."
+python-095,hint,hint,,perf(py): Improve retry logic for tracing ops
+python-096,hint,hint,,Retry indefinitely after a data source failure instead of stopping permanently in FDv1
+python-097,hint,hint,,"Upgraded aiohttp from 3.8 to 3.9, `api.LiveKitAPI` timeout argument is now a `aiohttp.ClientTimeout`"
+python-098,no notes,none,,"""Allow custom aiohttp session"" is an option and says nothing on the timeout"
+python-099,clear,clear,,Apply a timeout to every API request.
+python-100,clear,clear,yes,- MeiliSearch v0.25.0 uses `Authorization` header instead of `X-Meili-API-Key`
+python-101,clear,clear,yes,MeiliSearch v0.25.0 uses `Authorization` header instead of `X-Meili-API-Key`
+python-102,clear,clear,yes,Don't send body for get requests (#763)
+python-103,no notes,none,yes,no commit title on name or uid
+python-104,hint,hint,,Ensures retry count is incremented based on value in retry-attempt header
+python-105,none,none,yes,no line on the trailing slash of the bucket path
+python-106,hint,hint,,Add default 5 minutes timeout to default http client (#1069)
+python-107,hint,none,,# Generated by Speakeasy CLI
+python-108,hint,none,yes,We have made significant changes to the `mistralai` library
+python-109,hint,none,,# Generated by Speakeasy CLI
+python-110,hint,hint,yes,# Generated by Speakeasy CLI
+python-111,hint,hint,yes,# Generated by Speakeasy CLI
+python-112,hint,hint,,Update SDK - Generate MISTRALAI MISTRALAI-SDK 2.3.0
+python-113,hint,hint,,# Generated by Speakeasy CLI
+python-114,clear,clear,,Retry API calls upon connection or HTTP 5xx errors.
+python-115,hint,none,,"To reduce TLS cert friction, use requests rather than directly using urllib3."
+python-116,none,clear,,Increase default max retries for requests from 5 -> 7 to improve robustness to rate limiting errors from MLflow backend (#14247)
+python-117,none,none,,"retry lines concern other functions (capability discovery, login)"
+python-118,none,none,yes,no line on the middleware_control header
+python-119,none,none,,no line on timeouts
+python-120,hint,hint,yes,Enabled configuring of middleware during client creation by passing custom options
+python-121,none,hint,yes,"ClientContext.with_interactive method introduced, refactor auth"
+python-122,none,none,yes,the extra POST to contextInfo is not mentioned
+python-123,clear,clear,,"- The bundled transports bound the read and write phases as well as connect (`(10 s connect,"
+python-124,hint,hint,yes,add insert support to generate endpoint
+python-125,hint,hint,yes,* Add Pydantic for validation and serialization by @mxyng
+python-126,hint,hint,,Loosen dependency on `backoff` for newer Python versions
+python-127,hint,hint,,Fix a bug with exporter retries for with newer versions of the backoff library
+python-128,hint,none,,Fix intermittent `Connection aborted` error when using otlp/http exporters
+python-129,clear,clear,,the export timeout is now inclusive of all retries and backoffs.
+python-130,hint,hint,,"fix retry logic and error handling for connection failures in trace, metric, and log exporters"
+python-131,hint,hint,,switch default HTTP backend to urllib3
+python-132,clear,clear,yes,Implement deletion protection (#367)
+python-133,clear,clear,yes,Tags can be set during index creation by passing an optional dictionary with the `tags` keyword argument
+python-134,clear,hint,,Retries with exponential backoff are now enabled by default for REST calls
+python-135,hint,hint,,The SDK uses `httpx` with HTTP/2 instead of `urllib3`. Retry behavior is now configured
+python-136,hint,none,yes,The OpenAPI-generated request/response layer was removed.
+python-137,clear,hint,,`max_retries=N` means **N retries after the initial attempt**
+python-138,clear,clear,yes,Pass `schema=` and `deployment=` instead.
+python-192,clear,clear,yes,* Bearer logic in authorization header by @csgulati09
+python-139,clear,clear,,feat: one retry for portkey endpoints
+python-140,clear,hint,,Retry for timeout by
+python-141,hint,hint,yes,Vendoring OAI 1.107.2
+python-142,hint,none,,* Max Retries  by
+python-143,hint,hint,yes,hotfix: kwargs in extra_body
+python-144,none,none,,no line on timeouts
+python-145,none,clear,yes,fix: removing body from GET requests
+python-146,clear,clear,yes,feat: setting strict_open_ai_compliance default as false
+python-147,clear,clear,,fix: increase timeout (#417)
+python-148,clear,clear,yes,client is sending a body in a GET and HEAD requests
+python-149,hint,hint,,"do not mutate httpx client inside storage, postgrest and functions"
+python-150,clear,clear,,add retry logic on cloudflare errors
+python-151,clear,clear,,retry GET and HEAD requests on network errors
+python-152,clear,clear,,apply normalized timeout to internal httpx clients
+python-153,clear,clear,yes,Request `/flags?v=4`
+python-154,clear,hint,,"With the default `max_retries` of 3, a call makes up to 4 attempts."
+python-155,clear,clear,yes,"The Python SDK 8.x.x sends every event to the [capture v1](https://posthog.com/docs/api/capture-v1) endpoints, `/i/v1/analytics/events` and `/i/v1/ai/events`, and removes the legacy capture path."
+python-156,no notes,no notes,,nothing published
+python-157,none,none,yes,no line on form encoding instead of JSON
+python-158,clear,clear,,**3 retries with ExponentialWithJitterBackoff become the default config.**
+python-193,clear,hint,,retry defaults now use 10 attempts with exponential jitter backoff.
+python-194,clear,clear,yes,redis-py 8.0.0 now uses RESP3 on the wire by default
+python-161,none,none,yes,"""api update"" does not point to document_url or input"
+python-162,hint,none,,refactor retries to not use recursion
+python-163,clear,none,yes,don't send Content-Type header on GET requests
+python-195,clear,clear,yes,"- The option `attach_stacktrace` is now `True` by default, meaning the SDK will attach stack traces to messages."
+python-165,hint,hint,yes,fix(web): use the request body for has_json and read async upload data
+python-166,no notes,no notes,,(nothing published)
+python-167,hint,hint,yes,feat: bucket level file controls and an update_bucket method
+python-168,clear,none,,- max retries: `0` -> `2`
+python-169,hint,hint,,feat: add edge functions timeout (#120)
+python-170,none,none,,no line on timeouts
+python-171,clear,clear,,Retry on HTTP 423 and on I/O errors
+python-172,no notes,no notes,yes,nothing published
+python-173,no notes,hint,yes,Rename Presto references to Trino
+python-174,clear,hint,yes,defaults to the client side local timezone. This changes the behaviour of the
+python-175,clear,clear,,Add retries on HTTP 429 error from Trino or a gateway/proxy using the
+python-176,hint,hint,yes,Add support for spooling protocol.
+python-177,hint,clear,yes,add SESSION_AUTHORIZATION to client capabilities
+python-178,hint,hint,yes,Add NUMBER support
+python-179,clear,clear,yes,Send Content-Type charset on statement POST requests
+python-180,hint,hint,yes,transparent async polling
+python-181,none,hint,yes,[Librarian] Regenerated @ b65acba5c4232d15904620906c50336624531359
+python-182,no notes,no notes,yes,nothing published
+python-183,hint,hint,yes,Add API params for supporting output quantization
+python-184,clear,clear,yes,rename client headers to X-Voyage-* and add required X-Voyage-Model
+python-185,hint,hint,,Employ an exponential backoff strategy using the ``backoff_factor`` in ``ExceptionRetryConfiguration``
+python-186,hint,clear,,Set all call timeout defaults on providers to ``30``:
+python-187,clear,none,,"The generated runtime retries retryable failures by default, including `429` and common `5xx` responses."
+python-188,clear,none,yes,POST requests automatically receive an idempotency key when one is not provided.
+python-196,clear,clear,yes,"The default checksum strategy for uploads has changed from None to ""auto"""
+python-197,clear,none,yes,"Stop base64 encoding payloads, as Mixpanel APIs now support naked JSON."

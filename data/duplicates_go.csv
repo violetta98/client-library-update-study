@@ -1,0 +1,9 @@
+library,old,new,level,change,method,sent_old,sent_new,same_key
+github.com/google/go-containerregistry,v0.11.0,v0.12.1,minor,repeats now,PUT,1,2,
+github.com/mymmrac/telego,v0.30.2,v0.31.6,minor,no longer repeats,POST,2,1,
+github.com/qiniu/go-sdk,v7.21.1,v7.22.0,minor,repeats now,POST,1,2,
+github.com/qiniu/go-sdk,v7.22.0,v7.23.0,minor,no longer repeats,POST,2,1,
+github.com/svix/svix-webhooks,v1.69.0,v1.70.1,minor,repeats now,POST,1,2,idempotency-key
+github.com/valyala/fasthttp,v1.55.0,v1.56.0,minor,no longer repeats,POST,2,1,
+go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.47.0,v1.48.0,minor,repeats now,POST,1,2,
+oras.land/oras-go,v2.5.0,v2.6.4,minor,repeats now,PUT,1,2,

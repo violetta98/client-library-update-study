@@ -1,0 +1,14 @@
+diff --git a/schedula/utils/form/server/credits.py b/schedula/utils/form/server/credits.py
+index 1ca6a05..bba0fb7 100644
+--- a/schedula/utils/form/server/credits.py
++++ b/schedula/utils/form/server/credits.py
+@@ -36,6 +36,9 @@ from dateutil.relativedelta import relativedelta
+ from dateutil.rrule import rrule, YEARLY, MONTHLY, WEEKLY, DAILY, HOURLY, \
+     MINUTELY, SECONDLY
+ 
++stripe.default_http_client = stripe.new_default_http_client(timeout=5)
++stripe.max_network_retries = 2
++
+ FREQUENCIES = {
+     'M': MONTHLY, 'W': WEEKLY, 'D': DAILY, 'Y': YEARLY, 'h': HOURLY,
+     'm': MINUTELY, 's': SECONDLY

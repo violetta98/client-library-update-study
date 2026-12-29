@@ -1,0 +1,28 @@
+diff --git a/src/create_context_graph/connectors/slack_connector.py b/src/create_context_graph/connectors/slack_connector.py
+index 9fc5d85..48c9494 100644
+--- a/src/create_context_graph/connectors/slack_connector.py
++++ b/src/create_context_graph/connectors/slack_connector.py
+@@ -54,14 +54,21 @@ class SlackConnector(BaseConnector):
+ 
+     def authenticate(self, credentials: dict[str, str]) -> None:
+         try:
+-            from slack_sdk import WebClient
++            from slack_sdk import WebClient, http_retry
+         except ImportError:
+             raise ImportError(
+                 "slack-sdk is required for the Slack connector. "
+                 "Install it with: pip install slack-sdk"
+             )
+ 
+-        self._client = WebClient(token=credentials["token"])
++        self._client = WebClient(
++            token=credentials["token"],
++            timeout=5,
++            retry_handlers=[
++                http_retry.ConnectionErrorRetryHandler(max_retry_count=2),
++                http_retry.RateLimitErrorRetryHandler(max_retry_count=2),
++            ],
++        )
+         self._channel_filter = credentials.get("channels", "all")
+ 
+     def fetch(self, **kwargs: Any) -> NormalizedData:

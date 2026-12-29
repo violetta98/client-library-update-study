@@ -1,0 +1,43 @@
+{
+ "body": [
+  [
+   "/getMe",
+   {
+    "ok": true,
+    "result": {
+     "id": 1,
+     "is_bot": true,
+     "first_name": "a"
+    }
+   }
+  ],
+  [
+   "/deleteWebhook",
+   {
+    "ok": true,
+    "result": true
+   }
+  ],
+  [
+   "/getUpdates",
+   {
+    "ok": true,
+    "result": []
+   }
+  ],
+  [
+   "",
+   {
+    "ok": true,
+    "result": {
+     "message_id": 1,
+     "date": 1767225600,
+     "chat": {
+      "id": 1,
+      "type": "private"
+     }
+    }
+   }
+  ]
+ ]
+}

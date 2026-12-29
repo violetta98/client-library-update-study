@@ -1,0 +1,19 @@
+--- a/pkg/ai/openai.go
++++ b/pkg/ai/openai.go
+@@ -16,6 +16,8 @@
+ import (
+ 	"context"
+ 	"errors"
++	"net/http"
++	"time"
+ 
+ 	"github.com/sashabaranov/go-openai"
+ )
+@@ -41,6 +43,7 @@
+ func (c *OpenAIClient) Configure(config IAIConfig) error {
+ 	token := config.GetPassword()
+ 	defaultConfig := openai.DefaultConfig(token)
++	defaultConfig.HTTPClient = &http.Client{Timeout: 5 * time.Second}
+ 
+ 	baseURL := config.GetBaseURL()
+ 	if baseURL != "" {

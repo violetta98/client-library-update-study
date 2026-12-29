@@ -1,0 +1,184 @@
+id,library,old,new,date,kind,change
+python-001,aiohttp,3.9.5,3.10.0,2024-07-30,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (read reset)
+python-002,anthropic,1.17.0,2.0.0,2026-10-21,request,header authorization: None => Bearer x | header x-api-key: x => None
+python-003,atlassian-python-api,3.41.16,3.41.18,2025-01-10,attempts,more: 1 => 330 (read 429_ra)
+python-004,atlassian-python-api,3.41.16,3.41.19,2025-01-23,attempts,more: 1 => 330 (write 429_ra)
+python-005,atlassian-python-api,4.0.7,5.0.0,2026-08-15,attempts,fewer: 330 => 2 (read 429_ra) | fewer: 330 => 2 (write 429_ra)
+python-006,azure-appconfiguration,1.8.1,1.9.0,2026-06-25,request,"header accept: */* => application/vnd.microsoft.appconfig.kv+json, application/problem+json"
+python-007,azure-cosmos,4.14.1,4.14.2,2025-11-14,request,method: None => (varies) | method: None => GET | number of requests: 2 => 3 | path: None => (varies) | path: None => / | header accept: None => application/json | header authorization: None => (varies) | header x-ms-consistency-level: None => Session | header x-ms-cosmos-sdk-supportedcapabilities: None => 1 | header x-ms-documentdb-query-iscontinuationexpected: None => False | header x-ms-thinclient-proxy-operation-type: None => (varies) | header x-ms-thinclient-proxy-operation-type: None => Create
+python-008,azure-cosmos,4.2.0,4.3.0,2022-05-24,request,header x-ms-consistency-level: Session => None
+python-009,azure-cosmos,4.3.1,4.4.0,2023-06-09,attempts,more: 4 => 8 (read 503)
+python-010,azure-cosmos,4.5.1,4.6.0,2024-03-14,attempts,fewer: 8 => 4 (read 503)
+python-011,azure-cosmos,4.7.0,4.8.0,2024-11-12,attempts,more: 4 => 8 (read 503)
+python-012,azure-cosmos,4.9.0,4.14.0,2025-10-13,attempts,fewer: 4 => 1 (write 503) | fewer: 40 => 10 (write 429_ra) | fewer: 8 => 4 (read 503) | more: 3 => 4 (read stall) | more: 40 => 100 (read 429_ra)
+python-013,azure-cosmos,4.9.0,4.14.0,2025-10-13,request,header x-ms-cosmos-sdk-supportedcapabilities: None => 1 | header x-ms-thinclient-proxy-operation-type: None => (varies) | header x-ms-thinclient-proxy-operation-type: None => Read | header x-ms-thinclient-proxy-resource-type: None => (varies) | header x-ms-thinclient-proxy-resource-type: None => databaseaccount
+python-014,azure-cosmos,4.9.0,4.14.0,2025-10-13,waiting limit,shorter: 300.0 s => 65.07 s (write stall)
+python-015,azure-cosmos,4.9.0,4.15.0,2026-02-23,attempts,fewer: 4 => 2 (write 503)
+python-016,azure-storage-blob,12.13.1,12.14.0,2022-10-11,attempts,more: 1 => 4 (read stall) | more: 1 => 4 (write stall)
+python-017,azure-storage-file-datalake,12.8.0,12.9.0,2022-10-11,attempts,more: 1 => 4 (read stall) | more: 1 => 4 (write stall)
+python-018,azure-storage-file-share,12.26.0,12.27.0,2026-09-30,request,header accept: application/xml => */*
+python-019,azure-storage-file-share,12.9.0,12.10.0,2022-10-11,attempts,more: 1 => 4 (read stall) | more: 1 => 4 (write stall)
+python-020,azure-storage-queue,12.17.0,12.18.0,2026-09-30,request,header accept: application/xml => */*
+python-021,azure-storage-queue,12.4.0,12.5.0,2022-10-11,attempts,more: 1 => 4 (read stall) | more: 1 => 4 (write stall)
+python-022,botocore,1.35.99,1.36.0,2025-01-15,request,header content-md5: DMF1ucDxtqgxw5niaXcmYQ== => None | header x-amz-checksum-crc32: None => 6Le+Qw== | header x-amz-checksum-mode: None => ENABLED | header x-amz-sdk-checksum-algorithm: None => CRC32
+python-023,botocore,1.43.127,1.44.0,2026-11-10,attempts,fewer: 5 => 3 (read 429_ra) | fewer: 5 => 3 (read 503) | fewer: 5 => 3 (read reset) | fewer: 5 => 3 (read stall) | fewer: 5 => 3 (write 429_ra) | fewer: 5 => 3 (write 503) | fewer: 5 => 3 (write reset) | fewer: 5 => 3 (write stall)
+python-024,chromadb,0.6.3,1.0.0,2025-04-03,request,header content-type: None => application/json
+python-025,chromadb,1.1.1,1.2.0,2025-10-18,request,body meaning $.schema: None => null
+python-026,cohere,4.50,4.51,2024-02-26,attempts,fewer: 4 => 3 (write stall)
+python-027,cohere,4.51,4.52,2024-03-04,request,body meaning $.preamble: None => null | body meaning $.preamble_override: null => None
+python-028,cohere,4.52,4.53,2024-03-08,request,body meaning $.tool_results: None => null | body meaning $.tools: None => null
+python-029,cohere,4.53,4.54,2024-03-12,request,body meaning $.raw_prompting: None => false
+python-030,cohere,4.54,4.55,2024-03-13,request,body meaning $.temperature: 0.8 => null
+python-031,cohere,4.55,4.56,2024-03-14,request,body meaning $.return_chat_history: false => None | body meaning $.return_preamble: false => None
+python-032,cohere,4.57,5.0.0,2024-03-20,attempts,fewer: 2 => 1 (write once_reset) | fewer: 3 => 1 (write stall) | fewer: 4 => 1 (write 429_ra) | fewer: 4 => 1 (write 503) | fewer: 4 => 1 (write reset)
+python-033,cohere,4.57,5.0.0,2024-03-20,request,"path: /v1/chat => /chat | body meaning $.chat_history: null => None | body meaning $.connectors: null => None | body meaning $.conversation_id: """" => None | body meaning $.documents: null => None | body meaning $.k: null => None | body meaning $.max_tokens: null => None | body meaning $.model: null => None | body meaning $.p: null => None | body meaning $.preamble: null => None | body meaning $.raw_prompting: false => None | body meaning $.return_prompt: false => None"
+python-034,cohere,5.1.1,5.1.2,2024-03-25,waiting limit,longer: 60.01 s => 300.1 s (write stall) | longer: 60.05 s => 300.1 s (read stall)
+python-035,cohere,5.20.4,5.20.5,2026-02-11,attempts,more: 1 => 3 (read 429_ra) | more: 1 => 3 (read 503) | more: 1 => 3 (write 429_ra) | more: 1 => 3 (write 503)
+python-036,cohere,5.6.2,5.8.0,2024-08-09,request,path: /chat => /v1/chat | path: /models => /v1/models
+python-037,databricks-sdk,0.162.0,0.163.0,2026-11-09,attempts,fewer: 5 => 1 (write stall)
+python-038,datadog,0.44.0,0.45.0,2023-03-15,request,header dd-api-key: None => x | header dd-application-key: None => y | query meaning api_key: x => None | query meaning application_key: y => None
+python-040,e2b,2.28.0,2.28.1,2026-06-11,waiting limit,added: None s => 60.06 s (read stall) | added: None s => 60.06 s (write stall)
+python-041,e2b,2.41.0,2.42.0,2026-08-19,request,body meaning $.autoPause: false => None | body meaning $.autoResume.enabled: false => None
+python-042,e2b,2.45.0,2.45.1,2026-08-21,waiting limit,longer: 60.0 s => 120.0 s (read stall) | longer: 60.0 s => 120.0 s (write stall)
+python-043,e2b,2.49.0,2.49.1,2026-09-10,attempts,more: 1 => 4 (read 429_ra) | more: 1 => 4 (write 429_ra)
+python-044,e2b,2.50.0,2.51.0,2026-09-18,request,path: /sandboxes => /v2/sandboxes | body meaning $.allow_internet_access: true => None | body meaning $.secure: true => None | body meaning $.timeout: 300 => None
+python-045,e2b,2.51.0,2.52.0,2026-10-01,attempts,more: 1 => 2 (read once_reset) | more: 1 => 4 (read 503) | more: 1 => 4 (read reset) | more: 1 => 4 (write 503)
+python-046,e2b,2.59.0,2.60.0,2026-10-26,attempts,fewer: 2 => 1 (read once_reset) | fewer: 4 => 1 (read reset)
+python-047,e2b,2.67.0,2.67.1,2026-11-30,waiting limit,shorter: 120.0 s => 60.0 s (read stall) | shorter: 120.0 s => 60.0 s (write stall)
+python-048,elasticsearch,7.13.4,7.14.0,2021-08-03,request,method: None => GET | method: None => POST | method: POST => GET | number of requests: 1 => 2 | path: /a/_doc => / | path: /a/_doc/1 => / | path: None => /a/_doc | path: None => /a/_doc/1 | body meaning $.a: 1 => None | body meaning $.a: None => 1 | header accept: None => application/json | header content-type: None => application/json
+python-049,elasticsearch,7.15.2,7.16.0,2021-12-07,request,header accept: None => application/json | header content-type: application/json => None
+python-050,elasticsearch,7.17.1,8.0.0,2022-02-10,attempts,more: 1 => 4 (read 429_ra) | more: 1 => 4 (write 429_ra)
+python-051,elasticsearch,7.17.1,8.0.0,2022-02-10,request,method: GET => None | method: GET => POST | method: POST => None | number of requests: 2 => 1 | path: / => /a/_doc | path: / => /a/_doc/1 | path: /a/_doc => None | path: /a/_doc/1 => None | body meaning $.a: 1 => None | body meaning $.a: None => 1 | header accept: application/json => None | header accept: application/json => application/vnd.elasticsearch+json; compatible-with=8
+python-189,elasticsearch,8.19.3,9.0.0,2025-04-15,request,header accept: application/vnd.elasticsearch+json; compatible-with=8 => application/vnd.elasticsearch+json; compatible-with=9 | header content-type: application/vnd.elasticsearch+json; compatible-with=8 => application/vnd.elasticsearch+json; compatible-with=9
+python-054,elasticsearch,9.5.1,9.6.0,2026-12-07,waiting limit,removed: 10.0 s => None s (read stall) | removed: 10.0 s => None s (write stall)
+python-055,elevenlabs,2.58.0,2.59.0,2026-07-22,attempts,more: 1 => 3 (read 429_ra) | more: 1 => 3 (read 503)
+python-056,exa-py,1.16.1,2.0.0,2025-10-28,request,body meaning $.contents.text.maxCharacters: None => 10000
+python-057,exa-py,2.25.0,2.26.0,2026-10-19,waiting limit,added: None s => 600.04 s (write stall)
+python-058,gcloud-aio-auth,5.3.2,5.4.0,2025-03-19,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (read reset)
+python-059,gcsfs,2024.2.0,2024.3.1,2024-03-18,request,query meaning enableObjectRetention: None => false
+python-060,gcsfs,2024.6.1,2024.9.0.post1,2024-09-04,attempts,more: 6 => 12 (read reset)
+python-190,gcsfs,2026.10.1,2026.12.0,2026-12-10,attempts,more: 1 => 6 (write stall) | more: 12 => 22 (read reset) | more: 2 => 12 (read stall)
+python-191,gcsfs,2026.10.1,2026.12.0,2026-12-10,request,method: None => GET | number of requests: 1 => 3 | path: None => /storage/v1/b/b/o | path: None => /storage/v1/b/b/o/o | query meaning delimiter: None => / | query meaning maxResults: None => 1 | query meaning prefix: None => o/
+python-061,gcsfs,2026.8.2,2026.12.0,2026-12-10,attempts,more: 1 => 11 (read 429_ra) | more: 1 => 12 (read 503)
+python-063,google-cloud-storage,2.1.0,2.3.0,2022-04-13,attempts,more: 1 => 2 (read stall)
+python-064,google-cloud-storage,2.1.0,2.3.0,2022-04-13,request,header accept: */* => application/json | header x-upload-content-type: None => text/plain
+python-065,google-cloud-storage,2.19.0,3.0.0,2025-01-29,attempts,more: 1 => 2 (write once_reset) | more: 1 => 2 (write stall) | more: 1 => 8 (write 429_ra) | more: 1 => 9 (write 503) | more: 1 => 9 (write reset)
+python-196,google-cloud-storage,2.19.0,3.0.0,2025-01-29,request,"body meaning part 0.crc32c: None => ""wdBDMA=="""
+python-072,gradio-client,0.14.0,0.15.0,2024-04-02,request,method: None => GET | number of requests: 1 => 2 | path: None => /info
+python-073,gradio-client,0.16.3,0.16.4,2024-05-17,request,query meaning all_endpoints: None => True
+python-074,gradio-client,0.17.0,1.0.1,2024-06-06,request,query meaning all_endpoints: True => None | query meaning serialize: None => False
+python-075,gradio-client,0.6.1,0.7.0,2023-10-31,request,method: None => GET | number of requests: 1 => 2 | path: None => /info
+python-076,gradio-client,0.7.1,0.7.2,2023-12-13,waiting limit,added: None s => 5.0 s (read stall)
+python-077,gradio-client,0.8.1,0.9.0,2024-02-06,request,method: GET => None | number of requests: 2 => 1 | path: /info => None
+python-078,groq,0.30.0,0.31.0,2025-08-05,request,header content-type: application/json => None
+python-079,huggingface-hub,1.31.0,1.32.0,2026-09-17,request,header x-hf-download-counter: None => 1
+python-080,huggingface-hub,1.4.1,1.5.0,2026-02-26,waiting limit,removed: 10.01 s => None s (write stall)
+python-081,huggingface-hub,2.6.0,2.7.0,2026-12-10,request,header accept: */* => application/vnd.xet-fileinfo+json
+python-082,huggingface-hub,2.7.0,2.8.0,2026-12-17,attempts,more: 1 => 3 (read once_reset) | more: 1 => 7 (read reset)
+python-083,hvac,0.11.0,0.11.2,2021-09-23,request,header x-vault-request: None => true
+python-084,influxdb-client,1.16.0,1.17.0,2021-04-30,waiting limit,added: None s => 10.0 s (write stall) | added: None s => 9.99 s (read stall)
+python-085,influxdb-client,1.36.1,1.37.0,2023-07-28,request,header content-encoding: identity => None
+python-086,jira,3.0.1,3.1.1,2021-11-11,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 4 (read reset) | more: 1 => 4 (write reset)
+python-087,jira,3.0.1,3.1.1,2021-11-11,request,"method: GET => None | method: GET => POST | method: POST => None | number of requests: 2 => 1 | path: /rest/api/2/field => /rest/api/2/issue | path: /rest/api/2/field => /rest/api/2/issue/A-1 | path: /rest/api/2/issue => None | path: /rest/api/2/issue/A-1 => None | body meaning $.fields.issuetype.name: ""Bug"" => None | body meaning $.fields.issuetype.name: None => ""Bug"" | body meaning $.fields.project.key: ""A"" => None | body meaning $.fields.project.key: None => ""A"""
+python-088,jira,3.1.1,3.3.0,2022-07-10,request,body meaning $: None => {}
+python-089,jira,3.4.0,3.4.1,2022-09-06,request,body meaning $: {} => None
+python-090,jira,3.4.1,3.5.0,2023-03-11,attempts,more: 1 => 4 (read 429_ra) | more: 1 => 4 (write 429_ra)
+python-091,jira,3.5.2,3.6.0,2024-01-05,request,"header accept: application/json,*.*;q=0.9 => application/json,*/*;q=0.9"
+python-092,kubernetes,36.0.3,37.0.0,2026-10-07,request,header content-type: application/json => None
+python-093,kubernetes-asyncio,30.1.1,30.3.0,2024-07-31,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (read reset)
+python-094,kubernetes-asyncio,31.1.1,32.0.0,2024-12-17,waiting limit,removed: 300.18 s => None s (write stall) | removed: 301.06 s => None s (read stall)
+python-095,langsmith,0.7.5,0.7.6,2026-02-21,waiting limit,shorter: 363.31 s => 243.2 s (write stall) | shorter: 363.34 s => 243.2 s (read stall)
+python-096,launchdarkly-server-sdk,9.17.0,9.18.0,2026-09-25,attempts,fewer: 40 => 20 (read stall)
+python-097,livekit-api,0.2.1,0.3.0,2023-12-06,waiting limit,shorter: 300.12 s => 60.37 s (write stall) | shorter: 300.79 s => 60.52 s (read stall)
+python-098,livekit-api,0.8.2,1.0.2,2025-04-03,waiting limit,removed: 60.51 s => None s (read stall) | removed: 60.69 s => None s (write stall)
+python-099,livekit-api,2.0.1,2.1.0,2026-12-18,waiting limit,added: None s => 10.24 s (read stall) | added: None s => 10.26 s (write stall)
+python-100,meilisearch,0.14.2,0.19.0,2022-07-11,request,body meaning $: None => null | header authorization: None => Bearer x | header content-type: application/json => None | header x-meili-api-key: x => None
+python-101,meilisearch,0.17.0,0.18.0,2022-01-12,request,header authorization: None => Bearer x | header x-meili-api-key: x => None
+python-102,meilisearch,0.26.0,0.27.0,2023-06-01,request,body meaning $: null => None
+python-103,meilisearch,0.8.3,0.9.0,2020-03-20,request,"body meaning $.name: ""a"" => None | body meaning $.uid: None => ""a"""
+python-104,microsoft-kiota-http,1.6.2,1.6.3,2024-12-02,attempts,more: 2 => 4 (read 429_ra) | more: 2 => 4 (write 429_ra)
+python-105,minio,6.0.2,7.0.0,2020-12-08,request,path: /bucket/ => /bucket
+python-106,minio,7.0.1,7.0.2,2021-02-12,attempts,more: 1 => 3 (read stall) | more: 1 => 3 (write stall)
+python-107,mistralai,0.4.2,1.0.0,2024-08-07,attempts,fewer: 5 => 1 (read 429_ra) | fewer: 5 => 1 (read 503) | fewer: 5 => 1 (write 429_ra) | fewer: 5 => 1 (write 503)
+python-108,mistralai,0.4.2,1.0.0,2024-08-07,request,"body meaning $.safe_prompt: None => false | body meaning $.temperature: None => 0.7 | body meaning $.tool_choice: None => ""auto"" | body meaning $.top_p: None => 1.0 | body meaning $: {} => None | header content-type: application/json => application/octet-stream"
+python-109,mistralai,0.4.2,1.0.0,2024-08-07,waiting limit,removed: 120.01 s => None s (write stall) | removed: 120.1 s => None s (read stall)
+python-110,mistralai,1.0.3,1.1.0,2024-09-17,request,"body meaning $.tool_choice: ""auto"" => None"
+python-111,mistralai,1.2.5,1.2.6,2025-01-06,request,body meaning $.safe_prompt: false => None | body meaning $.temperature: 0.7 => None | body meaning $.top_p: 1.0 => None | header content-type: application/octet-stream => None
+python-112,mistralai,2.2.0,2.3.0,2026-04-03,waiting limit,added: None s => 30.02 s (read stall) | added: None s => 30.03 s (write stall)
+python-113,mistralai,2.4.3,2.4.13,2026-06-19,waiting limit,longer: 30.02 s => 300.03 s (read stall) | longer: 30.03 s => 300.1 s (write stall)
+python-114,mixpanel,4.6.0,4.7.0,2020-09-12,attempts,more: 1 => 2 (write once_reset) | more: 1 => 5 (write 429_ra) | more: 1 => 5 (write 503) | more: 1 => 5 (write reset)
+python-197,mixpanel,4.6.0,4.7.0,2020-09-12,request,"body meaning data $.event: None => ""a"" | body meaning data $.properties.$insert_id: None => ""UUID"" | body meaning data $.properties.distinct_id: None => ""u"" | body meaning data $.properties.time: None => ""TIME"" | body meaning data $.properties.token: None => ""x"" | body meaning data: (varies) => None"
+python-115,mixpanel,4.8.4,4.9.0,2021-06-21,attempts,fewer: 2 => 1 (write once_reset) | fewer: 5 => 1 (write 429_ra) | fewer: 5 => 1 (write 503) | fewer: 5 => 1 (write reset)
+python-116,mlflow-skinny,2.19.0,2.20.0,2025-01-23,attempts,more: 6 => 8 (read 429_ra) | more: 6 => 8 (read 503) | more: 6 => 8 (read reset) | more: 6 => 8 (write 429_ra) | more: 6 => 8 (write 503) | more: 6 => 8 (write reset)
+python-117,mlflow-skinny,3.17.2,3.18.0,2026-11-03,attempts,fewer: 2 => 1 (write once_reset) | fewer: 5 => 1 (write stall) | fewer: 8 => 1 (write 503) | fewer: 8 => 1 (write reset)
+python-118,msgraph-core,0.2.0,0.2.2,2021-07-27,request,header middleware_control: None => {}
+python-119,msgraph-core,0.2.0,0.2.2,2021-07-27,waiting limit,added: None s => 100.0 s (read stall) | added: None s => 100.04 s (write stall)
+python-120,msgraph-core,0.2.2,1.0.0,2024-01-22,request,header middleware_control: {} => None
+python-121,office365-rest-python-client,2.4.2,2.4.3,2023-07-22,request,header authorization: None => Bearer x
+python-122,office365-rest-python-client,2.6.2,3.0.0,2026-08-02,request,method: GET => POST | method: None => GET | number of requests: 1 => 2 | path: /_api/Web => /_api/contextInfo | path: None => /_api/Web | header accept: None => application/json;odata=verbose | header authorization: None => Bearer x | header content-type: None => application/json;odata=verbose | header x-requestdigest: None => None
+python-123,office365-rest-python-client,3.3.0,3.3.1,2026-11-07,waiting limit,added: None s => 300.1 s (read stall)
+python-124,ollama,0.2.1,0.3.0,2024-07-18,request,"body meaning $.suffix: None => """""
+python-125,ollama,0.3.3,0.6.2,2026-04-29,request,"body meaning $.context: [] => None | body meaning $.format: """" => None | body meaning $.images: [] => None | body meaning $.keep_alive: null => None | body meaning $.options: {} => None | body meaning $.raw: false => None | body meaning $.suffix: """" => None | body meaning $.system: """" => None | body meaning $.template: """" => None"
+python-126,opentelemetry-exporter-otlp-proto-http,1.11.1,1.12.0,2022-08-09,attempts,fewer: 6 => 1 (write 503)
+python-127,opentelemetry-exporter-otlp-proto-http,1.13.0,1.14.0,2022-11-03,attempts,more: 1 => 6 (write 503)
+python-128,opentelemetry-exporter-otlp-proto-http,1.32.1,1.33.0,2025-05-09,attempts,more: 1 => 2 (write once_reset) | more: 1 => 2 (write reset)
+python-129,opentelemetry-exporter-otlp-proto-http,1.34.1,1.35.0,2025-07-11,attempts,fewer: 6 => 4 (write 503)
+python-130,opentelemetry-exporter-otlp-proto-http,1.39.1,1.40.0,2026-03-04,attempts,more: 2 => 8 (write reset)
+python-131,opentelemetry-exporter-otlp-proto-http,1.44.0,1.45.0,2026-09-25,attempts,more: 1 => 5 (write 429_ra)
+python-132,pinecone,4.1.2,5.0.0,2024-07-31,request,"body meaning $.deletion_protection: None => ""disabled"""
+python-133,pinecone,5.4.2,6.0.0,2025-02-07,request,"body meaning $.tags: None => {} | body meaning $.vector_type: None => ""dense"""
+python-134,pinecone,6.0.2,7.0.0,2025-05-20,attempts,more: 1 => 2 (write once_reset) | more: 1 => 6 (read 503) | more: 1 => 6 (write 429_ra) | more: 1 => 6 (write 503) | more: 1 => 6 (write reset) | more: 4 => 6 (read 429_ra) | more: 4 => 6 (read reset)
+python-135,pinecone,8.1.2,9.0.0,2026-05-04,attempts,fewer: 6 => 3 (read 429_ra) | fewer: 6 => 3 (read 503) | fewer: 6 => 3 (read reset) | fewer: 6 => 3 (write 429_ra) | fewer: 6 => 3 (write 503) | fewer: 6 => 3 (write reset) | more: 1 => 3 (read stall) | more: 1 => 3 (write stall)
+python-136,pinecone,8.1.2,9.0.0,2026-05-04,request,body meaning $.tags: {} => None | header accept: application/json => */* | header accept: application/json => None
+python-137,pinecone,9.0.1,9.1.0,2026-06-03,attempts,more: 3 => 4 (read 429_ra) | more: 3 => 4 (read 503) | more: 3 => 4 (read reset) | more: 3 => 4 (read stall) | more: 3 => 4 (write 429_ra) | more: 3 => 4 (write 503) | more: 3 => 4 (write reset) | more: 3 => 4 (write stall)
+python-138,pinecone,9.1.0,10.0.0,2026-09-03,request,"body meaning $.deletion_protection: ""disabled"" => None | body meaning $.deployment.cloud: None => ""aws"" | body meaning $.deployment.deployment_type: None => ""managed"" | body meaning $.deployment.region: None => ""us-east-1"" | body meaning $.dimension: 2 => None | body meaning $.metric: ""cosine"" => None | body meaning $.schema.fields._values.dimension: None => 2 | body meaning $.schema.fields._values.metric: None => ""cosine"" | body meaning $.schema.fields._values.type: None => ""dense_vector"" | body meaning $.spec.serverless.cloud: ""aws"" => None | body meaning $.spec.serverless.region: ""us-east-1"" => None | body meaning $.vector_type: ""dense"" => None"
+python-192,portkey-ai,1.1.7,1.10.0,2025-01-03,request,body meaning $.stream: false => None | header authorization: None => Bearer OPENAI_API_KEY | header x-portkey-strict-open-ai-compliance: None => false
+python-139,portkey-ai,1.10.1,1.10.2,2025-01-29,attempts,more: 1 => 2 (read 503) | more: 1 => 2 (read once_reset) | more: 1 => 2 (read reset) | more: 1 => 2 (write 503) | more: 1 => 2 (write once_reset) | more: 1 => 2 (write reset)
+python-140,portkey-ai,1.10.5,1.11.0,2025-02-28,attempts,more: 1 => 2 (read stall) | more: 1 => 2 (write stall)
+python-141,portkey-ai,1.14.4,1.15.0,2025-09-17,request,header content-type: application/json => None
+python-142,portkey-ai,1.7.0,1.7.1,2024-07-25,attempts,fewer: 2 => 1 (read once_reset) | fewer: 2 => 1 (read stall) | fewer: 3 => 1 (read 429_ra) | fewer: 3 => 1 (read 503) | fewer: 3 => 1 (read reset)
+python-143,portkey-ai,1.7.0,1.7.1,2024-07-25,request,body meaning $: None => {}
+python-144,portkey-ai,1.7.0,1.7.1,2024-07-25,waiting limit,added: None s => 600.1 s (write stall)
+python-145,portkey-ai,1.8.6,1.8.7,2024-09-04,request,body meaning $: {} => None
+python-146,portkey-ai,1.9.4,1.9.10,2024-12-26,request,header authorization: Bearer DUMMY-KEY => Bearer OPENAI_API_KEY | header x-portkey-strict-open-ai-compliance: None => false
+python-147,postgrest,0.16.3,0.16.4,2024-04-29,waiting limit,longer: 5.01 s => 120.09 s (write stall) | longer: 5.01 s => 120.1 s (read stall)
+python-148,postgrest,0.19.1,0.19.3,2025-01-24,request,body meaning $: {} => None
+python-149,postgrest,2.21.1,2.22.0,2025-10-08,waiting limit,removed: 120.04 s => None s (write stall) | removed: 120.1 s => None s (read stall)
+python-150,postgrest,2.28.3,2.29.0,2026-04-24,attempts,more: 1 => 4 (read 503)
+python-151,postgrest,2.33.0,2.34.0,2026-11-03,attempts,more: 1 => 2 (read once_reset) | more: 1 => 4 (read reset)
+python-152,postgrest,2.33.0,2.34.0,2026-11-03,waiting limit,added: None s => 120.08 s (read stall) | added: None s => 120.1 s (write stall)
+python-153,posthog,7.82.2,7.83.0,2026-11-03,request,query meaning v: 2 => 4
+python-154,posthog,7.91.4,8.0.0,2026-11-17,attempts,more: 1 => 4 (write 429_ra) | more: 1 => 4 (write 503) | more: 1 => 4 (write reset) | more: 1 => 4 (write stall)
+python-155,posthog,7.91.4,8.0.0,2026-11-17,request,"path: /batch/ => /i/v1/analytics/events | body meaning $.api_key: ""x"" => None | body meaning $.batch[0].options: None => {} | body meaning $.created_at: None => ""TIME"" | body meaning $.historical_migration: false => None | body meaning $.sent_at: ""TIME"" => None | header authorization: None => Bearer x"
+python-156,pygithub,1.59.1,2.1.0.post0,2023-09-29,attempts,more: 1 => 11 (read 429_ra) | more: 1 => 11 (read 503) | more: 1 => 11 (read reset) | more: 1 => 11 (read stall) | more: 1 => 11 (write 429_ra) | more: 1 => 11 (write 503) | more: 1 => 11 (write reset) | more: 1 => 11 (write stall) | more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset)
+python-157,python-telegram-bot,13.15,20.0,2023-01-01,request,"body meaning $.chat_id: ""1"" => None | body meaning $.text: ""a"" => None | body meaning $: {} => None | body meaning chat_id: None => 1 | body meaning text: None => a | header content-type: application/json => None | header content-type: application/json => application/x-www-form-urlencoded"
+python-158,redis,5.3.0,6.0.0,2025-04-30,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 4 (read reset) | more: 1 => 4 (write reset)
+python-193,redis,7.4.1,8.0.0,2026-05-28,attempts,more: 1 => 11 (read stall) | more: 1 => 11 (write stall) | more: 4 => 11 (read reset) | more: 4 => 11 (write reset)
+python-194,redis,7.4.1,8.0.0,2026-05-28,request,method: GET => HELLO | method: INCRBY => HELLO | method: None => CLIENT | method: None => GET | method: None => INCRBY | number of requests: 1 => 3 | body meaning $: None => 3 | body meaning: None => MAINT_NOTIFICATIONS ON moving-endpoint-type internal-fqdn | body meaning: None => a | body meaning: None => a 1 | body meaning: a 1 => None | body meaning: a => None
+python-161,reductoai,0.12.0,0.13.0,2025-10-14,request,"body meaning $.document_url: ""http://example.com/a.pdf"" => None | body meaning $.input: None => ""http://example.com/a.pdf"""
+python-162,reductoai,0.5.0,0.6.0,2025-05-06,attempts,fewer: 3 => 1 (read stall) | fewer: 3 => 1 (write stall)
+python-163,reductoai,0.8.0,0.9.0,2025-07-21,request,header content-type: application/json => None
+python-195,sentry-sdk,2.77.0,3.0.0,2026-11-23,request,body meaning $[2].threads.values[0].crashed: None => false | body meaning $[2].threads.values[0].current: None => true
+python-165,slack-sdk,3.47.0,3.48.0,2026-11-20,request,header content-type: application/json;charset=utf-8 => application/x-www-form-urlencoded
+python-166,storage3,0.5.0,0.5.1,2023-02-22,waiting limit,longer: 5.0 s => 20.02 s (read stall) | longer: 5.0 s => 20.02 s (write stall)
+python-167,storage3,0.5.2,0.5.3,2023-07-24,request,body meaning $.public: false => None
+python-168,stripe,10.12.0,11.0.0,2024-10-01,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 3 (read 503) | more: 1 => 3 (read reset) | more: 1 => 3 (read stall) | more: 1 => 3 (write 503) | more: 1 => 3 (write reset) | more: 1 => 3 (write stall)
+python-169,supabase-functions,0.4.7,0.5.0,2024-07-21,waiting limit,shorter: 5.01 s => 1.0 s (write stall)
+python-170,supabase-functions,2.32.0,2.33.0,2026-10-15,waiting limit,longer: 1.0 s => 60.06 s (write stall)
+python-171,svix,2.8.0,2.9.0,2026-10-23,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 4 (read reset) | more: 1 => 4 (read stall) | more: 1 => 4 (write reset) | more: 1 => 4 (write stall)
+python-172,tavily-python,0.7.6,0.7.7,2025-06-18,request,"body meaning $.days: 7 => None | body meaning $.exclude_domains: null => None | body meaning $.include_answer: false => None | body meaning $.include_domains: null => None | body meaning $.include_images: false => None | body meaning $.include_raw_content: false => None | body meaning $.max_results: 5 => None | body meaning $.search_depth: ""basic"" => None | body meaning $.time_range: null => None | body meaning $.topic: ""general"" => None"
+python-173,trino,0.304.0,0.305.0,2021-01-12,request,header x-presto-transaction-id: NONE => None | header x-presto-user: u => None | header x-trino-transaction-id: None => NONE | header x-trino-user: None => u
+python-174,trino,0.320.0,0.321.0,2023-01-11,request,header x-trino-client-capabilities: None => PARAMETRIC_DATETIME | header x-trino-time-zone: None => Etc/UTC
+python-175,trino,0.329.0,0.330.0,2024-09-26,attempts,more: 1 => 3 (write 429_ra)
+python-176,trino,0.331.0,0.332.0,2025-01-14,request,"header x-trino-query-data-encoding: None => json+zstd,json+lz4,json"
+python-177,trino,0.333.0,0.334.0,2025-05-02,request,"header x-trino-client-capabilities: PARAMETRIC_DATETIME => PARAMETRIC_DATETIME,SESSION_AUTHORIZATION"
+python-178,trino,0.337.0,0.338.0,2026-06-29,request,"header x-trino-client-capabilities: PARAMETRIC_DATETIME,SESSION_AUTHORIZATION => NUMBER,PARAMETRIC_DATETIME,SESSION_AUTHORIZATION"
+python-179,trino,0.338.0,0.339.0,2026-08-20,request,header content-type: None => text/plain; charset=utf-8
+python-180,turbopuffer,2.1.0,2.2.0,2026-05-28,request,header prefer: None => respond-async
+python-182,voyageai,0.2.1,0.2.2,2024-04-08,request,body meaning $.truncation: null => true
+python-183,voyageai,0.3.1,0.3.2,2024-12-03,request,body meaning $.output_dimension: None => null | body meaning $.output_dtype: None => null
+python-184,voyageai,0.6.0,0.6.1,2026-12-07,request,header x-voyage-model: None => voyage-2
+python-185,web3,6.20.2,7.0.0,2024-08-21,attempts,fewer: 2 => 1 (read once_reset) | fewer: 5 => 1 (read reset)
+python-186,web3,6.20.2,7.0.0,2024-08-21,waiting limit,longer: 51.26 s => 152.02 s (read stall)
+python-187,workos,5.46.0,6.0.0,2026-04-13,attempts,more: 1 => 2 (read once_reset) | more: 1 => 2 (write once_reset) | more: 1 => 4 (read 429_ra) | more: 1 => 4 (read 503) | more: 1 => 4 (read reset) | more: 1 => 4 (read stall) | more: 1 => 4 (write 429_ra) | more: 1 => 4 (write 503) | more: 1 => 4 (write reset) | more: 1 => 4 (write stall)
+python-188,workos,5.46.0,6.0.0,2026-04-13,request,header accept: application/json => */* | header idempotency-key: None => UUID | query meaning limit: 10 => None

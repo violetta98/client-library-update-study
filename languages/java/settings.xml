@@ -1,0 +1,10 @@
+<settings>
+  <mirrors>
+    <!-- Public copy of Maven Central run by Google; Maven Central itself limits large downloads. -->
+    <mirror>
+      <id>central</id>
+      <mirrorOf>central</mirrorOf>
+      <url>https://maven-central.storage-download.googleapis.com/maven2/</url>
+    </mirror>
+  </mirrors>
+</settings>
