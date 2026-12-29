@@ -52,14 +52,15 @@ repeating them. For the first two there is also a script that uses fixed words o
 
 ## Measure again
 
-You need Docker. Installing versions needs the network; the measurements run without one.
+You need Docker and, to install the versions, the internet. The measurements themselves run in containers that have no
+access to the internet: a client can reach only the local server.
 
     docker build -t client-update-study .                  # Python
     docker build -t client-update-languages languages      # Node.js, Java, Go
     python3 main_run.py 4                                  # Python; the number is how many run at once
     python3 languages/main_run.py node 4                   # or java, go
 
-The whole study took about two days on four machines with 8 cores and 32 GB.
+The whole study took about two days on four Amazon EC2 machines (m7i.2xlarge: 8 virtual CPUs, 32 GB of memory).
 
 ## Folders
 
