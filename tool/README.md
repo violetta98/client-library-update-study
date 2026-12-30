@@ -5,8 +5,9 @@ fails. Copy `contract.py`, `../harness/server.py`, and `../analysis/compare.py` 
 Python 3.10 or newer. After an update, run the check: it prints every difference and exits with 1.
 Your program can be written in any language. It only has to take the address of the service from `SERVICE_URL`.
 
+    pip install "mixpanel==4.6.0"
     python contract.py record contract.json --reply example/reply.json -- python example/track.py
-    # update the library
+    pip install "mixpanel==4.7.0" "urllib3<2"
     python contract.py check contract.json --reply example/reply.json -- python example/track.py
 
 Example, Mixpanel client 4.6.0 to 4.7.0 (4.7.0 needs urllib3 below 2). It is a minor update, and tests with a mocked service pass:
