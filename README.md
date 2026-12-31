@@ -1,8 +1,8 @@
-# What Green Builds Miss: how dependency updates change client–service communication
+# Reliability risks of client library updates in distributed systems
 
-Code and data of the paper *What Green Builds Miss: An Empirical Study of How Dependency Updates Change
-Client–Service Communication*. All recordings and the plan of the study are on Zenodo:
-[10.5281/zenodo.25771174](https://doi.org/10.5281/zenodo.25771174).
+Code and data of the paper *Reliability Risks of Client Library Updates in Distributed
+Systems: An Empirical Study and Countermeasures*. All recordings and the plan of the study are on Zenodo:
+[10.5281/zenodo.25766539](https://doi.org/10.5281/zenodo.25766539).
 
 A program calls a client library, and the library talks to a service. An update of the library can change what the
 service receives, how often it receives it, and how long the program waits, while all tests stay green. We measured
@@ -33,7 +33,7 @@ and breaks them on purpose.
 
 ## Compute the results again
 
-You need Python 3.10 or newer and `raw.zip` from [Zenodo](https://doi.org/10.5281/zenodo.25771174).
+You need Python 3.10 or newer and `raw.zip` from [Zenodo](https://doi.org/10.5281/zenodo.25766539).
 
     unzip raw.zip -d raw
     bash reproduce.sh raw out
