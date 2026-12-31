@@ -75,6 +75,7 @@ The whole study took about two days on four Amazon EC2 machines (m7i.2xlarge: 8 
 | `real/` | runs against real servers |
 | `analysis/` | from recordings to tables |
 | `figures/` | from tables to figures |
+| `figures/article/` | the figures and additional numbers of the journal article: `python figures.py`, `python extra_numbers.py` |
 | `data/` | the result tables, explained in [data/README.md](data/README.md) |
 | `paper/` | `numbers.tex`: the numbers and tables as they stand in the paper |
 
